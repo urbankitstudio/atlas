@@ -67,7 +67,7 @@
     "@types/node": "^26.0.0",
     "tsup": "^8.3.5",
     "typescript": "^5.8.3",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.11"
   },
   "publishConfig": {
     "access": "public"
