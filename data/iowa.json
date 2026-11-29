@@ -2,7 +2,7 @@
   "stateSlug": "iowa",
   "stateName": "Iowa",
   "stateAbbrev": "IA",
-  "lastUpdated": "2026-05-15",
+  "lastUpdated": "2026-11-28",
   "counties": [
     {
       "id": "ia-johnson",
@@ -46,6 +46,54 @@
         "email": null
       },
       "notes": "Johnson County IA (Iowa City metro, University of Iowa, county seat Iowa City) hosts Parcels_AddressPoints_Roads_IC/FeatureServer with 3 layers; layer 2 (Parcels_Auditor_Year) is the polygon parcel layer joined to Auditor data. Fields include PPN, FeaType, Dist, Districtname, AreaSchool, CityTownShipAbbrev, SchoolAbbrev, CityTownship, School, AlternateID, MailingName, MailingAddress1/2/3, MailingZipCode, Section, Township, Range, SubDivision, Block, LegalDescription, DeedHolder1/2/3, ContractOwner1/2/3/4. Query confirmed live: UPPER(DeedHolder1) LIKE '%SMITH%' returns real results (e.g., a revocable trust in DeedHolder1, with MailingName filled). Layer 0 is Site_Addresses (address points), layer 1 is Road Centerlines. Johnson County IA (FIPS 19103) must not be confused with Johnson County KS (20091), Johnson County IN (18081), or Johnson County TX (48251). The Property Information Viewer at gis.johnsoncountyiowa.gov/piv/ provides the public map interface."
+    },
+    {
+      "id": "ia-pottawattamie",
+      "state": "IA",
+      "stateName": "Iowa",
+      "stateSlug": "iowa",
+      "county": "Pottawattamie",
+      "countySlug": "pottawattamie-county",
+      "countyFips": "19155",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.pottcounty-ia.gov/arcgis/rest/services/PublicDataEnterprise/PublicData_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "PIN", "label": "Parcel Number (PIN)", "searchable": true },
+            { "name": "TAXPIN", "label": "Tax Parcel Number", "searchable": true },
+            { "name": "OWNER", "label": "Owner Name", "searchable": true },
+            { "name": "ADDRESS", "label": "Property Address", "searchable": true },
+            { "name": "TaxAddress", "label": "Owner Mailing Address", "searchable": true },
+            { "name": "LEGAL", "label": "Legal Description", "searchable": false },
+            { "name": "PROPCLASS", "label": "Property Class", "searchable": false },
+            { "name": "NETACRES", "label": "Net Acres", "searchable": false },
+            { "name": "TOTALVALUE", "label": "Total Assessed Value", "searchable": false },
+            { "name": "DEEDDATE", "label": "Deed Date", "searchable": false },
+            { "name": "SCHOOLDIST", "label": "School District", "searchable": false }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gis.pottcounty-ia.gov/arcgis/rest/services/PublicDataEnterprise/PublicData_Parcels/FeatureServer/0/query?where=UPPER(OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,OWNER,ADDRESS,TaxAddress&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://www.pottcounty-ia.gov/gis/download_data/",
+          "status": "live",
+          "lastVerified": "2026-11-28",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Pottawattamie County GIS Department, Courthouse Suite 169, 227 S 6th St, Council Bluffs, IA 51501; (712) 328-4885",
+        "url": "https://www.pottcounty-ia.gov/gis/faq/",
+        "email": "gis@pottcounty-ia.gov"
+      },
+      "notes": "Pottawattamie County, Iowa (FIPS 19155; county seat Council Bluffs). Served by the county GIS server's open PublicDataEnterprise folder (PublicData_Parcels FeatureServer, layer 0 'Parcels', AGOL item 05161ee013a84e4784072c8fc0dbe1d9 owned by PottawattamieGIS). The Assessor and Auditor folders on the same server need a token; this folder does not. Verified 2026-11-28: 53,892 parcels; OWNER non-blank on all 53,892; ADDRESS (site address, one string 'number street, CITY, IA zip') non-blank on 35,058 and blank on the other 18,834 (35%), mostly rural and vacant parcels, so an address search misses those parcels while a parcel-number or owner search still finds them; TaxAddress non-blank on 53,878. TaxAddress is the owner's mailing address: on 5 of 5 parcels where it differs from ADDRESS it matches the county's Primary Owner Address table. UPPER(OWNER) LIKE '%SMITH%' returns 335, the sample query's predicate; UPPER(ADDRESS) LIKE '%MAIN%' 233; an exact PIN query (744022426007) returns 1; a point inside that parcel (41.19335, -95.42735) returns it. PIN and TAXPIN are 12-digit strings. Also carries legal description, plat and subdivision, deed book and page, land, building, dwelling and total values, tax district, school district, rural and Council Bluffs zoning, and an ASSESSOR link to the assessor's property page. maxRecordCount 2000 with pagination, Query and Extract, native spatial reference Iowa State Plane South feet (EPSG 3418), so a point query passes inSR=4326. CORS: the server returned Access-Control-Allow-Origin https://urbankitstudio.com to that Origin. One owner value reads as redacted, consistent with Iowa Code 9E.7(5) (the assessor redacts an Address Confidentiality Program participant's name from internet displays on request); a live query carries those redactions through. The county updates parcels and owners twice a month and invites 'Mapping API developers' to use its GIS web services. Terms: the county's GIS Data Use Disclaimer (also the item's licenseInfo) is a no-warranty statement with an indemnity; it states no restriction on commercial use or redistribution. Informational only, not a survey: verify with the Pottawattamie County Assessor (the ASSESSOR links point to its property site, www.pottco.org). Credit: Pottawattamie County GIS.",
+      "credit": "Pottawattamie County GIS",
+      "addedAt": "2026-11-28"
     }
   ]
 }

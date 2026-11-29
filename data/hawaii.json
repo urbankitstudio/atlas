@@ -2,7 +2,7 @@
   "stateSlug": "hawaii",
   "stateName": "Hawaii",
   "stateAbbrev": "HI",
-  "lastUpdated": "2026-06-20",
+  "lastUpdated": "2026-11-28",
   "counties": [
     {
       "id": "hi-kauai",
@@ -78,6 +78,71 @@
         "email": null
       },
       "notes": "Maui County HI (the islands of Maui, Molokai, and Lanai; county seat Wailuku; FIPS 15009; pop. ~165,000) publishes a public ArcGIS Online FeatureServer parcel layer (Parcels_2024_Owners/FeatureServer/196, no token required). Hawaii uses the Tax Map Key (TMK) system: tmk_txt and TMK_1 hold the TMK (APN equivalent). Key fields: OWNER (owner name, searchable, already stored UPPERCASE), tmk_txt / TMK_1 (TMK). Important. Owner search must use OWNER LIKE '%NAME%' without UPPER(): this layer returns HTTP 400 if UPPER() is applied to the field, and the data is already uppercase so no case folding is needed. Caveat: multi-owner parcels are duplicated. The layer has one row per owner, so the ~141,239 feature count exceeds the number of unique parcels; dedupe on tmk_txt when counting distinct parcels. Verified 2026-06-20: OWNER LIKE '%SMITH%' returns Maui/Molokai/Lanai parcels."
+    },
+    {
+      "id": "hi-honolulu",
+      "state": "HI",
+      "stateName": "Hawaii",
+      "stateSlug": "hawaii",
+      "county": "Honolulu",
+      "countySlug": "honolulu-county",
+      "countyFips": "15003",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/Cadastral_2020/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "Tax",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "tmk", "label": "Tax Map Key (8-digit TMK / APN, text)", "searchable": true },
+            { "name": "tmk9num", "label": "Tax Map Key (9-digit, with island code 1)", "searchable": true },
+            { "name": "taxpin", "label": "Tax PIN", "searchable": false },
+            { "name": "type", "label": "Parcel Type (1 tax and regulatory, 2 tax)", "searchable": false },
+            { "name": "zone", "label": "TMK Zone", "searchable": false },
+            { "name": "section", "label": "TMK Section", "searchable": false },
+            { "name": "plat", "label": "TMK Plat", "searchable": false },
+            { "name": "rec_area_ac", "label": "Recorded Area (acres)", "searchable": false },
+            { "name": "rec_area_sf", "label": "Recorded Area (square feet)", "searchable": false },
+            { "name": "rpa_stated_area", "label": "Real Property Assessment Stated Area", "searchable": false },
+            { "name": "street_parcel", "label": "Street Parcel", "searchable": false }
+          ],
+          "sampleQuery": "https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/Cadastral_2020/FeatureServer/1/query?where=tmk%3D%2711002006%27&outFields=tmk,tmk9num,type,rec_area_ac&returnGeometry=false&f=json",
+          "license": "public",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=3216a20b21fd438495716a78c4642737",
+          "status": "live",
+          "lastVerified": "2026-11-28",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "City and County of Honolulu, Department of Planning and Permitting, Honolulu Land Information System (HoLIS)",
+        "url": "https://honolulu-cchnl.opendata.arcgis.com",
+        "email": "gis@honolulu.gov"
+      },
+      "credit": "Honolulu Land Information System (HoLIS), Department of Planning and Permitting, City and County of Honolulu. Information shown on these maps are derived from public records that are constantly undergoing change and do not replace a site survey, and is not warranted for content or accuracy.",
+      "notes": "Honolulu County, Hawaii (the City and County of Honolulu, the island of Oahu; FIPS 15003) publishes its parcels through the Honolulu Land Information System (HoLIS) on ArcGIS Online (org tNJpAOha4mODLkXz, Honolulu Open Geospatial Data at honolulu-cchnl.opendata.arcgis.com). The record uses Cadastral_2020 FeatureServer layer 1, 'Parcels - Tax' (item 3216a20b21fd438495716a78c4642737): 171,990 tax parcels on 2026-11-28, last edit 2026-11-20. Hawaii uses the Tax Map Key: tmk is the 8-digit text form (zone, section, plat, parcel; '11002006') and tmk9num the 9-digit number with the island prefix 1; type is 1 (tax and regulatory) or 2 (tax only). The layer carries no situs address and no owner. OWNERS ARE PUBLISHED by the city as open data in a separate service: CadastralTables FeatureServer table 5, 'OWNALL - Table' (item fb6c49f86f474b2782e954b339655060, in the open data catalogue), downloaded weekly from the Real Property Assessment Division and listing every owner on the deed per TMK: 590,559 rows for about 172,181 distinct TMKs, own1 non-blank on 590,459, owner mailing address paddr1-paddr3 (paddr1 non-blank on 220,506), taxyr 2027, keyed by tmk. One TMK carries up to 2,426 rows (condominium master parcels with their CPR units), so a join needs a per-key ceiling. The owner table is not in the same service as the parcel layer, so it is not wired here: the atlas joins an owner table only from the parcel layer's own service, and Honolulu lookups carry no owner name and no mailing address. Situs addresses are Cadastral_2020 layer 3 'Address Points'. maxRecordCount 2000 with pagination; CORS answers '*'. Terms: the item licence is the city's GIS disclaimer ('Information shown on these maps are derived from public records ... not warranted for content or accuracy'); the City's website policy says anyone 'may view, copy or distribute information found here without obligation to the City, unless otherwise stated'. Hawaii's UIPA makes real property tax information a public record that must be disclosed (HRS 92F-12(a)(5)), and the city's Real Property Assessment Division says owner name is part of what it discloses. The State of Hawaii's statewide copy (geodata.hawaii.gov ParcelsZoning/MapServer/11, 'Oahu Parcels', as of 2026-04-23) carries no owner either and lags the city layer. Verified live 2026-11-28: count, tmk='11002006' returned exactly 1 parcel (and 1 OWNALL row), and a point at Honolulu Hale (21.3069, -157.8583) returned tmk 21025002. Credit: Honolulu Land Information System (HoLIS), Department of Planning and Permitting, City and County of Honolulu. Information shown on these maps are derived from public records that are constantly undergoing change and do not replace a site survey, and is not warranted for content or accuracy.",
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The registered Cadastral_2020 'Parcels - Tax' layer (FeatureServer layer 1, 32 fields) has no owner-name or owner-address column. The city publishes owners in a separate service, CadastralTables FeatureServer table 5 ('OWNALL - Table'), which the atlas does not join: an owner table must be a layer of the parcel layer's own service.",
+            "sourceUrl": "https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/Cadastral_2020/FeatureServer/1"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The registered parcel layer has no owner mailing-address column; the city's mailing addresses are in the separate OWNALL table, which the atlas does not join.",
+            "sourceUrl": "https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/Cadastral_2020/FeatureServer/1"
+          }
+        }
+      },
+      "addedAt": "2026-11-28"
     }
   ]
 }

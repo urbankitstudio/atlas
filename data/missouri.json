@@ -2,7 +2,7 @@
   "stateSlug": "missouri",
   "stateName": "Missouri",
   "stateAbbrev": "MO",
-  "lastUpdated": "2026-11-21",
+  "lastUpdated": "2026-11-28",
   "counties": [
     {
       "id": "mo-jackson",
@@ -293,6 +293,56 @@
         "summary": "Bates County's parcel map is on a vendor site whose data service needs a sign-in, so we can't look up Bates parcels yet. Call the Assessor at (660) 386-7776. Request the county and we'll tell you if that changes.",
         "checked": "2026-11-21"
       }
+    },
+    {
+      "id": "mo-clay",
+      "state": "MO",
+      "stateName": "Missouri",
+      "stateSlug": "missouri",
+      "county": "Clay",
+      "countySlug": "clay-county",
+      "countyFips": "29047",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gisweb.claycountymo.gov/s/rest/services/Clay_County_Parcel_Service/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "parcel_id", "label": "Parcel ID", "searchable": true },
+            { "name": "prop_id", "label": "Property ID", "searchable": false },
+            { "name": "current_owner", "label": "Owner Name", "searchable": true },
+            { "name": "co_owner", "label": "Co-Owner", "searchable": true },
+            { "name": "situs_display", "label": "Property Address", "searchable": true },
+            { "name": "owner_addr_1", "label": "Owner Mailing Address", "searchable": true },
+            { "name": "owner_addr_2", "label": "Owner Mailing Address 2", "searchable": false },
+            { "name": "owner_city", "label": "Owner Mailing City", "searchable": false },
+            { "name": "owner_state", "label": "Owner Mailing State", "searchable": false },
+            { "name": "owner_zip", "label": "Owner Mailing ZIP", "searchable": false },
+            { "name": "legal_desc", "label": "Legal Description", "searchable": false },
+            { "name": "acres_calc", "label": "Acres (calculated)", "searchable": false },
+            { "name": "tax_code", "label": "Tax Code", "searchable": false }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gisweb.claycountymo.gov/s/rest/services/Clay_County_Parcel_Service/MapServer/0/query?where=UPPER(current_owner)%20LIKE%20UPPER('%25SMITH%25')&outFields=parcel_id,current_owner,situs_display,owner_addr_1,owner_city&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://www.claycountymo.gov/428/Maps-GIS",
+          "status": "live",
+          "lastVerified": "2026-11-28",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Clay County Maps & GIS Division, 234 W Shrader St, Ste D, Liberty, MO 64068; 816-407-3370",
+        "url": "https://www.claycountymo.gov/428/Maps-GIS",
+        "email": "gis@claycountymo.gov"
+      },
+      "notes": "Clay County, Missouri (FIPS 29047; county seat Liberty; north Kansas City). NOT Clay County, Minnesota (map.claycountymn.gov), which search results mix in. Served by the county GIS server's Clay_County_Parcel_Service map service, layer 0 'Parcels' (portal item 89e16fa0340c41d9a0416fdca5c8769d, owner gisadmin, public; 'Show Clay County, MO GIS Parcels Data with Parcel ID, Owner, Situs, Mailing Address, and Taxing District information'), the service behind the county's Experience Builder map. Not an Integrity GIS county: Integrity's Geocortex sites index has no Clay entry, and this service answers without a token. Verified 2026-11-28: 99,130 parcels; current_owner non-blank on 99,037 (99.9%) and null on 93; co_owner on 29,653; owner_addr_1 non-blank on 98,917, with owner_city, owner_state and owner_zip; situs_display non-blank on 99,036. situs_display is a two-line string, street then CR LF then a second line that is usually only 'MO' (it ends in 'MO' and a space on 93,082 of the 99,036 parcels that have one, 94%, with no city and no zip; only 95 hold ', MO' after a city), and a lookup returns it as the county publishes it, line break included; the separate situs_city field is filled on only 90 rows. UPPER(current_owner) LIKE '%SMITH%' returns 906, the sample query's predicate; UPPER(situs_display) LIKE '%MAIN%' 879; an exact parcel_id query (05617000701100) returns 1; a point inside that parcel (39.38686, -94.57824) returns it. parcel_id is a 14-digit string. 5 owner values contain UNKNOWN. Also carries legal description, township, section and range, and the 24-digit tax code with its school, city, fire, road, hospital, water, ambulance, college, library, drainage, transportation and community district codes. No assessed values in this layer. maxRecordCount 2000 with pagination; native spatial reference Missouri State Plane West feet (wkid 102698), so a point query passes inSR=4326. CORS: the server returned Access-Control-Allow-Origin https://urbankitstudio.com to that Origin. Terms: the county's GIS disclaimer says all GIS maps and data are provided as is, without warranties, as a public service, and are not an official record; it states no restriction on use or redistribution. A written agreement and a fee apply only to GIS data file requests, which this service does not use. Informational only, not a survey: verify with the Clay County Assessor. Credit: Clay County, Missouri GIS.",
+      "credit": "Clay County, Missouri GIS",
+      "addedAt": "2026-11-28"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "stateSlug": "maryland",
   "stateName": "Maryland",
   "stateAbbrev": "MD",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-11-28",
   "counties": [
     {
       "id": "md-montgomery",
@@ -490,6 +490,118 @@
         }
       },
       "addedAt": "2026-11-14"
+    },
+    {
+      "id": "md-howard",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Howard",
+      "countySlug": "howard-county",
+      "countyFips": "24027",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=(JURSCODE+%3D+'HOWA')+AND+UPPER(ADDRESS)+LIKE+UPPER('%25LITTLE+PATUXENT%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1,OWNCITY,OWNSTATE,OWNERZIP,NFMTTLVL&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://catalog.data.gov/dataset/md-imap-maryland-property-data-parcel-points",
+          "status": "live",
+          "lastVerified": "2026-11-28",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'HOWA'"
+        }
+      ],
+      "contact": {
+        "department": "Maryland Department of Planning (MdProperty View) with SDAT, published through MD iMAP",
+        "url": "https://planning.maryland.gov/Pages/OurProducts/DownloadFiles.aspx",
+        "email": null
+      },
+      "notes": "Howard County, Maryland (county seat Ellicott City; includes Columbia). Served from Maryland's statewide Parcel Points layer (MD iMAP, PlanningCadastre/MD_PropertyData MapServer layer 0), which the Maryland Department of Planning builds from State Department of Assessments and Taxation (SDAT) records, scoped to the county with JURSCODE = 'HOWA'. Read 2026-11-28 on mdgeodata.md.gov: 111,791 Howard points, one per SDAT tax account; the assessment linkage is current (max SDATDATE 2026AUG, latest transfer date 2026-06-25). No owner name: the statewide layer publishes no owner-name column at all (its sibling MD_ParcelBoundaries layer, 102,585 Howard polygons, has none either). It does publish the owner's mailing address (OWNADD1, OWNADD2, OWNCITY, OWNSTATE, OWNERZIP; OWNADD1 filled on 111,755 rows, 100.0 percent), the site address (ADDRESS, built from STRTNUM, STRTDIR, STRTNAM and STRTTYP, filled on 104,104, 93 percent; PREMSNAM carries SDAT's premise street on 111,662), the 10-digit SDAT account (ACCTID), tax map, grid and parcel, land use, year built and the appraised values (NFMLNDVL, NFMIMPVL, NFMTTLVL). Checks 2026-11-28: ADDRESS LIKE %MAIN% returns 195 and %LITTLE PATUXENT% 206; ACCTID '1401158821' returns exactly 1; a point query near Columbia (39.2673, -76.8614, 150 m) returns HOWA accounts. Points are account locations, not parcel polygons. Capabilities Map, Query and Data, maxRecordCount 2000 with pagination, and CORS reflects the caller's Origin. The county's own layer, not used: bou.howardcountymd.gov/server/rest/services/AccelaGIS/MapServer/1 ('Property', 108,603 polygons, public, CORS reflected) does carry owner names (OWNNAME1, OWNNAME2) on 98.2 percent of rows, but its data stopped in 2019 (latest transfer date 2019-08-27; 2010 census tract fields), so its owners are about seven years old. Howard's open-data portal (data.howardcountymd.gov) is licensed CC BY 4.0, but that service is not on the portal, and the county's older property metadata (data.howardcountymd.gov/DataDownload/METADATA/Property.html) describes a paid licence with a no-redistribution tier. Terms of the state layer: its data.gov record carries MD iMAP's additional license terms, 'The Data can be freely distributed as long as the metadata entry is not modified or deleted. Any data derived from the Data must acknowledge the State of Maryland in the metadata', with an as-is, no-warranty disclaimer. For an owner name, use SDAT's Real Property search (sdat.dat.maryland.gov/RealProperty) with the account number. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Points, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Points, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "MD iMAP's statewide Parcel Points layer (MD_PropertyData MapServer layer 0), the endpoint this record uses, has no owner-name column in its live fields array (read 2026-11-28 on mdgeodata.md.gov). It does carry the owner's mailing address (OWNADD1, OWNADD2, OWNCITY, OWNSTATE, OWNERZIP), so a mailing address comes back with no owner name. The county's own AccelaGIS Property layer carries owner names but stopped updating in 2019 and is not used (see notes).",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0"
+          }
+        }
+      },
+      "addedAt": "2026-11-28"
     }
   ]
 }

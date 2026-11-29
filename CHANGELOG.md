@@ -1,5 +1,71 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.17 (2026-11-28)
+
+Eight counties join the atlas, each with an endpoint, and Polk County OR gains a `credit`. Totals move to 576
+counties, 547 endpoints and 518 counties with an endpoint (from 568, 539 and 510). **Patch.** No type or function
+changes; eight records are added and one changes.
+
+- **Pottawattamie County, Iowa** (`ia-pottawattamie`, FIPS 19155): the county GIS server's open
+  `PublicDataEnterprise/PublicData_Parcels/FeatureServer/0` ("Parcels"), 53,892 parcels (read 2026-11-28), with
+  owner names (`OWNER`, on every parcel) and the owner's mailing address (`TaxAddress`, on 53,878). The site address
+  (`ADDRESS`) is blank on 18,834 parcels (35%), mostly rural and vacant ones, so an address search misses those
+  while a parcel-number or owner search still finds them. Parcel id `PIN`, a 12-digit string. The county's terms are
+  a no-warranty disclaimer with an indemnity and state no commercial-use or redistribution term; `credit` is the
+  layer's copyright text, "Pottawattamie County GIS". Owner names an Address Confidentiality Program participant
+  asked the assessor to redact (Iowa Code 9E.7(5)) come through redacted.
+- **Clay County, Missouri** (`mo-clay`, FIPS 29047): the county's `Clay_County_Parcel_Service/MapServer/0`
+  ("Parcels"), 99,130 parcels (read 2026-11-28), with the owner (`current_owner`, on 99,037), a co-owner on 29,653,
+  the owner's mailing address (`owner_addr_1` with city, state and ZIP) and the site address (`situs_display`).
+  `situs_display` holds two lines, the street, then a CR LF, then a second line that is usually only "MO" (no city, no
+  zip, on 93,082 of its 99,036 values), and answers carry it as the county publishes it. No assessed values in this layer. The county's GIS disclaimer is an as-is statement that states no
+  use or redistribution term; `credit` is "Clay County, Missouri GIS". Not Clay County, Minnesota.
+- **Howard County, Maryland** (`md-howard`, FIPS 24027): MD iMAP's statewide Parcel Points layer scoped with
+  `scopeWhere` `JURSCODE = 'HOWA'`, 111,791 points (read 2026-11-28), registered as St. Mary's is. **No owner
+  name**: the layer has no owner-name column, so `capabilityOverrides.owner_name` is `not_published`. It carries the
+  owner's mailing address, the site address (on 104,104), the SDAT account and the appraised values. The state's
+  terms require derived data to acknowledge the State of Maryland, so `credit` is the St. Mary's credit. The county's
+  own Property layer carries owner names but stopped updating in 2019 and is not used.
+- **Monterey County, California** (`ca-monterey`, FIPS 06053): the county's own
+  `Land_Records/Parcels/FeatureServer/0` ("Parcels"), scoped with `scopeWhere` `Data_Status = 'A'` to the 123,417
+  active parcels of its 124,400 rows (read 2026-11-28). **No owner name, no mailing address and no site address**: no
+  public county layer carries an owner, and the site address is in a separate APN-keyed table the atlas does not
+  join, so search by APN. Land use, zoning, jurisdiction, legal description, acreage and assessed values. `credit` is
+  "County of Monterey GIS" with the county's as-is disclaimer.
+- **San Benito County, California** (`ca-san-benito`, FIPS 06069): the county's authoritative open data layer
+  `Open_Data_Parcels/FeatureServer/0` ("Parcels Open Data"), 26,163 parcels (read 2026-11-28). **No owner name and
+  no mailing address**: the county strips both from this layer. Parcel number (`APN`, 10 digits), site address
+  (`Situs1`, on 25,139), use code, zoning, general plan and acreage. `credit` is "County of San Benito GIS" with the
+  county's no-warranty sentence.
+- **Santa Cruz County, California** (`ca-santa-cruz`, FIPS 06087): the Assessor's
+  `Assessor_Parcels/FeatureServer/10` (layer index 10, not 0), 97,183 parcels (read 2026-11-28). **No owner name and
+  no mailing address**: the county's GIS viewer help says "State law prohibits the County from posting owner names on
+  the web", and the Assessor sells an ownership list instead. Parcel number, site address (`SITEADD`, on 82,199), use
+  code, zoning, general plan and acreage. `credit` is the layer's copyright text, "County of Santa Cruz, Assessor's
+  Office, Information Services Department."
+- **Honolulu County, Hawaii** (`hi-honolulu`, FIPS 15003): the city's HoLIS `Cadastral_2020/FeatureServer/1`
+  ("Tax"), 171,990 tax parcels keyed by the Tax Map Key (`tmk`, 8 digits; read 2026-11-28). **Parcel only**: the
+  layer has no owner, mailing or site address column. The city publishes owners in a separate service
+  (`CadastralTables/FeatureServer/5`), which an `ownerJoin` cannot reach because the owner table must be a layer of
+  the endpoint's own service. `credit` names HoLIS with the city's not-a-survey sentence.
+- **Jefferson County, Washington** (`wa-jefferson`, FIPS 53031): the county's `OpenData/OpenData/MapServer/4` ("Tax
+  Parcels"), 32,830 parcels (read 2026-11-28), licensed CC BY 4.0. **No owner name**: the county replaces every
+  individual owner's name with the words INDIVIDUAL OWNER, a value the atlas does not treat as withheld, so the
+  owner columns are not registered and `capabilityOverrides.owner_name` is `not_published`; the layer has no mailing
+  street address either. Parcel number (`PIN_STRING`), site address (`Situs_Addr`, on 20,396), land use, acreage,
+  market values and the last sale. `credit` carries the CC BY 4.0 attribution and licence link with the county's
+  accuracy statement.
+- **Polk County, Oregon** (`or-polk`, FIPS 41053) now carries a `credit`: "Polk County, Oregon." followed by the
+  disclaimer that section 2.1 of the county's On-Line Data License Agreement requires on any read-only internet
+  access, verbatim. The county replaced the item's short licence notice with that agreement on 2026-11-06; the
+  record's notes now describe it, and the endpoint was re-verified 2026-11-28 (36,413 taxlots). Paid lookups for
+  Polk stay paused while we ask the county about sections 2.2(a) and 5.
+
+For an agent: show each of these answers with its `credit`. A Howard answer has a mailing address and no owner
+name; send owner questions to SDAT's Real Property search with the account number. Monterey, San Benito, Santa Cruz,
+Honolulu and Jefferson answers carry no owner name; the record's `ownerFieldNote` or `notes` say where ownership is
+held.
+
 ## 0.9.16 (2026-11-24)
 
 Buncombe County NC answered our permission request. Totals do not move (568 counties, 539 endpoints, 510 counties

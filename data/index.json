@@ -1,11 +1,11 @@
 {
   "version": "0.3.0",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-11-28",
   "totals": {
     "states": 51,
-    "counties": 568,
-    "endpoints": 539,
-    "countiesWithEndpoint": 510,
+    "counties": 576,
+    "endpoints": 547,
+    "countiesWithEndpoint": 518,
     "countiesUnprobeable": 1
   },
   "states": [
@@ -45,8 +45,8 @@
       "slug": "california",
       "name": "California",
       "abbrev": "CA",
-      "countyCount": 22,
-      "endpointCount": 22,
+      "countyCount": 25,
+      "endpointCount": 25,
       "populated": true
     },
     {
@@ -101,8 +101,8 @@
       "slug": "hawaii",
       "name": "Hawaii",
       "abbrev": "HI",
-      "countyCount": 2,
-      "endpointCount": 2,
+      "countyCount": 3,
+      "endpointCount": 3,
       "populated": true
     },
     {
@@ -133,8 +133,8 @@
       "slug": "iowa",
       "name": "Iowa",
       "abbrev": "IA",
-      "countyCount": 1,
-      "endpointCount": 1,
+      "countyCount": 2,
+      "endpointCount": 2,
       "populated": true
     },
     {
@@ -173,8 +173,8 @@
       "slug": "maryland",
       "name": "Maryland",
       "abbrev": "MD",
-      "countyCount": 5,
-      "endpointCount": 5,
+      "countyCount": 6,
+      "endpointCount": 6,
       "populated": true
     },
     {
@@ -213,8 +213,8 @@
       "slug": "missouri",
       "name": "Missouri",
       "abbrev": "MO",
-      "countyCount": 7,
-      "endpointCount": 4,
+      "countyCount": 8,
+      "endpointCount": 5,
       "populated": true
     },
     {
@@ -389,8 +389,8 @@
       "slug": "washington",
       "name": "Washington",
       "abbrev": "WA",
-      "countyCount": 7,
-      "endpointCount": 6,
+      "countyCount": 8,
+      "endpointCount": 7,
       "populated": true
     },
     {
