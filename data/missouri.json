@@ -54,7 +54,7 @@
             { "name": "OWN_ADD", "label": "Owner Address", "searchable": true },
             { "name": "OWN_CITY", "label": "Owner City", "searchable": true },
             { "name": "OWN_STATE", "label": "Owner State", "searchable": true },
-            { "name": "OWN_ZIP", "label": "Owner ZIP", "searchable": true },
+            { "name": "OWN_ZIP", "label": "Owner ZIP", "searchable": false },
             { "name": "PROP_ADD", "label": "Property Address", "searchable": true },
             { "name": "PROP_ZIP", "label": "Property ZIP", "searchable": true },
             { "name": "PROPCLASS", "label": "Property Class", "searchable": false }

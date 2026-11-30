@@ -243,8 +243,8 @@ An absent `supportsPagination` means the layer pages; `true` is never written.
 
 An endpoint may carry `sharedService: true`: one county registers a layer of the
 service, but the service covers other counties or the whole state (Vermont's
-VCGI service under Chittenden, Hawaii's `ParcelsZoning` under Kauai, Denver's and
-Anchorage's statewide composites). A consumer that treats an unregistered layer of
+VCGI service under Chittenden, Hawaii's `ParcelsZoning` under Kauai, Denver's
+statewide composite). A consumer that treats an unregistered layer of
 a service as the registering county's must not for a marked one: its other layers
 may be any county's. UrbanKit's own free tools still ask the county access switch
 about the registering county before reading such a layer, so a pause on that county
@@ -357,10 +357,15 @@ service, at `ownerJoin.url`. A parcel's owners are the table rows whose
 `ownerJoin.key` column equals the parcel's `ownerJoin.parcelKey` value, or, on a
 join with `places`, the key the parcel's place builds.
 
-- The table has no geometry. Query it by key only
-  (`<key> IN ('<value>', ...)`, each `'` doubled), never spatially: an ArcGIS
-  table ignores a geometry parameter and answers with arbitrary rows. Check that
-  each returned row's key is one you asked for.
+- The table has no geometry, so never query it spatially: an ArcGIS table
+  ignores a geometry parameter and answers with arbitrary rows. The UKS engine
+  and the hosted API ask the table by key only. A reader may also search it by
+  owner name, as mcp-atlas does. A name search takes a name that is not empty,
+  with each `'` doubled. `%` and `_` are wildcards in a LIKE pattern, so a name
+  made only of them matches every row: refuse them in the name, or escape them
+  with an `ESCAPE` clause. Then check that every returned row holds the
+  searched name. A key query is `<key> IN ('<value>', ...)`, each `'` doubled;
+  check that each returned row's key is one you asked for.
 - When `ownerJoin.tableWhere` is present (since 0.9.13), the table also holds
   rows of places the record does not cover. It is always
   `<column> IN ('<value>', ...)`, one code per covered place: ask the table under
@@ -581,6 +586,7 @@ The parcel layers the atlas points to belong to their publishers. These publishe
 | `wa-jefferson` (0.9.17) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) on the county's Public Parcels item, credited to Jefferson County GIS, with the county's accuracy statement | Jefferson County GIS. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Jefferson County does not attest to the accuracy of the data contained herein and makes no warranty with respect to its correctness or validity. |
 | `or-polk` (0.9.17) | The county's [On-Line Data License Agreement](https://www.arcgis.com/home/item.html?id=0ed9d751cfab4078bd0d18d51d05f05f), section 2.1: read-only internet access is allowed provided this Polk County disclaimer is shown | Polk County, Oregon. The information provided by Polk County, Oregon has been developed to support county business. This product is for informational purposes and may not have been prepared for, or be suitable for legal, engineering, or surveying purposes. Polk County is not responsible for possible errors, omissions, misuse, or misinterpretation. |
 | `va-augusta` (0.9.18) | The county's viewer [disclaimer](https://augustacountyva.maps.arcgis.com/apps/webappviewer/index.html?id=3e10ba78e6be4ce2936a3be2955b1a45) (a public information resource, not a legal description, not guaranteed) states no use, redistribution or fee term, so `license` is `unknown`; the credit names the county's GIS as the source | Augusta County, Virginia GIS |
+| `ak-anchorage` (0.9.19) | The Municipality of Anchorage's [GIS Terms and Conditions of Use](https://experience.arcgis.com/experience/62736e6a03fd4747bd6bfd53c5e27fcc) (September 2024): this legend, prominently displayed, on any use of the Municipality's data | Data provided courtesy of MOA |
 | `md-montgomery` | Reuse allowed, attribution requested | Montgomery County Planning Department (M-NCPPC) |
 | `md-prince-georges` | Reuse allowed, attribution requested | Prince George's County Planning Department (M-NCPPC) |
 | `nc-wake` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Wake County (Wake County GIS, Wake County Revenue) |

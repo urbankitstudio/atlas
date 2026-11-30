@@ -124,13 +124,18 @@ export type SearchFieldRole = "mailing-fallback" | "situs-directional";
  * equals its `parcelKey` value. Declared since 0.9.0; Sussex County, Delaware
  * (0.9.1) is the first record that carries one.
  *
- * The table has no geometry. Query it by key only
- * (`<key> IN ('<value>', ...)`, each `'` doubled, and where the join carries a
- * `tableWhere` under one place's code at a time, see `places`), never spatially: an ArcGIS
- * table ignores a geometry parameter, so a spatial query would answer with
- * arbitrary rows. Check that every returned row's `key` is one you asked for,
- * and, where the join carries `layerScope`, attach rows only to the polygons it
- * admits.
+ * The table has no geometry, so never query it spatially: an ArcGIS table
+ * ignores a geometry parameter, so a spatial query would answer with arbitrary
+ * rows. The UKS engine and the hosted API ask the table by key only. A reader
+ * may also search it by owner name, as mcp-atlas does. A name search takes a
+ * name that is not empty, with each `'` doubled. `%` and `_` are wildcards in
+ * a LIKE pattern, so a name made only of them matches every row: refuse them
+ * in the name, or escape them with an `ESCAPE` clause. Then check that every
+ * returned row holds the searched name. A key query is
+ * `<key> IN ('<value>', ...)`, each `'` doubled, and where the join carries a
+ * `tableWhere` under one place's code at a time, see `places`. Check that every
+ * returned row's `key` is one you asked for, and, where the join carries
+ * `layerScope`, attach rows only to the polygons it admits.
  *
  * The table's columns live ONLY in `fields`, never in the endpoint's
  * `searchFields`. So a reader that ignores `ownerJoin` sees a layer with a
@@ -336,8 +341,8 @@ export interface EndpointRecord {
   /**
    * Declares that the SERVICE this layer sits on is not this county's alone: a
    * statewide service one county registers (Vermont's VCGI by Chittenden,
-   * Hawaii's ParcelsZoning by Kauai, Denver's and Anchorage's statewide
-   * composites), whose other layers may be any county's. A consumer that maps
+   * Hawaii's ParcelsZoning by Kauai, Denver's statewide
+   * composite), whose other layers may be any county's. A consumer that maps
    * an unregistered layer of a service to the county registering it must not
    * for a marked one. Only `true` is written; absent is the other value.
    */

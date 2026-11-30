@@ -2,7 +2,7 @@
   "stateSlug": "alaska",
   "stateName": "Alaska",
   "stateAbbrev": "AK",
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-11-12",
   "counties": [
     {
       "id": "ak-anchorage",
@@ -15,38 +15,45 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://services1.arcgis.com/7HDiw78fcUiM2BWn/arcgis/rest/services/AK_Parcels/FeatureServer/0",
+          "url": "https://services2.arcgis.com/Ce3DhLRthdwbHlfF/ArcGIS/rest/services/PropertyInformation_Hosted/FeatureServer/0",
           "serviceType": "FeatureServer",
           "layerIndex": 0,
-          "layerName": "AK_Parcels",
+          "layerName": "PropertyInformation",
           "supportsQuery": true,
-          "corsEnabled": null,
+          "corsEnabled": true,
           "searchFields": [
-            { "name": "parcel_id", "label": "Parcel ID", "searchable": true },
-            { "name": "owner", "label": "Owner Name", "searchable": true },
-            { "name": "alt_owner", "label": "Alternate Owner Name", "searchable": true },
-            { "name": "property_type", "label": "Property Type (Residential/Commercial/etc.)", "searchable": false },
-            { "name": "property_use", "label": "Property Use Description", "searchable": false },
-            { "name": "land_value", "label": "Land Value", "searchable": false },
-            { "name": "building_value", "label": "Building Value", "searchable": false },
-            { "name": "total_value", "label": "Total Assessed Value", "searchable": false },
-            { "name": "local_gov", "label": "Local Government (filter: Anchorage Municipality)", "searchable": true }
+            { "name": "Parcel_ID", "label": "Parcel ID (11 digits, text)", "searchable": true },
+            { "name": "Owner_Name", "label": "Owner Name", "searchable": true },
+            { "name": "Owner_Address", "label": "Owner Mailing Address", "searchable": true },
+            { "name": "Owner_City", "label": "Owner Mailing City", "searchable": false },
+            { "name": "Owner_State", "label": "Owner Mailing State", "searchable": false },
+            { "name": "Owner_Zip", "label": "Owner Mailing ZIP", "searchable": false },
+            { "name": "Parcel_Address", "label": "Site Address", "searchable": true },
+            { "name": "Property_Type", "label": "Property Type", "searchable": false },
+            { "name": "Land_Use", "label": "Land Use", "searchable": false },
+            { "name": "Zoning_District", "label": "Zoning District", "searchable": false },
+            { "name": "Legal_Description", "label": "Legal Description", "searchable": false },
+            { "name": "Lot_Size", "label": "Lot Size (square feet)", "searchable": false },
+            { "name": "Appraised_Land_Value", "label": "Appraised Land Value", "searchable": false },
+            { "name": "Appraised_Building_Value", "label": "Appraised Building Value", "searchable": false },
+            { "name": "Appraised_Total_Value", "label": "Appraised Total Value", "searchable": false }
           ],
-          "sampleQuery": "https://services1.arcgis.com/7HDiw78fcUiM2BWn/arcgis/rest/services/AK_Parcels/FeatureServer/0/query?where=UPPER(local_gov)+LIKE+'%25ANCHORAGE%25'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,alt_owner,property_type,land_value,total_value,local_gov&returnGeometry=false&f=json&resultRecordCount=10",
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services2.arcgis.com/Ce3DhLRthdwbHlfF/ArcGIS/rest/services/PropertyInformation_Hosted/FeatureServer/0/query?where=UPPER(Owner_Name)+LIKE+UPPER('%25SMITH%25')&outFields=Parcel_ID,Owner_Name,Owner_Address,Owner_City,Owner_State,Owner_Zip,Parcel_Address&returnGeometry=false&f=json&resultRecordCount=10",
           "license": "public",
-          "licenseUrl": "https://services1.arcgis.com/7HDiw78fcUiM2BWn/arcgis/rest/services/AK_Parcels/FeatureServer",
+          "licenseUrl": "https://experience.arcgis.com/experience/62736e6a03fd4747bd6bfd53c5e27fcc",
           "status": "live",
-          "lastVerified": "2026-05-15",
-          "verifiedBy": "manual",
-          "sharedService": true
+          "lastVerified": "2026-11-12",
+          "verifiedBy": "manual"
         }
       ],
       "contact": {
-        "department": "Alaska Statewide Parcel Layer (combined from local government sources)",
-        "url": "https://services1.arcgis.com/7HDiw78fcUiM2BWn/arcgis/rest/services/AK_Parcels/FeatureServer",
-        "email": null
+        "department": "Municipality of Anchorage GIS (MOAGIS); parcel attributes from Property Appraisal",
+        "url": "https://data-muniorg.hub.arcgis.com/",
+        "email": "ancgis@anchorageak.gov"
       },
-      "notes": "15 fields confirmed: OBJECTID, parcel_id, owner, alt_owner, property_type, property_use, land_value, building_value, total_value, local_gov, datetime_processed, feature_id, Shape__Area, Shape__Length, GlobalID. This is the Alaska Statewide Parcel FeatureServer, combining parcel data from various local government bodies in Alaska. Filter by local_gov field, use UPPER(local_gov) LIKE '%ANCHORAGE%' for Anchorage Municipality parcels (confirmed returning real parcels including United Airlines, residential, etc.). Owner query confirmed working. Note: Alaska does not have counties. It has boroughs and a small number of unified municipalities. Anchorage is officially the Municipality of Anchorage (FIPS 02020). This statewide service also covers Fairbanks North Star Borough, Matanuska-Susitna Borough, and other AK jurisdictions via the local_gov field. Coverage and completeness vary by participating jurisdiction."
+      "notes": "Municipality of Anchorage, Alaska (FIPS 02020). Alaska has no counties: it has boroughs and a few unified municipalities, and Anchorage is one of those. Served by the Municipality's own ArcGIS Online layer PropertyInformation_Hosted FeatureServer layer 0 (item 57d6ff611f444d75a1bf2b4a1d340163, account MOA_HostedServices, organisation Municipality of Anchorage), which the item describes as 'parcel boundaries merged with Property Apprasial CAMA information' and as 'updated daily (except weekends)'. Read 2026-11-12: 99,780 rows. Owner_Name, Owner_Address and the 2026 appraisal are populated on 98,728; the other 1,052 rows are boundaries with no appraisal record, so they carry no owner, address or value. Parcel_Address is populated on 94,112 rows, and on 3,761 of them it is a placeholder containing UNKNOWN. UPPER(Owner_Name) LIKE UPPER('%SMITH%') returns 760 with returnCountOnly, the sample query's predicate, and UPPER(Parcel_Address) LIKE UPPER('%5TH AVE%') returns 951. Parcel ID: Parcel_ID is the 11-digit parcel number as text with no separators, populated on every row; it has 98,572 distinct values, so a parcel can have more than one row. It comes first in searchFields because Parcel_Address also carries the word parcel. Owner: Owner_Name is the owner's full name; the roll's separate name and address lines, Owner_Line_1 to Owner_Line_4, are not listed. Mailing: Owner_Address is the mailing street line or PO box, and it stays ahead of Owner_City, Owner_State and Owner_Zip, the rest of the mailing address. Site: Parcel_Address is the site address with no city or ZIP. Also Property_Type, Land_Use, Zoning_District, Legal_Description, Lot_Size in square feet, and the appraised land, building and total values. maxRecordCount 2000 with pagination, capabilities Query and Extract, GeoJSON output, native WKID 102100, CORS open (Access-Control-Allow-Origin *). Exemption and taxable-value columns, not listed: the layer also carries Exemption_1_Type, Exemption_1_Amount, Exemption_2_Type, Exemption_2_Amount, Exemption_5_Type, Exemption_5_Amount, Exemption_6_Type, Exemption_6_Amount, Total_Exemptions, Exemption_Types_All, Exemption_Type_Group, Taxable_Value and NetTaxableValue. The exemption columns say which owners hold a senior, disabled-veteran, surviving-spouse or primary-residence exemption and for how much, and the two taxable values are what is left of the appraised value after those amounts, so none of the 13 is listed in searchFields. The paid paths ask only for the role columns, so they never request one. Terms: the item's license reads 'for public use'. The Municipality's GIS Terms and Conditions of Use (September 2024) permit users 'to copy, distribute, store (electronically or otherwise), create derivative works based on and perform and display (publicly or otherwise) such Data, and make such Data available to end users', and require this legend, prominently displayed, on any use: 'Data provided courtesy of MOA'. The same terms give the data as is with no warranty, allow no other use of the Municipality's service marks or logo, and carry an indemnity clause and an Anchorage venue clause. This record was re-pointed to the Municipality's own layer on 2026-11-12, which adds mailing and site addresses. Credit: Data provided courtesy of MOA",
+      "credit": "Data provided courtesy of MOA"
     },
     {
       "id": "ak-fairbanks-north-star",
@@ -135,7 +142,7 @@
         "url": "https://www.fnsb.gov/433/Geographic-Information-Services-GIS",
         "email": null
       },
-      "notes": "Fairbanks North Star Borough, Alaska (borough seat Fairbanks; FIPS 02090). Served by the borough's own ArcGIS Online layer Tax_Parcels (item 1237ad10e0434e498dbec7843c065c05, 'Parcels with Taxroll Information', account internet_gis_FNSB), which the borough's REST-services page lists among its 'freely available GIS data layers' and describes as the parcel data joined with a download of the borough taxroll. Read 2026-11-10: 63,949 parcels; Owner1 non-blank on 57,861 and Mailing_Address on 57,853, all on the 2026 tax year (the remaining rows are roadways, waterways and untaxed lots with no roll record); UPPER(Owner1) LIKE '%SMITH%' returns 310, the sample query's predicate. PAN (parcel account number) is an integer. CityStateZip carries the mailing city, state and ZIP+4 in one value ('WASILLA AK 99654 4323'). No site address: the layer has no situs column (PARCEL_POLY_NAME is a parcel name on a few thousand rows, not an address), so a lookup by street address has nothing to match against; the borough publishes situs addresses only as a CSV download. maxRecordCount 2000 with pagination, capabilities Query and Extract, native WKID 102633 (Alaska zone 3, feet), CORS open (Access-Control-Allow-Origin *). Status and use columns, not listed: Tax_Status carries exemption and delinquency labels ('PAST DUE TAXES: MUNI', 'Veteran Organization,Exmpt'), and Assessing_Primary_Use and Business are left out with it. Terms: the item license is an accuracy disclaimer ('should be used for informational purposes only, and none of it constitutes legal documentation'); the borough's older gisportal Parcels service says 'Per Fairbanks North Star Borough Use Policies', and no page of that name was found. The paid GIS data package ($150 to the general public) is a separate product. The Alaska statewide AK_Parcels layer registered for Anchorage is not used here: it is a non-authoritative compilation with no mailing or site address.",
+      "notes": "Fairbanks North Star Borough, Alaska (borough seat Fairbanks; FIPS 02090). Served by the borough's own ArcGIS Online layer Tax_Parcels (item 1237ad10e0434e498dbec7843c065c05, 'Parcels with Taxroll Information', account internet_gis_FNSB), which the borough's REST-services page lists among its 'freely available GIS data layers' and describes as the parcel data joined with a download of the borough taxroll. Read 2026-11-10: 63,949 parcels; Owner1 non-blank on 57,861 and Mailing_Address on 57,853, all on the 2026 tax year (the remaining rows are roadways, waterways and untaxed lots with no roll record); UPPER(Owner1) LIKE '%SMITH%' returns 310, the sample query's predicate. PAN (parcel account number) is an integer. CityStateZip carries the mailing city, state and ZIP+4 in one value ('WASILLA AK 99654 4323'). No site address: the layer has no situs column (PARCEL_POLY_NAME is a parcel name on a few thousand rows, not an address), so a lookup by street address has nothing to match against; the borough publishes situs addresses only as a CSV download. maxRecordCount 2000 with pagination, capabilities Query and Extract, native WKID 102633 (Alaska zone 3, feet), CORS open (Access-Control-Allow-Origin *). Status and use columns, not listed: Tax_Status carries exemption and delinquency labels ('PAST DUE TAXES: MUNI', 'Veteran Organization,Exmpt'), and Assessing_Primary_Use and Business are left out with it. Terms: the item license is an accuracy disclaimer ('should be used for informational purposes only, and none of it constitutes legal documentation'); the borough's older gisportal Parcels service says 'Per Fairbanks North Star Borough Use Policies', and no page of that name was found. The paid GIS data package ($150 to the general public) is a separate product.",
       "addedAt": "2026-11-10"
     },
     {

@@ -168,7 +168,7 @@
             {
               "name": "ZIP1_ZIP2",
               "label": "Owner Mailing ZIP",
-              "searchable": true
+              "searchable": false
             },
             {
               "name": "MUNI_CODE",

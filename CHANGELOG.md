@@ -1,5 +1,49 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.19 (2026-11-29)
+
+One record moves to its publisher's own layer, one record's note is reworded, and so is the owner table's
+documentation; five owner mailing ZIP columns are no longer marked searchable. `totals` stay at 581 counties,
+548 endpoints and 519 counties with an endpoint, and no type or function changed.
+
+- **Anchorage AK** (`ak-anchorage`, FIPS 02020) now reads the Municipality of Anchorage's own parcel layer,
+  PropertyInformation, which its item describes as updated daily except weekends. The endpoint `url`, every
+  `searchFields` name and the `sampleQuery` changed, so a query built on the record's columns in 0.9.18 or earlier does not fit
+  this one: read the record again instead of reusing saved column names.
+  - The record now lists the owner's mailing address (`Owner_Address`, with `Owner_City`, `Owner_State` and
+    `Owner_Zip`), the site address (`Parcel_Address`), and the appraised land, building and total values.
+    `Parcel_ID` is the 11-digit parcel number as text.
+  - `credit` is set. The Municipality's GIS Terms and Conditions of Use (September 2024) require the legend
+    "Data provided courtesy of MOA", prominently displayed, on any use of its data, so show it wherever you show
+    this record's rows. `license` is `public`, and `licenseUrl` is the terms.
+  - The layer's 13 exemption and taxable-value columns are left out of `searchFields`. They say which owners hold
+    a senior, disabled-veteran, surviving-spouse or primary-residence exemption and for how much, and the two
+    taxable values give the exemption total back when read beside the appraised total. The notes name all 13.
+  - The endpoint no longer carries `sharedService: true`. Three records carry it now: `vt-chittenden`, `hi-kauai`
+    and `co-denver`.
+- **Sussex DE's note words both ways the owner table is asked** (the `de-sussex` record, FIPS 10005). The county `notes` said
+  the joined owner table is "asked by key only"; the stdio server (`@urbankitstudio/mcp-atlas`, since 0.4.0) also asks it
+  by owner name. The note now says the table is never asked by location, that a parcel or radius lookup asks it by
+  key (`PIN IN` a list of parcel PINs), and that an owner-name search asks it by name
+  (`UPPER(FULLNAME) LIKE '%<name>%'`), where every row it returns must hold the searched name in `FULLNAME` or the
+  whole response is discarded. The offers sentence adds the owner-name search. Two sentences of the notes changed
+  and no other field of the record did.
+- **Montgomery PA's `ZIP1_ZIP2` is `searchable: false`** (the `pa-montgomery` record, FIPS 42091). The column is the
+  owner's mailing ZIP (its label says so), and the free tools no longer search or filter on an owner's mailing ZIP
+  column: the county's server matches a filter against all nine digits while the tools serve five. The column is
+  still listed in `searchFields`, still in `sampleQuery`'s `outFields`, and still served; it drops out of the hosted
+  API's `searchable_fields` for that endpoint. No other field of the record changed.
+- **Four more owner mailing ZIP columns are `searchable: false`**, for the same reason: Prince George's MD's
+  `MAIL_ZIP5` (`md-prince-georges`), St. Louis County MO's `OWN_ZIP` (`mo-st-louis`), Douglas NE's `OWNER_ZIP`
+  (`ne-douglas`) and Bernalillo NM's `OWNZIPCODE` (`nm-bernalillo`). Each stays listed and served and drops out of
+  `searchable_fields`; no other field of those records changed. No column the free tools refuse to search or filter
+  on is now marked searchable in any record.
+- **The owner table's documentation** (the `OwnerJoin` type's comment and this README) said to query the table by key
+  only. It now says the UKS engine and the hosted API ask it by key only, and a reader may also search it by owner
+  name, as mcp-atlas does, checking that every returned row holds the searched name. It also says what a name search
+  needs: a name that is not empty, each `'` doubled, and `%` and `_` refused or escaped, because they are wildcards
+  in a LIKE pattern and a name made only of them matches every row. No type changed.
+
 ## 0.9.18 (2026-11-29)
 
 Five counties join the atlas: Augusta County VA with an endpoint, and Catoosa County GA, Wabash County IN, Fayette

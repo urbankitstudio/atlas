@@ -28,7 +28,7 @@
             { "name": "ADDRESS2", "label": "Owner Address 2", "searchable": true },
             { "name": "OWNER_CITY", "label": "Owner City", "searchable": true },
             { "name": "OWNER_STAT", "label": "Owner State", "searchable": true },
-            { "name": "OWNER_ZIP", "label": "Owner ZIP", "searchable": true },
+            { "name": "OWNER_ZIP", "label": "Owner ZIP", "searchable": false },
             { "name": "PROPERTY_A", "label": "Property Address", "searchable": true },
             { "name": "HOUSE", "label": "House Number", "searchable": true },
             { "name": "STREET_NAM", "label": "Street Name", "searchable": true },
