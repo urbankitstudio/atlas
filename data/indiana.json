@@ -2,7 +2,7 @@
   "stateSlug": "indiana",
   "stateName": "Indiana",
   "stateAbbrev": "IN",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-11-29",
   "counties": [
     {
       "id": "in-hamilton",
@@ -423,6 +423,52 @@
       "notes": "Lake County, Indiana (Crown Point, Gary, Hammond, Merrillville; FIPS 18089). Served by the Lake County Surveyor's Office GIS on ArcGIS Online (org 8CXRnvSfSpwdf0R6, owner lakecountyod), item 18b6b08c8c7e403cbd9451360c8f5a61 'Lake County Parcels' (item and layer last edited 2026-11-20); the service's copyright text is \"Lake County Surveyor's Office\". The item says the parcel layer is maintained within the Lake County Auditor's Office using the parcel fabric. Read as of 2026-11-23: 245,171 parcels; mdeededOwner non-blank on 243,228 (99.2%), Mail_Add on 243,227, Situs_Add on 242,654, mlegalDescription on 243,797; UPPER(mdeededOwner) LIKE '%SMITH%' returns 1,646, the sample query's predicate, and UPPER(Situs_Add) LIKE '%BROADWAY%' returns 1,449. PARCELID is the 18-digit state number in the form 45-08-33-283-027.000-004 (that number's round trip returned 1 row), but it is not unique across the layer: 245,171 rows carry 244,165 distinct values. 356 real state numbers repeat, on 1,105 rows (320 of them twice, one 330 times), so a lookup by number can return several rows for one parcel; the rows of each repeated number carry the same owner and addresses and differ at most in macres and, for 14 numbers, in SecTwpRng, Township or IncMuni. Six other values (null and short non-state codes) repeat on 262 rows. The street parts are also split (LocstreetNumber/Direction/Name/Suffix, mailstreetNumber...), with tax set, TIF, deductions, SPA and RecorderLink/AssessorLink/TreasurerLink columns. Capabilities Query and Extract, maxRecordCount 2000 with pagination, native WKID 2966 (NAD83 Indiana West, ftUS), Access-Control-Allow-Origin * on the layer and on the sample query. 67 owner values contain PROTECTED, all of them business or trust names, and none matches CONFIDENTIAL, WITHHELD or REDACTED, so the layer has no placeholder owners. Licence: the item's licenseInfo reads 'Any redistribution of this data, either in it's original form or any transformed or built upon state, must give contribution to the Lake County Surveyor's Office and may not be used for commercial purposes.' Permission: on 2026-11-21 UrbanKit asked the county for written permission for lookups that query this layer one parcel at a time and show the parcel number, owner name, property address, owner mailing address, property class and legal description, credited to the Lake County Surveyor's Office, free on the website and paid through the API, with no copy of the dataset kept or offered for download. On 2026-11-23 the GIS Administrator of the Office of the Lake County Surveyor answered: \"You have our permission to use the parcel data within your app.\" That permission covers the use the request described, so the county is served on free and paid plans with owner names and mailing addresses. It is UrbanKit's permission: the item's licence above still governs anyone else's use, which is why the endpoint's license is restricted. The licence's credit travels as this record's credit, naming the Surveyor's Office and the Auditor's Office that maintains the layer. Credit: Lake County Surveyor's Office, Lake County, Indiana. The parcel layer is maintained by the Lake County Auditor's Office.",
       "credit": "Lake County Surveyor's Office, Lake County, Indiana. The parcel layer is maintained by the Lake County Auditor's Office.",
       "addedAt": "2026-11-23"
+    },
+    {
+      "id": "in-wabash",
+      "state": "IN",
+      "stateName": "Indiana",
+      "stateSlug": "indiana",
+      "county": "Wabash",
+      "countySlug": "wabash-county",
+      "countyFips": "18169",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Wabash County Assessor's Office (Assessor GIS contact), 1 W Hill St, Ste 101, Wabash, IN 46992, (260) 563-0661 ext. 1227",
+        "url": "https://www.in.gov/counties/wabash/departments/gisbeacon/",
+        "email": "coassessor@wabashcounty.in.gov"
+      },
+      "notes": "Wabash County, Indiana (Wabash; FIPS 18169) has no public ArcGIS REST service for parcels with owner names as of 2026-11-29. The county's GIS page on in.gov says the county put its GIS data online through The Schneider Corporation's Beacon web portal and that the information 'has been released free to the public'; Beacon shows one parcel at a time and has no query service, and the page lists no data download, fee schedule or resale terms. The IndianaMap statewide parcel layer covers Wabash with 19,595 parcels (last edited 2026-10-06) and carries parcel ids, site addresses and tax districts but no owner name or mailing address. Searched 2026-11-29: the county's GIS page, ArcGIS Online inside the county's extent (a title search for Wabash parcel feature services returned none), IndianaMap, and WTH Technology's customer list, which has no Wabash entry. Control: the same ArcGIS Online search shape returns Lake County, Indiana's own parcel layer, so the absence is meaningful. Wabash County, Indiana (18169) must not be confused with Wabasha County, Minnesota (27157), which shares a search prefix. Request this county with an email address and we will send you one email when we serve it.",
+      "addedAt": "2026-11-29",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Wabash County, Indiana publishes parcels through a Beacon search and has no public query service with owner names, so we don't index it. Search the county's Beacon site, or request it and we'll tell you if that changes.",
+        "checked": "2026-11-29"
+      }
+    },
+    {
+      "id": "in-fayette",
+      "state": "IN",
+      "stateName": "Indiana",
+      "stateSlug": "indiana",
+      "county": "Fayette",
+      "countySlug": "fayette-county",
+      "countyFips": "18041",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Fayette County Assessor, Courthouse, 1st Floor, 401 North Central Avenue, Connersville, IN 47331, 765-825-4931",
+        "url": "https://co.fayette.in.us/assessor/",
+        "email": "assessor@co.fayette.in.us"
+      },
+      "notes": "Fayette County, Indiana (Connersville; FIPS 18041) has no county-published ArcGIS REST service for parcels with owner names as of 2026-11-29. The Assessor's page points the public to a WTH Technology ThinkGIS web map at fayettein.wthgis.com for GIS maps and property cards, and WTH's customer list names the county. That map is a viewer with its own search and we found no query service behind it; its landing page states no terms, fee or data-request process. The IndianaMap statewide parcel layer covers Fayette with 14,216 parcels (last edited 2026-10-06) and carries parcel ids, site addresses and tax districts but no owner name or mailing address. Searched 2026-11-29: the Assessor's page, WTH's customer list, ArcGIS Online inside the county's extent (a title search for Fayette parcel feature services returned none), and IndianaMap. Control: the same ArcGIS Online search shape returns Lake County, Indiana's own parcel layer, so the absence is meaningful. Indiana Public Access Counselor opinion 25-FC-145 (2026-03-09, about Vermillion County) records that WTH handles commercial requests for a county's GIS data through a User Agreement approved by the county commissioners, at a fee of $750 in Vermillion, and that the public web map offers no bulk download; Fayette County's own agreement and fee were not found. Fayette County, Indiana (18041) must not be confused with Fayette County, Pennsylvania (42051), which has services under the same name. Request this county with an email address and we will send you one email when we serve it.",
+      "addedAt": "2026-11-29",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Fayette County, Indiana publishes parcels through a ThinkGIS web map and has no public query service with owner names, so we don't index it. Search the county's ThinkGIS map, or request it and we'll tell you if that changes.",
+        "checked": "2026-11-29"
+      }
     }
   ]
 }

@@ -741,6 +741,29 @@
       },
       "notes": "Indiana County, Pennsylvania (FIPS 42063; county seat Indiana). The county's parcels are published through PASDA (Pennsylvania Spatial Data Access, the state clearinghouse run by Penn State) as IndianaCounty MapServer layer 5, 'Indiana County - Parcels 202311' (PASDA dataset 1943; metadata originator Indiana County, Pennsylvania). The host is PASDA, not the county. The owner data is older than the name says: the layer is labelled 202311 (November 2023), but its EXPORT_DAT field is at most 2021-05-05 and sale dates run through 2021 only (579 rows dated 2021, none in 2022 or 2023), so owners can lag the assessment office by about five years. Verified 2026-11-21: 43,993 rows; owner (LAST_NAME, which holds the full owner name, with FIRST_NAME, NAME_EXT, SHORT_NAME and CARE_OF) on 43,545 (99.0%); owner mailing address (ADDRESS_1, ADDRESS_2, CITY, STATE, ZIP) on 43,207; situs address in COMBINED_S on 39,686 (90%; some rows hold a road description such as 'RTE 954 HWY N'); SITUS_2 and A911_Addre are nearly empty (24 and 7 rows) and are not used. The parcel id is PARCEL_ID in the form 39-001-130.00..-000 (GIS_PIN and PARCEL_NUM repeat it); CONTROL_NU is the assessment control number. Owner LIKE %SMITH% returns 393 rows; COMBINED_S LIKE %MAIN% 586; an exact PARCEL_ID query returns 1; a point query at 40.6215, -79.1525 (Indiana borough) returns one parcel. The layer carries market values (NEW_MV_LAN, NEW_MV_BLD, NEW_MV_TOT), deeded acres, land use, neighborhood, sale date and price and many CAMA building fields. maxRecordCount 1000 with pagination; the service is in NAD83 geographic (GCS_North_American_1983), so a point query passes inSR=4326. CORS: the server echoes the request Origin. PASDA republishes under a new name, so the layer index may change: list the service's layers and pick the one named 'Indiana County - Parcels'. License: PASDA's metadata for the dataset says Access_Constraints None and Use_Constraints None, with a standard indemnity and no-warranty Distribution_Liability; the service and item carry no license text. The county sells online property records through a CourthouseOnline subscription; that is a separate product. Informational only and not a survey: verify with the Indiana County Tax Assessment Office. Credit Indiana County, Pennsylvania (via PASDA).",
       "addedAt": "2026-11-21"
+    },
+    {
+      "id": "pa-lawrence",
+      "state": "PA",
+      "stateName": "Pennsylvania",
+      "stateSlug": "pennsylvania",
+      "county": "Lawrence",
+      "countySlug": "lawrence-county",
+      "countyFips": "42073",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Lawrence County Assessment Office, Lawrence County Government Center, 430 Court Street, New Castle, PA 16101, (724) 656-1938",
+        "url": "https://lawrencecountypa.gov/departments/assessment/about-us",
+        "email": null
+      },
+      "notes": "Lawrence County, Pennsylvania (New Castle; FIPS 42073) has no endpoint in this atlas as of 2026-11-29. The county publishes parcels with owner names on its own ArcGIS Server at gis.leoc.net: LAWRENCEGIS/TaxParcelCAMA_LawrenceGIS MapServer layer 1 ('Tax Parcel CAMA', ArcGIS Server 10.91), published as the item 'Tax Parcels CAMA' in the county's ArcGIS Online organisation, 'Lawrence County, Pennsylvania'. Read 2026-11-29: 58,723 parcels, with the owner name (PRIMARY_OWNER) present on 58,033, the site address (SITUS) on 58,023 and the owner mailing address (ADDRESS1) on 58,013; maxRecordCount 1000 with pagination; the server reflects the caller's Origin for CORS. Why no endpoint yet: the layer answers only on port 6443 (https://gis.leoc.net:6443/arcgis/rest/services/LAWRENCEGIS/TaxParcelCAMA_LawrenceGIS/MapServer/1). On the default port 443 the same host presents a certificate that does not verify and answers the layer's address with HTTP 401. No endpoint in this atlas uses a port other than 443, and the paid lookups run on hosted servers where a request to a non-standard port may be ignored, so the layer is not registered until a test from those servers confirms the port is kept or the county offers the layer on port 443. The layer's ZIP column holds values longer than five characters (ZIP+4) on 33,249 rows, so a registration leaves that column out. Searched 2026-11-29: the county's server and ArcGIS Online organisation, the county's online-services page, ArcGIS Online by title, and the PASDA county services folder, which has no Lawrence service. Control: the same PASDA folder lists Butler County and Mercer County, so the absence there is meaningful. An ArcGIS Online title search for Lawrence parcels mostly returns other places named Lawrence (St. Lawrence County, New York among them) and third-party copies; the county's own item is titled 'Tax Parcels CAMA'. Terms: the county's ArcGIS Online organisation publishes its GIS data under five conditions (no warranty, a release of claims against the county, parcel boundaries are not a survey, no liability for damages, data may change without notice) that state no limit on commercial use or redistribution and no fee; the service item carries no license text. For parcel and owner records now, use the county's GIS data search for assessments or contact the Lawrence County Assessment Office.",
+      "addedAt": "2026-11-29",
+      "coverage": {
+        "reason": "technical",
+        "summary": "Lawrence County publishes parcels with owner names on its own GIS server, but only on port 6443. Our hosted lookups may not reach a non-standard port, so we don't index it until that is tested. Use the county's GIS data search, or request it and we'll tell you if that changes.",
+        "checked": "2026-11-29"
+      }
     }
   ]
 }

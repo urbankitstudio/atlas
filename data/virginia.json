@@ -2,7 +2,7 @@
   "stateSlug": "virginia",
   "stateName": "Virginia",
   "stateAbbrev": "VA",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-11-29",
   "counties": [
     {
       "id": "va-fairfax",
@@ -723,6 +723,56 @@
       },
       "notes": "Madison County, Virginia (FIPS 51113) has no ArcGIS Online organisation; its public map is the WebGIS site at www.webgis.net/va/madison, built and hosted by Hurt & Proffitt, Inc., which the county's Real Estate page links. The data comes from the MadisonCo_WebGIS1 MapServer on www.webgis.net, layer 22 (Parcels): 9,812 rows on 2026-11-21, 9,778 with an owner (99.7%). The owner is AMNAME with a second owner in AMNAM2; the owner mailing address is AMADR1, AMADR2 and AMADR3 (city and state) with AMZIP1 and AMZIP4; the situs is AMPST_ (house number, a double) plus AMPSTN (street name, filled on 8,400 rows), with PropertyCity. Use PIN2 as the parcel id (39-83J): PIN holds the same value padded with spaces ('39        83J'), and both round-trip to one row. Current and previous land, improvement and total values carry their assessment year (2027 is the newest), AMCDAT and AMCAMT are the last sale date and amount (newest sale 2026-07-31), and AMAACR is acreage. The server reflects the request Origin in Access-Control-Allow-Origin, maxRecordCount is 1000 with pagination, and the layer is in Virginia State Plane North feet (2283), so a point query must set inSR=4326 (one returned PIN2 39A-72C). No withheld-owner placeholder appears. Terms: the viewer's only text is a disclaimer that the information is believed accurate but not guaranteed, is not a survey and does not replace the official source, and that the county and its consultants are not liable; the service, layer and item carry no license or copyright text, so the license is recorded as unknown as for Isle of Wight and Stafford. Property cards are on the county's Concise CAMA site. Informational only and not a survey; verify with the Madison County Commissioner of the Revenue.",
       "addedAt": "2026-11-21"
+    },
+    {
+      "id": "va-augusta",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Augusta",
+      "countySlug": "augusta-county",
+      "countyFips": "51015",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.co.augusta.va.us/arcgis/rest/services/Augusta_GIS_Map/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "GPIN", "label": "Parcel ID (GPIN)", "searchable": true },
+            { "name": "OWNERNAME", "label": "Owner Name", "searchable": true },
+            { "name": "PROPADDRESS", "label": "Property Address", "searchable": true },
+            { "name": "MAILADDRESS", "label": "Owner Mailing Address", "searchable": true },
+            { "name": "MAILCITY", "label": "Owner Mailing City", "searchable": false },
+            { "name": "MAILSTATE", "label": "Owner Mailing State", "searchable": false },
+            { "name": "MAILZIP5", "label": "Owner Mailing ZIP", "searchable": false },
+            { "name": "PROP_DESC", "label": "Property Description", "searchable": false },
+            { "name": "ACREAGE", "label": "Acres", "searchable": false },
+            { "name": "LAND_VALUE", "label": "Land Value", "searchable": false },
+            { "name": "IMPRVED_VALUE", "label": "Improvement Value", "searchable": false },
+            { "name": "TOTAL_VALUE", "label": "Total Assessed Value", "searchable": false },
+            { "name": "YEARBUILT", "label": "Year Built", "searchable": false }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gis.co.augusta.va.us/arcgis/rest/services/Augusta_GIS_Map/MapServer/1/query?where=UPPER(OWNERNAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=GPIN,OWNERNAME,PROPADDRESS,MAILADDRESS,MAILCITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://augustacountyva.maps.arcgis.com/apps/webappviewer/index.html?id=3e10ba78e6be4ce2936a3be2955b1a45",
+          "status": "live",
+          "lastVerified": "2026-11-29",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Augusta County Information Technology, Geographic Information Services, 18 Government Center Lane, Suite 1105, P.O. Box 590, Verona, VA 24482; 540-245-5400",
+        "url": "https://www.co.augusta.va.us/government/departments-and-offices/information-technology/geographic-information-services",
+        "email": null
+      },
+      "notes": "Augusta County, Virginia (FIPS 51015; county government offices in Verona). Served by the county GIS server's Augusta_GIS_Map map service, layer 1 'Parcels' (ArcGIS Server 10.91), the parcel polygons joined to the county's assessment table. Not the 'Augusta Parcels' item on ArcGIS Online, which a different account publishes; the county's own organisation there is 'County of Augusta, VA'. Verified 2026-11-29: 43,017 parcels; OWNERNAME non-blank on 42,061 (97.8%) and null on 956; MAILADDRESS non-blank on 42,056, with MAILCITY, MAILSTATE and MAILZIP5; PROPADDRESS non-blank on 41,691. PROPADDRESS is a street address with no city: the separate PROPCITY field is filled on only 32,618 rows (76%), and 370 parcels that have an owner have no site address. OWNERNAME is the single word SUPPRESSED on 6 parcels (LAST_NAME and FIRST_NAME say the same), the county's marker for a withheld owner, and a lookup withholds those rows whole; 6 more owner values contain UNKNOWN. UPPER(OWNERNAME) LIKE '%SMITH%' returns 400, the sample query's predicate; UPPER(PROPADDRESS) LIKE '%MAIN%' 41. GPIN is the parcel id, in the form 9999-99-9999: non-blank on 42,398 parcels with 40,979 distinct values, so one GPIN can return more than one row, and blank or null on 619. An exact GPIN query returned 1 row and a point inside that parcel returned the same parcel. ACCOUNT is a space-padded 17-character string and is not listed. MAILZIP5 is the five-digit owner mailing ZIP, with no value longer than five characters; the ZIP+4 suffix fields MAILZIP4 (filled on 1,138 parcels) and PROPZIP4 (empty) are not listed, nor is PROPZIP5. Also carries the property description (PROP_DESC), acreage, land, improvement and total assessed values (TOTAL_VALUE above zero on 41,847 parcels) and year built. No field shows how current the owner values are: LAST_UPDATE is an April 2009 stamp on the parcel geometry. maxRecordCount 2000 with pagination; native spatial reference Web Mercator (wkid 102100), so a point query passes inSR=4326. CORS: the server reflects the request Origin in Access-Control-Allow-Origin. The county's Address and Parcel Viewer reads a second service, Parcel_Test_2 (42,798 rows, maxRecordCount 1000, table-qualified column names), and the county's ArcGIS Online organisation holds a January 2024 copy (Augusta_County_Parcels_Jan2024, 42,732 rows, data last edited 2025-06-26); neither is used. The Cities of Staunton and Waynesboro are independent cities inside the county's outline with their own records, and this layer holds none of their parcels (a count around each city centre returned 0, against 443 around Verona). Terms: the viewer opens on a disclaimer that says the county 'provides these maps and data sets as a public information resource for its citizens and other interested parties', that the information is not a legal description and is not guaranteed, and that the county is not liable for errors or for decisions made on it; the county website's disclaimer gives no warranty for its mapping data. Neither states a restriction on use or redistribution or a fee, and the service, layer and items carry no license or copyright text, so the license is recorded as unknown, as for Madison and Stafford. Informational only, not a survey: verify with the Augusta County Commissioner of the Revenue. Credit: Augusta County, Virginia GIS.",
+      "credit": "Augusta County, Virginia GIS",
+      "addedAt": "2026-11-29"
     }
   ]
 }

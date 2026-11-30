@@ -1,5 +1,43 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.18 (2026-11-29)
+
+Five counties join the atlas: Augusta County VA with an endpoint, and Catoosa County GA, Wabash County IN, Fayette
+County IN and Lawrence County PA as records without one. Totals move to 581 counties, 548 endpoints and 519
+counties with an endpoint (from 576, 547 and 518); 62 counties now ship without an endpoint (from 58). **Patch.**
+No type or function changes; five records are added.
+
+- **Augusta County, Virginia** (`va-augusta`, FIPS 51015): the county GIS server's
+  `Augusta_GIS_Map/MapServer/1` ("Parcels"), 43,017 parcels (read 2026-11-29), with the owner (`OWNERNAME`, on
+  42,061), the owner's mailing address (`MAILADDRESS` with city, state and the five-digit `MAILZIP5`, on 42,056)
+  and the site address (`PROPADDRESS`, on 41,691, a street address with no city). The ZIP+4 suffix fields
+  (`MAILZIP4`, `PROPZIP4`) are not listed. Parcel id `GPIN`, in the form 9999-99-9999; one GPIN can return more
+  than one row (42,398 values, 40,979 distinct). Also acreage, land, improvement and total assessed values and year
+  built. The county writes the single word SUPPRESSED as the owner on 6 parcels, and a lookup withholds those rows
+  whole. The layer holds no parcels of the independent Cities of Staunton and Waynesboro. The county's viewer
+  disclaimer calls the data a public information resource and states no use, redistribution or fee term, so
+  `license` is `unknown`; `credit` is "Augusta County, Virginia GIS". Not the "Augusta Parcels" item on ArcGIS
+  Online, which is not the county's.
+- **Catoosa County, Georgia** (`ga-catoosa`, FIPS 13047), no endpoint, `coverage.reason` `attributes-missing`: the
+  county's only public parcel layer is its zoning layer (24,007 unincorporated parcels, read 2026-11-29), with a
+  parcel number, a street address and a zoning code and no owner name or mailing address. Owners are on the Tax
+  Assessor's qPublic site one parcel at a time. Not the City of Catoosa, Oklahoma.
+- **Wabash County, Indiana** (`in-wabash`, FIPS 18169), no endpoint, `coverage.reason` `no-public-service`: the
+  county publishes parcels through a Schneider Beacon portal with no query service, and the statewide IndianaMap
+  layer (19,595 Wabash parcels) has no owner name or mailing address. Not Wabasha County, Minnesota.
+- **Fayette County, Indiana** (`in-fayette`, FIPS 18041), no endpoint, `coverage.reason` `no-public-service`: the
+  county publishes parcels through a WTH Technology ThinkGIS web map with no query service, and the statewide
+  IndianaMap layer (14,216 Fayette parcels) has no owner name or mailing address. Not Fayette County, Pennsylvania.
+- **Lawrence County, Pennsylvania** (`pa-lawrence`, FIPS 42073), no endpoint, `coverage.reason` `technical`: the
+  county publishes parcels with owner names on its own ArcGIS Server (58,723 parcels, read 2026-11-29), but the
+  layer answers only on port 6443. The paid lookups run on hosted servers where a request to a non-standard port
+  may be ignored, so the layer is not registered until a test from those servers confirms the port is kept or the
+  county offers the layer on port 443.
+
+For an agent: show an Augusta answer with its `credit`, and expect a withheld row where the county suppresses the
+owner. For Catoosa, Wabash, Fayette and Lawrence, `coverageAnswer()` gives the sentence to show and the county
+office to send the person to; each record's `notes` say what was searched and when.
+
 ## 0.9.17 (2026-11-28)
 
 Eight counties join the atlas, each with an endpoint, and Polk County OR gains a `credit`. Totals move to 576

@@ -2,7 +2,7 @@
   "stateSlug": "georgia",
   "stateName": "Georgia",
   "stateAbbrev": "GA",
-  "lastUpdated": "2026-11-21",
+  "lastUpdated": "2026-11-29",
   "counties": [
     {
       "id": "ga-fulton",
@@ -586,6 +586,29 @@
         "reason": "attributes-missing",
         "summary": "Gordon County's public parcel layer has parcel ids but no owner names or addresses, so we don't index it. The Tax Assessor's property search shows owners one parcel at a time. Request it and we'll tell you if that changes.",
         "checked": "2026-11-21"
+      }
+    },
+    {
+      "id": "ga-catoosa",
+      "state": "GA",
+      "stateName": "Georgia",
+      "stateSlug": "georgia",
+      "county": "Catoosa",
+      "countySlug": "catoosa-county",
+      "countyFips": "13047",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Catoosa County Tax Assessor, County Admin Building, 798 Lafayette Street, Ringgold, GA 30736, (706) 965-3772",
+        "url": "https://www.catoosacountyga.gov/departments/view-all-departments/tax-assessor",
+        "email": null
+      },
+      "notes": "Catoosa County, Georgia (county seat Ringgold; Fort Oglethorpe; FIPS 13047). The only public parcel layer the county publishes is its zoning layer (ZoningFeatureLayer_withDescriptions_Feb2026 view, layer 83, on the county's ArcGIS Online organisation), which has 24,007 unincorporated parcels with a parcel number, a street number and street name and a zoning code, and no owner name or mailing address, as of 2026-11-29 (last updated February 2026). Ringgold and Fort Oglethorpe parcels are not in it (a count around each city centre returned 0). The organisation's only other service is a road centreline layer. The Tax Assessor's page sends property record searches to a Schneider qPublic site, which shows owners one parcel at a time and has no public query service. Searched 2026-11-28 and 2026-11-29: the county's ArcGIS Online organisation and its services, ArcGIS Online searches for Catoosa, Ringgold and Fort Oglethorpe parcel and owner layers, and the statewide index of Georgia county parcel layers. Control: the same title search finds Coweta County's parcel services, and the index lists Walker, Whitfield, Chattooga, Dooly and Coweta but not Catoosa, so the absence is meaningful. Not to be confused with the City of Catoosa, Oklahoma, whose layers share the name. For parcel and owner records, use the qPublic site or contact the Catoosa County Tax Assessor.",
+      "addedAt": "2026-11-29",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Catoosa County's public parcel layer has parcel numbers and addresses but no owner names, so we don't index it. The Tax Assessor's property search shows owners one parcel at a time. Request it and we'll tell you if that changes.",
+        "checked": "2026-11-29"
       }
     }
   ]

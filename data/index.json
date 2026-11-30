@@ -1,11 +1,11 @@
 {
   "version": "0.3.0",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "totals": {
     "states": 51,
-    "counties": 576,
-    "endpoints": 547,
-    "countiesWithEndpoint": 518,
+    "counties": 581,
+    "endpoints": 548,
+    "countiesWithEndpoint": 519,
     "countiesUnprobeable": 1
   },
   "states": [
@@ -93,7 +93,7 @@
       "slug": "georgia",
       "name": "Georgia",
       "abbrev": "GA",
-      "countyCount": 11,
+      "countyCount": 12,
       "endpointCount": 7,
       "populated": true
     },
@@ -125,7 +125,7 @@
       "slug": "indiana",
       "name": "Indiana",
       "abbrev": "IN",
-      "countyCount": 11,
+      "countyCount": 13,
       "endpointCount": 5,
       "populated": true
     },
@@ -317,7 +317,7 @@
       "slug": "pennsylvania",
       "name": "Pennsylvania",
       "abbrev": "PA",
-      "countyCount": 15,
+      "countyCount": 16,
       "endpointCount": 11,
       "populated": true
     },
@@ -381,8 +381,8 @@
       "slug": "virginia",
       "name": "Virginia",
       "abbrev": "VA",
-      "countyCount": 11,
-      "endpointCount": 9,
+      "countyCount": 12,
+      "endpointCount": 10,
       "populated": true
     },
     {
