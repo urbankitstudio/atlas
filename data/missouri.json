@@ -2,7 +2,7 @@
   "stateSlug": "missouri",
   "stateName": "Missouri",
   "stateAbbrev": "MO",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-13",
   "counties": [
     {
       "id": "mo-jackson",
@@ -343,6 +343,56 @@
       "notes": "Clay County, Missouri (FIPS 29047; county seat Liberty; north Kansas City). NOT Clay County, Minnesota (map.claycountymn.gov), which search results mix in. Served by the county GIS server's Clay_County_Parcel_Service map service, layer 0 'Parcels' (portal item 89e16fa0340c41d9a0416fdca5c8769d, owner gisadmin, public; 'Show Clay County, MO GIS Parcels Data with Parcel ID, Owner, Situs, Mailing Address, and Taxing District information'), the service behind the county's Experience Builder map. Not an Integrity GIS county: Integrity's Geocortex sites index has no Clay entry, and this service answers without a token. Verified 2026-11-28: 99,130 parcels; current_owner non-blank on 99,037 (99.9%) and null on 93; co_owner on 29,653; owner_addr_1 non-blank on 98,917, with owner_city, owner_state and owner_zip; situs_display non-blank on 99,036. situs_display is a two-line string, street then CR LF then a second line that is usually only 'MO' (it ends in 'MO' and a space on 93,082 of the 99,036 parcels that have one, 94%, with no city and no zip; only 95 hold ', MO' after a city), and a lookup returns it as the county publishes it, line break included; the separate situs_city field is filled on only 90 rows. UPPER(current_owner) LIKE '%SMITH%' returns 906, the sample query's predicate; UPPER(situs_display) LIKE '%MAIN%' 879; an exact parcel_id query (05617000701100) returns 1; a point inside that parcel (39.38686, -94.57824) returns it. parcel_id is a 14-digit string. 5 owner values contain UNKNOWN. Also carries legal description, township, section and range, and the 24-digit tax code with its school, city, fire, road, hospital, water, ambulance, college, library, drainage, transportation and community district codes. No assessed values in this layer. maxRecordCount 2000 with pagination; native spatial reference Missouri State Plane West feet (wkid 102698), so a point query passes inSR=4326. CORS: the server returned Access-Control-Allow-Origin https://urbankitstudio.com to that Origin. Terms: the county's GIS disclaimer says all GIS maps and data are provided as is, without warranties, as a public service, and are not an official record; it states no restriction on use or redistribution. A written agreement and a fee apply only to GIS data file requests, which this service does not use. Informational only, not a survey: verify with the Clay County Assessor. Credit: Clay County, Missouri GIS.",
       "credit": "Clay County, Missouri GIS",
       "addedAt": "2026-11-28"
+    },
+    {
+      "id": "mo-montgomery",
+      "state": "MO",
+      "stateName": "Missouri",
+      "stateSlug": "missouri",
+      "county": "Montgomery",
+      "countySlug": "montgomery-county",
+      "countyFips": "29139",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Montgomery County Assessor, Montgomery City, MO; (573) 564-2445",
+        "url": "https://montgomery.missouriassessors.com/",
+        "email": null
+      },
+      "notes": "No public REST parcel layer was found for Montgomery County, Missouri (FIPS 29139; county seat Montgomery City) as of 2026-12-13. The county website's Departments page lists the Assessor at (573) 564-2445 and links the Assessor's portal (montgomery.missouriassessors.com), which answered an automated request with a Cloudflare challenge page (HTTP 403) and was not read. The county's 'Parcel Mapping' page offers one downloadable file (PARCEL-MAPPING-1.zip, 7.9 MB, posted August 2025) and no map service or query. Integrity GIS (the vendor behind Bates and Warren counties' token-gated services) was checked because the host pattern fits, and it does not establish a service for this county: services8.integritygis.com answered 'Token Required' (code 499) to an anonymous request for MO/Montgomery_Assessor_Data, and gave the same answer for MO/Nonexistent_Zzqx_Data, a name that cannot exist, so the answer says nothing about Montgomery. montgomerygis.integritygis.com resolves and answers 404 at its root, as batesgis.integritygis.com does, but no county page links this host and we found no page that ties it to Montgomery County, Missouri and not to another Montgomery County. Searched 2026-12-13: ArcGIS Online by county name for Montgomery County, Missouri parcels (no result), and the web for a statewide Missouri parcel layer (only data vendors, no state layer). Control: the same ArcGIS Online search shape for St. Charles County, Missouri returns Wentzville's parcel service, so the absence is meaningful. Not Montgomery County in Alabama, Kansas, Maryland, Tennessee, Texas or Virginia. For parcel and owner records, call the Assessor.",
+      "addedAt": "2026-12-13",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Montgomery County publishes its parcel maps as a downloadable file on the county website and through an assessor portal, with no public parcel service we can look up, so we don't index it. Call the Assessor at (573) 564-2445. Request it and we'll tell you if that changes.",
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "mo-franklin",
+      "state": "MO",
+      "stateName": "Missouri",
+      "stateSlug": "missouri",
+      "county": "Franklin",
+      "countySlug": "franklin-county",
+      "countyFips": "29071",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Franklin County Planning and Zoning (GIS), 400 E Locust St, Room 006B, Union, MO 63084; (636) 583-6369",
+        "url": "https://www.franklinmo.gov/201/Planning-Zoning-Department",
+        "email": null
+      },
+      "notes": "Franklin County, Missouri (FIPS 29071; county seat Union). Why no endpoint: on 2026-12-02 the county's Planning and Zoning GIS office answered our request with its paid digital-data process. Its page (https://www.franklinmo.gov/201/Planning-Zoning-Department) says: 'Contact the Planning and Zoning Department with the details of your request. We will forward the request to the County Commission. If approved, a cooperative agreement will be sent that will need to be signed. Once the agreement is signed and returned, a Commission Order will be executed allowing us to send the data. Once the Commission Order is approved, payment will need to be made to the Planning and Zoning Department, and then the data will be sent.' The county's GIS price list (https://www.franklinmo.gov/DocumentCenter/View/480, 2026) prices the parcel shapefile, which carries the parcel and tax id, ownership, mailing address, situs, document number, legal description, taxing and zoning districts and acreage, at $0.10 an item (about 72,400 items, $2,000 for all of them) and a full geodatabase at $5,000. We have signed no agreement and hold no Commission Order. A public map layer exists and we do not use it: the county's 'County GIS Maps' public web experience (item f5a41946e42c4f6a9a8ea2f3568b6678, owner account Guest_FCMO) reads the ArcGIS Online feature service Franklin_County_Data (services7.arcgis.com/HM4C7tGF5KT34U6h), whose layer 37 'Parcels' held 72,434 parcels on 2026-12-13 with Owner1 on 72,425, the owner mailing lines (OwAdd1) on 72,408 and Situs on 72,423, answering anonymous queries with CORS open. The service and its items carry no licence, terms or credit text, and the county's own page sells the same data under an agreement, so we read its open map layer as the county's viewer, not as permission to serve the data ourselves. Not added until the county says so.",
+      "addedAt": "2026-12-13",
+      "coverage": {
+        "reason": "owner-data-sold",
+        "summary": "Franklin County sells its parcel data, owners and mailing addresses included, at $0.10 an item under a cooperative agreement and a Commission Order, and has not agreed to let us serve its map layer, so we don't index it. Request it and we'll tell you if that changes.",
+        "checked": "2026-12-13",
+        "countyProduct": {
+          "name": "Franklin County GIS parcel data with ownership and mailing address (county price list, $0.10 an item)",
+          "url": "https://www.franklinmo.gov/DocumentCenter/View/480"
+        }
+      }
     }
   ]
 }

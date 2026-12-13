@@ -2,7 +2,7 @@
   "stateSlug": "ohio",
   "stateName": "Ohio",
   "stateAbbrev": "OH",
-  "lastUpdated": "2026-10-25",
+  "lastUpdated": "2026-12-13",
   "counties": [
     {
       "id": "oh-montgomery",
@@ -716,6 +716,29 @@
       },
       "notes": "Carroll County, Ohio (FIPS 39019; county seat Carrollton). Served by the County Auditor's own ArcGIS Online organisation: the item Carroll_Parcels (owner account CCAuditorGIS, the same account that publishes the \"Carroll County Ohio Open Data Hub\" with the footer \"Carroll County GIS, Open Data Department\" and the county's ParcelViewerMAP web map), FeatureServer layer 0, 28,680 rows, last edited 2026-10-24, Tax_Year 2025 on every populated row. The owner is Listed_Name (28,267 rows have one); the owner mailing address is Owner_Contact_Address, Owner_Contact_City, Owner_Contact_State and Owner_Contact_ZipCode; the situs is Location_Address; the parcel number is Parcel_Number (for example 10-0000355.000), PIN being the same number as 12 digits. Taxpayer_Contact_* is a separate bill-to address and is not listed. 413 rows have no owner, parcel number or situs; they are probably right-of-way or unassessed slivers. Location_City_State_Zip is filled on only 6,158 rows, so a site city is not reliable. The layer answers any Origin with Access-Control-Allow-Origin: *, has maxRecordCount 2000 with pagination, supports Query and Extract only, and uses Web Mercator, so a point query must set inSR=4326 (a point at Carrollton returned one parcel). Date_Conveyed is text (M/D/YYYY h:mm:ss AM), not a date. No withheld-owner placeholder appears in Listed_Name. No license or use condition is published on the layer or its item; the county's ParcelViewerMAP item says only that the data is maintained and published by Carroll County for its own purposes, with no warranty as to accuracy or suitability for any other purpose. The Hub's terms link is an unedited template link. Owner names can appear as initials only: the county auditor replaces some owners' names with initials at their request, so an initials-only owner is a deliberate redaction by the county, not a data error. Informational only and not a legal record: verify with the Carroll County Auditor.",
       "addedAt": "2026-10-25"
+    },
+    {
+      "id": "oh-washington",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Washington",
+      "countySlug": "washington-county",
+      "countyFips": "39167",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Washington County Auditor, 205 Putnam Street, Marietta, OH 45750; (740) 373-6623, ext. 2101",
+        "url": "https://auditorwashingtoncountyohio.gov/",
+        "email": null
+      },
+      "notes": "Washington County, Ohio (FIPS 39167; county seat Marietta) has no public parcel layer with owner names, as of 2026-12-13. The county's GIS data hub (washington-county-ohio-gis-washcoengineer.hub.arcgis.com, the Engineer's office) lists one parcel layer, Parcels FeatureServer layer 0 on the hub's ArcGIS Online organisation (owner aspaziani): 62,617 parcels with a PIN, volume and page references (VOL, Official_r, PG), a DQNT column and a historic flag, and no owner name, mailing address or site address. The statewide Ohio Statewide Parcels Public View published by the Ohio Geographically Referenced Information Program (OGRIP) holds 62,009 Washington County rows, with a mailing address and a site address on 60,810 of them and no owner-name column, and states no terms we could read; it is not registered. The Auditor's website answered an automated request with a Cloudflare challenge page (HTTP 403) and was not read, and the statewide layer's CAMADataSite column points at that site's parcel page. Searched 2026-12-13: the hub, ArcGIS Online by county name for Washington County, Ohio parcels, and the statewide layer. Control: the same statewide layer returns 76,213 rows for Greene County, so the Washington figure is a county count and not a layer limit. For parcel and owner records, use the Auditor's website or contact the Washington County Auditor.",
+      "addedAt": "2026-12-13",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Washington County's public parcel layer has parcel numbers and deed references but no owner names or addresses, so we don't index it. The Auditor's website shows owners one parcel at a time. Request it and we'll tell you if that changes.",
+        "checked": "2026-12-13"
+      }
     }
   ]
 }

@@ -2,7 +2,7 @@
   "stateSlug": "south-carolina",
   "stateName": "South Carolina",
   "stateAbbrev": "SC",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-13",
   "counties": [
     {
       "id": "sc-greenville",
@@ -244,6 +244,29 @@
         "reason": "licence-restricted",
         "summary": "Lexington County's Planning & GIS Department told us it can't give permission for our use of its parcel map service, so we don't index it. If you'd like this to change, ask the county at gishelp@lexingtoncounty.sc.gov.",
         "checked": "2026-11-23"
+      }
+    },
+    {
+      "id": "sc-beaufort",
+      "state": "SC",
+      "stateName": "South Carolina",
+      "stateSlug": "south-carolina",
+      "county": "Beaufort",
+      "countySlug": "beaufort-county",
+      "countyFips": "45013",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Beaufort County Mapping and Applications (GIS), Beaufort County Government",
+        "url": "https://gis-department-mapping-site-collage-bcscgis.hub.arcgis.com/",
+        "email": "danielm@bcgov.net"
+      },
+      "notes": "Beaufort County, South Carolina (Beaufort, Hilton Head Island, Bluffton, Port Royal; FIPS 45013) was requested on the site. The county's Mapping and Applications department runs a public ArcGIS Server (gis.beaufortcountysc.gov) whose EnerGov map service carries layer 1 'Parcels': 141,584 parcels on 2026-12-13, with owner names (GisFile_Owner1 on 140,572), owner mailing addresses (GisFile_MailingAdd on 140,572, with city, state and ZIP) and site addresses (GisFile_SitusAddre on 112,018), and it answers plain requests with maxRecordCount 10,000. The atlas lists no endpoint for Beaufort because the county's own terms put its digital data under written agreements that limit resale and redistribution, and we have no agreement with the county. The county's Data Distribution and Exchange Policy (GIS Department, 25 February 1998, amended 29 April 2004) says that 'Beaufort County will enter into agreements with end users for providing data' in a non-standard format, that an end user 'shall not resell or redistribute data provided or derived from Beaufort County in its original form to third parties' (end user digital data purchase), that under a project exchange 'End users shall not resell or redistribute data provided or derived from Beaufort County data in digital form to third parties', and that violating an agreement bars the violator from county contracts for five years. An ongoing exchange agreement, in which the user also sends the county its updates, lets the user 'make any use of the data they desire, including redistribution or sale to third parties', if the user notifies the county. The county's Data Requests page adds that 'many of the layers presented on the Beaufort County Public Mapping Site are available for purchase from the Mapping and Applications Department' and sends buyers to a Data Request Form. The policy speaks of data the county provides under an agreement and says nothing about queries to its public map service, and the layer carries no license text, so this is not a finding that the service is closed to a one-parcel lookup. We record the county without an endpoint, rather than rely on that silence, for a use that includes paid API lookups, bulk owner lists and radius owner lists. Contact the Mapping and Applications department (below) about access.",
+      "addedAt": "2026-12-13",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Beaufort County provides its digital GIS data under written agreements that limit resale and redistribution, and we don't have one yet, so we don't index it. Contact the county's Mapping and Applications office, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-13"
       }
     }
   ]

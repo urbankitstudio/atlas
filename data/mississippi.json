@@ -95,10 +95,10 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://maps.desotocountyms.gov/arcgis/rest/services/CountyWebMap/Tax_Assessors_County_Web_Map/MapServer/29",
-          "serviceType": "MapServer",
-          "layerIndex": 29,
-          "layerName": "Tax Parcels",
+          "url": "https://services6.arcgis.com/4Zxj9BGpFPVGgwpo/arcgis/rest/services/Parcels_2026/FeatureServer/11",
+          "serviceType": "FeatureServer",
+          "layerIndex": 11,
+          "layerName": "Parcels 2026",
           "supportsQuery": true,
           "corsEnabled": true,
           "searchFields": [
@@ -112,11 +112,12 @@
             { "name": "FULL_ADDR", "label": "Full Site Address", "searchable": true },
             { "name": "ACREAGE", "label": "Acreage", "searchable": false }
           ],
-          "sampleQuery": "https://maps.desotocountyms.gov/arcgis/rest/services/CountyWebMap/Tax_Assessors_County_Web_Map/MapServer/29/query?where=UPPER(OWNER_NAME)+LIKE+UPPER('%25SMITH%25')&outFields=PIN,OWNER_NAME,FULL_ADDR,CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services6.arcgis.com/4Zxj9BGpFPVGgwpo/arcgis/rest/services/Parcels_2026/FeatureServer/11/query?where=UPPER(OWNER_NAME)+LIKE+UPPER('%25SMITH%25')&outFields=PIN,OWNER_NAME,FULL_ADDR,CITY&returnGeometry=false&f=json&resultRecordCount=10",
           "license": "public",
           "licenseUrl": "https://www.desotocountyms.gov/205/GIS-Maps-Data",
           "status": "live",
-          "lastVerified": "2026-10-13",
+          "lastVerified": "2026-12-13",
           "verifiedBy": "manual"
         }
       ],
@@ -125,7 +126,7 @@
         "url": "https://desotocounty-dcms-gis.hub.arcgis.com/",
         "email": null
       },
-      "notes": "DeSoto County (Southaven and Olive Branch; pop. 185,000; Memphis metro south) is Mississippi's fastest-growing county and carries the highest parcel-lookup demand in the state. The Tax Parcels layer is layer 29 of the CountyWebMap/Tax_Assessors_County_Web_Map MapServer on maps.desotocountyms.gov; it moved there on 2026-06-06, when layer 28 of the Layers MapServer was retired (ArcGIS 404). 15 confirmed fields: PIN, ACREAGE, FULL_ADDR (site address), OWNER_NAME, SECOND_OWNER (co-owner), OWNER_ADDRESS, CITY, STATE, ZIP_CODE, DEED_BOOK1, DEED_PAGE1, WD_Link (warranty deed hyperlink), Tax_Info (hyperlink to county tax record), and Tax_Map (tax map hyperlink). Owner-name queries confirmed live 2026-05-15; SMITH returns Olive Branch MS addresses. WD_Link and Tax_Info are URL fields that deep-link into the county's deed and tax systems, a convenience not common in Mississippi public layers. DeSoto County's GIS Hub at desotocounty-dcms-gis.hub.arcgis.com provides bulk downloads. The county tax assessor portal at desotocountyms.gov handles exemption and appeal records not surfaced in the REST layer. After the move we re-verified the OWNER_NAME search live on layer 29 (84,713 parcels). The deed and tax hyperlink fields from the old layer are not confirmed on the new one. CORS measured 2026-10-13 with an Origin header: the layer answers Access-Control-Allow-Origin: https://urbankitstudio.com, so browser tools call it directly."
+      "notes": "DeSoto County (Southaven and Olive Branch; pop. 185,000; Memphis metro south) is Mississippi's fastest-growing county and carries the highest parcel-lookup demand in the state. The parcel layer is layer 11 (Parcels 2026) of the Parcels_2026 FeatureServer on the county GIS account's own ArcGIS Online organisation (services6.arcgis.com), the item the county lists in its GIS Hub; it holds 85,089 parcels. It replaced layer 29 of the CountyWebMap/Tax_Assessors_County_Web_Map MapServer on maps.desotocountyms.gov on 2026-12-13: that host has answered every request with a 'Website Maintenance' page since 2026-12-12, and the county's notice of 2026-12-11 says its online Land Records and GIS services are unavailable for unexpected maintenance, with no estimated time of restoration. Layer 29 had itself replaced layer 28 of the Layers MapServer on 2026-06-06 (ArcGIS 404). 15 confirmed fields: PIN, ACREAGE, FULL_ADDR (site address), OWNER_NAME, SECOND_OWNER (co-owner), OWNER_ADDRESS, CITY, STATE, ZIP_CODE, DEED_BOOK1, DEED_PAGE1, WD_Link (warranty deed hyperlink), Tax_Info (hyperlink to county tax record), and Tax_Map (tax map hyperlink). Owner-name queries confirmed live 2026-05-15; SMITH returns Olive Branch MS addresses. WD_Link and Tax_Info are URL fields that deep-link into the county's deed and tax systems, a convenience not common in Mississippi public layers. DeSoto County's GIS Hub at desotocounty-dcms-gis.hub.arcgis.com provides bulk downloads. The county tax assessor portal at desotocountyms.gov handles exemption and appeal records not surfaced in the REST layer. Re-verified 2026-12-13 on layer 11: every field named above is present, WD_Link, Tax_Info and Tax_Map are filled, and an OWNER_NAME LIKE SMITH query returns 1,097 parcels. The layer is a hosted copy last edited 2026-11-23 (maxRecordCount 2000, pagination on), so it can trail the county's own server between edits. License: the item and the hub's data feed carry no license text; the county's GIS Maps & Data page says most of its GIS data sets are free to download at the GIS Hub, which lists this layer, so the license stays public. CORS measured 2026-12-13 with an Origin header: the layer answers Access-Control-Allow-Origin: *, so browser tools call it directly."
     },
     {
       "id": "ms-adams",

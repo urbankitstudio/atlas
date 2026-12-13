@@ -2,7 +2,7 @@
   "stateSlug": "california",
   "stateName": "California",
   "stateAbbrev": "CA",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-13",
   "counties": [
     {
       "id": "ca-los-angeles",
@@ -1613,7 +1613,7 @@
         "email": "GIS@sanbenitocountyca.gov"
       },
       "credit": "County of San Benito GIS. Although every reasonable effort has been made to assure the accuracy of this data, the County of San Benito makes no warranty, representation or guaranty as to the content, sequence, accuracy, timeliness or completeness of any of the data provided herein.",
-      "notes": "San Benito County, California (FIPS 06069; county seat Hollister; San Juan Bautista, Tres Pinos, Aromas) publishes its parcels on ArcGIS Online (org NjMFCzThTMQy3AJa). The record uses Open_Data_Parcels FeatureServer layer 0, the county's 'Parcels Open Data' item 7a13c04b751c49df9d5fc86475ed3e55 (contentStatus public_authoritative, the only parcel dataset in the San Benito County Open Data Portal's DCAT feed): 26,163 rows on 2026-11-28, last edit 2026-11-19. APN is 10-digit text (0561300150); AltAPN, BKPG and AsseMap carry alternates. Situs1 is the street line (non-blank on 25,139 rows) and Situs2 the city, state and ZIP; UseCode, Taxability, TRA, county and city zoning and general plan (CountyZone, CountyGP, COSBZo, COSBGP, HolZo, HolGP, SJBGP), jurisdiction, flood, fault and fire hazard, acres. maxRecordCount 1000 with pagination; CORS answers '*'. NO OWNER NAME on this layer. A second public layer in the same organisation, ParcelsTyler2 FeatureServer layer 2 ('San Benito County Parcels', item 01b642f62e424ee0b8167aa27ae69955, access public, not marked authoritative, not in the DCAT feed), carries Owner (26,071 of 26,163 non-blank), Assessee, MailAddres and MailAddr_1 (25,563 non-blank) and TaxYear 2026, and the county's public web map 'San Benito County, CA Parcel Lookup' (fd0a7528bbeb4867abd3801a4790a44e) shows Owner, Assessee and the mailing address in its popup; it is not used until the county confirms owner names may be shown. Terms: both items' licence is the county's warranty disclaimer plus an indemnity ('In using the digital map layers and tabular data, the user further agrees to indemnify, defend, and hold harmless the County of San Benito ...'); no commercial, resale or redistribution term. Verified live 2026-11-28: count, UPPER(Situs1) LIKE '%SAN BENITO%' returned 319 rows, APN='0561300150' returned exactly 1 row (Hollister CA 95023), and a 30 m point buffer at Hollister City Hall (36.8519, -121.4020) returned parcels. Credit: County of San Benito GIS. Although every reasonable effort has been made to assure the accuracy of this data, the County of San Benito makes no warranty, representation or guaranty as to the content, sequence, accuracy, timeliness or completeness of any of the data provided herein.",
+      "notes": "San Benito County, California (FIPS 06069; county seat Hollister; San Juan Bautista, Tres Pinos, Aromas) publishes its parcels on ArcGIS Online (org NjMFCzThTMQy3AJa). The record uses Open_Data_Parcels FeatureServer layer 0, the county's 'Parcels Open Data' item 7a13c04b751c49df9d5fc86475ed3e55 (contentStatus public_authoritative, the only parcel dataset in the San Benito County Open Data Portal's DCAT feed): 26,163 rows on 2026-11-28, last edit 2026-11-19. APN is 10-digit text (0561300150); AltAPN, BKPG and AsseMap carry alternates. Situs1 is the street line (non-blank on 25,139 rows) and Situs2 the city, state and ZIP; UseCode, Taxability, TRA, county and city zoning and general plan (CountyZone, CountyGP, COSBZo, COSBGP, HolZo, HolGP, SJBGP), jurisdiction, flood, fault and fire hazard, acres. maxRecordCount 1000 with pagination; CORS answers '*'. NO OWNER NAME on this layer. A second public layer in the same organisation, ParcelsTyler2 FeatureServer layer 2 ('San Benito County Parcels', item 01b642f62e424ee0b8167aa27ae69955, access public, not marked authoritative, not in the DCAT feed), carries Owner (26,071 of 26,163 non-blank), Assessee, MailAddres and MailAddr_1 (25,563 non-blank) and TaxYear 2026, and the county's public web map 'San Benito County, CA Parcel Lookup' (fd0a7528bbeb4867abd3801a4790a44e) shows Owner, Assessee and the mailing address in its popup; it is not used. On 2026-11-30 the county's GIS Manager answered our request: 'It would be best to use the Open Data Parcel layer. We will be changing the permissions for the San Benito County Parcel layer soon.' So the record stays on the Open Data Parcels layer, which has no owner name or mailing address. Terms: both items' licence is the county's warranty disclaimer plus an indemnity ('In using the digital map layers and tabular data, the user further agrees to indemnify, defend, and hold harmless the County of San Benito ...'); no commercial, resale or redistribution term. Verified live 2026-11-28: count, UPPER(Situs1) LIKE '%SAN BENITO%' returned 319 rows, APN='0561300150' returned exactly 1 row (Hollister CA 95023), and a 30 m point buffer at Hollister City Hall (36.8519, -121.4020) returned parcels. Credit: County of San Benito GIS. Although every reasonable effort has been made to assure the accuracy of this data, the County of San Benito makes no warranty, representation or guaranty as to the content, sequence, accuracy, timeliness or completeness of any of the data provided herein.",
       "addedAt": "2026-11-28"
     },
     {
@@ -1690,6 +1690,156 @@
       "credit": "County of Santa Cruz, Assessor's Office, Information Services Department.",
       "notes": "Santa Cruz County, California (FIPS 06087; county seat Santa Cruz; Watsonville, Capitola, Scotts Valley, Aptos, Soquel) publishes its Assessor parcels on ArcGIS Online (org jJfZghspGKh8J9Jm). The record uses Assessor_Parcels FeatureServer layer 10 (item bc2db3b0ba8b441b84e38f54e6d441b2, owner SantaCruzCountyGIS, copyright 'County of Santa Cruz, Assessor's Office, Information Services Department'): 97,183 rows on 2026-11-28, last edit 2026-11-18; the service description says 'Last updated 10/15/2026' and the item says updates are published approximately quarterly. The layer index is 10, not 0. APN is hyphenated text (030-221-51) and APNNODASH the 8-digit form (03022151). SITEADD is the situs street line (non-blank on 82,199 rows) and SITEADD2 the city, state and ZIP; USECDDESC the use code with its description; ZONING, GPLANDUSE, CITYLIMITS, coastal, flood, fire, water and sanitation districts and about eighty planning overlays; ACRES and SQUAREFT. NO OWNER NAME: the county's GISWEB help says 'State law prohibits the County from posting owner names on the web', and no public parcel layer has an owner column; the Real Property Parcels service in the same organisation (596 rows, OWNNAME, 554 of them the County) is the county's own property inventory and is not used. The Assessor sells the secured roll and an ownership and mailing list by Data File Purchase Request. maxRecordCount 2000 with pagination; CORS answers '*'. Terms: the item licence is a liability limit and indemnity ('In using the digital map layers and tabular data, the user further agrees to indemnify, defend, and hold harmless the County of Santa Cruz ...'), with no commercial, resale or redistribution term; the county website Terms of Use are website-scope. Verified live 2026-11-28: count, UPPER(SITEADD) LIKE '%MAIN%' returned 361 rows, APN='030-221-51' returned exactly 1 row (Soquel), and a point in downtown Santa Cruz (36.9741, -122.0263) returned APN 005-076-08. Credit: County of Santa Cruz, Assessor's Office, Information Services Department.",
       "addedAt": "2026-11-28"
+    },
+    {
+      "id": "ca-marin",
+      "state": "CA",
+      "stateName": "California",
+      "stateSlug": "california",
+      "county": "Marin",
+      "countySlug": "marin-county",
+      "countyFips": "06041",
+      "ownerFieldNote": {
+        "body": "Marin County's public parcel layer carries the parcel number and the parcel boundary and nothing else: no owner name, no owner mailing address and no site address. A Marin County lookup returns the parcel number and its boundary only, and the parcel number is the one thing that can be searched. Ownership and address by parcel number are held by the Marin County Assessor.",
+        "source": {
+          "label": "Marin County GIS Open Data",
+          "url": "https://gisopendata.marincounty.gov"
+        }
+      },
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The county's public Parcels layer has two attribute columns, Parcel and Prop_ID, besides its object id, global id and shape measures. Its field list has no owner-name column, and no other parcel layer in the county's open data organisation carries one.",
+            "sourceUrl": "https://www.arcgis.com/home/item.html?id=b32c89cae86148b6b48ab4720a9cccbc"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The county's public Parcels layer has no owner mailing-address column; its only attribute is the parcel number in two spellings.",
+            "sourceUrl": "https://www.arcgis.com/home/item.html?id=b32c89cae86148b6b48ab4720a9cccbc"
+          }
+        },
+        "situs_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The county's public Parcels layer has no site-address column, so a parcel cannot be found by street address here. The county publishes site addresses as a separate point layer, Situs Address Points, which this record does not join.",
+            "sourceUrl": "https://www.arcgis.com/home/item.html?id=b32c89cae86148b6b48ab4720a9cccbc"
+          }
+        }
+      },
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "Prop_ID", "label": "Parcel ID (Prop_ID, dashed, text)", "searchable": true },
+            { "name": "Parcel", "label": "Parcel Number (no dashes, text)", "searchable": true }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/Parcels/FeatureServer/0/query?where=Prop_ID%20LIKE%20'024-%25'&outFields=Prop_ID,Parcel&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b32c89cae86148b6b48ab4720a9cccbc",
+          "status": "live",
+          "lastVerified": "2026-12-13",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "County of Marin GIS Open Data, with the Marin County Community Development Agency and the Marin County Assessor Office",
+        "url": "https://gisopendata.marincounty.gov",
+        "email": null
+      },
+      "notes": "Marin County, California (FIPS 06041; county seat San Rafael) publishes its parcels through its GIS open data organisation on ArcGIS Online (owner opendata_MarinCounty, listed on gisopendata.marincounty.gov) as the item 'Parcels' (b32c89cae86148b6b48ab4720a9cccbc), FeatureServer layer 0, with the copyright line 'Marin County Community Development Agency, Marin County Assessor Office'. Verified 2026-12-13: 96,239 parcels. The layer is APN-only, as Tulare's is: its columns are Parcel (the number without dashes, 02426101) and Prop_ID (the number with dashes, 024-261-01), both non-blank on all 96,239 rows, plus the shape measures. It has no owner name, no mailing address and no site address, so this county answers a parcel-number search and returns the boundary. An exact Prop_ID query returns 1 row and Prop_ID LIKE '024-%' returns 922. maxRecordCount 2000 with pagination; the layer is in California State Plane zone 3 feet (wkid 2872), so a point query passes inSR=4326. CORS answers '*'. The county's own ArcGIS Server (gis.marincounty.gov, PARCEL_BASED/PARCEL) answered a plain request with a Cloudflare challenge page (HTTP 403) on 2026-12-13, so it is not registered and was not read; the open data item above answers a plain request. Terms: the item's license text and the open data site's Conditions of Use say the county 'makes no representation or warranties, express or implied, with respect to the use or reuse of the data', that the data is provided 'as is', that 'Most data, especially parcels and administrative boundaries, are not survey precise', and that the county is not liable for damages from its use. Neither states a restriction on use or redistribution or a fee, so the license is recorded as public. Informational only and not a survey: verify with the Marin County Assessor.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ca-siskiyou",
+      "state": "CA",
+      "stateName": "California",
+      "stateSlug": "california",
+      "county": "Siskiyou",
+      "countySlug": "siskiyou-county",
+      "countyFips": "06093",
+      "ownerFieldNote": {
+        "body": "Siskiyou County's public parcel layer says of itself that it 'does not contain ownership information', and it has no owner mailing address and no site address either, so Siskiyou County lookups carry neither. The assessor parcel number, assessment number, land use code, tax rate area, acreage and township, range and section are available, and the assessor parcel number and assessment number are searchable. Ownership by parcel number is held by the Siskiyou County Assessor.",
+        "source": {
+          "label": "Siskiyou County Open Data",
+          "url": "https://open-data-siskiyou.hub.arcgis.com/"
+        }
+      },
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The county's public 'Siskiyou Parcels Public' view describes itself as a parcel layer 'for public distribution' that 'does not contain ownership information', and its field list has no owner-name column.",
+            "sourceUrl": "https://www.arcgis.com/home/item.html?id=9a9d6df6fc6d4c929a3bced1dc234831"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The county's public parcel view has no owner mailing-address column.",
+            "sourceUrl": "https://www.arcgis.com/home/item.html?id=9a9d6df6fc6d4c929a3bced1dc234831"
+          }
+        },
+        "situs_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The county's public parcel view has no site-address column, so a parcel cannot be found by street address here.",
+            "sourceUrl": "https://www.arcgis.com/home/item.html?id=9a9d6df6fc6d4c929a3bced1dc234831"
+          }
+        }
+      },
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Siskiyou_Parcels_Public/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Siskiyou Parcels Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "APN", "label": "Assessor Parcel Number (APN, dashed, text)", "searchable": true },
+            { "name": "Asmt", "label": "Assessment Number (12 digits, no dashes, text)", "searchable": true },
+            { "name": "LandUse1", "label": "Land Use Code", "searchable": false },
+            { "name": "TRA", "label": "Tax Rate Area", "searchable": false },
+            { "name": "Acres", "label": "Acres", "searchable": false },
+            { "name": "Township", "label": "Township", "searchable": false },
+            { "name": "Range", "label": "Range", "searchable": false },
+            { "name": "Section", "label": "Section", "searchable": false },
+            { "name": "TimberPreserve", "label": "Timber Preserve", "searchable": false },
+            { "name": "AgPreserve", "label": "Agricultural Preserve", "searchable": false }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Siskiyou_Parcels_Public/FeatureServer/0/query?where=APN%20LIKE%20'032-350-%25'&outFields=APN,Asmt,LandUse1,TRA,Acres&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9a9d6df6fc6d4c929a3bced1dc234831",
+          "status": "live",
+          "lastVerified": "2026-12-13",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Siskiyou County GIS, 1312 Fairlane Road, Suite 1, Yreka, CA 96097; (530) 842-8855. Parcel details: Siskiyou County Assessor's Office, (530) 842-8036",
+        "url": "https://www.siskiyoucounty.gov/201/County-GIS",
+        "email": "gis@co.siskiyou.ca.us"
+      },
+      "notes": "Siskiyou County, California (FIPS 06093; county seat Yreka) publishes its parcels on the county GIS ArcGIS Online organisation (owner SiskiyouGIS, the county's Open Data Site at open-data-siskiyou.hub.arcgis.com) as the item 'Siskiyou Parcels Public' (9a9d6df6fc6d4c929a3bced1dc234831, a hosted view), FeatureServer layer 0, which the layer's own metadata still names 'Siskiyou Parcels Internal'. Verified 2026-12-13: 53,720 parcels. The layer is a public view with no owner, no mailing address and no site address, like Tulare's: APN non-blank on all 53,720 rows in the form 032-350-060; Asmt, the same number without dashes (032350060000); LandUse1 and TRA on 53,287; Acres above zero on 40,442; Zoning1 on only 3 rows and not listed; and section, township and range, timber and agricultural preserve flags. RollYear is empty on the rows read. An exact APN query returns 1 row and APN LIKE '032-%' returns 380. maxRecordCount 2000 with pagination; the layer is in California State Plane zone 1 feet (wkid 102641), so a point query passes inSR=4326. CORS answers '*'. Terms: the item says 'Siskiyou County Tax Parcels. This parcel layer is for public distribution and does not contain ownership information.' and its license text says the features 'are compiled from many different sources and may not be, necessarily, current or reliable', that 'The County of Siskiyou assumes no liability for the use of the data', and that it makes no warranty as to its content. It states no restriction on use or redistribution and no fee, so the license is recorded as public. The county's GIS page sends questions about a parcel to the Assessor's Office. Informational only and not a survey: verify with the Siskiyou County Assessor.",
+      "addedAt": "2026-12-13"
     }
   ]
 }

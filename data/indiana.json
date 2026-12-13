@@ -2,7 +2,7 @@
   "stateSlug": "indiana",
   "stateName": "Indiana",
   "stateAbbrev": "IN",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-13",
   "counties": [
     {
       "id": "in-hamilton",
@@ -123,32 +123,99 @@
       "county": "Marion",
       "countySlug": "marion-county",
       "countyFips": "18097",
+      "ownerFieldNote": {
+        "body": "Marion County's public parcel layer has no owner name and no owner mailing address, so Marion County lookups carry neither. The City-County allows owner data only if nothing is kept beyond the one lookup, there is no search by owner name and no one enumerates parcels, and we cannot hold all three, so we register no owner field. Parcel number and street address are searchable. Owner details are in the City-County's Assessor Property Cards application.",
+        "source": {
+          "label": "IndyGIS, City of Indianapolis / Marion County",
+          "url": "https://maps.indy.gov/"
+        }
+      },
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "county_policy",
+            "note": "The public Parcels layer (AGIS_INDIANAPOLIS layer 15) has no owner column. The City-County's written answer of 2026-12-03 allows owner name only if no result is kept beyond serving one lookup, we offer no search by owner name and no one enumerates parcels systematically; we do not meet those conditions, so we register none.",
+            "sourceUrl": "https://gis.indy.gov/server/rest/services/Accela/AGIS_INDIANAPOLIS/MapServer/15",
+            "attributedTo": "City of Indianapolis/Marion County, Information Services Agency"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The public Parcels layer has no owner mailing address column.",
+            "sourceUrl": "https://gis.indy.gov/server/rest/services/Accela/AGIS_INDIANAPOLIS/MapServer/15"
+          }
+        }
+      },
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://xmaps.indy.gov/arcgis/rest/services/Basemaps/IndyBase_Topographic/MapServer/54",
+          "url": "https://gis.indy.gov/server/rest/services/Accela/AGIS_INDIANAPOLIS/MapServer/15",
           "serviceType": "MapServer",
-          "layerIndex": 54,
-          "layerName": "Parcel",
+          "layerIndex": 15,
+          "layerName": "Parcels",
           "supportsQuery": true,
-          "corsEnabled": null,
+          "corsEnabled": true,
           "searchFields": [
-            { "name": "PARCEL_TAG", "label": "Parcel Tag (internal ID)", "searchable": true },
-            { "name": "PARCEL_I", "label": "Parcel I (identifier)", "searchable": true },
-            { "name": "PARCEL_C", "label": "Parcel C (identifier)", "searchable": true },
-            { "name": "STNUMBER", "label": "Street Number", "searchable": true },
-            { "name": "FULL_STNAME", "label": "Full Street Name", "searchable": true },
-            { "name": "CITY", "label": "City", "searchable": true },
-            { "name": "COUNTY", "label": "County", "searchable": false },
-            { "name": "ZIPCODE", "label": "ZIP Code", "searchable": true },
-            { "name": "ESTSQFT", "label": "Estimated Square Footage", "searchable": false },
-            { "name": "TOWNSHIP", "label": "Township", "searchable": false }
+            {
+              "name": "PARCEL_TAG",
+              "label": "Parcel Tag (internal ID)",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_I",
+              "label": "Parcel I (identifier)",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_C",
+              "label": "Parcel C (identifier)",
+              "searchable": true
+            },
+            {
+              "name": "STNUMBER",
+              "label": "Street Number",
+              "searchable": true
+            },
+            {
+              "name": "FULL_STNAME",
+              "label": "Full Street Name",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "City",
+              "searchable": true
+            },
+            {
+              "name": "COUNTY",
+              "label": "County",
+              "searchable": false
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "ZIP Code",
+              "searchable": true
+            },
+            {
+              "name": "ESTSQFT",
+              "label": "Estimated Square Footage",
+              "searchable": false
+            },
+            {
+              "name": "TOWNSHIP",
+              "label": "Township",
+              "searchable": false
+            }
           ],
-          "sampleQuery": "https://xmaps.indy.gov/arcgis/rest/services/Basemaps/IndyBase_Topographic/MapServer/54/query?where=UPPER(FULL_STNAME)+LIKE+UPPER('%25MAIN%25')&outFields=PARCEL_TAG,STNUMBER,FULL_STNAME,CITY,ZIPCODE&returnGeometry=false&f=json&resultRecordCount=10",
-          "license": "public",
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://gis.indy.gov/server/rest/services/Accela/AGIS_INDIANAPOLIS/MapServer/15/query?where=UPPER(FULL_STNAME)+LIKE+UPPER('%25MAIN%25')&outFields=PARCEL_TAG,PARCEL_C,STNUMBER,FULL_STNAME,CITY,ZIPCODE&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "restricted",
           "licenseUrl": "https://maps.indy.gov/",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-13",
           "verifiedBy": "manual"
         }
       ],
@@ -157,7 +224,8 @@
         "url": "https://maps.indy.gov/",
         "email": null
       },
-      "notes": "25 fields confirmed: OBJECTID, PARCEL_TAG, PARCEL_I, PARCEL_C, LOTNUM, SUBDIVISION_TAG, SUBDIVNUM, STNUMBER, PRE_DIR, STREET_NAME, SUFFIX, SUF_DIR, FULL_STNAME, CITY, COUNTY, STATE, TOWNSHIP, ZIPCODE, ESTSQFT, BLOCK, MODDATE, STATUS. Note: Owner name and mailing address are not exposed on this public REST endpoint. This is a geometry + address layer used for the public basemap. Owner data is in the IndyGIS Assessor Property Cards application at maps.indy.gov/AssessorPropertyCards/ (browser-based, no public REST). Marion County is a consolidated city-county (Indianapolis); same parcel layer is also at xmaps.indy.gov/arcgis/rest/services/Accela/AGIS_INDIANAPOLIS/MapServer/15 under the name 'Parcels'. Address query returns real Indianapolis streets and city names."
+      "credit": "City of Indianapolis/Marion County, IN. This is not an endorsement by, and not an official record of, the City of Indianapolis or Marion County.",
+      "notes": "Marion County, Indiana (FIPS 18097) is a consolidated city-county: Indianapolis and the county share one GIS, IndyGIS, run by the City-County's Information Services Agency. Served by the Parcels layer of the AGIS_INDIANAPOLIS map service on gis.indy.gov, layer 15 (ArcGIS Server 11.3; the Accela folder holds it). Verified 2026-12-13: 348,321 parcels; FULL_STNAME (street and direction) on all of them and STNUMBER on 348,312; PARCEL_C (the parcel number, for example '1042893') and PARCEL_TAG identify a parcel, and an exact PARCEL_C query returned 1 row; CITY on 342,813 and ZIPCODE on 342,642. UPPER(FULL_STNAME) LIKE '%MAIN%' returns 340. A point query with inSR=4326 at the City-County Building returns the parcel; maxRecordCount 1000 with pagination; CORS echoes the request Origin. The layer has no owner name and no mailing address. The earlier record pointed at the same parcels through xmaps.indy.gov (IndyBase_Topographic layer 54, the basemap copy, 348,956 rows on 2026-12-13), and the host still answers; this record follows the City-County's own letter to gis.indy.gov. Terms: on 2026-12-03 the City-County's IT attorney (Information Services Agency) answered our request in writing. It authorizes our use of its parcel data in single-parcel lookups with no fee and no agreement, and reserves the right to set fees later. It asks that results and our data-sources documentation credit 'City of Indianapolis/Marion County, IN' and that nothing implies an endorsement or an official record, and says the data is provided as is, that its endpoints may change, and that its intellectual property rights are reserved. Owner name and owner mailing address are authorized only on three conditions: nothing beyond the one lookup is kept or cached; we offer no search or lookup by owner name; and neither we nor the clients of our API enumerate parcels systematically (the letter says rate limiting alone does not satisfy that). The county layer that carries them is MapIndyProperty layer 10 (https://gis.indy.gov/server/rest/services/MapIndy/MapIndyProperty/MapServer/10, 347,514 parcels, with the parcel number, address, owner and mailing address in the one layer, so it needs no join to this one). Our service cannot yet show that no owner result is kept beyond one lookup or that no client enumerates parcels, so we register no owner field for Marion County and use layer 15 only. It is UrbanKit's permission: the letter allows our single-parcel lookups, and the City-County's own terms still govern anyone else's use, which is why the endpoint's license is restricted. Informational only, not a survey and not an official record. Credit: City of Indianapolis/Marion County, IN. This is not an endorsement by, and not an official record of, the City of Indianapolis or Marion County."
     },
     {
       "id": "in-boone",
@@ -468,6 +536,29 @@
         "reason": "no-public-service",
         "summary": "Fayette County, Indiana publishes parcels through a ThinkGIS web map and has no public query service with owner names, so we don't index it. Search the county's ThinkGIS map, or request it and we'll tell you if that changes.",
         "checked": "2026-11-29"
+      }
+    },
+    {
+      "id": "in-shelby",
+      "state": "IN",
+      "stateName": "Indiana",
+      "stateSlug": "indiana",
+      "county": "Shelby",
+      "countySlug": "shelby-county",
+      "countyFips": "18145",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Shelby County Auditor, 25 W. Polk Street, Room 104, Shelbyville, IN 46176, 317-392-6310",
+        "url": "https://www.in.gov/counties/shelby/auditor",
+        "email": "aglackman@co.shelby.in.us"
+      },
+      "notes": "Shelby County, Indiana (Shelbyville; FIPS 18145) has no county-published ArcGIS REST service for parcels with owner names as of 2026-12-13. The county's online parcel map is a WTH Technology ThinkGIS web map at shelbyin.wthgis.com (its page is titled 'Shelby County, IN Map'); it is a viewer with its own search, we found no query service behind it, and its landing page states no terms, fee or data-request process. The IndianaMap statewide parcel layer covers Shelby with 30,426 parcels (county_fips 18145, source Shelby County, loaded 2025-09-02) and carries parcel ids, site addresses and tax districts but no owner name or mailing address. Searched 2026-12-13: the county's Assessor and Auditor pages on in.gov, ArcGIS Online for Shelby County parcel feature services, and IndianaMap. ArcGIS Online does list a public item named '(Beacon Data) Shelby County Indiana Property and Boundary Layers', which has owner fields, but it is published by an account that is not the county's or its vendor's (adam_rude4, created 2026-09), so it is not the county's own publication and is not used. Control: the same ArcGIS Online search shape returns Lake County, Indiana's own parcel layer, so the absence of a county layer is meaningful. Shelby County, Indiana (18145) must not be confused with Shelby County, Alabama (01117), which has a layer under the same name in this atlas, or with Shelby County, Tennessee (47157), Ohio (39149) or Kentucky (21211). Request this county with an email address and we will send you one email when we serve it.",
+      "addedAt": "2026-12-13",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Shelby County, Indiana publishes parcels through a ThinkGIS web map and has no public query service with owner names, so we don't index it. Search the county's ThinkGIS map, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-13"
       }
     }
   ]

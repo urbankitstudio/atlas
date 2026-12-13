@@ -2,7 +2,7 @@
   "stateSlug": "georgia",
   "stateName": "Georgia",
   "stateAbbrev": "GA",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-13",
   "counties": [
     {
       "id": "ga-fulton",
@@ -610,6 +610,112 @@
         "summary": "Catoosa County's public parcel layer has parcel numbers and addresses but no owner names, so we don't index it. The Tax Assessor's property search shows owners one parcel at a time. Request it and we'll tell you if that changes.",
         "checked": "2026-11-29"
       }
+    },
+    {
+      "id": "ga-clayton",
+      "state": "GA",
+      "stateName": "Georgia",
+      "stateSlug": "georgia",
+      "county": "Clayton",
+      "countySlug": "clayton-county",
+      "countyFips": "13063",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.claytoncountyga.gov/server/rest/services/TaxAssessor/Parcels/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Tax Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCELID",
+              "label": "Parcel ID (PARCELID)",
+              "searchable": true
+            },
+            {
+              "name": "OWNERNME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SITEADDRES",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "SITECITY",
+              "label": "Property City",
+              "searchable": false
+            },
+            {
+              "name": "SITEZIP5",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "PSTLADDRES",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "PSTLCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "PSTLSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "PSTLZIP5",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "ZONE",
+              "label": "Zoning",
+              "searchable": false
+            },
+            {
+              "name": "LANDUSED",
+              "label": "Land Use",
+              "searchable": false
+            },
+            {
+              "name": "ACERAGE",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "APPRVAL",
+              "label": "Appraised Value",
+              "searchable": false
+            },
+            {
+              "name": "ASSESSVAL",
+              "label": "Assessed Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gis.claytoncountyga.gov/server/rest/services/TaxAssessor/Parcels/MapServer/0/query?where=UPPER(OWNERNME)%20LIKE%20UPPER('%25SMITH%25')&outFields=PARCELID,OWNERNME,SITEADDRES,PSTLADDRES,PSTLCITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.claytoncountyga.gov/server/rest/services/TaxAssessor/Parcels/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-13",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Clayton County GIS Division",
+        "url": "https://www.claytoncountyga.gov/",
+        "email": "GIS.Inquiries@claytoncountyga.gov"
+      },
+        "notes": "Clayton County, Georgia (FIPS 13063; county seat Jonesboro). Served by the county GIS server's TaxAssessor/Parcels map service, layer 0 'Tax Parcels' (ArcGIS Server 11.5, the server answers under /server/rest/services, not /arcgis). Verified 2026-12-13: 92,100 parcels; OWNERNME non-blank on 92,099, PSTLADDRES (owner mailing street line) on 92,033 with PSTLCITY, PSTLSTATE and PSTLZIP5, SITEADDRES (street number and name, no city) on 92,098 with SITECITY and SITEZIP5; PARCELID is the parcel id in the form '04204 205001' with a space, and an exact PARCELID query returned 1 row. UPPER(OWNERNME) LIKE '%SMITH%' returns 1,001; UPPER(SITEADDRES) LIKE '%MAIN%' 344. A point query with inSR=4326 returns the parcel (native spatial reference wkid 102667, feet). maxRecordCount 2000 with pagination; CORS echoes the request Origin. No owner value in the layer reads as a withheld marker (none holds CONFIDENTIAL, PROTECTED, WITHHELD or REDACT, in the owner, mailing or site columns). Also carries zoning (ZONE), land use (LANDUSED), acreage and the appraised and assessed values; the homestead and exemption columns (HOMESTEADEXEMPTCDE, DBLHOMESTEAD, CUVA), DELINQUENT, APPEALED, the sale price and the deed references are not listed. Terms: on 2026-11-30 the county answered our written request by email, 'the Parcel layer rest endpoint is available for use free of charge', and said it charges only when a request is for packaging and delivering the data as a geodatabase, CAD or shapefile file, where a signed data use agreement would be required. The county's GIS page lists parcel data at $0.10 per parcel and its Data Use Agreement bars access to electronic versions of the data by unlicensed third parties; that agreement belongs to the delivered files, which this record does not use. No copy of the dataset is kept and none is offered for download. Informational only, not a survey: verify with the Clayton County Tax Assessor.",
+      "addedAt": "2026-12-13"
     }
   ]
 }

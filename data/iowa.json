@@ -2,7 +2,7 @@
   "stateSlug": "iowa",
   "stateName": "Iowa",
   "stateAbbrev": "IA",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-13",
   "counties": [
     {
       "id": "ia-johnson",
@@ -94,6 +94,130 @@
       "notes": "Pottawattamie County, Iowa (FIPS 19155; county seat Council Bluffs). Served by the county GIS server's open PublicDataEnterprise folder (PublicData_Parcels FeatureServer, layer 0 'Parcels', AGOL item 05161ee013a84e4784072c8fc0dbe1d9 owned by PottawattamieGIS). The Assessor and Auditor folders on the same server need a token; this folder does not. Verified 2026-11-28: 53,892 parcels; OWNER non-blank on all 53,892; ADDRESS (site address, one string 'number street, CITY, IA zip') non-blank on 35,058 and blank on the other 18,834 (35%), mostly rural and vacant parcels, so an address search misses those parcels while a parcel-number or owner search still finds them; TaxAddress non-blank on 53,878. TaxAddress is the owner's mailing address: on 5 of 5 parcels where it differs from ADDRESS it matches the county's Primary Owner Address table. UPPER(OWNER) LIKE '%SMITH%' returns 335, the sample query's predicate; UPPER(ADDRESS) LIKE '%MAIN%' 233; an exact PIN query (744022426007) returns 1; a point inside that parcel (41.19335, -95.42735) returns it. PIN and TAXPIN are 12-digit strings. Also carries legal description, plat and subdivision, deed book and page, land, building, dwelling and total values, tax district, school district, rural and Council Bluffs zoning, and an ASSESSOR link to the assessor's property page. maxRecordCount 2000 with pagination, Query and Extract, native spatial reference Iowa State Plane South feet (EPSG 3418), so a point query passes inSR=4326. CORS: the server returned Access-Control-Allow-Origin https://urbankitstudio.com to that Origin. One owner value reads as redacted, consistent with Iowa Code 9E.7(5) (the assessor redacts an Address Confidentiality Program participant's name from internet displays on request); a live query carries those redactions through. The county updates parcels and owners twice a month and invites 'Mapping API developers' to use its GIS web services. Terms: the county's GIS Data Use Disclaimer (also the item's licenseInfo) is a no-warranty statement with an indemnity; it states no restriction on commercial use or redistribution. Informational only, not a survey: verify with the Pottawattamie County Assessor (the ASSESSOR links point to its property site, www.pottco.org). Credit: Pottawattamie County GIS.",
       "credit": "Pottawattamie County GIS",
       "addedAt": "2026-11-28"
+    },
+    {
+      "id": "ia-winneshiek",
+      "state": "IA",
+      "stateName": "Iowa",
+      "stateSlug": "iowa",
+      "county": "Winneshiek",
+      "countySlug": "winneshiek-county",
+      "countyFips": "19191",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Winneshiek County Assessor, 201 W. Main Street, Decorah, IA 52101; (563) 382-5356",
+        "url": "https://winneshiekcounty.iowa.gov/departments/assessor",
+        "email": null
+      },
+      "notes": "Winneshiek County, Iowa (FIPS 19191; county seat Decorah) has no public parcel layer with owner names or mailing addresses, as of 2026-12-13. The county's own public parcel layer is WinneshiekParcels FeatureServer layer 3 'WinnParcels' in the county's ArcGIS Online organisation (a county staff account owns it; org IwgfhtT0PgoXVtxM): 21,394 parcels with a PIN, a street location (on 10,578), city, class, section, township, range, tax district, acres, legal description and the recorded book and page, and no owner name or mailing address. The county's GIS Online Services page lists Beacon (Schneider Corporation) for owners one parcel at a time, which has no public query service, and the Assessor's search page (winneshiek.iowaassessors.com) answered an automated request with a Cloudflare challenge page (HTTP 403) and was not read. A third-party layer named Winn_Parcels (ArcGIS Online organisation iTD9H5n0iOsV1oub, owner aramseth1) carries deed-holder names and addresses, but its organisation's other items are named for other Iowa places and project areas (East Buchanan, Walker, Maynard, West Union), the county's GIS pages do not link it, and it is not the county's publication, so it is not registered. Searched 2026-12-13: the county's GIS and Assessor pages, the county's ArcGIS Online organisation and ArcGIS Online by county name for Winneshiek County parcels. Control: the county's own parcel layer answers the same query shape with its other columns, so the missing owner column is read from its field list and is not a failed search. For parcel and owner records, use the Beacon site or contact the Winneshiek County Assessor.",
+      "addedAt": "2026-12-13",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Winneshiek County's public parcel layer has parcel numbers, street locations and acreage but no owner names or mailing addresses, so we don't index it. The county's Beacon site shows owners one parcel at a time. Request it and we'll tell you if that changes.",
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "ia-linn",
+      "state": "IA",
+      "stateName": "Iowa",
+      "stateSlug": "iowa",
+      "county": "Linn",
+      "countySlug": "linn-county",
+      "countyFips": "19113",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services.arcgis.com/i14SLLmXo7Hn9vNc/arcgis/rest/services/RealEstateParcel/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "RealEstateParcel",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "GPN",
+              "label": "Parcel Number (GPN)",
+              "searchable": true
+            },
+            {
+              "name": "OwnerDeed",
+              "label": "Owner Name (deed holder)",
+              "searchable": true
+            },
+            {
+              "name": "SitusAddress",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "SitusCity",
+              "label": "Property City",
+              "searchable": false
+            },
+            {
+              "name": "SitusZip",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OwnerAddress",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OwnerCity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OwnerState",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OwnerZip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "LegalDescription",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "Class",
+              "label": "Property Class",
+              "searchable": false
+            },
+            {
+              "name": "ValueAssessedTotal",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "Acres",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services.arcgis.com/i14SLLmXo7Hn9vNc/arcgis/rest/services/RealEstateParcel/FeatureServer/0/query?where=UPPER(OwnerDeed)%20LIKE%20UPPER('%25SMITH%25')&outFields=GPN,OwnerDeed,SitusAddress,OwnerAddress,OwnerCity&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "restricted",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=7c99f1a69ce14bdbaed102439cadc70e",
+          "status": "live",
+          "lastVerified": "2026-12-13",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Linn County Information Technology, GIS, 1240 26th Ave Court SW, Cedar Rapids, IA 52404; 319-892-5275",
+        "url": "https://opendata-linncounty-gis.opendata.arcgis.com/",
+        "email": "GIS@linncountyiowa.gov"
+      },
+        "notes": "Linn County, Iowa (FIPS 19113; Cedar Rapids, Marion, Hiawatha, Robins and Mount Vernon lie inside it). Served by the county's Open Data program on ArcGIS Online: the Real Estate Parcel item (7c99f1a69ce14bdbaed102439cadc70e, public, owner lc.ago.user, last modified 2026-12-11), FeatureServer layer 0 'RealEstateParcel', on the county's hub opendata-linncounty-gis.opendata.arcgis.com. Verified 2026-12-13: 105,958 parcels; GPN (the parcel number) on all of them, and an exact GPN query returned 1 row. OwnerDeed (the deed holder) is non-blank on 105,837; OwnerContract (a contract buyer) on 917 and is not listed; OwnerType reads DEED on 104,922, CONTRACT on 915 and is null on 121 (the parcels with no owner). OwnerAddress, OwnerCity, OwnerState and OwnerZip (the owner's mailing address) are non-blank on 105,837 to 105,829; OwnerAttention (an attention line, on 8,566) is not listed. SitusAddress is non-blank on 94,213, with SitusCity and SitusZip (91,108). UPPER(OwnerDeed) LIKE '%SMITH%' returns 740; UPPER(SitusAddress) LIKE '%MAIN%' 739. 49 owner values contain the word PROTECTED and every one read is an LLC's protected series, not a withheld marker. Also carries the legal description, class, assessed total (ValueAssessedTotal), acres and the assessor's links; the exemption columns (Exemption, ValueExempt*, ExemptionAcres), the taxable values, the tax bills and the earlier years' values are not listed. maxRecordCount 2000 with pagination; native spatial reference Web Mercator (wkid 102100), so a point query passes inSR=4326; CORS answers '*'. Terms: the item's licence reads 'No person shall sell, give, reproduce, or receive for the purpose of selling or offering for sale, any portion of the data provided herein. Linn County makes every effort to produce and publish the most current and accurate information possible. Linn County assumes no liability whatsoever associated with the use or misuse of such data, and disclaims any representation or warranty as to the accuracy and currency of the data.' We asked the county GIS on 2026-11-28 whether a per-lookup service that shows one parcel at a time and keeps no copy fits that licence. On 2026-12-02 its GIS Manager answered: 'Linn County provides GIS data through our Open Data program so that current information can be used to benefit the community. Based on your description, your proposed use is consistent with that intent.' The reply is the county's consent to that use, and the endpoint's license is restricted for anyone else. No copy of the dataset is kept and none is offered for download. Informational only, not a survey: verify with the Linn County Assessor.",
+      "addedAt": "2026-12-13"
     }
   ]
 }

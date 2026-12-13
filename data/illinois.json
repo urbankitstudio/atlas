@@ -2,7 +2,7 @@
   "stateSlug": "illinois",
   "stateName": "Illinois",
   "stateAbbrev": "IL",
-  "lastUpdated": "2026-11-21",
+  "lastUpdated": "2026-12-13",
   "counties": [
     {
       "id": "il-kane",
@@ -54,23 +54,23 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://gis12.cookcountyil.gov/traditional/rest/services/CookViewer3Parcels/MapServer/0",
-          "serviceType": "MapServer",
+          "url": "https://services2.arcgis.com/I5Or36sMcO7Y9vQ3/arcgis/rest/services/CookViewer3_Parcel/FeatureServer/0",
+          "serviceType": "FeatureServer",
           "layerIndex": 0,
-          "layerName": "Parcels",
+          "layerName": "CookViewer3_Parcel",
           "supportsQuery": true,
-          "corsEnabled": null,
+          "corsEnabled": true,
           "searchFields": [
             { "name": "PIN10", "label": "10-digit Property Index Number", "searchable": true },
             { "name": "PIN14_dash", "label": "14-digit PIN (XX-XX-XXX-XXX-XXXX)", "searchable": true },
             { "name": "street_address", "label": "Street Address", "searchable": true }
           ],
-          "sampleQuery": "https://gis12.cookcountyil.gov/traditional/rest/services/CookViewer3Parcels/MapServer/0/query?where=PIN14_dash%3D%2717-09-128-001-0000%27&outFields=PIN10,PIN14_dash,street_address&returnGeometry=false&f=json",
+          "sampleQuery": "https://services2.arcgis.com/I5Or36sMcO7Y9vQ3/arcgis/rest/services/CookViewer3_Parcel/FeatureServer/0/query?where=PIN14_dash%3D%2717-22-110-003-0000%27&outFields=PIN10,PIN14_dash,street_address&returnGeometry=false&f=json",
           "license": "public",
-          "licenseUrl": "https://datacatalog.cookcountyil.gov/",
+          "licenseUrl": "https://www.cookcountyil.gov/terms-use",
           "status": "live",
-          "lastVerified": "2026-05-15",
-          "verifiedBy": "automated"
+          "lastVerified": "2026-12-13",
+          "verifiedBy": "manual"
         }
       ],
       "contact": {
@@ -78,7 +78,7 @@
         "url": "https://www.cookcountyil.gov/agency/geographic-information-systems-gis",
         "email": null
       },
-      "notes": "Cook County uses the 14-digit PIN format (XX-XX-XXX-XXX-XXXX), exposed as PIN14_dash on this layer. The legacy cookVwHosted/Cook_County_Parcels/FeatureServer was retired in 2026; the active replacement is CookViewer3Parcels/MapServer/0 (1.86M+ parcels). Public fields are geometry, PIN10, PIN14_dash, and street_address only. Owner name is not on this layer. For ownership lookups, use the Cook County Property Tax Portal at cookcountypropertyinfo.com, keyed by PIN. Cook County reassesses on a triennial cycle divided into three geographic triads: the City of Chicago triad, the north suburban triad, and the south/west suburban triad. Each triad goes through a full reassessment every three years on a rotating schedule (north triad reassessed 2025, south/west triad 2026). The county has 5.2M+ residents and 1.86M taxable parcels, the largest county in Illinois by both metrics. The Assessor's office is the valuation authority; the Treasurer's office (cookcountytreasurer.com) handles tax payment records.",
+      "notes": "Cook County uses the 14-digit PIN format (XX-XX-XXX-XXX-XXXX), exposed as PIN14_dash on this layer. The layer is the county's own hosted copy of its CookViewer parcels, CookViewer3_Parcel, in the county's ArcGIS Online organisation (Cook County GIS), published 2026-11-30 and in use by the county's own CookViewer since 2026-12-01 (1,866,920 parcels on 2026-12-13). It replaces the county's on-premises ArcGIS Server layers (gis12.cookcountyil.gov, CookViewer3Parcels/MapServer/0 and before it cookVwHosted/Cook_County_Parcels/FeatureServer/0), which were last seen answering on 2026-11-26 and on 2026-12-13 timed out or answered HTTP 500 while the county's own GIS pages announced an outage of its GIS services. The item's description reads 'temp service for cookviewer', so the URL may move again. The layer's search fields are PIN10, PIN14_dash and street_address; it also carries assessor valuation, class and taxing-district columns, and no owner name or mailing address. The county's terms of use (cookcountyil.gov/terms-use) provide its data as is and say free public resources may require a fee or restricted access later; the item carries no licence text of its own. CORS answers Access-Control-Allow-Origin *. The sampleQuery uses PIN 17-22-110-003-0000 (1200 S Lake Shore Dr), which the layer answers with one row; the PIN this record carried before, 17-09-128-001-0000, matches no row. Owner name is not on this layer. For ownership lookups, use the Cook County Property Tax Portal at cookcountypropertyinfo.com, keyed by PIN. Cook County reassesses on a triennial cycle divided into three geographic triads: the City of Chicago triad, the north suburban triad, and the south/west suburban triad. Each triad goes through a full reassessment every three years on a rotating schedule (north triad reassessed 2025, south/west triad 2026). The county has 5.2M+ residents and 1.86M taxable parcels, the largest county in Illinois by both metrics. The Assessor's office is the valuation authority; the Treasurer's office (cookcountytreasurer.com) handles tax payment records.",
       "relatedPropertyCitySlug": "chicago"
     },
     {
@@ -531,6 +531,58 @@
       },
       "notes": "Madison County, Illinois (FIPS 17119; county seat Edwardsville; Metro East St. Louis). Served by the ArcGIS Online feature service the county GIS account publishes (item 1bd63878b0194f85862cf55d69759db6, 'Madison County Parcels', owner MadCoGISAdmin, public, modified 2026-11-05), listed on the county's GIS Open Data hub (gis-data-madcoil.hub.arcgis.com) with CSV and shapefile downloads; the item description names 'Address and owner lookup' among its use cases. Layer 12, 'County Parcels', last data edit 2026-10-21 (schema and layer last edited 2026-11-03). Verified 2026-11-21: 136,799 rows, one per PIN (count of PIN = 136,799); owner name (OWN_FULL, with OWN_FIRST, OWN_MID_IN, OWN_LAST and OWN_SUFF) on 136,330 (99.7%); owner mailing address (OWN_ADD, OWN_ADD_2, OWN_CITY, OWN_STATE, OWN_ZIP) on 136,319; site street name (ST_NAME, with NUM, ST_PRE, ST_TYPE, ST_POST, CITY, ZIP, COMM) on 136,412. No withheld-owner placeholder (0 rows match CONFIDENTIAL, WITHHELD or REDACTED). PIN is the dashed form (07-1-11-12-00-000-008.001); CO_PIN is the same number without punctuation. Owner LIKE %SMITH% returns 972 rows; ST_NAME LIKE %MAIN% returns 1,762; an exact PIN query returns 1 row; a point query at 38.8114, -89.9532 (Edwardsville) returns one parcel. The native spatial reference is Illinois State Plane West (WKID 102672), so a point query passes inSR=4326. maxRecordCount 2000 with pagination. CORS: Access-Control-Allow-Origin *. The layer carries no value, sale or tax fields (parcel size only). License: the item, service and layer carry no license or copyright text; the hub's GIS Disclaimer says the county is not liable for any use of or reliance upon the data and makes no warranty. The county also sells parcel shapefiles under a Geographic Spatial Data Set Agreement (revised 08/25) whose terms bind buyers of those files; this atlas uses the free published service, not purchased files. Informational only and not a survey: verify with the Madison County Chief County Assessment Office. Credit Madison County GIS.",
       "addedAt": "2026-11-21"
+    },
+    {
+      "id": "il-lasalle",
+      "state": "IL",
+      "stateName": "Illinois",
+      "stateSlug": "illinois",
+      "county": "LaSalle",
+      "countySlug": "lasalle-county",
+      "countyFips": "17099",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.lasallecounty.org/arcgis/rest/services/TaxParcels/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Tax Parcels",
+          "supportsQuery": true,
+          "corsEnabled": false,
+          "searchFields": [
+            { "name": "PIN", "label": "Parcel ID (PIN)", "searchable": true },
+            { "name": "TAXNAME", "label": "Owner Name", "searchable": true },
+            { "name": "SiteAddress", "label": "Site Address", "searchable": true },
+            { "name": "TaxADDRESS1", "label": "Owner Mailing Address", "searchable": true },
+            { "name": "TaxADDRESS2", "label": "Owner Mailing Address 2", "searchable": false },
+            { "name": "TaxCITY", "label": "Owner Mailing City", "searchable": false },
+            { "name": "TaxSTATE", "label": "Owner Mailing State", "searchable": false },
+            { "name": "TaxZIP", "label": "Owner Mailing ZIP", "searchable": false },
+            { "name": "OLDPIN", "label": "Reference Number (old PIN)", "searchable": false },
+            { "name": "PROPCLASS", "label": "Property Class", "searchable": false },
+            { "name": "TOWNSHIP", "label": "Township", "searchable": false },
+            { "name": "LOTACRES", "label": "Acres", "searchable": false },
+            { "name": "ASSESSYEAR", "label": "Assessment Year", "searchable": false },
+            { "name": "SALEDATE", "label": "Last Sale Date", "searchable": false },
+            { "name": "SALEPRICE", "label": "Last Sale Price", "searchable": false },
+            { "name": "LEGAL", "label": "Legal Description", "searchable": false }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gis.lasallecounty.org/arcgis/rest/services/TaxParcels/MapServer/0/query?where=UPPER(TAXNAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,TAXNAME,SiteAddress,TaxADDRESS1,TaxCITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://gis.lasallecounty.org/maps/",
+          "status": "live",
+          "lastVerified": "2026-12-13",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "LaSalle County Supervisor of Assessments, 707 E. Etna Road, Ottawa, IL 61350; (815) 434-8233",
+        "url": "https://gis.lasallecounty.org/maps/",
+        "email": null
+      },
+      "notes": "LaSalle County, Illinois (FIPS 17099; county seat Ottawa) is served by the county GIS server's TaxParcels map service, layer 0 'Tax Parcels' (ArcGIS Server 11.5), published as the item 'TaxParcels' (531e572c52d84d069257819bdfdbd029) in the county's ArcGIS Online organisation (owner LaSalleCoGIS) and drawn by the county's zoning and floodplain web viewers. The Supervisor of Assessments' 'GIS Property Maps' viewer (gis.lasallecounty.org/maps, the Property Assessment Tool of Bruce Harris & Associates) reads sibling services on the same server. Verified 2026-12-13: 72,300 parcels; PIN non-blank on 70,603 and blank on 1,697; owner TAXNAME on 70,588; mailing address TaxADDRESS1 on 70,583 with TaxADDRESS2 on 12,355, TaxCITY on 70,582, TaxSTATE and TaxZIP; site address SiteAddress on 63,712, one string that ends in the city, state and ZIP. TaxADDRESS1 holds a care-of line on part of the rows (3,780 rows carry a C/O line) and the street is then in TaxADDRESS2. TaxZIP carries a ZIP+4 on 2,141 rows and is blank on 1,723, and the mailing ZIP rule serves its first five digits. UPPER(TAXNAME) LIKE '%SMITH%' returns 474, UPPER(SiteAddress) LIKE '%MAIN%' 1,318, and an exact PIN query returns 1. PIN is the parcel id in the form 33-14-304-003; OLDPIN is the county's reference number and OwnershipPIN repeats it. Also carries the property class, township, acres, assessment year (2026 on the rows read), legal description, and the last sale's date, price, deed type and sale type. TAXNAME holds no withheld-owner marker (none of CONFIDENTIAL, WITHHELD, REDACTED, PRIVATE or SUPPRESS; UNKNOWN on 2 rows). maxRecordCount 2000 with pagination; the layer is in Web Mercator (wkid 102100), so a point query passes inSR=4326. CORS: the server sends no Access-Control-Allow-Origin header to a request that carries an Origin, so corsEnabled is false. Terms: the item and the service carry no license text; the viewer opens on a disclaimer that says 'Neither LaSalle County, IL nor Bruce Harris & Associates, Inc. guarantees the spatial or content accuracy of the data contained within this website', that the cadastral maps are 'for reference purposes only' and are 'NOT to be construed or used as a \"legal description\"', and that the data 'is subject to change without notice'. It states no restriction on use or redistribution and no fee, so the license is recorded as unknown, as for Augusta VA. The county's Land Use maps page carries a separate disclaimer for its zoning maps. Not LaSalle Parish, Louisiana, or La Salle County, Texas. Informational only, not a survey: verify with the LaSalle County Supervisor of Assessments.",
+      "addedAt": "2026-12-13"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "stateSlug": "colorado",
   "stateName": "Colorado",
   "stateAbbrev": "CO",
-  "lastUpdated": "2026-10-20",
+  "lastUpdated": "2026-12-13",
   "counties": [
     {
       "id": "co-denver",
@@ -1142,6 +1142,56 @@
         "summary": "Colorado's statewide parcel layer, which we use for other Colorado counties, carries Pueblo County's parcels without site addresses, so we don't index it. Search the Pueblo County Assessor's records, or request it and we'll tell you if that changes.",
         "checked": "2026-10-10"
       }
+    },
+    {
+      "id": "co-morgan",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Morgan",
+      "countySlug": "morgan-county",
+      "countyFips": "08087",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": null,
+          "searchFields": [
+            { "name": "parcel_id", "label": "Parcel ID", "searchable": true },
+            { "name": "countyName", "label": "County Name (filter: 'Morgan')", "searchable": true },
+            { "name": "countyFips", "label": "County FIPS Code (filter: '87')", "searchable": true },
+            { "name": "situsAdd", "label": "Situs Address", "searchable": true },
+            { "name": "sitAddCty", "label": "Situs City", "searchable": false },
+            { "name": "sitAddZip", "label": "Situs ZIP", "searchable": false },
+            { "name": "owner", "label": "Owner Name", "searchable": true },
+            { "name": "owner2", "label": "Owner Name 2", "searchable": true },
+            { "name": "ownerAdd", "label": "Owner Address", "searchable": false },
+            { "name": "legalDesc", "label": "Legal Description", "searchable": false },
+            { "name": "saleDate", "label": "Sale Date", "searchable": false },
+            { "name": "salePrice", "label": "Sale Price", "searchable": false },
+            { "name": "apprValTot", "label": "Total Appraised Value", "searchable": false }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Morgan'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-13",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Morgan'"
+        }
+      ],
+      "contact": {
+        "department": "Colorado Governor's Office of Information Technology (OIT), Colorado Geographic Information Systems Program",
+        "url": "https://gis.colorado.gov/",
+        "email": null
+      },
+      "notes": "Morgan County, Colorado (northeastern plains: Fort Morgan, Brush, Wiggins; FIPS 08087) is served by the Colorado OIT statewide parcel composite, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Morgan' to scope to Morgan County; the stored countyFips value is '87' (the layer keeps a county-only code, and for Morgan it has no leading zero: countyFips = '087' matches 0 rows, '87' matches all 15,956; Weld's is '123'). Same schema and endpoint as El Paso, Weld and Park counties. Verified 2026-12-13 with an Origin: https://urbankitstudio.com header, which the server echoed in Access-Control-Allow-Origin: countyName='Morgan' counts 15,956 rows, owner populated on 15,950 (99.96%), owner mailing address on 15,926 (99.8%) and situs address on 11,010 (69%), and an owner-name SMITH search matches 77 rows. No withheld-owner placeholder appears in owner. This is a state roll-up, not the county's own layer: every Morgan row carries dateReceived 3/27/2026, the day the state loaded the county's data, so ownership can trail the Assessor's live roll. The county's own website answered an automated request with HTTP 403 (CloudFront) on 2026-12-13 and was not read. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' A lookup returns one parcel at a time with the State named as the source and keeps no copy of the dataset. Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the attribution statement the State's service copyright text names as sufficient).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-13"
     }
   ]
 }

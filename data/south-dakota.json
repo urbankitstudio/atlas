@@ -2,7 +2,7 @@
   "stateSlug": "south-dakota",
   "stateName": "South Dakota",
   "stateAbbrev": "SD",
-  "lastUpdated": "2026-08-04",
+  "lastUpdated": "2026-12-13",
   "counties": [
     {
       "id": "sd-minnehaha",
@@ -53,6 +53,29 @@
         "email": null
       },
       "notes": "Minnehaha County SD (Sioux Falls metro; county seat Sioux Falls; FIPS 46099; most populous county in SD, pop. 210,000) provides parcel data via gis.minnehahacounty.gov. The Parcels/MapServer/0 layer exposes 20 fields: OBJECTID, FULL_ADDRESS, TAG (parcel ID), MAP_ID, MRRDID, MRTNM1 (owner name 1), MRTNM2 (owner name 2), MRTCTY (owner city), MRTSTATE, MRTZPC (ZIP), MRTZPC2, NWLOCN, NWPRED, NWLOCS (street name), NWSTYP, NWPOSD, LOT, BLOCK, TRACT, SUBDIVISION. Owner search via UPPER(MRTNM1) LIKE on MRTNM1. To get both owners, also query MRTNM2. Verified 2026-06-20: SMITH query returns Sioux Falls addresses. Minnehaha County SD (FIPS 46099) must not be confused with Minnehaha County in any other state."
+    },
+    {
+      "id": "sd-codington",
+      "state": "SD",
+      "stateName": "South Dakota",
+      "stateSlug": "south-dakota",
+      "county": "Codington",
+      "countySlug": "codington-county",
+      "countyFips": "46029",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Codington County Director of Equalization, Codington County Courthouse, 14 1st Ave. SE, Watertown, SD 57201; (605) 882-6274",
+        "url": "https://codington.sdcounty.gov/equalization/",
+        "email": "coddoe@codington.sdcounty.gov"
+      },
+      "notes": "No public REST parcel layer was found for Codington County, South Dakota (FIPS 46029; county seat Watertown) as of 2026-12-13. The county's parcel map is Codington MapNet, a web application the First District Association of Local Governments runs at www.1stdistrict.org/codingtonts, which the county website's GIS Data link and Equalization page lead to. The application's page loads an Auth0 sign-in library and the vendor's MapNet page says 'Subscriptions are available for County MapNet sites... please contact the respective County Department of Equalization.' We did not sign in or subscribe, and the application publishes no query service address. Searched 2026-12-13: the county website, the First District MapNet page and the application's script, and ArcGIS Online by county name for Codington County, South Dakota parcels (no result). Control: the same ArcGIS Online search shape for Minnehaha County, South Dakota returns the city and county parcel layers, so the absence is meaningful. A permission request to the Director of Equalization is drafted and not sent. For parcel and owner records, use the county's MapNet subscription or contact the Director of Equalization.",
+      "addedAt": "2026-12-13",
+      "coverage": {
+        "reason": "login-required",
+        "summary": "Codington County's parcel map is a subscription web application that needs a sign-in, so we can't look up its parcels yet. Call the Director of Equalization at (605) 882-6274. Request the county and we'll tell you if that changes.",
+        "checked": "2026-12-13"
+      }
     }
   ]
 }

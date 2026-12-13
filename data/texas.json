@@ -2,7 +2,7 @@
   "stateSlug": "texas",
   "stateName": "Texas",
   "stateAbbrev": "TX",
-  "lastUpdated": "2026-11-21",
+  "lastUpdated": "2026-12-13",
   "counties": [
     {
       "id": "tx-harris",
@@ -744,6 +744,189 @@
       },
       "notes": "Hays County, Texas (county seat San Marcos; Kyle, Buda, Wimberley, Dripping Springs; FIPS 48209) was searched on the site in November 2026. The parcels are Hays Central Appraisal District (Hays CAD) roll data published by Hays County GIS on the county's own ArcGIS Online organisation (Hays County Development Services) as the Hays_County_Parcels FeatureServer layer 0 (item 9ee3a90ccbd744d9a3a7a6dd93b19b69, 'last updated March 2026'): 120,913 parcels on 2026-11-21, 119,468 with an owner. The 1,445 rows with no owner also have no prop_id (polygons the roll did not join). The owner is file_as_name (the display field); the parcel id is prop_id (an integer) with geo_id (e.g. 11-8416-000A-00100-2). Split situs, as on Hill CAD's layer: the house number is situs_num and the street is situs_street (117,984 rows), with situs_street_prefx, situs_street_sufix, situs_city and situs_zip; search an address on situs_street (LIKE on a street word) and add situs_num when there is one. The owner mailing address is addr_line1 (the street line, 118,478 rows) with addr_line2 and addr_line3 as continuation lines, addr_city, addr_state and zip. Confidential owners: there is no flag column; 46 rows read exactly 'CONFIDENTIAL' in file_as_name with every mailing line blank. Texas Tax Code 25.025 lets protected persons have their information withheld from appraisal records, and that word is a placeholder, not an owner name. No exemption, photo or sketch column is published (Tax Code 25.027). CORS answers Access-Control-Allow-Origin *. maxRecordCount 2000 with pagination; the layer is Texas South Central state plane, US feet (wkid 102740/2278). Currency: dataLastEditDate 2026-03-17 and owner_tax_yr 2026; Deed_Date is text (1,525 rows dated 2026, the latest in March 2026), so the layer trails the appraisal district's monthly exports by months. Terms: the item, service and layer carry no license or copyright text; the county's open data hub (hays-county-haysgis.hub.arcgis.com) carries only a general-planning, no-warranty disclaimer. Hays CAD posts its full property data exports for download on hayscad.com. The CAD's own map viewer (gis.bisclient.com/hayscad) shows a vendor splash saying the data 'cannot be used without consent'; that viewer is not this layer. Not used: HaysCADWebService1 (https://services6.arcgis.com/j94FvPaik4etwHFk/arcgis/rest/services/HaysCADWebService1/FeatureServer/0, the CAD's GIS vendor BIS Consultants' copy behind the CAD map: same schema, 123,924 rows, data edited 2026-11-21, so fresher than this layer, but it is the source the CAD viewer's 'cannot be used without consent' splash covers, which is why Hill CAD's equivalent service is paid-off; switch to it only with the Hill treatment or Hays CAD's consent); maps.co.hays.tx.us DevelopmentServices/HaysCountyParcels (Token Required); third-party copies (GBRA 2024, Jacob's Well 2025, university and broker accounts). Verified 2026-11-21: a count, an owner LIKE query (713 rows for %SMITH%), a situs_street LIKE query (180 rows for MAIN), an exact prop_id round trip and a point query.",
       "addedAt": "2026-11-21"
+    },
+    {
+      "id": "tx-brazoria",
+      "state": "TX",
+      "stateName": "Texas",
+      "stateSlug": "texas",
+      "county": "Brazoria",
+      "countySlug": "brazoria-county",
+      "countyFips": "48039",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://maps.brazoriacountytx.gov/arcgis/rest/services/general/Parcels/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "Parcel Information",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "prop_id",
+              "label": "Parcel ID (Brazoria CAD property id)",
+              "searchable": true
+            },
+            {
+              "name": "geo_id",
+              "label": "Geographic ID",
+              "searchable": true
+            },
+            {
+              "name": "py_owner_name",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SITUS",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "situs_num",
+              "label": "Situs House Number",
+              "searchable": false
+            },
+            {
+              "name": "situs_street",
+              "label": "Situs Street",
+              "searchable": false
+            },
+            {
+              "name": "situs_city",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "situs_zip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal_desc",
+              "label": "Legal Description",
+              "searchable": true
+            },
+            {
+              "name": "legal_acreage",
+              "label": "Legal Acreage",
+              "searchable": false
+            },
+            {
+              "name": "appraised_val",
+              "label": "Appraised Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000000,
+          "sampleQuery": "https://maps.brazoriacountytx.gov/arcgis/rest/services/general/Parcels/MapServer/1/query?where=UPPER(py_owner_name)%20LIKE%20UPPER('%25SMITH%25')&outFields=prop_id,geo_id,py_owner_name,SITUS,situs_city,situs_zip,legal_desc&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://brazoriacad.org/public-gis-and-property-data-downloads/",
+          "status": "live",
+          "lastVerified": "2026-12-13",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Brazoria County Engineering Department, GIS (county-hosted parcels from the Brazoria Central Appraisal District, BCAD)",
+        "url": "https://www.brazoriacountytx.gov/departments/engineering/gis",
+        "email": "engineer-GIS@brazoriacountytx.gov"
+      },
+      "notes": "Brazoria County, Texas (county seat Angleton; Pearland, Lake Jackson, Freeport, Alvin; FIPS 48039) was requested on the site. The parcels are Brazoria Central Appraisal District (BCAD) roll data hosted by the county's Engineering Department GIS on the county's own ArcGIS Server (11.1, maps.brazoriacountytx.gov) as layer 1 'Parcel Information' of the general/Parcels map service, whose description says it holds 'the generic BCAD parcel data as well as flagged parcels' (layer 0, Flagged Parcels, is the county's own list and is not registered). Read 2026-12-13: 280,226 rows, of which 252,365 carry a BCAD property id, an owner and a site address and 27,861 have a null prop_id (polygons the roll did not join). The owner is py_owner_name; the parcel id is prop_id (an integer, the BCAD property id) with geo_id (e.g. 7457-9003-001); the site address is SITUS (one line) with the split columns situs_num, situs_street_prefx, situs_street, situs_street_suffix, situs_unit, situs_city and situs_zip beside it. prop_id is not unique: 252,365 rows carry 174,630 distinct values (the largest repeat is 2,443 rows on one id), so a lookup by prop_id can return several rows for one account; the layer's PID and NAME columns (NAME is the lot number) are not listed. The layer publishes NO owner mailing address: there is no mailing column, so a lookup returns the owner name, the site address and the legal description only. Text columns are fixed width and padded with trailing spaces. Confidential owners: there is no flag column; one row reads exactly CONFIDENTIAL in py_owner_name, and 14 rows carry an owner value that contains PROTECTED, WITHHELD or REDACTED. Texas Tax Code 25.025 lets protected persons have their information withheld from appraisal records, and that word is a placeholder, not an owner name. UPPER(py_owner_name) LIKE '%SMITH%' returns 1,748, the sample query's predicate, and UPPER(SITUS) LIKE '%MAIN%' 1,253; an exact prop_id query returned 1 row, an exact geo_id query 1, and a point inside that parcel returned the same parcel. Capabilities Map, Query and Data, maxRecordCount 1,000,000 with pagination, native Texas South Central state plane, US feet (wkid 102740, latest 2278), so a point query passes inSR=4326; CORS reflects the request Origin. No column shows how current the owner values are. Terms: the county's service and layer carry no license or copyright text. The county's GIS page says the group exists 'to provide the most updated GIS data to Brazoria County and the public' and sends requests for 'Parcel and/or Ownership/Assessment Data' to the Brazoria County Appraisal District; it adds that 'Some GIS data is sensitive, although public information', for which an Open Records Request may be necessary. BCAD's website says 'All information contained herein, is considered in the public domain and is distributed without warranty of any kind', and its GIS download page offers the parcel shapefiles with no fee, agreement or restriction stated, only an informational-purposes disclaimer. Neither states a restriction on use, commercial use or redistribution, so the license is recorded as unknown. Informational only, not a survey (BCAD's GIS download page: the product 'DOES NOT REPRESENT AN ON-THE-GROUND SURVEY'). Credit: Brazoria County, Texas, with parcel data from the Brazoria Central Appraisal District.",
+      "credit": "Brazoria County, Texas, with parcel data from the Brazoria Central Appraisal District",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tx-lubbock",
+      "state": "TX",
+      "stateName": "Texas",
+      "stateSlug": "texas",
+      "county": "Lubbock",
+      "countySlug": "lubbock-county",
+      "countyFips": "48303",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.lubbockcad.org/arcgis/rest/services/LubbockCADWebService/MapServer/129",
+          "serviceType": "MapServer",
+          "layerIndex": 129,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PROP_ID",
+              "label": "Property ID (parcel number)",
+              "searchable": true
+            },
+            {
+              "name": "OName",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Situs",
+              "label": "Property Address (situs)",
+              "searchable": true
+            },
+            {
+              "name": "OAddr1",
+              "label": "Owner Mailing Address 1",
+              "searchable": true
+            },
+            {
+              "name": "OAddr2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OwnerCity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OwnerState",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OwnerZip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "TotalValue",
+              "label": "Total Value",
+              "searchable": false
+            },
+            {
+              "name": "LandSizeAC",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://gis.lubbockcad.org/arcgis/rest/services/LubbockCADWebService/MapServer/129/query?where=UPPER(OName)%20LIKE%20UPPER('%25SMITH%25')&outFields=PROP_ID,OName,Situs,OAddr1,OwnerCity&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "restricted",
+          "licenseUrl": "https://gis.bisclient.com/lubbockcad",
+          "status": "live",
+          "lastVerified": "2026-12-13",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Lubbock Central Appraisal District, 2109 Avenue Q, Lubbock, TX 79411; (806) 776-2208",
+        "url": "https://www.lubbockcad.org/",
+        "email": "info@lubbockcad.org"
+      },
+        "notes": "Lubbock County, Texas (FIPS 48303; county seat Lubbock; the Lubbock Central Appraisal District (LCAD) appraises it). Served by the district's LubbockCADWebService map service on gis.lubbockcad.org, layer 129 'Parcels' (ArcGIS Server 10.91). Verified 2026-12-13: 137,447 parcels; PROP_ID (the property id, for example R146340) on all of them, and an exact PROP_ID query returned 1 row; OName (owner) non-blank on 137,447; OAddr1 (the first owner mailing line) on 137,445, OAddr2 on 18,135 and OAddr3 on 1,419 (OAddr3 is not listed), with OwnerCity on 137,381, OwnerState and OwnerZip on 137,382; Situs (one text line, street, city, state and ZIP) on 135,892. An owner can be an attention line in OAddr1 with the street or PO Box in OAddr2, as for a protected series LLC. UPPER(OName) LIKE '%SMITH%' returns 988; UPPER(Situs) LIKE '%MAIN%' 420. A point query with inSR=4326 returns the parcel (native spatial reference Web Mercator, wkid 102100). maxRecordCount 1000 with pagination; CORS echoes the request Origin. Also carries the legal description (Legal), total and land values, acres, improvement class and year built. Terms: the district's GIS map says its data 'cannot be used without consent', so we asked on 2026-11-21. On 2026-12-04 its Public Information Coordinator answered: 'so long as it is single queries at a time there is no problem. If more is contemplated, then you will need to get separate permission for that.' That consent covers single-parcel lookups only, so the county access switch holds this county to them: paid bulk owner lists and radius owner lists are paused (preset paid-lists-off in src/data/county-access-floor.json). No copy of the dataset is kept and none is offered for download. Withheld owners (Texas Tax Code section 25.025 lets protected persons have their information withheld from appraisal records): we asked the district how the layer marks those accounts and it has not said. 0 rows read CONFIDENTIAL in OName and none carries a placeholder in the owner or first mailing line (16 owner values and 47 mailing values contain the word PROTECTED, and the ones read are LLC protected series), so the layer shows no marker we can read; a row whose owner, mailing or site value is a redaction marker is withheld whole as for every county. Informational only, not a survey: verify details with the Lubbock Central Appraisal District.",
+      "addedAt": "2026-12-13"
     }
   ]
 }

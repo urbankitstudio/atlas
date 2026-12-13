@@ -1,5 +1,84 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.20 (2026-12-13)
+
+Nine counties are added with an endpoint, nine more are recorded without one, and nine existing records change:
+six move to a different layer or lose or rename a column, and three have their notes rewritten from the county's
+answer. `totals` move from 581 counties, 548 endpoints and 519 counties with an endpoint to 599
+counties, 557 endpoints and 528 counties with an endpoint; 71 counties now ship without an endpoint (from 62). No
+type or function changed.
+
+Read these records again instead of reusing saved column names or URLs: Mobile AL, DeSoto MS, Isle of Wight VA,
+Madison VA, Cook IL and Marion IN changed their endpoint `url` or `searchFields`.
+
+- **Isle of Wight VA lost situs search** (`va-isle-of-wight`, FIPS 51093). The county republished `IOW_Parcels` on
+  2026-12-03 without `ParclAddre`, `ParcelAddr`, `ParcelCity` and `ParcelZip`, so the record no longer lists a site
+  address field and the sample query no longer asks for one. Owner and parcel number search are unchanged.
+- **Cook IL moved to the county's hosted copy** (`il-cook`, FIPS 17031). The county's own server (gis12) has
+  answered nothing since 2026-11-26, and the county's CookViewer reads a copy of the parcels it published on
+  2026-11-30 into its ArcGIS Online organisation (`CookViewer3_Parcel`, a FeatureServer, 1,866,920 parcels). The
+  endpoint `url` changed, and the layer item calls itself a temporary service for the viewer, so the URL may move
+  again. **Cook still has no owner fields:** the layer lists the parcel number (`PIN10`, `PIN14_dash`) and the street
+  address only. The old gis12 address is kept as a former layer.
+- **Mobile AL is back on layer 0** (`al-mobile`, FIPS 01097). The county dropped the road centerlines layer from
+  `MCRC_Public_Parcels`, so the parcels sit at index 0 again (the endpoint was layer 1), and the acreage search field
+  is now `StatedArea` (it was `Acreage`).
+- **DeSoto MS moved to the county's hosted Parcels 2026 layer** (`ms-desoto`, FIPS 28033). The county's own server
+  answers a maintenance page for every request. The endpoint is now `Parcels_2026` FeatureServer layer 11 on the
+  county GIS account (85,089 parcels), with the same owner, mailing address and acreage fields.
+- **Madison VA's house-number field is `AMPST`** (`va-madison`, FIPS 51113). The record listed `AMPST_`, which the
+  layer does not have.
+- **Marion IN is on the City-County's own parcel layer** (`in-marion`, FIPS 18097). The record moves from a base-map
+  layer to `AGIS_INDIANAPOLIS` MapServer layer 15, under the City-County's written authorization of 2026-12-03 for
+  single-parcel lookups. **Marion carries no owner fields**: the layer lists the parcel numbers, the street address,
+  city and ZIP, the estimated square footage and the township, and no owner name or mailing address. `credit` is set, and the authorization requires it wherever the record's rows are shown: "City of
+  Indianapolis/Marion County, IN. This is not an endorsement by, and not an official record of, the City of
+  Indianapolis or Marion County." **Marion's paid owner lists and bulk files are paused** on the hosted service
+  (the county access floor holds it at `paid-lists-off`; paid single-parcel lookups stay on), credited to the City-County.
+  The endpoint's `license` is now `restricted`: the permission is UrbanKit's, and the City-County's own terms govern
+  anyone else's use.
+- **Polk OR's note records the county's 12-month permission** (`or-polk`, FIPS 41053), granted 2026-11-30 and
+  expiring 2027-11-30. No field of the endpoint changed. On the hosted service, Polk's county access floor moves from
+  `paid-off` to `paid-lists-off`: paid single-parcel lookups resume under the 12-month permission, while paid owner
+  lists and bulk files stay paused.
+- **San Benito CA's note records the county's answer** (`ca-san-benito`, FIPS 06069). The record still points to the
+  Open Data Parcels layer, which has no owner.
+- **LaSalle IL** (`il-lasalle`, FIPS 17099) is added: the county's TaxParcels MapServer layer 0, with the tax
+  bill name and mailing address, the site address and the sale fields. Licence unknown.
+- **Marin CA and Siskiyou CA are APN-only** (`ca-marin`, FIPS 06041; `ca-siskiyou`, FIPS 06093). Each is added with
+  a hosted county layer that publishes the parcel number (APN) and the parcel boundary, with no owner, no mailing
+  address and no site address; each is declared not published from the layer's schema. They are recorded the way
+  Tulare CA is.
+- **Morgan CO** (`co-morgan`, FIPS 08087) is added on the State of Colorado's statewide parcel composite, scoped to the
+  county, as Weld and Park are.
+- **Lynchburg VA** (`va-lynchburg`, FIPS 51680) is added: the City GIS Office's ODPDynamic MapServer layer 41 (32,622
+  parcels), with owner names and mailing addresses. Licence unknown; the City's data sharing policy states a copyright
+  and offers the REST endpoint with no use or fee term. `credit` names the City's GIS Office.
+- **Brazoria TX has no owner mailing address** (`tx-brazoria`, FIPS 48039). The county's `general/Parcels` MapServer
+  layer 1 (280,226 rows from the appraisal district roll) lists the owner name, site address, legal description,
+  acreage and appraised value, and no mailing address. Owners the district marks CONFIDENTIAL under Texas Tax Code
+  25.025 are read as withheld, and `prop_id` repeats across rows, which the notes say. `credit` names the county and
+  the Brazoria Central Appraisal District.
+- **Clayton GA** (`ga-clayton`, FIPS 13063) is added: the county's TaxAssessor Parcels MapServer layer 0 (92,100
+  parcels), with owner names, the owner's mailing address and the site address. The county confirmed by email on
+  2026-11-30 that the REST endpoint is free to use.
+- **Linn IA** (`ia-linn`, FIPS 19113) is added: the county's Open Data Real Estate Parcel layer (105,958 parcels),
+  with owner names, mailing addresses and site addresses. The layer's licence reads as restricted, and the record
+  quotes the county GIS manager's reply of 2026-12-02 consenting to a per-lookup service that keeps no copy. The
+  consent covers that use only, so the hosted service pauses paid owner lists and bulk files for Linn (the county
+  access floor holds it at `paid-lists-off`; paid single-parcel lookups stay on).
+- **Lubbock TX is single-parcel lookup only** (`tx-lubbock`, FIPS 48303). The Lubbock Central Appraisal District's
+  layer is added with owner names and mailing addresses, and the district asked that it be used for one parcel at a
+  time. The record's `license` is `restricted`, and the hosted API holds it to single-parcel lookups.
+- **Nine counties are recorded without an endpoint**, each with the reason and what was searched:
+  Beaufort SC (`sc-beaufort`, licence-restricted: its Data Distribution and Exchange Policy bars resale and
+  redistribution), Washington AL (`al-washington`) and Shelby IN (`in-shelby`) and Montgomery MO (`mo-montgomery`,
+  no public query service), Middlesex MA (`ma-middlesex`, technical), Winneshiek IA (`ia-winneshiek`) and Washington
+  OH (`oh-washington`, a public layer with no owner names or mailing addresses), Codington SD (`sd-codington`, login
+  required) and Franklin MO (`mo-franklin`, the county sells its owner data).
+- **Kent RI's note cites the state's answer** (`ri-kent`, FIPS 44003). It stays without an endpoint: the state told us
+  on 2026-11-30 that its statewide layer's Kent parcels carry plat-lot numbers only and are stale.
+
 ## 0.9.19 (2026-11-29)
 
 One record moves to its publisher's own layer, one record's note is reworded, and so is the owner table's
