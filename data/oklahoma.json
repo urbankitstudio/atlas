@@ -2,7 +2,7 @@
   "stateSlug": "oklahoma",
   "stateName": "Oklahoma",
   "stateAbbrev": "OK",
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-12-14",
   "counties": [
     {
       "id": "ok-oklahoma",
@@ -60,11 +60,11 @@
         "url": "https://www.assessor.garfieldok.com/",
         "email": null
       },
-      "notes": "Garfield County, Oklahoma (Enid; FIPS 40047) has no public ArcGIS REST service for parcels with owner names as of 2026-11-10. The County Assessor's parcel map runs on a Spatialest GeoServer (geo2.spatialest.com, workspace garfield-ok). Its feature-query service (WFS) answers 'Service WFS is disabled', while its web-map service (WMS) is up. The WMS identify request (GetFeatureInfo) does return the owner name, mailing address and values for the one parcel under a clicked point, but it returned a single parcel per request, even with a wider search window, and an owner-name filter returned nothing, so it is point-identify only: it cannot serve a radius or owner search. No statewide parcel REST service with owner names was found as of 2026-11-10. A separate ArcGIS Online item covers the Town of North Enid only (540 parcels) and is not registered. Results for 'Garfield County Land Explorer' belong to Garfield County, Colorado. Parcel and owner records are available through the Garfield County Assessor's parcel map and office.",
+      "notes": "Garfield County, Oklahoma (Enid; FIPS 40047) has no current public ArcGIS REST service for parcels with owner names as of 2026-12-14. The County Assessor's parcel map runs on a Spatialest GeoServer (geo2.spatialest.com, workspace garfield-ok). Its feature-query service (WFS) answers 'Service WFS is disabled', while its web-map service (WMS) is up. The WMS identify request (GetFeatureInfo) does return the owner name, mailing address and values for the one parcel under a clicked point, but it returned a single parcel per request, even with a wider search window, and an owner-name filter returned nothing, so it is point-identify only: it cannot serve a radius or owner search. No statewide parcel REST service with owner names was found as of 2026-11-10. The City of Enid publishes a countywide copy of the Assessor's parcel records as the parcel layer (layer 16) of its Polymorphic_Layers FeatureServer, https://services6.arcgis.com/LIvKKeLD11lMmJuJ/arcgis/rest/services/Polymorphic_Layers/FeatureServer/16 (item cc0724c04bd84eca8b507417512204c6, public, no licence or copyright text). Read on 2026-12-13 it held 35,735 parcels with ownername on 35,712, but its newest sale dates are December 2024 (143 in that month, 6 in all of 2025, none in 2026), so its owners are an Assessor extract from about January 2025 although the service was republished on 2026-10-15, and the service is described only as 'AI Chatbot', so the city may rename or remove it without notice. We decided on 2026-12-14 not to serve it, because owners up to about 23 months old would be shown as current; re-check this layer when looking again. A separate ArcGIS Online item covers the Town of North Enid only (540 parcels) and is not registered. Results for 'Garfield County Land Explorer' belong to Garfield County, Colorado. Parcel and owner records are available through the Garfield County Assessor's parcel map and office.",
       "coverage": {
-        "reason": "no-public-service",
-        "summary": "Garfield County's Assessor map can show one parcel's owner at a time, but the county publishes no query service, so we can't search by owner or radius. Use the Assessor's parcel map, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-10"
+        "reason": "data-stale",
+        "summary": "Garfield County's parcels are published by the City of Enid, but that copy's owner names date from early 2025, so we don't index it. Use the Assessor's parcel map for current owners, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-14"
       }
     },
     {
@@ -185,7 +185,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "Johnston County, Oklahoma publishes no parcel query service. The state's parcel data is offered for viewing only and has no mailing or site addresses, so we don't index it. Use the county Assessor's property search, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-11"
+        "checked": "2026-12-14"
       }
     }
   ]

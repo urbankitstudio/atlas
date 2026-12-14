@@ -105,7 +105,7 @@ describe("the ref: one county, one request body, whatever the surface knows", ()
     for (const state of ["IL", "il", " Il ", "Illinois", "ILLINOIS", "illinois", "17"]) {
       expect(requestHint({ state, county: "Kane" })?.body, state).toEqual(want);
     }
-    expect(requestHint({ state: "New Hampshire", county: "Hillsborough" })?.body).toMatchObject({ state_slug: "new-hampshire" });
+    expect(requestHint({ state: "New Hampshire", county: "Rockingham" })?.body).toMatchObject({ state_slug: "new-hampshire" });
     expect(requestHint({ state: "district of columbia", county: "District of Columbia" })?.body).toMatchObject({
       state_slug: "district-of-columbia",
       county_slug: "district-of-columbia",
@@ -313,8 +313,8 @@ describe("coverageAnswer", () => {
 describe("coverageAnswerText: one text, carried as message", () => {
   const typo = coverageAnswer(undefined, { state: "TN", county: "Hamiltn" });
   const byFips = coverageAnswer(undefined, { state: "TN", county: "Hamilton", fips: "47065" });
-  const hillsborough = findCountyByFips("33011")!;
-  const npr = coverageAnswer(hillsborough, { state: "NH", county: hillsborough.county, fips: "33011" })!;
+  const rockingham = findCountyByFips("33015")!;
+  const npr = coverageAnswer(rockingham, { state: "NH", county: rockingham.county, fips: "33015" })!;
 
   it("is the block's message, on every kind of block", () => {
     for (const block of [typo, byFips, npr, coverageAnswer(undefined, { state: "", county: "Kane" })]) {
@@ -344,9 +344,9 @@ describe("coverageAnswerText: one text, carried as message", () => {
 
   it("a recorded county: its own sentence, the check date, the county office, the recheck promise of nothing", () => {
     const lines = npr.message.split("\n");
-    expect(lines[0]).toBe(hillsborough.coverage!.summary);
-    expect(lines).toContain(`Checked: ${hillsborough.coverage!.checked}`);
-    expect(lines.some((l) => l.startsWith("County office: ") && l.includes(hillsborough.contact!.url!))).toBe(true);
+    expect(lines[0]).toBe(rockingham.coverage!.summary);
+    expect(lines).toContain(`Checked: ${rockingham.coverage!.checked}`);
+    expect(lines.some((l) => l.startsWith("County office: ") && l.includes(rockingham.contact!.url!))).toBe(true);
     expect(npr.message).toMatch(/does not promise we will add it/);
     expect(npr.message).not.toMatch(/when it ships/);
   });
@@ -384,10 +384,10 @@ describe("pure: no network, no clock, no randomness", () => {
       throw new Error("network read");
     });
     try {
-      const hillsborough = findCountyByFips("33011")!;
+      const rockingham = findCountyByFips("33015")!;
       for (const [record, ref] of [
         [undefined, { state: "TN", county: "Hamiltn" }],
-        [hillsborough, { state: "NH", county: "Hillsborough", fips: "33011" }],
+        [rockingham, { state: "NH", county: "Rockingham", fips: "33015" }],
       ] as const) {
         const a = coverageAnswer(record, ref);
         expect(coverageAnswer(record, ref)).toEqual(a);

@@ -2,7 +2,7 @@
   "stateSlug": "kentucky",
   "stateName": "Kentucky",
   "stateAbbrev": "KY",
-  "lastUpdated": "2026-11-10",
+  "lastUpdated": "2026-12-14",
   "counties": [
     {
       "id": "ky-fayette",
@@ -1196,7 +1196,7 @@
       "coverage": {
         "reason": "login-required",
         "summary": "Around 2026-10-15 Montgomery County's GIS host (Gateway Area Development District) made its parcel layer private, so it needs a login and we don't index it. Its public layers carry no owner names. Ask the county PVA's office, or request it and we'll tell you if that changes.",
-        "checked": "2026-10-18"
+        "checked": "2026-12-14"
       },
       "capabilityOverrides": {
         "owner_name": {
@@ -1603,7 +1603,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "Casey County's property valuation office publishes parcels only through qPublic, which has no query service, and Kentucky has no statewide parcel layer yet, so we don't index it. Search the PVA's qPublic site, or request it and we'll tell you if that changes.",
-        "checked": "2026-10-12"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -1703,7 +1703,7 @@
       "coverage": {
         "reason": "technical",
         "summary": "Scott County's parcel layer, run by the Georgetown-Scott County Planning Commission, rejects paged queries and its filtered queries fail, so we don't index it. Use the planning commission's GIS maps, or request it and we'll tell you if that changes.",
-        "checked": "2026-10-09"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -1721,12 +1721,12 @@
         "url": "https://trimblecountyky.gov/property-valuation/",
         "email": null
       },
-      "notes": "Trimble County, Kentucky (FIPS 21223). The only public parcel layer found, TrimbleParcel_edit on ArcGIS Online (6,418 parcels, last edited 2025-09-25), is an editing layer for a zoning update. It carries parcel geometry, acreage and zoning class, with no parcel id, owner name or address. Kentucky has no statewide parcel layer yet. Parcel and owner records are available from the Trimble County Property Valuation Administrator.",
+      "notes": "Trimble County, Kentucky (FIPS 21223). The only public parcel layer found, TrimbleParcel_edit on ArcGIS Online (6,418 parcels, last edited 2025-09-25), is an editing layer for a zoning update. It carries parcel geometry, acreage and zoning class, with no parcel id, owner name or address. Kentucky has no statewide parcel layer yet. KIPDA's 2018 land-use parcel copies (Trimble_Co_Current_Landuse and TrimbleProposedZoning, on the KIPDA ArcGIS Online organisation) carry PARCEL_ID but no owner name or address (read 2026-12-14). Parcel and owner records are available from the Trimble County Property Valuation Administrator.",
       "addedAt": "2026-10-17",
       "coverage": {
         "reason": "attributes-missing",
-        "summary": "Trimble County's only public parcel layer has parcel shapes and zoning classes but no parcel numbers or owner names, so we don't index it. Ask the Trimble County PVA, or request it and we'll tell you if that changes.",
-        "checked": "2026-10-09"
+        "summary": "Trimble County's public parcel layers, published by the regional planning agency KIPDA for land use and zoning work, have parcel numbers but no owner names or addresses, so we don't index them. Ask the Trimble County PVA, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-14"
       }
     },
     {
@@ -1744,12 +1744,12 @@
         "url": "https://qpublic.net/ky/hardin/",
         "email": null
       },
-      "notes": "Hardin County, Kentucky (FIPS 21093). The only public parcel layer found is the City of Elizabethtown's (gis.elizabethtownky.org, PropertyBoundaries_Parcels MapServer layer 0, 12,464 parcels). It covers the city alone and has parcel ids, addresses and zoning but no owner name. The Kentucky state server has no Hardin PVA parcel service. The Hardin County PVA publishes its records through qPublic, which has no query service. Kentucky has no statewide parcel layer yet.",
+      "notes": "Hardin County, Kentucky (FIPS 21093). The City of Elizabethtown's public parcel layer (gis.elizabethtownky.org, PropertyBoundaries_Parcels MapServer layer 0, 12,464 parcels). It covers the city alone and has parcel ids, addresses and zoning but no owner name. The Kentucky state server has no Hardin PVA parcel service. The Hardin County PVA publishes its records through qPublic, which has no query service. Kentucky has no statewide parcel layer yet. Re-checked 2026-12-14: Hardin County Government's own ArcGIS Online organisation (Hardin County Online GIS, run by the Engineering Department's GIS Coordinator) publishes layer 1, 'PARCELS Jan 2025', of its Planning and Zoning web map (https://services1.arcgis.com/fYwcHOBzInDTQxh0/arcgis/rest/services/Planning___Zoning_Web_Map_WFL1/FeatureServer/1): 49,038 parcels, with the owner name on 48,871, the situs on 48,867 and the mailing address on 48,866, and no terms posted. It is a January 2025 snapshot (last edited 2025-04-17), about 23 months old, which is past the 18 months this atlas serves owner data for, so it is not used. The state's PVA availability layer lists Hardin as 'Without Ownership'.",
       "addedAt": "2026-10-17",
       "coverage": {
-        "reason": "attributes-missing",
-        "summary": "Hardin County's only public parcel layer covers the City of Elizabethtown alone and has no owner names, so we don't index it. Search the Hardin County PVA's records, or request it and we'll tell you if that changes.",
-        "checked": "2026-10-09"
+        "reason": "data-stale",
+        "summary": "Hardin County's public parcel layer with owner names is a January 2025 copy, so we don't index it. Search the Hardin County PVA's records for current owners, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-14"
       }
     },
     {
@@ -1772,7 +1772,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "Laurel County's valuation office (PVA) offers only its own search website, not a data service we can connect to, so we can't look up Laurel parcels. Search them at laurelpva.com or call the PVA at (606) 864-2889. Request the county and we'll tell you if that changes.",
-        "checked": "2026-10-20"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -1795,7 +1795,30 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "Edmonson County has no public parcel service with owner names, and Kentucky's Department of Revenue sells PVA parcel data, so we don't index it. Contact the county PVA, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-10"
+        "checked": "2026-12-14"
+      }
+    },
+    {
+      "id": "ky-johnson",
+      "state": "KY",
+      "stateName": "Kentucky",
+      "stateSlug": "kentucky",
+      "county": "Johnson",
+      "countySlug": "johnson-county",
+      "countyFips": "21115",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Johnson County Property Valuation Administrator (PVA), Paintsville, KY",
+        "url": "https://www.johnsoncountypva.com",
+        "email": "pva058@gmail.com"
+      },
+      "notes": "Johnson County, Kentucky (Paintsville; FIPS 21115) has no public ArcGIS REST layer with owner names as of 2026-12-13. The Kentucky state GIS server (kygisserver.ky.gov) carries one PVA parcel service, for Webster County, and nothing for Johnson; the county's PVA page on kygeonet.ky.gov returns not found; the Kentucky Division of Geographic Information's ArcGIS Online organisation has no Johnson item; and the Big Sandy Area Development District, which hosts the county's road centerlines on ArcGIS Online, publishes no parcel layer. The Kentucky Transportation Cabinet's county PVA availability layer lists Johnson's PVA map as 'With Ownership', which means the PVA has a GIS product with owners, sold through the Kentucky Department of Revenue: a $50 request fee plus 30 cents per parcel without ownership records and 40 cents per parcel with ownership records, with requests started at the local PVA office. The Johnson County PVA publishes its parcel search through a qPublic web application, which has no REST interface. The office's details are from the Kentucky Department of Revenue's PVA Directory 2022-2026 (page 58), and its website, johnsoncountypva.com, redirects to that qPublic search (read 2026-12-14). Parcel and owner records are available through the Johnson County PVA's office, or by that purchase route. Control: the same searches find Webster County's parcel service. Not to be confused with the other Johnson counties in Texas, Iowa, Kansas, Indiana and elsewhere.",
+      "addedAt": "2026-12-14",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Johnson County has no public parcel service with owner names, and Kentucky's Department of Revenue sells PVA parcel data, so we don't index it. Contact the county PVA, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-14"
       }
     }
   ]

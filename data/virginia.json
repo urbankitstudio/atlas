@@ -2,7 +2,7 @@
   "stateSlug": "virginia",
   "stateName": "Virginia",
   "stateAbbrev": "VA",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "counties": [
     {
       "id": "va-fairfax",
@@ -452,7 +452,7 @@
       "coverage": {
         "reason": "attributes-missing",
         "summary": "Loudoun County's public parcel layers have no owner names or mailing addresses, so we don't index it. The Commissioner of the Revenue publishes a yearly owner and mailing-address file and shows owners one parcel at a time. Request it and we'll tell you if that changes.",
-        "checked": "2026-11-10"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -657,7 +657,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "Henry County publishes parcels only through its Interactive GIS map, which has no query service, and Virginia's statewide layer has no owner names or addresses, so we don't index it. Use the county's map, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-01"
+        "checked": "2026-12-14"
       }
     },
     {

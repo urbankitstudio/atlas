@@ -2,7 +2,7 @@
   "stateSlug": "michigan",
   "stateName": "Michigan",
   "stateAbbrev": "MI",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-14",
   "counties": [
     {
       "id": "mi-kent",
@@ -23,7 +23,7 @@
       "coverage": {
         "reason": "login-required",
         "summary": "Since around 2026-11-12 Kent County's parcel data with owner names needs a login token, so we don't index it; its public parcel view has no owners. The county sells parcel exports from $0.025 a record. Ask Kent County GIS, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-23"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -339,11 +339,11 @@
         "url": "https://ironmi.com/equalization",
         "email": null
       },
-      "notes": "Iron County, Michigan (Crystal Falls and Iron River; FIPS 26071) has no public ArcGIS REST service with owner names as of 2026-11-10. The county's Equalization Department links a Colligo GIS viewer, which is a proprietary web map with no query service, and the only Iron County parcel layer on ArcGIS Online, 'Parcels - MI - Iron County' (last modified 2022-07-27), answers 'Token Required'. No statewide public parcel layer with owner names was found as of 2026-11-10. Parcel and tax records can be searched through the county's BS&A Online portal, which returns no geometry and offers no field-level API, and through the Equalization Department's viewer. Two same-name ArcGIS parcel applications belong to other states and do not cover this county: Iron County, Utah's and Iron County, Missouri's.",
+      "notes": "Iron County, Michigan (Crystal Falls and Iron River; FIPS 26071) has no public ArcGIS REST service with owner names as of 2026-11-10. The county's Equalization Department links a Colligo GIS viewer, which is a proprietary web map with no query service, and the only Iron County parcel layer on ArcGIS Online, 'Parcels - MI - Iron County' (last modified 2022-07-27), answers 'Token Required' (re-tested 2026-12-13 with the same result, so the layer needs a login). No statewide public parcel layer with owner names was found as of 2026-11-10. Parcel and tax records can be searched through the county's BS&A Online portal, which returns no geometry and offers no field-level API, and through the Equalization Department's viewer. Two same-name ArcGIS parcel applications belong to other states and do not cover this county: Iron County, Utah's and Iron County, Missouri's.",
       "coverage": {
-        "reason": "no-public-service",
-        "summary": "Iron County, Michigan shows parcels in a Colligo viewer and has no public query service with owner names, so we don't index it. Use the county's viewer or its BS&A Online portal, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-10"
+        "reason": "login-required",
+        "summary": "Iron County, Michigan shows parcels in a Colligo viewer, and the only parcel layer on ArcGIS Online needs a login, so we don't index it. Use the county's viewer or its BS&A Online portal, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-14"
       }
     },
     {
@@ -366,7 +366,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "Alcona County shows parcels only on its Beacon map and BS&A Online, which have no public query service we can use, so we don't index it. Use the county's Beacon map, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-01"
+        "checked": "2026-12-14"
       }
     },
     {

@@ -1,5 +1,75 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.22 (2026-12-14)
+
+Six counties are added with an endpoint (three of them for part of the county), one is recorded without one, five
+counties change their reason, and thirty-five are re-checked. `totals` move from 599 counties, 557 endpoints and 528
+counties with an endpoint to 602 counties, 563 endpoints and 534 counties with an endpoint; 68 counties now ship
+without an endpoint (from 71). No type or function changed.
+
+- **Wood OH is added** (`oh-wood`, FIPS 39173). The county's Vision parcel layer (`Vision_Parcels`, MapServer
+  layer 0) lists the owner name, the owner's mailing address and the site address. Its `license` is `unknown`: the
+  county publishes no terms for the layer.
+- **Johnson TX is added** (`tx-johnson`, FIPS 48251). The appraisal district's `Public_Map_Parcels` layer 1 lists the
+  owner name and the site address, and no mailing address. Its `license` is `restricted`: the district's property
+  search terms bar commercial use without approval, so the hosted service holds the county at paid-off (free
+  lookups stay on). **The layer carries a confidential-owner flag** (Texas Tax Code 25.025), `OwnerConf`, which reads
+  "Confidential Owner" on 548 rows that still publish the owner's name, so the endpoint carries a `confidentialFlag`
+  (`field` `OwnerConf`, `values` `["CONFIDENTIAL"]`, `safeValues` `[""]`) and its sample query ends with the clause
+  that excludes flagged rows. A row is clear only when `OwnerConf` is blank; the 1,206 rows where it is null are
+  withheld too. **Anything you build on this layer must withhold those rows**, exactly as for Harris, Collin and
+  Ector. `validate-atlas` accepts the field name `OwnerConf` as the one flag column whose name contains "owner"; every
+  other owner-reading name is still refused.
+- **Deschutes OR is added** (`or-deschutes`, FIPS 41017). The county's ArcGIS Online open data has the taxlot
+  polygons (`Taxlots` FeatureServer layer 0, the map and taxlot number only) and the assessor's mailing table (table 4,
+  `GIS_MAILING`), so the endpoint carries an `ownerJoin` on `MAP_TAXLOT`: the owner name and the mailing address,
+  one row per distinct owner and mailing address for a taxlot with several accounts. There is no site address. Its
+  `license` is `public` (the item reads "Free to download and use"). It replaces the `technical` record, which waited
+  for joined-layer field names.
+- **Kent RI and Washington RI are added for one town each** (`ri-kent`, `ri-washington`, FIPS 44003 and 44009), with
+  `partialCoverage`. Kent answers for Warwick and Washington for South Kingstown, from the towns' own AxisGIS parcel
+  layers (PiledParcels), which carry the owner name, the owner mailing address and the property address. A condominium
+  has one row per unit, so a parcel number can repeat, and a radius owner list keeps one row per parcel number: where
+  units share one it serves one unit's owner and leaves the others out, unbilled (4,241 of Warwick's 41,380 rows and
+  2,442 of South Kingstown's 14,560 repeat a parcel number). Their `license` is `unknown`: no terms are published.
+  Their `coverage` blocks are gone.
+- **Hillsborough NH is added for 13 of its 31 towns** (`nh-hillsborough`, FIPS 33011), with `partialCoverage`. The
+  Nashua Regional Planning Commission's open data has the parcel polygons (layer 2) and a CAMA owner table (table 8),
+  joined on `COMPOSITE_PID` (the table spells it `composite_pid`), one row per distinct owner for a parcel with
+  several accounts (up to 497 accounts on one parcel; `maxRowsPerKey` is 600). It carries the owner name and no mailing
+  address. Its `license` is `public` (NH RSA 91-A), with the credit `NRPC GIS Program` the item asks for.
+  **`composite_pid` is now one of the id column names the notice check may send** (`REAL_ID_COLUMN_RE`, an exact name
+  like `PIN`); a name that merely holds it beside "site" or "situs" is still refused. `validate-atlas` now lets a join
+  key and the layer's parcel key differ in letter case alone.
+- **Johnson KY is recorded without an endpoint** (`ky-johnson`, FIPS 21115). The county's PVA publishes a qPublic
+  search and sells its GIS data through the Kentucky Department of Revenue, so the coverage reason is
+  `no-public-service`. Its `contact` is the PVA's own office and website, from the Department of Revenue's PVA
+  Directory 2022-2026.
+- **Knox TN and Iron MI are now `login-required`** (`tn-knox`, `mi-iron`). Knox's KGIS map service needs a login and
+  its data is sold under a licence; Iron's only parcel layer on ArcGIS Online needs a login.
+- **Winnebago IL is now `licence-restricted`** (`il-winnebago`). WinGIS licenses its parcel data under terms that
+  forbid redistribution; a member agency's open web map carries the same parcels with owner names, and it is named in
+  the notes and not registered. **Hardin KY is now `data-stale`** (`ky-hardin`): the county's own layer with owner
+  names is a January 2025 copy, about 23 months old, so it is named in the notes and not served.
+- **Garfield OK is now `data-stale`** (`ok-garfield`). The City of Enid's copy of the county's parcels carries owner
+  names from early 2025, so it is named in the notes and not served.
+- **Harris TX's and Collin TX's notes name the release** (`tx-harris`, `tx-collin`). They said the stdio MCP server
+  (`@urbankitstudio/mcp-atlas`) adds the confidential-owner exclusion to its own owner query "in its next release";
+  they now say "since its 0.3.11 release".
+- **Re-checked with no other change** on 2026-12-14. DeKalb, White, Sullivan, Vigo, Wabash and Fayette IN; Casey,
+  Laurel and Edmonson KY; Henry VA; Columbia PA (its `recheck` date is kept); Alcona MI; Johnston OK. Webb TX's notes gain one
+  sentence about the City of Laredo's layer, and Shelby TN's contact now carries the ReGIS email address. Also
+  re-checked, with no change to the reason: Montgomery OH, Warren, Bates MO, Kent MI, Gordon and Catoosa GA, Scott and
+  Montgomery KY, Williamson TN, Loudoun VA, Plymouth and Norfolk MA, Lawrence PA. Corrected notes: Trimble KY (the
+  summary names KIPDA's parcel layers), Spalding GA (the layer's new publisher and its site address field), Forsyth GA
+  (the layer's new path), Dutchess NY (the county's REST root moved), Pueblo CO (the state layer's current name) and
+  Montgomery TN (the layer answers a home connection and another cloud network's fetcher, so the 403 is specific to
+  our hosted servers' network). Rockingham NH's summary says that only a few towns (Salem, Windham) publish owners, and
+  its notes agree.
+ 
+
+Laurel KY's anonymous ArcGIS Online copy and Sullivan IN's Indiana University copy are not registered.
+
 ## 0.9.21 (2026-12-13)
 
 One record's note is reworded. `totals` stay at 599 counties, 557 endpoints and 528 counties with an endpoint, and no

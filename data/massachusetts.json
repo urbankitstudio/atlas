@@ -176,7 +176,7 @@
       "coverage": {
         "reason": "technical",
         "summary": "Massachusetts's statewide parcel layers, the atlas's Massachusetts statewide record, carry Plymouth County but select a county only by numeric town ids, which our county filter can't take yet. Use the statewide record, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-14"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -199,7 +199,7 @@
       "coverage": {
         "reason": "technical",
         "summary": "Massachusetts's statewide parcel layers, the atlas's Massachusetts statewide record, carry Norfolk County but select a county only by numeric town ids, which our county filter can't take yet. Use the statewide record, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-21"
+        "checked": "2026-12-14"
       }
     },
     {

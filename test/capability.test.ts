@@ -226,14 +226,14 @@ describe("queryFieldName", () => {
   // wireName, so `name` is the literal query column everywhere, the join table's
   // columns included. When a record ships a wireName, or another join, this test
   // goes red and is rewritten with it.
-  it("four bundled records carry an ownerJoin (Sussex DE, Maine's three), none carries a wireName, and every field queries by its name", () => {
+  it("six bundled records carry an ownerJoin (Sussex DE, Maine's three, Hillsborough NH, Deschutes OR), none carries a wireName, and every field queries by its name", () => {
     const records = [...atlas.byStateSlug.values()]
       .flatMap((s) => s.counties)
       .flatMap((c) => c.endpoints.map((e: EndpointRecord) => ({ id: c.id, e })));
     const endpoints: EndpointRecord[] = records.map((r) => r.e);
     expect(endpoints.length, "the bundled atlas did not load").toBeGreaterThan(100);
     const joined = records.filter((r) => "ownerJoin" in r.e);
-    expect(joined.map((r) => r.id).sort()).toEqual(["de-sussex", "me-cumberland", "me-kennebec", "me-york"]);
+    expect(joined.map((r) => r.id).sort()).toEqual(["de-sussex", "me-cumberland", "me-kennebec", "me-york", "nh-hillsborough", "or-deschutes"]);
     const sussex = joined.find((r) => r.id === "de-sussex")!.e;
     expect(sussex.url).toBe("https://map.sussexcountyde.gov/trdserver/rest/services/Geographic_Information_Office/Parcels_PIN/MapServer/0");
     const join = sussex.ownerJoin!;

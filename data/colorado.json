@@ -1135,12 +1135,12 @@
         "url": "https://county.pueblo.org/assessors-department",
         "email": null
       },
-      "notes": "Pueblo County, Colorado (FIPS 08101). Colorado's statewide property tax parcel layer (gis.colorado.gov, PropertyTaxParels MapServer layer 0), which this atlas uses for other Colorado counties, holds 101,146 Pueblo County parcels. Owner and mailing fields are filled, but the site address field is empty, so this atlas serves the other Colorado counties from that layer and leaves Pueblo out. Parcel and owner records are available from the Pueblo County Assessor.",
+      "notes": "Pueblo County, Colorado (FIPS 08101). Colorado's statewide property tax parcel layer (gis.colorado.gov, Address_and_Parcel/Colorado_Public_Parcels FeatureServer layer 0), which this atlas uses for other Colorado counties, holds 101,146 Pueblo County parcels. Owner and mailing fields are filled, but the site address field is empty, so this atlas serves the other Colorado counties from that layer and leaves Pueblo out. The county's own server (maps.co.pueblo.co.us, Landbase/PuebloCounty_Parcels MapServer layer 1, 101,299 parcels, current to November 2026) also has owner and mailing columns but no site-address column, and its terms read 'Please contact Pueblo County GIS'; it is not used. Parcel and owner records are available from the Pueblo County Assessor.",
       "addedAt": "2026-10-17",
       "coverage": {
         "reason": "attributes-missing",
         "summary": "Colorado's statewide parcel layer, which we use for other Colorado counties, carries Pueblo County's parcels without site addresses, so we don't index it. Search the Pueblo County Assessor's records, or request it and we'll tell you if that changes.",
-        "checked": "2026-10-10"
+        "checked": "2026-12-14"
       }
     },
     {

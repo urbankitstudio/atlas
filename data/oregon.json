@@ -791,20 +791,55 @@
       "county": "Deschutes",
       "countySlug": "deschutes-county",
       "countyFips": "41017",
-      "hasPublicRest": false,
-      "endpoints": [],
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/znO8Hz1SuVVohYhZ/arcgis/rest/services/Taxlots/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Taxlot",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "TAXLOT", "label": "Taxlot Parcel ID (map and taxlot number)", "searchable": true }
+          ],
+          "ownerJoin": {
+            "url": "https://services1.arcgis.com/znO8Hz1SuVVohYhZ/arcgis/rest/services/Taxlots/FeatureServer/4",
+            "layerName": "GIS_MAILING",
+            "key": "MAP_TAXLOT",
+            "parcelKey": "TAXLOT",
+            "fields": [
+              { "name": "MAP_TAXLOT", "label": "Map and Taxlot Number", "searchable": true },
+              { "name": "ACCOUNT_ID", "label": "Assessor Account", "searchable": false },
+              { "name": "OWNER", "label": "Owner Name", "searchable": true },
+              { "name": "IN_CARE_OF", "label": "In Care Of", "searchable": false },
+              { "name": "M_ADDRESS", "label": "Owner Mailing Address", "searchable": false },
+              { "name": "M_CITY", "label": "Owner Mailing City", "searchable": false },
+              { "name": "M_STATE", "label": "Owner Mailing State", "searchable": false },
+              { "name": "M_ZIP", "label": "Owner Mailing ZIP", "searchable": false }
+            ],
+            "rowIdField": "ACCOUNT_ID",
+            "multiple": "rows",
+            "maxRowsPerKey": 100,
+            "orderField": "OBJECTID",
+            "maxRecordCount": 2000,
+            "lastVerified": "2026-12-14"
+          },
+          "sampleQuery": "https://services1.arcgis.com/znO8Hz1SuVVohYhZ/arcgis/rest/services/Taxlots/FeatureServer/0/query?where=TAXLOT%3D%271408000000500%27&outFields=TAXLOT&returnGeometry=false&f=json",
+          "license": "public",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=901cdd4a5ca24cc3b72cc8e3e0f11f02",
+          "status": "live",
+          "lastVerified": "2026-12-14",
+          "verifiedBy": "manual"
+        }
+      ],
       "contact": {
         "department": "Deschutes County Assessor's Office (assessment and tax lot data, DIAL), with Deschutes County Information Technology GIS",
         "url": "https://deschutescounty.gov/it/page/gis-staff-contacts",
         "email": null
       },
-      "notes": "Deschutes County, Oregon (FIPS 41017; Bend, Redmond, Sisters, La Pine). The county serves its taxlots from its own ArcGIS Server at maps.deschutes.org: Dial2_Taxlots MapServer layer 0 (https://maps.deschutes.org/arcgis/rest/services/Dial2_Taxlots/MapServer/0), the layer behind the county's DIAL property application, the taxlot polygons joined to the assessor account (situs address, city, ZIP, subdivision) and to the GIS_MAILING table (account id, owner, in-care-of, mailing address). Read 2026-11-21: 112,536 rows for 109,608 distinct taxlots (a taxlot with more than one account appears once per account, so de-duplicate by TAXLOT for a parcel count); owner present on 112,427 rows (99.9%), situs address on 104,267. Why no endpoint yet: it is a joined layer, and it answers only to table-qualified field names (Taxlot_Assessor_Account.TAXLOT, dbo_GIS_MAILING.OWNER): on 2026-11-21 a where clause on the bare name TAXLOT returned HTTP 400 ('Failed to execute query'), while the qualified name with outFields=* returned the row. The atlas's lookups send bare column names, so this record gets an endpoint when the atlas supports joined-layer field names. The server answers JSON with a text/plain content type and reflects the caller's Origin for CORS; maxRecordCount 1000 with pagination. License: the county publishes the same taxlots and the GIS OWNERS, GIS MAILING and GIS ASSESSOR ACCOUNT tables as open data on its Data Portal (data.deschutes.org; ArcGIS item 901cdd4a5ca24cc3b72cc8e3e0f11f02 'Taxlots', accessInformation 'Deschutes County - Assessor's Office') with the license 'Free to download and use'; the county website's General Disclaimer and User Agreement disclaims warranties and liability and states no commercial-use or resale limit. Open-data alternative: services1.arcgis.com/znO8Hz1SuVVohYhZ/arcgis/rest/services/Taxlots/FeatureServer (layer 0 polygons with TAXLOT only; tables 1 assessor account, 4 mailing, 5 owners), which needs a join by account. For owner and parcel records now, use the county's DIAL property search.",
-      "addedAt": "2026-11-21",
-      "coverage": {
-        "reason": "technical",
-        "summary": "Deschutes County's parcel layer answers only to joined, table-qualified field names, which our lookups can't send yet. Use the county's DIAL property search, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-21"
-      }
+      "notes": "Deschutes County, Oregon (FIPS 41017; Bend, Redmond, Sisters, La Pine). Served from the county's ArcGIS Online open data, the Taxlots FeatureServer (organisation DeschutesCo, item 901cdd4a5ca24cc3b72cc8e3e0f11f02, data last edited 2026-12-11). Layer 0, 'Taxlot', holds 109,645 polygons with the map and taxlot number (TAXLOT) only, no owner and no site address. The owners are rows of table 4, GIS_MAILING (112,472 rows), joined on MAP_TAXLOT = TAXLOT: OWNER is filled on every row, M_ADDRESS on 111,653, and ACCOUNT_ID is unique. A taxlot with more than one account (the Bend airport's hangars, condominiums, timeshares) has one row per account, up to 72 for one taxlot, and a joined parcel is served as one row per distinct owner and mailing address, so accounts that share both give one row. License: the item says 'Free to download and use', credited to the Deschutes County Assessor's Office; it sets no commercial-use limit, and the county website's General Disclaimer and User Agreement disclaims warranties and liability and states no commercial-use or resale limit. There is no site address on the polygon or the mailing table, so an address lookup cannot be answered from this record (site addresses are in table 1, GIS_ASSESSOR_ACCOUNT, and a join carries one table). Not used: the county's own server (maps.deschutes.org), whose Dial2_Taxlots layer answers only to table-qualified field names in outFields, and whose OpenData/TablesFD twin returns 400 on any paged query that leaves OBJECTID out of outFields. Read 2026-12-14. For site addresses, use the county's DIAL property search.",
+      "addedAt": "2026-11-21"
     }
   ]
 }

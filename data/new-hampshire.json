@@ -12,18 +12,89 @@
       "county": "Hillsborough",
       "countySlug": "hillsborough-county",
       "countyFips": "33011",
-      "hasPublicRest": false,
-      "endpoints": [],
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services6.arcgis.com/2ZriDy2NFXltCIFR/arcgis/rest/services/NRPCOpenData/FeatureServer/2",
+          "serviceType": "FeatureServer",
+          "layerIndex": 2,
+          "layerName": "Parcels (NRPC region: 13 Hillsborough County municipalities)",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "COMPOSITE_PID", "label": "Parcel ID (NRPC town code and map-lot)", "searchable": true },
+            { "name": "LOCATION", "label": "Property Address", "searchable": true },
+            { "name": "MUN", "label": "Municipality", "searchable": true }
+          ],
+          "ownerJoin": {
+            "url": "https://services6.arcgis.com/2ZriDy2NFXltCIFR/arcgis/rest/services/NRPCOpenData/FeatureServer/8",
+            "layerName": "CAMA Lookup (NRPC owner table)",
+            "key": "composite_pid",
+            "parcelKey": "COMPOSITE_PID",
+            "fields": [
+              { "name": "composite_pid", "label": "Parcel ID (NRPC town code and map-lot)", "searchable": true },
+              { "name": "account", "label": "Assessing Account", "searchable": false },
+              { "name": "ownername", "label": "Owner Name", "searchable": true }
+            ],
+            "rowIdField": "account",
+            "multiple": "rows",
+            "maxRowsPerKey": 600,
+            "orderField": "OBJECTID",
+            "maxRecordCount": 2000,
+            "lastVerified": "2026-12-14"
+          },
+          "sampleQuery": "https://services6.arcgis.com/2ZriDy2NFXltCIFR/arcgis/rest/services/NRPCOpenData/FeatureServer/2/query?where=COMPOSITE_PID%3D%27315-44-102%27&outFields=COMPOSITE_PID,LOCATION,MUN&returnGeometry=false&f=json",
+          "license": "public",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=bcb82806d92b4030b6098395ffc7cf63",
+          "status": "live",
+          "lastVerified": "2026-12-14",
+          "verifiedBy": "manual"
+        }
+      ],
       "contact": {
-        "department": "NH GRANIT (Geographically Referenced Analysis and Information Transfer System), UNH",
-        "url": "https://granit.unh.edu/",
+        "department": "Nashua Regional Planning Commission GIS Program (publisher of this layer)",
+        "url": "https://opendata-nashuarpc.hub.arcgis.com/",
         "email": null
       },
-      "notes": "NH GRANIT publishes a statewide parcel mosaic with no login at nhgeodata.unh.edu/hosting/rest/services/Hosted/CAD_ParcelMosaic/FeatureServer/1: 617,124 parcels, CORS-enabled, 2,000 rows per page with pagination (checked 2026-10-17). It carries parcel ids, town, street address and land-use codes, but no owner field, so it cannot answer an owner lookup. An older GRANIT MapServer (nhgeodata.unh.edu/nhgeodata/rest/services/CAD/ParcelMosiac/MapServer) answered HTTP 499 without a token when this county was first researched. Owner records sit with each town's assessor: Hillsborough County municipalities (Manchester, Nashua and others) run their own parcel viewers through AxisGIS and Vision Government Solutions, which are property search pages, not queryable endpoints. Regrid covers NH commercially.",
-      "coverage": {
-        "reason": "attributes-missing",
-        "summary": "New Hampshire's statewide parcel layer is public but carries no owner names; owner records are kept by each town's assessor. Search the town's assessor viewer, or request Hillsborough County and we'll tell you if that changes.",
-        "checked": "2026-10-17"
+      "notes": "Hillsborough County, New Hampshire (FIPS 33011). Partial coverage: this record answers for the 13 municipalities of the Nashua Regional Planning Commission (NRPC) only: Amherst, Brookline, Hollis, Hudson, Litchfield, Lyndeborough, Mason, Merrimack, Milford, Mont Vernon, Nashua, Pelham and Wilton, which hold 82,986 of the county's 159,033 assessing records in NH GRANIT's statewide CAMA table (read 2026-12-14). NRPC's open data service carries the parcel polygons (layer 2, 65,641 rows, one per parcel, all inside those 13 towns) and a CAMA Lookup table (table 8, 83,664 rows, every row with an owner name, and all but one with a site address), joined on COMPOSITE_PID (the table spells it composite_pid; values look like 315-44-102 and 63-K-28-9). One parcel can have several accounts (condominiums: 65,390 distinct keys in the 83,664 rows, up to 497 accounts on one parcel), and a joined parcel is served as one row per distinct owner, up to 600 rows a parcel; a parcel with more is withheld. The table has no owner mailing address, so a result for this county carries owners and no mailing address. 91 polygons have no COMPOSITE_PID and 204 carry an empty one (5 of them only spaces); they are served as parcels with no owner, and nothing is asked of the table for them. A parcel id the layer writes with a trailing space is trimmed before it is asked. NRPC asks each town for its ownership and assessing report around late August each year, and says the service is refreshed weekly. License: 'These GIS data are public records subject to NH RSA 91-A. NRPC kindly requests that users credit NRPC GIS Program on maps or other derivative works', plus a no-warranty disclaimer. Not covered: Antrim, Bedford, Bennington, Deering, Francestown, Goffstown, Greenfield, Greenville, Hancock, Hillsborough, Manchester, New Boston, New Ipswich, Peterborough, Sharon, Temple, Weare and Windsor, which the layer does not hold. NH GRANIT's statewide parcel mosaic (nhgeodata.unh.edu/hosting/rest/services/Hosted/CAD_ParcelMosaic/FeatureServer/1, 617,124 parcels, checked 2026-10-17) covers them with parcel ids and addresses only: its 'name' column is a 'CamaID: ...' label, not an owner, so it is not registered. For owner records in those towns, use the town assessor's viewer. Credit: NRPC GIS Program",
+      "credit": "NRPC GIS Program",
+      "partialCoverage": {
+        "covers": [
+          "Amherst",
+          "Brookline",
+          "Hollis",
+          "Hudson",
+          "Litchfield",
+          "Lyndeborough",
+          "Mason",
+          "Merrimack",
+          "Milford",
+          "Mont Vernon",
+          "Nashua",
+          "Pelham",
+          "Wilton"
+        ],
+        "notCovered": [
+          "Antrim",
+          "Bedford",
+          "Bennington",
+          "Deering",
+          "Francestown",
+          "Goffstown",
+          "Greenfield",
+          "Greenville",
+          "Hancock",
+          "Hillsborough",
+          "Manchester",
+          "New Boston",
+          "New Ipswich",
+          "Peterborough",
+          "Sharon",
+          "Temple",
+          "Weare",
+          "Windsor"
+        ],
+        "checked": "2026-12-14"
       }
     },
     {
@@ -41,11 +112,11 @@
         "url": "https://granit.unh.edu/",
         "email": null
       },
-      "notes": "NH GRANIT's statewide parcel mosaic is public with no login at nhgeodata.unh.edu/hosting/rest/services/Hosted/CAD_ParcelMosaic/FeatureServer/1 (checked 2026-10-17), the same layer Hillsborough County's notes describe, but it has no owner field: parcel ids, town, street address and land-use codes only. An older GRANIT MapServer (nhgeodata.unh.edu/nhgeodata/rest/services/CAD/ParcelMosiac/MapServer) answered HTTP 499 without a token when this county was first researched. Rockingham County covers Portsmouth, Salem, Derry, Londonderry, and the southern tier of Manchester suburbs. Owner records sit with each town's assessor on separate vendor sites: Vision Government Solutions hosts assessor data for Salem, Derry, and several others, and AxisGIS serves Rye, Deerfield, and others; none expose a standard queryable ArcGIS FeatureServer. Regrid covers NH at commercial tier. The Rockingham County Registry of Deeds (ecourt.rockinghamregistry.com) is publicly searchable for recorded instruments but does not expose a REST parcel layer.",
+      "notes": "NH GRANIT's statewide parcel mosaic is public with no login at nhgeodata.unh.edu/hosting/rest/services/Hosted/CAD_ParcelMosaic/FeatureServer/1 (checked 2026-10-17), the same layer Hillsborough County's notes describe, but it has no owner field: parcel ids, town, street address and land-use codes only. An older GRANIT MapServer (nhgeodata.unh.edu/nhgeodata/rest/services/CAD/ParcelMosiac/MapServer) answered HTTP 499 without a token when this county was first researched. Rockingham County covers Portsmouth, Salem, Derry, Londonderry, and the southern tier of Manchester suburbs. Owner records sit with each town's assessor on separate vendor sites: Vision Government Solutions hosts assessor data for Salem, Derry, and several others, and AxisGIS serves Rye, Deerfield, and others. AxisGIS syncs also exist for Greenland and Rye, which were not probed, and Exeter's has no owner fields; the two town layers named below (Salem, Windham) are public ArcGIS FeatureServers with owners. Regrid covers NH at commercial tier. Re-checked 2026-12-14: no county-wide or regional owner source was found. Salem (its own AGOL layer, an Owner field on 10,331 parcels, no mailing address) and Windham (a CAI AxisGIS sync, 7,068 parcels with owner and mailing address) each publish a town layer, which is under 7% of the county's assessing records, so no single-town record is made. The Rockingham County Registry of Deeds (ecourt.rockinghamregistry.com) is publicly searchable for recorded instruments but does not expose a REST parcel layer.",
       "coverage": {
         "reason": "attributes-missing",
-        "summary": "New Hampshire's statewide parcel layer is public but carries no owner names; owner records are kept by each town's assessor. Search the town's assessor viewer, or request Rockingham County and we'll tell you if that changes.",
-        "checked": "2026-10-17"
+        "summary": "New Hampshire's statewide parcel layer is public but carries no owner names; owner records are kept by each town's assessor, and only a few towns (Salem, Windham) publish owners. Search the town's assessor viewer, or request Rockingham County and we'll tell you if that changes.",
+        "checked": "2026-12-14"
       }
     }
   ]

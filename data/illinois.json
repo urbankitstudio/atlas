@@ -292,11 +292,11 @@
         "url": "https://wingis.org/",
         "email": null
       },
-      "notes": "Winnebago County IL GIS is operated by WinGIS (wingis.org), a regional GIS services company on a subscription model. Their ArcGIS REST server at maps.wingis.org/public/rest/services/PropertySearch/MapServer is indexed as containing Parcel & Lot Lines, Parcel Owner, PIN Labels, and Parcel Dimensions layers, but all REST queries return HTTP 499 (Token Required) as of 2026-05-15. The word 'public' in the URL path is a directory naming convention, not an access grant. The public-facing search at wingis.org/maps/propertysearch is browser-only and not queryable. No alternative county-hosted ArcGIS REST endpoint was found. The Supervisor of Assessments at assessor.wincoil.gov has a property lookup UI but no public REST API.",
+      "notes": "Winnebago County IL GIS is operated by WinGIS (wingis.org), a regional GIS services company on a subscription model. Their ArcGIS REST server at maps.wingis.org/public/rest/services/PropertySearch/MapServer is indexed as containing Parcel & Lot Lines, Parcel Owner, PIN Labels, and Parcel Dimensions layers, but all REST queries return HTTP 499 (Token Required) as of 2026-05-15. The word 'public' in the URL path is a directory naming convention, not an access grant. The public-facing search at wingis.org/maps/propertysearch is browser-only and not queryable. Re-checked 2026-12-14: PropertySearch still answers 499 Token Required, but the consortium's server also runs a member agency's web-map service anonymously, Agencies/NPPWDMainMap MapServer layer 37, 'Parcels' (the North Park Public Water District's map, 127,968 parcels with owner names, owner and taxpayer mailing addresses and site address parts). It is not registered. WinGIS licenses the same data under a Data License Agreement that says 'Reproduction or redistribution of digital datasets or products derived therefrom outside of licensee's organization or entity is expressly forbidden', and sells subscriptions to it, so the layer is reachable only because a member's operational map is open. To use it, ask the WinGIS Program Manager whether it may be used for a commercial lookup service. No alternative county-hosted ArcGIS REST endpoint was found. The Supervisor of Assessments at assessor.wincoil.gov has a property lookup UI but no public REST API.",
       "coverage": {
-        "reason": "login-required",
-        "summary": "WinGIS, a subscription GIS service, runs Winnebago County's parcel layers, and every query needs a login token, so we don't index it. Search the WinGIS property search, or request it and we'll tell you if that changes.",
-        "checked": "2026-05-15"
+        "reason": "licence-restricted",
+        "summary": "WinGIS, Winnebago County's GIS consortium, licenses its parcel data under terms that forbid redistribution and keeps its own parcel search behind a subscription, so we don't index it. Search the WinGIS property search, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-14"
       }
     },
     {

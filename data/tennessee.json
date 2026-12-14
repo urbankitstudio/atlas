@@ -2,7 +2,7 @@
   "stateSlug": "tennessee",
   "stateName": "Tennessee",
   "stateAbbrev": "TN",
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-12-14",
   "counties": [
     {
       "id": "tn-davidson",
@@ -73,13 +73,13 @@
       "contact": {
         "department": "Shelby County ReGIS (Regional Geographic Information Systems)",
         "url": "https://www.shelbycountytn.gov/467/REGIS-Regional-GIS",
-        "email": null
+        "email": "ReGIS@shelbycountytn.gov"
       },
       "notes": "Shelby County (Memphis and suburbs; FIPS 47157) parcels are published by ReGIS (Regional Geographic Information Systems), the multi-jurisdictional GIS consortium the Shelby County Commission established in 2004 (https://www.shelbycountytn.gov/467/REGIS-Regional-GIS). The atlas lists no endpoint for Shelby: the endpoint was withheld from the atlas on 2026-10-17 pending ReGIS's written consent. The item information published with ReGIS's parcel service says: \"This data is owned by Shelby County Government and is for the sole use of ReGIS its participants and their authorized agents. This data may NOT be displayed publicly, sold or transferred to any other entity without the written consent of ReGIS.\" ReGIS's parcel server also fails a standard TLS handshake: on 2026-10-17 a default client was refused with \"unsafe legacy renegotiation disabled\", because the server still requires unsafe legacy TLS renegotiation. Contact ReGIS (below) about access.",
       "coverage": {
         "reason": "licence-restricted",
         "summary": "ReGIS publishes Shelby County's parcels under terms that bar public display without its written consent, and we don't have that consent yet, so we don't index it. Contact ReGIS, or request it and we'll tell you if that changes.",
-        "checked": "2026-10-17"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -282,12 +282,12 @@
         "url": "http://montgomerytn.gov/assessor/gis",
         "email": null
       },
-      "notes": "Retired 2026-11-13, with the reason: the county's server answers our hosted servers with HTTP 403 every time, so we cannot serve this county. The server (gis.montgomerytn.gov, ArcGIS Server, behind Cloudflare) answers an ordinary home connection with HTTP 200 and the layer's metadata, and that was checked again on 2026-11-13 with a plain request. From the hosted servers this site's liveness probe and lookups run on, every probe on record failed with 403: 1,830 failures and no success. The home connection gets 200 with any User-Agent and the hosted servers get 403 every time, so the block follows where the request comes from, not what it says. A caller on its own machine can still reach the layer directly. Re-register the layer if the county stops blocking cloud hosts. Prior record (Montgomery County, Tennessee; Clarksville; FIPS 47125; verified 2026-10-14): PublicParcels MapServer layer 0 on the Assessor of Property's public GIS server, 99,941 rows on 2026-11-10; registered fields ParcelNo (e.g. 066E A 00600 000), GISLINK (063066E A 00600), PropertyAddress and PropertyCity only. On 2026-11-10 the layer also carried Owner1, Owner2, MailingAddress, MailCity, MailState and MailZip, which the record never listed. Rows are one per building card, not one per parcel, so a parcel with several buildings repeats its parcel id and situs. The layer's wkid is 102736 (Tennessee State Plane, US feet; latestWkid 2274); maxRecordCount 2000 with pagination. No license or terms are posted on the layer, its service, its item information or the assessor's pages.",
+      "notes": "Retired 2026-11-13, with the reason: the county's server answers our hosted servers with HTTP 403 every time, so we cannot serve this county. The server (gis.montgomerytn.gov, ArcGIS Server, behind Cloudflare) answers an ordinary home connection with HTTP 200 and the layer's metadata, and that was checked again on 2026-11-13 with a plain request. From the hosted servers this site's liveness probe and lookups run on, every probe on record failed with 403: 1,830 failures and no success. The home connection gets 200 with any User-Agent and the hosted servers get 403 every time, so the block follows where the request comes from, not what it says. A caller on its own machine can still reach the layer directly. Re-register the layer if the county stops blocking cloud hosts. Prior record (Montgomery County, Tennessee; Clarksville; FIPS 47125; verified 2026-10-14): PublicParcels MapServer layer 0 on the Assessor of Property's public GIS server, 99,941 rows on 2026-11-10; registered fields ParcelNo (e.g. 066E A 00600 000), GISLINK (063066E A 00600), PropertyAddress and PropertyCity only. On 2026-11-10 the layer also carried Owner1, Owner2, MailingAddress, MailCity, MailState and MailZip, which the record never listed. Rows are one per building card, not one per parcel, so a parcel with several buildings repeats its parcel id and situs. The layer's wkid is 102736 (Tennessee State Plane, US feet; latestWkid 2274); maxRecordCount 2000 with pagination. No license or terms are posted on the layer, its service, its item information or the assessor's pages. Re-checked 2026-12-14: the layer answers a home connection and another cloud network's fetcher (99,959 rows; Owner1 and mailing fields filled), so the 403 is specific to our hosted servers' network, and a probe from the hosted runtime has to settle it.",
       "addedAt": "2026-10-14",
       "coverage": {
         "reason": "technical",
         "summary": "Montgomery County's GIS server answers every request from our hosted servers with HTTP 403 (it blocks cloud hosts) though it answers a home connection, so we can't serve it and don't index it. Use the Assessor's GIS page, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-13"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -305,12 +305,12 @@
         "url": "https://property.knoxcounty.org/",
         "email": null
       },
-      "notes": "Knox County, Tennessee (FIPS 47093). Tennessee's statewide parcel data excludes Knox County, as it does Rutherford and Williamson counties, and a search on 2026-10-10 found no public parcel query service from the county. Parcel and owner records are available through the Knox County Property Assessor.",
+      "notes": "Knox County, Tennessee (FIPS 47093). Tennessee's statewide parcel data excludes Knox County, as it does Rutherford and Williamson counties. The county's parcels are published by KGIS, the Knoxville-Knox County-KUB Geographic Information System, whose ArcGIS Server at www.kgis.org lists a Maps/GlobalSearch MapServer with a Parcels layer in its Geocortex site directories. On 2026-12-13 the REST directory and that layer answered HTTP 401 Unauthorized to one client and the site answered 403 to another, so no field list, record limit or cross-origin result could be read and the service is not open to anonymous queries. KGIS sells its data under a signed Data License Agreement that bars selling or distributing it to third parties (read from search snippets of its purchase page, which itself returned 404). A search on 2026-10-10 had found no public parcel query service. Parcel and owner records are available through the Knox County Property Assessor, and KGIS can be reached at kgis@kgis.org.",
       "addedAt": "2026-10-17",
       "coverage": {
-        "reason": "no-public-service",
-        "summary": "Tennessee's statewide parcel data leaves out Knox County, and we haven't found a public parcel service from the county itself, so we don't index it. Search the Knox County Property Assessor's site, or request it and we'll tell you if that changes.",
-        "checked": "2026-10-10"
+        "reason": "login-required",
+        "summary": "KGIS, the city-county GIS agency, publishes Knox County's parcels, but its map service needs a login and its data is sold under a license, so we don't index it. Search the Knox County Property Assessor's site, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-14"
       }
     },
     {
@@ -333,7 +333,7 @@
       "coverage": {
         "reason": "data-stale",
         "summary": "Tennessee's statewide parcel data leaves out Williamson County, and the county's public parcel layers are old copies (the newest from 2022), so we don't index it. Search the county Property Assessor's site, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-21"
+        "checked": "2026-12-14"
       }
     },
     {

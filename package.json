@@ -1,7 +1,7 @@
 {
   "name": "@urbankitstudio/atlas",
-  "version": "0.9.21",
-  "description": "JS SDK for the UrbanKit County Parcel REST API Atlas: 599 counties across all 50 US states and DC, 557 verified public ArcGIS REST endpoints for county parcel data, with searchable field metadata, sample queries and license info, plus verified city code-violation, building-permit and zoning-case datasets.",
+  "version": "0.9.22",
+  "description": "JS SDK for the UrbanKit County Parcel REST API Atlas: 602 counties across all 50 US states and DC, 563 verified public ArcGIS REST endpoints for county parcel data, with searchable field metadata, sample queries and license info, plus verified city code-violation, building-permit and zoning-case datasets.",
   "keywords": [
     "parcel",
     "arcgis",

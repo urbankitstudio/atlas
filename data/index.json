@@ -1,11 +1,11 @@
 {
   "version": "0.3.0",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "totals": {
     "states": 51,
-    "counties": 599,
-    "endpoints": 557,
-    "countiesWithEndpoint": 528,
+    "counties": 602,
+    "endpoints": 563,
+    "countiesWithEndpoint": 534,
     "countiesUnprobeable": 1
   },
   "states": [
@@ -149,7 +149,7 @@
       "slug": "kentucky",
       "name": "Kentucky",
       "abbrev": "KY",
-      "countyCount": 26,
+      "countyCount": 27,
       "endpointCount": 16,
       "populated": true
     },
@@ -246,7 +246,7 @@
       "name": "New Hampshire",
       "abbrev": "NH",
       "countyCount": 2,
-      "endpointCount": 0,
+      "endpointCount": 1,
       "populated": true
     },
     {
@@ -293,8 +293,8 @@
       "slug": "ohio",
       "name": "Ohio",
       "abbrev": "OH",
-      "countyCount": 13,
-      "endpointCount": 11,
+      "countyCount": 14,
+      "endpointCount": 12,
       "populated": true
     },
     {
@@ -310,7 +310,7 @@
       "name": "Oregon",
       "abbrev": "OR",
       "countyCount": 9,
-      "endpointCount": 8,
+      "endpointCount": 9,
       "populated": true
     },
     {
@@ -326,7 +326,7 @@
       "name": "Rhode Island",
       "abbrev": "RI",
       "countyCount": 3,
-      "endpointCount": 1,
+      "endpointCount": 3,
       "populated": true
     },
     {
@@ -357,8 +357,8 @@
       "slug": "texas",
       "name": "Texas",
       "abbrev": "TX",
-      "countyCount": 19,
-      "endpointCount": 18,
+      "countyCount": 20,
+      "endpointCount": 19,
       "populated": true
     },
     {

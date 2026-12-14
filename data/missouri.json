@@ -268,7 +268,7 @@
       "coverage": {
         "reason": "login-required",
         "summary": "Warren County's parcel map is on a subscription site whose data service needs a sign-in, so we can't look up Warren parcels yet. Search them on the Assessor's real estate search or call the Assessor at (636) 456-8885. Request the county and we'll tell you if that changes.",
-        "checked": "2026-11-21"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -291,7 +291,7 @@
       "coverage": {
         "reason": "login-required",
         "summary": "Bates County's parcel map is on a vendor site whose data service needs a sign-in, so we can't look up Bates parcels yet. Call the Assessor at (660) 386-7776. Request the county and we'll tell you if that changes.",
-        "checked": "2026-11-21"
+        "checked": "2026-12-14"
       }
     },
     {

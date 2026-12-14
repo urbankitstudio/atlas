@@ -2,7 +2,7 @@
   "stateSlug": "ohio",
   "stateName": "Ohio",
   "stateAbbrev": "OH",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "counties": [
     {
       "id": "oh-montgomery",
@@ -23,7 +23,7 @@
       "coverage": {
         "reason": "technical",
         "summary": "Montgomery County's Auditor publishes parcels with owner names, but every field on that layer has a dotted join name our registry can't accept yet, so we don't index it. Search the Auditor's GIS maps, or request it and we'll tell you if that changes.",
-        "checked": "2026-10-17"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -738,6 +738,63 @@
         "reason": "attributes-missing",
         "summary": "Washington County's public parcel layer has parcel numbers and deed references but no owner names or addresses, so we don't index it. The Auditor's website shows owners one parcel at a time. Request it and we'll tell you if that changes.",
         "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "oh-wood",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Wood",
+      "countySlug": "wood-county",
+      "countyFips": "39173",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://wcohiogis.woodcountyohio.gov/server/rest/services/Services_for_Web_Apps/Vision_Parcels/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Vision Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "Identification__", "label": "Parcel ID (district-prefixed)", "searchable": true },
+            { "name": "Name", "label": "Parcel Number (15 digits)", "searchable": true },
+            { "name": "Owner_Name", "label": "Owner Name", "searchable": true },
+            { "name": "Street_Name", "label": "Site Street Name", "searchable": true },
+            { "name": "Street_Number", "label": "Site House Number", "searchable": false },
+            { "name": "Mail_Address_Line_1", "label": "Owner Mailing Address", "searchable": false },
+            { "name": "Mail_Address_Line_2", "label": "Owner Mailing Address Line 2", "searchable": false },
+            { "name": "Mail_City", "label": "Owner Mailing City", "searchable": false },
+            { "name": "Mail_State", "label": "Owner Mailing State", "searchable": false },
+            { "name": "Mail_Zip", "label": "Owner Mailing ZIP", "searchable": false },
+            { "name": "Land_Acres", "label": "Acres", "searchable": false },
+            { "name": "Primary_Use", "label": "Land Use Code", "searchable": false },
+            { "name": "Sale_Date", "label": "Sale Date", "searchable": false },
+            { "name": "Transfer_Price", "label": "Sale Price", "searchable": false }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://wcohiogis.woodcountyohio.gov/server/rest/services/Services_for_Web_Apps/Vision_Parcels/MapServer/0/query?where=UPPER(Owner_Name)+LIKE+UPPER('%25SMITH%25')&outFields=Identification__,Owner_Name,Street_Number,Street_Name,Mail_Address_Line_1,Mail_City&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://wood-county-geolibrary-woodengineer.hub.arcgis.com",
+          "status": "live",
+          "lastVerified": "2026-12-13",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Wood County Auditor (Vision CAMA) and Wood County GIS, One Courthouse Square, Bowling Green, OH 43402; (419) 354-9150",
+        "url": "https://auditor.co.wood.oh.us/",
+        "email": null
+      },
+      "notes": "Wood County, Ohio (county seat Bowling Green; FIPS 39173). Served by the county's own ArcGIS Enterprise on wcohiogis.woodcountyohio.gov: Services_for_Web_Apps/Vision_Parcels MapServer layer 0, whose portal item describes it as 'Wood County parcels with Vision CAMA system data joined to them' (ArcGIS Server 12.1). Verified 2026-12-13: 73,839 parcels; Owner_Name on 72,476 (Deeded_Name carries the same value); the owner mailing address is Mail_Address_Line_1/2 with Mail_City, Mail_State and Mail_Zip (72,462 rows; 3,791 read a state other than OH, so it is the owner's address, not the situs); the parcel id is Identification__ (district-prefixed, for example A01-311-170000009000; an exact query returns 1 row) and Name is the same number without the district; the situs is Street_Number plus Street_Name (72,476 rows); City is filled on only 729 rows, so a site city is not reliable. UPPER(Owner_Name) LIKE '%SMITH%' returns 705. A point query with inSR=4326 in downtown Bowling Green returned one parcel (native Web Mercator). maxRecordCount 2000 with pagination; CORS echoes the request Origin. The sibling Parcels layer is geometry only and the ParcelFabric folder needs a token; Ohio's statewide parcel layer carries no owner name. Currency: the CAMA join is a snapshot. The newest Sale_Date is 2025-07-25 and the parcel fabric's newest ModifyDate is 2025-08-13, the day the item was created, so owners who changed after mid-2025 are not shown. Terms: no licence is published on the layer or its item; the county's Geolibrary hub says its public geospatial data 'is freely available to the public, adhering to open data principles' and names developers and businesses among its users, and its terms link is an unedited template. Withheld owners: Ohio Revised Code 319.28(C) lets designated public service workers and their spouses have the auditor replace their name with initials, and 319.28(D) keeps Safe at Home real-property confidentiality notices confidential; no CONFIDENTIAL placeholder appears in Owner_Name, so an initials-only owner is a deliberate county redaction, not a data error. Informational only and not a legal record: verify with the Wood County Auditor.",
+      "addedAt": "2026-12-14",
+      "dataVintage": {
+        "body": "Wood County's public parcel layer joins owner records from a mid-2025 snapshot of the Auditor's system, and its newest sale date is July 2025. Owners who bought after that are not shown. Confirm current ownership with the Wood County Auditor before relying on a result.",
+        "source": {
+          "label": "Wood County Auditor property search",
+          "url": "https://beacon.schneidercorp.com/Application.aspx?App=WoodCountyOH&PageType=Search"
+        }
       }
     }
   ]

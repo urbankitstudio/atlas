@@ -2,7 +2,7 @@
   "stateSlug": "pennsylvania",
   "stateName": "Pennsylvania",
   "stateAbbrev": "PA",
-  "lastUpdated": "2026-11-21",
+  "lastUpdated": "2026-12-14",
   "counties": [
     {
       "id": "pa-allegheny",
@@ -584,7 +584,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "Columbia County shows owner and address only in its own web map, and the service behind it needs a token; its public parcel layer has parcel numbers only. Use the county's parcel viewer, or request it and we'll tell you if that changes.",
-        "checked": "2026-10-26",
+        "checked": "2026-12-14",
         "recheck": "2027-01-26"
       }
     },
@@ -762,7 +762,7 @@
       "coverage": {
         "reason": "technical",
         "summary": "Lawrence County publishes parcels with owner names on its own GIS server, but only on port 6443. Our hosted lookups may not reach a non-standard port, so we don't index it until that is tested. Use the county's GIS data search, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-29"
+        "checked": "2026-12-14"
       }
     }
   ]

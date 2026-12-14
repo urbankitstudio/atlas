@@ -134,19 +134,45 @@
       "county": "Kent",
       "countySlug": "kent-county",
       "countyFips": "44003",
-      "hasPublicRest": false,
-      "endpoints": [],
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services.arcgis.com/FULpfKXdE8WhHh1Y/arcgis/rest/services/AxisGISDataSync/FeatureServer/20",
+          "serviceType": "FeatureServer",
+          "layerIndex": 20,
+          "layerName": "PiledParcels (City of Warwick only)",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "ParcelNumber", "label": "Parcel Number (map-lot)", "searchable": true },
+            { "name": "CamaFullNumber", "label": "CAMA Parcel Number", "searchable": true },
+            { "name": "PropertyAddress", "label": "Property Address", "searchable": true },
+            { "name": "OwnerName", "label": "Owner Name", "searchable": true },
+            { "name": "CoOwnerName", "label": "Co-Owner Name", "searchable": false },
+            { "name": "OwnerAddress", "label": "Owner Mailing Address", "searchable": false },
+            { "name": "OwnerCity", "label": "Owner Mailing City", "searchable": false },
+            { "name": "OwnerState", "label": "Owner Mailing State", "searchable": false },
+            { "name": "OwnerZip", "label": "Owner Mailing ZIP", "searchable": false }
+          ],
+          "sampleQuery": "https://services.arcgis.com/FULpfKXdE8WhHh1Y/arcgis/rest/services/AxisGISDataSync/FeatureServer/20/query?where=UPPER(OwnerName)%20LIKE%20%27%25SMITH%25%27&outFields=OwnerName,ParcelNumber,PropertyAddress,OwnerAddress,OwnerCity&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=1307d87ba0954b5da41f406db1bee077",
+          "status": "live",
+          "lastVerified": "2026-12-14",
+          "verifiedBy": "manual"
+        }
+      ],
       "contact": {
-        "department": "RIGIS (Rhode Island Geographic Information System), with the RI Division of Statewide Planning",
-        "url": "https://www.rigis.org/pages/municipal-gis-resources",
-        "email": "rigis@uri.edu"
+        "department": "City of Warwick Tax Assessor (parcel and owner data); layer published by the City's GIS vendor, CAI Technologies, on the City's ArcGIS Online organisation",
+        "url": "https://www.axisgis.com/Warwickri/",
+        "email": null
       },
-      "notes": "Kent County, Rhode Island. Rhode Island has no county government: Warwick, West Warwick, Coventry, East Greenwich and West Greenwich each assess their own property, and we found no town-published parcel query service (Warwick's assessor database is a Vision Government Solutions search site). RIGIS publishes the towns' assessor parcel polygons in one statewide layer, Tax_Parcels (https://risegis.ri.gov/hosting/rest/services/RIDEM/Tax_Parcels/MapServer/0; 394,167 parcels in 39 municipalities, read 2026-11-14). Kent's five towns hold 68,877 of them under TownCode CO, EG, WG, WK and WW (Warwick 38,086, Coventry 13,272, West Warwick 10,049, East Greenwich 4,895, West Greenwich 2,575), the codes matched by querying the layer around each town's Census 2020 internal point. Why no endpoint: the layer carries only the polygon, the plat-lot id (PlatLot) and the town code (TownCode), with acreage, land-cover and E911 fields; it has no owner name, no site address and no mailing address. Vintage: the service says its parcels were collected between 2019 and 2022 and are not the most current; Last_UPD reads January 2022 on all of Coventry and April 2018 on all but one East Greenwich parcel, is empty on most of Warwick, West Warwick and West Greenwich, and reads 2015 on the rest. Terms: the service's item information (https://risegis.ri.gov/hosting/rest/services/RIDEM/Tax_Parcels/MapServer/info/iteminfo) gives licenseInfo 'semi-restricted' and a use limitation that any public facing parcel viewer containing Rhode Island parcels must say the data is for general reference, informational, planning and guidance use only, is not a legally authoritative boundary and is not the product of a professional land survey; we found no published page that says what 'semi-restricted' allows. Outreach: we asked RIGIS, through the Division of Statewide Planning, whether 'semi-restricted' lets a commercial service serve the parcel layer with that disclaimer. The Rhode Island Department of Administration answered between 2026-11-17 and 2026-11-30 without answering that: the Tax_Parcels layer is stale (the town data was collected between 2019 and 2022, its creator has retired, and its custom ids are not used for joining); Rhode Island has no statewide parcel dataset, and a statewide parcel initiative is underway (https://experience.arcgis.com/experience/f0d3701b8e5c46a4b2105faeb525ed67/page/Statewide-Parcel-Initiative); the towns hold their own parcel data (https://www.rigis.org/pages/municipal-gis-resources); and any display of Rhode Island parcel data should say it is for planning purposes only and is not a legal boundary. We do not serve the layer; re-check when the statewide parcel dataset is published. For owner and address, use the town assessor's online database.",
+      "notes": "Kent County, Rhode Island (FIPS 44003). Partial coverage: this record answers for the City of Warwick only. Rhode Island has no county government: Warwick, West Warwick, Coventry, East Greenwich and West Greenwich each assess their own property. Warwick's GIS vendor, CAI Technologies, publishes a public AxisGISDataSync feature service on the City's ArcGIS Online organisation, alongside the City's water-service-line, sewer and zoning layers. Its layer 20, PiledParcels, has one polygon per assessing account (41,380 rows on 2026-12-14), with OwnerName on 40,312, CoOwnerName, the owner mailing address (OwnerAddress on 39,762, OwnerCity, OwnerState, OwnerZip) and PropertyAddress on every row. A condominium has one row per unit: ParcelNumber has 37,139 distinct values in the 41,380 rows, so units repeat a parcel number, while CamaFullNumber (the account's own number) has 40,466. A radius owner list keeps one row per parcel number, so where condominium units share a ParcelNumber it serves one unit's owner and leaves the others out, unbilled: 4,241 of the 41,380 rows repeat a parcel number. Warwick held 38,086 of the county's 68,877 parcels in RIGIS's statewide layer. The layer is Web Mercator, maxRecordCount 2000 with pagination, Query only, CORS *. Not covered: Coventry, East Greenwich, West Greenwich and West Warwick. Coventry's and West Warwick's AxisGIS syncs carry parcel numbers only, and West Greenwich's sync carries owners for 2,720 parcels but is not registered, because a lookup stops at the first endpoint that answers. RIGIS's statewide Tax_Parcels layer (https://risegis.ri.gov/hosting/rest/services/RIDEM/Tax_Parcels/MapServer/0) holds all five towns' polygons (68,877 parcels) with a plat-lot id (PlatLot) and a town code only, no owner name, no site address and no mailing address, collected between 2019 and 2022, and its item information gives licenseInfo 'semi-restricted'; it is not registered. Outreach: we asked RIGIS, through the Division of Statewide Planning, whether 'semi-restricted' lets a commercial service serve it; the Rhode Island Department of Administration answered between 2026-11-17 and 2026-11-30 without answering that: the layer is stale (its creator has retired and its custom ids are not used for joining), Rhode Island has no statewide parcel dataset, a statewide parcel initiative is underway (https://experience.arcgis.com/experience/f0d3701b8e5c46a4b2105faeb525ed67/page/Statewide-Parcel-Initiative), and the towns hold their own parcel data. The layer was unreachable from our network on 2026-12-14. Terms: the item names CAI Technologies as the source and carries no license text; no City terms were found, so the license is unknown. Privacy: R.I. Gen. Laws section 8-15-12 (the Rhode Island Judicial Security Act) requires a data aggregator to remove a protected judge's personal information, including a residence address, within 10 business days of the judge's written request; such a request to UrbanKit Studio hides the parcel in every tool, the API and the MCP server through the notice-suppression list, keyed on ParcelNumber. Informational only and not a survey: verify with the Warwick Tax Assessor.",
       "addedAt": "2026-11-14",
-      "coverage": {
-        "reason": "attributes-missing",
-        "summary": "Rhode Island's statewide parcel layer has Kent County's parcels with plat-lot numbers only, no owner or address, and the state told us on 2026-11-30 that it is stale and the towns hold the real data, so we don't index it. Request it and we'll tell you if that changes.",
-        "checked": "2026-11-30"
+      "partialCoverage": {
+        "covers": ["Warwick"],
+        "notCovered": ["Coventry", "East Greenwich", "West Greenwich", "West Warwick"],
+        "checked": "2026-12-14"
       }
     },
     {
@@ -157,19 +183,55 @@
       "county": "Washington",
       "countySlug": "washington-county",
       "countyFips": "44009",
-      "hasPublicRest": false,
-      "endpoints": [],
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services2.arcgis.com/zDoaAaxknjHlpdti/arcgis/rest/services/AxisGISDataSync/FeatureServer/46",
+          "serviceType": "FeatureServer",
+          "layerIndex": 46,
+          "layerName": "PiledParcels (Town of South Kingstown only)",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "ParcelNumber", "label": "Parcel Number (plat:lot)", "searchable": true },
+            { "name": "CamaFullNumber", "label": "CAMA Parcel Number", "searchable": true },
+            { "name": "PropertyAddress", "label": "Property Address", "searchable": true },
+            { "name": "OwnerName", "label": "Owner Name", "searchable": true },
+            { "name": "CoOwnerName", "label": "Co-Owner Name", "searchable": false },
+            { "name": "OwnerAddress", "label": "Owner Mailing Address", "searchable": false },
+            { "name": "OwnerCity", "label": "Owner Mailing City", "searchable": false },
+            { "name": "OwnerState", "label": "Owner Mailing State", "searchable": false },
+            { "name": "OwnerZip", "label": "Owner Mailing ZIP", "searchable": false },
+            { "name": "Land_Use_Description", "label": "Land Use", "searchable": false }
+          ],
+          "sampleQuery": "https://services2.arcgis.com/zDoaAaxknjHlpdti/arcgis/rest/services/AxisGISDataSync/FeatureServer/46/query?where=UPPER(OwnerName)%20LIKE%20%27%25SMITH%25%27&outFields=OwnerName,ParcelNumber,PropertyAddress,OwnerAddress,OwnerCity&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://www.southkingstownri.gov/290/Geographical-Information-Systems-GIS",
+          "status": "live",
+          "lastVerified": "2026-12-14",
+          "verifiedBy": "manual"
+        }
+      ],
       "contact": {
-        "department": "RIGIS (Rhode Island Geographic Information System), with the RI Division of Statewide Planning",
-        "url": "https://www.rigis.org/pages/municipal-gis-resources",
-        "email": "rigis@uri.edu"
+        "department": "Town of South Kingstown Planning Department, GIS (publisher of this layer)",
+        "url": "https://www.southkingstownri.gov/290/Geographical-Information-Systems-GIS",
+        "email": null
       },
-      "notes": "Washington County, Rhode Island (South County). Rhode Island has no county government: Charlestown, Exeter, Hopkinton, Narragansett, New Shoreham (Block Island), North Kingstown, Richmond, South Kingstown and Westerly each assess their own property. RIGIS publishes the towns' assessor parcel polygons in one statewide layer, Tax_Parcels (https://risegis.ri.gov/hosting/rest/services/RIDEM/Tax_Parcels/MapServer/0; 394,167 parcels in 39 municipalities). Washington County's nine towns hold 66,101 of them, read 2026-11-21, under TownCode SK 12,676, WY (Westerly) 12,028, NK 11,672, NA 10,385, CH 6,122, RI (Richmond) 3,905, HO 3,980, EX 3,132 and BI (New Shoreham) 2,201, the codes matched by querying the layer at a point in each town. Why no endpoint: the layer carries only the polygon, the plat-lot id (PlatLot) and the town code (TownCode), with acreage, land-cover and E911 fields; it has no owner name, no site address and no mailing address. Vintage: the service says its parcels were collected between 2019 and 2022 and are not the most current. Terms: the service's item information (https://risegis.ri.gov/hosting/rest/services/RIDEM/Tax_Parcels/MapServer/info/iteminfo) gives licenseInfo 'semi-restricted' and a use limitation that any public facing parcel viewer containing Rhode Island parcels must say the data is for general reference, informational, planning and guidance use only, is not a legally authoritative boundary and is not the product of a professional land survey. Outreach: pending since 2026-11-14, to RIGIS at this record's contact address, asking whether 'semi-restricted' lets a commercial service serve the parcel layer with that disclaimer; the same question covers this county. No town in the county publishes an open owner layer: Westerly's town parcel service asks for a sign-in, and South Kingstown's town basemap parcels carry plat, lot, zoning and use but no owner or address. For owner and address, use the town assessor's online database.",
+      "notes": "Washington County, Rhode Island (South County; FIPS 44009). Partial coverage: this record answers for the Town of South Kingstown only. Rhode Island has no county government: Charlestown, Exeter, Hopkinton, Narragansett, New Shoreham, North Kingstown, Richmond, South Kingstown and Westerly each assess their own property. The Town's ArcGIS Online organisation publishes AxisGISDataSync, its GIS vendor CAI Technologies' sync of the town tax map and assessing data. Layer 46, PiledParcels, has one polygon per assessing account (14,560 rows on 2026-12-14), with OwnerName on every row, CoOwnerName, the owner mailing address (OwnerAddress on 14,543, OwnerCity, OwnerState, OwnerZip) and PropertyAddress with PropertyCity and PropertyZipCode. A condominium has one row per unit: ParcelNumber has 12,118 distinct values in the 14,560 rows, so units repeat a parcel number, while CamaFullNumber (the account's own number) has 14,320. A radius owner list keeps one row per parcel number, so where condominium units share a ParcelNumber it serves one unit's owner and leaves the others out, unbilled: 2,442 of the 14,560 rows repeat a parcel number. South Kingstown held 12,676 of the county's 66,101 parcels in RIGIS's statewide layer. Web Mercator, maxRecordCount 2000 with pagination, Query only, CORS *. RIGIS's statewide Tax_Parcels layer (https://risegis.ri.gov/hosting/rest/services/RIDEM/Tax_Parcels/MapServer/0) holds the county's nine towns (66,101 parcels) with a plat-lot id (PlatLot) and a town code only, no owner name, no site address and no mailing address, collected between 2019 and 2022, and its item information gives licenseInfo 'semi-restricted'; it is not registered, and our question to RIGIS about what 'semi-restricted' allows is pending since 2026-11-14. Not covered: Charlestown, Exeter, Hopkinton, Narragansett, New Shoreham, North Kingstown, Richmond and Westerly. North Kingstown's own AxisGIS sync also carries owners (12,462 parcels) but is not registered, because a lookup stops at the first endpoint that answers; Westerly's town parcel service asks for a sign-in. Terms: the Town's GIS page gives a disclaimer (data 'as is, with all faults', for planning purposes only, no liability for indirect or consequential damages) and says non-confidential GIS data are available on request under the state's public-records law; it grants no license and states no commercial-use or redistribution term, so the license is unknown. Privacy: R.I. Gen. Laws section 8-15-12 (the Rhode Island Judicial Security Act) requires a data aggregator to remove a protected judge's personal information, including a residence address, within 10 business days of the judge's written request; such a request to UrbanKit Studio hides the parcel in every tool, the API and the MCP server through the notice-suppression list, keyed on ParcelNumber. Informational only and not a survey: verify with the South Kingstown Tax Assessor.",
       "addedAt": "2026-11-21",
-      "coverage": {
-        "reason": "attributes-missing",
-        "summary": "Rhode Island's statewide parcel layer carries Washington County's parcels with plat-lot numbers only, no owner or address, under terms it calls semi-restricted, so we don't index it. Use the town assessor's database, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-21"
+      "partialCoverage": {
+        "covers": ["South Kingstown"],
+        "notCovered": [
+          "Charlestown",
+          "Exeter",
+          "Hopkinton",
+          "Narragansett",
+          "New Shoreham",
+          "North Kingstown",
+          "Richmond",
+          "Westerly"
+        ],
+        "checked": "2026-12-14"
       }
     }
   ]

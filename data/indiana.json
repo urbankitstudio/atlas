@@ -2,7 +2,7 @@
   "stateSlug": "indiana",
   "stateName": "Indiana",
   "stateAbbrev": "IN",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "counties": [
     {
       "id": "in-hamilton",
@@ -320,7 +320,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "DeKalb County, Indiana publishes its parcels through a Beacon web map and has no public query service with owner names, so we don't index it. Search the county's Beacon site, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-10"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -343,7 +343,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "White County, Indiana publishes parcels through a Beacon search and has no public query service with owner names, so we don't index it. Search the county's Beacon site, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-10"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -416,7 +416,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "Sullivan County, Indiana publishes parcels through a ThinkGIS web map and has no public query service with owner names, so we don't index it. Search the county's ThinkGIS map, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-10"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -439,7 +439,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "Vigo County publishes parcels through a Beacon search with no public query service, and its GIS data terms bar commercial use without written authorization. We asked the county about both on 2026-11-02. Search its Beacon site, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-11"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -512,7 +512,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "Wabash County, Indiana publishes parcels through a Beacon search and has no public query service with owner names, so we don't index it. Search the county's Beacon site, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-29"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -535,7 +535,7 @@
       "coverage": {
         "reason": "no-public-service",
         "summary": "Fayette County, Indiana publishes parcels through a ThinkGIS web map and has no public query service with owner names, so we don't index it. Search the county's ThinkGIS map, or request it and we'll tell you if that changes.",
-        "checked": "2026-11-29"
+        "checked": "2026-12-14"
       }
     },
     {

@@ -388,12 +388,12 @@
         "url": "https://www.forsythco.com/government/departments/board-of-assessors/",
         "email": null
       },
-      "notes": "Forsyth County, Georgia (FIPS 13117). The county's public parcel layer (geo.forsythco.com, Public/Tax_Parcel layer 0, 105,607 parcels) carries a parcel id, site address and postal address, but no owner name field. For owner records, contact the Forsyth County Board of Assessors.",
+      "notes": "Forsyth County, Georgia (FIPS 13117). The county's public parcel layer (geo.forsythco.com/gis/rest/services/Public/Tax_Parcel/MapServer/0, 105,607 parcels; the older /server/ path now returns 404 or asks for a token, read 2026-12-14) carries a parcel id, site address and postal address, but no owner name field. The county also runs a public radius tool (ParcelOwnerByBuffer, a geoprocessing service) that lists owners near one parcel, used for notices; it is not a query layer and is not used. For owner records, contact the Forsyth County Board of Assessors.",
       "addedAt": "2026-10-17",
       "coverage": {
         "reason": "attributes-missing",
         "summary": "Forsyth County's public parcel layer has parcel ids and site and postal addresses but no owner names, so we don't index it. Check with the county Board of Assessors, or request it and we'll tell you if that changes.",
-        "checked": "2026-10-10"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -503,12 +503,12 @@
         "url": "https://qpublic.net/ga/spalding/",
         "email": null
       },
-      "notes": "Spalding County, Georgia (Griffin; FIPS 13255). The only public parcel layer found, Parcels_Public_View on the ArcGIS Online organisation maintained by the City of Griffin GIS team and published by the Spalding County Water Authority, has 33,712 parcel polygons with a parcel id and a jurisdiction field only, with no owner name, mailing address or site address, as of 2026-11-10; the same organisation's other layers carry no owner either. Owner names are shown one parcel at a time on the Spalding County Tax Assessor's property site (a Schneider qPublic portal), which has no public query service. For parcel and owner records, use that site or contact the Spalding County Tax Assessor's Office.",
+      "notes": "Spalding County, Georgia (Griffin; FIPS 13255). The only public parcel layer found, Parcels_Public_View now published under Spalding County's own ArcGIS Online account (spaldingcounty.maps.arcgis.com), has 33,712 parcel polygons (counted 2026-11-10) with a parcel id, a jurisdiction field, a site address and a link to the assessor's qPublic page, and no owner name or mailing address, as of 2026-12-14; the same organisation's other layers carry no owner either. Owner names are shown one parcel at a time on the Spalding County Tax Assessor's property site (a Schneider qPublic portal), which has no public query service. For parcel and owner records, use that site or contact the Spalding County Tax Assessor's Office.",
       "addedAt": "2026-11-10",
       "coverage": {
         "reason": "attributes-missing",
         "summary": "Spalding County's public parcel layer has parcel ids but no owner names or mailing addresses, so we don't index it. The Tax Assessor's property search shows owners one parcel at a time. Request it and we'll tell you if that changes.",
-        "checked": "2026-11-10"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -585,7 +585,7 @@
       "coverage": {
         "reason": "attributes-missing",
         "summary": "Gordon County's public parcel layer has parcel ids but no owner names or addresses, so we don't index it. The Tax Assessor's property search shows owners one parcel at a time. Request it and we'll tell you if that changes.",
-        "checked": "2026-11-21"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -608,7 +608,7 @@
       "coverage": {
         "reason": "attributes-missing",
         "summary": "Catoosa County's public parcel layer has parcel numbers and addresses but no owner names, so we don't index it. The Tax Assessor's property search shows owners one parcel at a time. Request it and we'll tell you if that changes.",
-        "checked": "2026-11-29"
+        "checked": "2026-12-14"
       }
     },
     {
