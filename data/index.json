@@ -4,8 +4,8 @@
   "totals": {
     "states": 51,
     "counties": 602,
-    "endpoints": 563,
-    "countiesWithEndpoint": 534,
+    "endpoints": 564,
+    "countiesWithEndpoint": 535,
     "countiesUnprobeable": 1
   },
   "states": [
@@ -294,7 +294,7 @@
       "name": "Ohio",
       "abbrev": "OH",
       "countyCount": 14,
-      "endpointCount": 12,
+      "endpointCount": 13,
       "populated": true
     },
     {

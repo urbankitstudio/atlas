@@ -41,11 +41,12 @@ export interface SearchField {
    * The column's fully qualified name on a layer that answers with one (a
    * server-side join publishes `table.column`, as in
    * `SDE.mc_parcel_polygon.TAXPINNO`), while `name` stays the bare last
-   * segment. Declared since 0.9.0 and carried by NO record yet: the registry's
-   * validator refuses it until a later release, so `name` is the literal query
-   * column on every record today. Read the column to send through
-   * `queryFieldName(field)`, exported by this package, so your code is already
-   * right when a record does carry one.
+   * segment. Declared since 0.9.0 and first carried by a record in 0.9.23
+   * (Montgomery County, Ohio, `oh-montgomery`). On such a record every field
+   * carries one, and the layer answers a `name` in `outFields` or
+   * `orderByFields` with error 400: send `queryFieldName(field)`, exported by
+   * this package, in `outFields`, in a `where` clause and in `orderByFields`,
+   * and read each returned row by the same qualified name.
    */
   wireName?: string;
   /**

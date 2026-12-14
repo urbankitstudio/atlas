@@ -1,5 +1,39 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.23 (2026-12-14)
+
+Montgomery County, Ohio gets an endpoint, and it is **the first record in the registry whose fields carry a
+`wireName`**. `totals` move from 602 counties, 563 endpoints and 534 counties with an endpoint to 602 counties, 564
+endpoints and 535 counties with an endpoint; 67 counties now ship without an endpoint (from 68). No type or function
+changed: `SearchField.wireName` and `queryFieldName` have shipped since 0.9.0, and only their doc comments move.
+
+**Build queries with `queryFieldName(field)` (`field.wireName ?? field.name`), not with `field.name`.** Until this
+release no record carried a `wireName`, so the two were the same string and code that sent `name` worked on every
+county. On Montgomery it does not: a request that names `OWNER_NAME1` in `outFields` is answered with error 400.
+Send `queryFieldName(field)` in `outFields`, `where` and `orderByFields`, and read each row by the same string
+(`feature.attributes[queryFieldName(field)]`). Keep reading `name` and `label` to decide what a column is. For every
+other record `queryFieldName(field)` is still `field.name`, so the change is safe to make everywhere.
+
+- **Montgomery OH** (`oh-montgomery`, FIPS 39113) is added on the County Auditor's own server: `VantagePoints/AUDGIS_B1`
+  MapServer layer 7 at gis.mcohio.org, 273,174 parcels. The layer is a server-side join of the parcel polygons to the
+  Auditor's CAMA table, so it lists every column under a qualified name (`SDE.mc_parcel_polygon.TAXPINNO`,
+  `SDE.WEB_CAMA.OWNER_NAME1`) and refuses the short ones. Measured on 2026-12-14: `outFields=TAXPINNO,OWNER_NAME1`
+  gets error 400 "Failed to execute query.", one short name beside qualified ones gets the same 400, a short name in
+  `orderByFields` gets a 400 too, and the rows come back keyed by the qualified names. Each of the record's seven
+  fields carries the short column in `name` and the qualified one in `wireName`: the parcel number, two owner name
+  columns, the site address and three mailing address lines. Its `sampleQuery` uses the qualified names. Licence
+  unknown: the service, its item info and the layer publish no licence text. The record had carried no endpoint
+  since 0.6.37, when the layer it pointed at turned out to be Montgomery County, New York's; 0.9.22 recorded it as
+  `technical` (the layer waited for joined-layer field names), and that coverage block is gone.
+- **What a `wireName` record is held to**, on every build of the registry: every field of the endpoint carries a
+  `wireName` or none does; a `wireName` ends in `.` and the field's `name`; names and wire names are each unique on
+  the endpoint; the endpoint carries no `ownerJoin`, `scopeWhere` or `confidentialFlag`; and its `sampleQuery` asks
+  for declared wire names only, never `*`.
+- **On the hosted service**, the REST API's `searchable_fields` and the MCP tools' `fields` and `searchable_fields`
+  name each of Montgomery's columns by its qualified name, and the endpoint's `search_note` says to send and read the
+  qualified names. The enrichment and radius answers keep their shape. The CSV and JSON directory and
+  `llms-full.txt` print the qualified names too.
+
 ## 0.9.22 (2026-12-14)
 
 Six counties are added with an endpoint (three of them for part of the county), one is recorded without one, five

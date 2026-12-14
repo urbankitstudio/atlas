@@ -95,7 +95,7 @@ For single-address owner lookups in the browser, the free [Owner Lookup](https:/
 | `offersAttributeSearch(endpoint)` | `false` when the layer refuses a `where` clause (`attributeSearch: "unsupported"`); query it by geometry instead |
 | `countyOffersAttributeSearch(county)` | `true` when any of the county's layers takes a `where` clause |
 | `offersPagination(endpoint)` | `false` when the layer refuses `resultRecordCount` and `resultOffset` (`supportsPagination: false`); send one request without them, see below |
-| `queryFieldName(field)` | the column to send for a field, in a `where` clause or `outFields`: its `wireName` when it has one, else its `name` (every record today), see below |
+| `queryFieldName(field)` | the column to send for a field, in a `where` clause or `outFields`: its `wireName` when it has one (Montgomery County, Ohio), else its `name`, see below |
 | `slugify(s)`, `countySlugFromName(s)` | string helpers matching the atlas slug convention |
 | `statePath(slug)`, `countyPath(state, county)` | URL paths under `/parcel-atlas` |
 | `listCities(filter?)` | `CitySummary[]` — every covered city, narrowed by `state`, `kind` (`violations`, `permits`, `zoning`) or `countySlug` |
@@ -425,16 +425,24 @@ join with `places`, the key the parcel's place builds.
 
 A `SearchField` may carry `wireName`: the column's fully qualified name on a
 layer that answers with `table.column` names, while `name` stays the bare last
-segment. The registry's validator refuses it on every record until a later
-release, so `name` is the literal query column for every record today.
-`queryFieldName(field)` returns the name to send either way:
+segment. Montgomery County, Ohio (`oh-montgomery`, since 0.9.23) is the first
+record that carries it, on every one of its fields: its layer is a server-side
+join that answers `outFields=OWNER_NAME1` with error 400 "Failed to execute
+query." and `outFields=SDE.WEB_CAMA.OWNER_NAME1` with rows keyed by that
+qualified name. So never send `field.name` to a layer. `queryFieldName(field)`
+returns the name to send, in `outFields`, in a `where` clause and in
+`orderByFields`, and it is the key to read each row by:
 
 ```ts
 import { findCountyByFips, queryFieldName } from "@urbankitstudio/atlas";
 
-const endpoint = findCountyByFips("17089")!.endpoints[0];
+const endpoint = findCountyByFips("39113")!.endpoints[0];
 const outFields = endpoint.searchFields.map(queryFieldName).join(",");
+// SDE.mc_parcel_polygon.TAXPINNO,SDE.WEB_CAMA.OWNER_NAME1,...
 ```
+
+On every other record `queryFieldName(field)` is `field.name`. Keep reading
+`name` and `label` to decide what a column is (parcel id, owner, address).
 
 A `SearchField` may also carry `role` (type `SearchFieldRole`, since 0.9.7), an
 opt-in role beside the ones its name and label suggest. Dooly County, Georgia
@@ -537,9 +545,9 @@ in `note`. A ring that reaches into a `notCovered` place is missing those owners
 
 ## Coverage today
 
-The atlas bundles **602 counties across all 50 US states and DC** (563 verified endpoints), covering the largest counties in each state, every county in Mississippi and all 100 of North Carolina's. Call `listStates()` to enumerate the full set.
+The atlas bundles **602 counties across all 50 US states and DC** (564 verified endpoints), covering the largest counties in each state, every county in Mississippi and all 100 of North Carolina's. Call `listStates()` to enumerate the full set.
 
-Every state has at least one county on record, and 534 of the 602 carry a verified endpoint. The other 68 have `hasPublicRest: false` and an empty `endpoints` array, with a `coverage` block that gives the reason code and one sentence to show as is, `notes` with the detail, and a `contact` for the county office (its `department`, `url` and, where the county publishes one, `email`). The reasons vary. A county sells its owner data, runs no public query service, puts one behind a login or under terms that bar us from serving it, publishes a layer without owner names or with them blank, or runs a service that is down, stale or technically unusable. They ship rather than being omitted, so `findCounty()` still resolves them, and `coverageAnswer()` turns any of them into the answer the hosted MCP server and the REST API give. **Check `hasPublicRest`** rather than assuming every county has an endpoint; `totals.countiesWithEndpoint` gives the queryable count directly.
+Every state has at least one county on record, and 535 of the 602 carry a verified endpoint. The other 67 have `hasPublicRest: false` and an empty `endpoints` array, with a `coverage` block that gives the reason code and one sentence to show as is, `notes` with the detail, and a `contact` for the county office (its `department`, `url` and, where the county publishes one, `email`). The reasons vary. A county sells its owner data, runs no public query service, puts one behind a login or under terms that bar us from serving it, publishes a layer without owner names or with them blank, or runs a service that is down, stale or technically unusable. They ship rather than being omitted, so `findCounty()` still resolves them, and `coverageAnswer()` turns any of them into the answer the hosted MCP server and the REST API give. **Check `hasPublicRest`** rather than assuming every county has an endpoint; `totals.countiesWithEndpoint` gives the queryable count directly.
 
 The city registries cover 30 cities with code-violation or building-permit datasets, 19 with zoning-case datasets. Call `listCities()` for the current set.
 

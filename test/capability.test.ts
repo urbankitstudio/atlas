@@ -222,11 +222,12 @@ describe("queryFieldName", () => {
   // The CHANGELOG's claims, held to the data. 0.9.0 declared both shapes with no
   // record using either. 0.9.1 ships the first ownerJoin (Sussex County,
   // Delaware); 0.9.13 adds Maine's three, each keyed on STATE_ID (also the
-  // layer's parcel id) and scoped to its covered towns by tableWhere. Still no
-  // wireName, so `name` is the literal query column everywhere, the join table's
-  // columns included. When a record ships a wireName, or another join, this test
-  // goes red and is rewritten with it.
-  it("six bundled records carry an ownerJoin (Sussex DE, Maine's three, Hillsborough NH, Deschutes OR), none carries a wireName, and every field queries by its name", () => {
+  // layer's parcel id) and scoped to its covered towns by tableWhere. 0.9.23
+  // ships the first wireName record (Montgomery County, Ohio), held in the test
+  // below; on every other record, the join tables' columns included, `name` is
+  // still the literal query column. When another record ships a wireName, or
+  // another join, these tests go red and are rewritten with it.
+  it("six bundled records carry an ownerJoin (Sussex DE, Maine's three, Hillsborough NH, Deschutes OR), and every field outside Montgomery OH queries by its name", () => {
     const records = [...atlas.byStateSlug.values()]
       .flatMap((s) => s.counties)
       .flatMap((c) => c.endpoints.map((e: EndpointRecord) => ({ id: c.id, e })));
@@ -250,8 +251,39 @@ describe("queryFieldName", () => {
       const own = new Set(e.searchFields.map((f) => f.name));
       expect(j.fields.filter((f) => own.has(f.name)).map((f) => f.name), id).toEqual(["STATE_ID"]);
     }
-    const fields = endpoints.flatMap((e) => [...e.searchFields, ...(e.ownerJoin?.fields ?? [])]);
+    const fields = records.filter((r) => r.id !== "oh-montgomery").flatMap(({ e }) => [...e.searchFields, ...(e.ownerJoin?.fields ?? [])]);
     expect(fields.length).toBeGreaterThan(endpoints.length);
     expect(fields.filter((f) => "wireName" in f || queryFieldName(f) !== f.name)).toEqual([]);
+  });
+
+  it("one bundled record carries wire names (Montgomery OH): each field queries by its qualified name, and so does its sampleQuery", () => {
+    const wired = [...atlas.byStateSlug.values()]
+      .flatMap((s) => s.counties)
+      .filter((c) => c.endpoints.some((e: EndpointRecord) => e.searchFields.some((f) => "wireName" in f)));
+    expect(wired.map((c) => c.id)).toEqual(["oh-montgomery"]);
+    const [endpoint] = wired[0].endpoints;
+    expect(wired[0].endpoints).toHaveLength(1);
+    expect(endpoint.url).toBe("https://gis.mcohio.org/server/rest/services/VantagePoints/AUDGIS_B1/MapServer/7");
+    // The short column stays in `name`, which is what a consumer reads to decide what a column is.
+    expect(endpoint.searchFields.map((f) => f.name)).toEqual(["TAXPINNO", "OWNER_NAME1", "OWNER_NAME2", "PARLOC", "MAILING_ADDR1", "MAILING_ADDR2", "MAILING_ADDR3"]);
+    expect(endpoint.searchFields.map(queryFieldName)).toEqual([
+      "SDE.mc_parcel_polygon.TAXPINNO",
+      "SDE.WEB_CAMA.OWNER_NAME1",
+      "SDE.WEB_CAMA.OWNER_NAME2",
+      "SDE.WEB_CAMA.PARLOC",
+      "SDE.WEB_CAMA.MAILING_ADDR1",
+      "SDE.WEB_CAMA.MAILING_ADDR2",
+      "SDE.WEB_CAMA.MAILING_ADDR3",
+    ]);
+    for (const f of endpoint.searchFields) expect(queryFieldName(f).endsWith(`.${f.name}`), f.name).toBe(true);
+    // The layer answers a short name with error 400, so the sample asks for qualified names only.
+    const sample = new URL(endpoint.sampleQuery!).searchParams;
+    const declared = new Set(endpoint.searchFields.map(queryFieldName));
+    const asked = sample.get("outFields")!.split(",");
+    expect(asked.length).toBeGreaterThan(0);
+    expect(asked.filter((f) => !declared.has(f))).toEqual([]);
+    expect(sample.get("where")).toContain("SDE.WEB_CAMA.OWNER_NAME1");
+    expect(endpoint.license).toBe("unknown");
+    expect("ownerJoin" in endpoint || "scopeWhere" in endpoint || "confidentialFlag" in endpoint).toBe(false);
   });
 });

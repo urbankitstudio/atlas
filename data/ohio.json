@@ -12,19 +12,39 @@
       "county": "Montgomery",
       "countySlug": "montgomery-county",
       "countyFips": "39113",
-      "hasPublicRest": false,
-      "endpoints": [],
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.mcohio.org/server/rest/services/VantagePoints/AUDGIS_B1/MapServer/7",
+          "serviceType": "MapServer",
+          "layerIndex": 7,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            { "name": "TAXPINNO", "label": "Parcel Number", "searchable": true, "wireName": "SDE.mc_parcel_polygon.TAXPINNO" },
+            { "name": "OWNER_NAME1", "label": "Owner Name", "searchable": true, "wireName": "SDE.WEB_CAMA.OWNER_NAME1" },
+            { "name": "OWNER_NAME2", "label": "Owner Name 2", "searchable": true, "wireName": "SDE.WEB_CAMA.OWNER_NAME2" },
+            { "name": "PARLOC", "label": "Site Address", "searchable": true, "wireName": "SDE.WEB_CAMA.PARLOC" },
+            { "name": "MAILING_ADDR1", "label": "Mailing Address", "searchable": false, "wireName": "SDE.WEB_CAMA.MAILING_ADDR1" },
+            { "name": "MAILING_ADDR2", "label": "Mailing Address Line 2", "searchable": false, "wireName": "SDE.WEB_CAMA.MAILING_ADDR2" },
+            { "name": "MAILING_ADDR3", "label": "Mailing City, State and ZIP", "searchable": false, "wireName": "SDE.WEB_CAMA.MAILING_ADDR3" }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gis.mcohio.org/server/rest/services/VantagePoints/AUDGIS_B1/MapServer/7/query?where=UPPER(SDE.WEB_CAMA.OWNER_NAME1)%20LIKE%20UPPER('%25SMITH%25')&outFields=SDE.mc_parcel_polygon.TAXPINNO,SDE.WEB_CAMA.OWNER_NAME1,SDE.WEB_CAMA.PARLOC&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.mcohio.org/630/Disclaimer",
+          "status": "live",
+          "lastVerified": "2026-12-14",
+          "verifiedBy": "manual"
+        }
+      ],
       "contact": {
         "department": "Montgomery County Auditor GIS",
         "url": "https://www.mcohio.org/629/GIS",
         "email": null
       },
-      "notes": "No public REST parcel layer that the atlas can register was found for Montgomery County, Ohio (county seat Dayton; FIPS 39113) as of 2026-10-17. The county Auditor does publish parcels with owners on gis.mcohio.org: VantagePoints/AUDGIS_B1 MapServer layer 7 ('Parcels') holds 273,351 parcels inside the county (extent about 84.49 to 84.05 W, 39.58 to 39.92 N) joined to the Auditor's CAMA table, with an owner name on 246,832 rows, a situs address on 246,790 and owner mailing state OH on 231,847, and the server echoes a browser Origin back. Every column on that layer carries a qualified join name (SDE.mc_parcel_polygon.TAXPINNO, SDE.WEB_CAMA.OWNER_NAME1, SDE.WEB_CAMA.PARLOC) and the server refuses unqualified names in outFields, while the registry accepts field names made of letters, digits and underscores only, so the layer is not registered until that rule allows a dotted name. The CAMA table alone is layer 15 and has no geometry, and an unjoined copy of the parcel polygons (TestData/mc_parcel_polygon) carries the parcel number and site address but no owner. The Auditor's GIS disclaimer (mcohio.org/630/Disclaimer) disclaims warranty and liability and does not restrict use. Until 2026-10-17 this record pointed at services6.arcgis.com Montgomery_County_Parcels, which is Montgomery County, New York: 25,336 parcels around 42.77 to 43.05 N, 74.08 to 74.76 W, with mailing state NY on 24,247 rows.",
-      "coverage": {
-        "reason": "technical",
-        "summary": "Montgomery County's Auditor publishes parcels with owner names, but every field on that layer has a dotted join name our registry can't accept yet, so we don't index it. Search the Auditor's GIS maps, or request it and we'll tell you if that changes.",
-        "checked": "2026-12-14"
-      }
+      "notes": "Montgomery County, Ohio (county seat Dayton; FIPS 39113). Served by the county Auditor's own ArcGIS Server (gis.mcohio.org, ArcGIS Server 11.3): VantagePoints/AUDGIS_B1 MapServer layer 7, 'Parcels', the Auditor's parcel polygons joined on the server to its CAMA table. Because the layer is a join, every column carries a qualified name and the server refuses a bare one in outFields. Read on 2026-12-14: outFields=TAXPINNO,OWNER_NAME1 returned error 400 'Failed to execute query.', and so did one bare name beside qualified ones; a bare name in orderByFields returned error 400 too; outFields=SDE.mc_parcel_polygon.TAXPINNO,SDE.WEB_CAMA.OWNER_NAME1 returned rows, keyed by those qualified names. So every search field here carries the qualified column as its wireName: send the wireName in outFields, in a where clause and in orderByFields, and read each row by it. The name beside it is the bare column. This is the first atlas record with wire names. The layer had 273,174 rows on 2026-12-14. 26,553 of them have no CAMA row and so carry a parcel number with no owner and no address. Rows filled: TAXPINNO 273,172, OWNER_NAME1 246,620, OWNER_NAME2 86,870, PARLOC 246,578, MAILING_ADDR1 245,740, MAILING_ADDR2 1,298, MAILING_ADDR3 245,711. No row's TAXPINNO differs from its CAMA PARID. PARLOC is the site address as one string, without the city on all but 1,123 rows that name DAYTON. Mailing address: MAILING_ADDR1 is the street line and MAILING_ADDR3 is the city, state and ZIP as one string (162,747 rows name DAYTON in MAILING_ADDR3, 1,256 in MAILING_ADDR1); MAILING_ADDR2 is a second line on 1,298 rows. These are the Auditor's tax mailing columns. The layer also carries the owner's own address (OWNER_ADDR1 to OWNER_ADDR3; OWNER_ADDR1 equals MAILING_ADDR1 on 207,332 rows), a mailing name (MAILING_NAME1, MAILING_NAME2) and the mailing city, state and ZIP as separate columns (MCITYNAME, MSTATECODE, MZIP1), none of them listed here. The layer pages with resultRecordCount and returns up to 2,000 rows per request. CORS: the server echoes the request Origin (read 2026-12-14). The CAMA table alone is layer 15 and has no geometry; it is not registered as an owner table because this joined layer is the service's only parcel polygon layer. License: unknown. The service, its item info and the layer publish no license, access or copyright text: licenseInfo, accessInformation, description and copyrightText are all empty and the service metadata's use limitation is empty (read 2026-12-14), so the license is recorded as unknown. The Auditor's GIS disclaimer (mcohio.org/630/Disclaimer, the licenseUrl) was read on 2026-10-17: it disclaims warranty and liability and does not restrict use. That page answered HTTP 403 to an automated request on 2026-12-14 and was not read again. Until 2026-10-17 this record pointed at services6.arcgis.com Montgomery_County_Parcels, which is Montgomery County, New York: 25,336 parcels around 42.77 to 43.05 N, 74.08 to 74.76 W, with mailing state NY on 24,247 rows."
     },
     {
       "id": "oh-stark",
