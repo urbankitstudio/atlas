@@ -1,5 +1,18 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.21 (2026-12-13)
+
+One record's note is reworded. `totals` stay at 599 counties, 557 endpoints and 528 counties with an endpoint, and no
+type, function or field changed.
+
+- **Lake IN's note says what the county's permission covers** (`in-lake`, FIPS 18089). The county's GIS Administrator
+  answered on 2026-11-23 "You have our permission to use the parcel data within your app", to a request that described
+  one parcel at a time. The note now says single-parcel lookups are served on free and paid plans, and that **Lake's paid
+  owner lists and bulk files are paused** on the hosted service (the county access floor holds it at `paid-lists-off`;
+  paid single-parcel lookups stay on), as they are for Linn IA. The endpoint's `license` was already `restricted`:
+  the permission is UrbanKit's, and the layer's own licence (no commercial use) governs anyone else's use. The hosted
+  API and MCP carry the county's reason in the paused answer's `why` when they refuse a list for Lake.
+
 ## 0.9.20 (2026-12-13)
 
 Nine counties are added with an endpoint, nine more are recorded without one, and nine existing records change:
