@@ -716,6 +716,30 @@
       },
         "notes": "Clayton County, Georgia (FIPS 13063; county seat Jonesboro). Served by the county GIS server's TaxAssessor/Parcels map service, layer 0 'Tax Parcels' (ArcGIS Server 11.5, the server answers under /server/rest/services, not /arcgis). Verified 2026-12-13: 92,100 parcels; OWNERNME non-blank on 92,099, PSTLADDRES (owner mailing street line) on 92,033 with PSTLCITY, PSTLSTATE and PSTLZIP5, SITEADDRES (street number and name, no city) on 92,098 with SITECITY and SITEZIP5; PARCELID is the parcel id in the form '04204 205001' with a space, and an exact PARCELID query returned 1 row. UPPER(OWNERNME) LIKE '%SMITH%' returns 1,001; UPPER(SITEADDRES) LIKE '%MAIN%' 344. A point query with inSR=4326 returns the parcel (native spatial reference wkid 102667, feet). maxRecordCount 2000 with pagination; CORS echoes the request Origin. No owner value in the layer reads as a withheld marker (none holds CONFIDENTIAL, PROTECTED, WITHHELD or REDACT, in the owner, mailing or site columns). Also carries zoning (ZONE), land use (LANDUSED), acreage and the appraised and assessed values; the homestead and exemption columns (HOMESTEADEXEMPTCDE, DBLHOMESTEAD, CUVA), DELINQUENT, APPEALED, the sale price and the deed references are not listed. Terms: on 2026-11-30 the county answered our written request by email, 'the Parcel layer rest endpoint is available for use free of charge', and said it charges only when a request is for packaging and delivering the data as a geodatabase, CAD or shapefile file, where a signed data use agreement would be required. The county's GIS page lists parcel data at $0.10 per parcel and its Data Use Agreement bars access to electronic versions of the data by unlicensed third parties; that agreement belongs to the delivered files, which this record does not use. No copy of the dataset is kept and none is offered for download. Informational only, not a survey: verify with the Clayton County Tax Assessor.",
       "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ga-coweta",
+      "state": "GA",
+      "stateName": "Georgia",
+      "stateSlug": "georgia",
+      "county": "Coweta",
+      "countySlug": "coweta-county",
+      "countyFips": "13077",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Coweta County GIS Department, 22 East Broad Street, Suite 250, Newnan, GA 30263; 678-854-0029",
+        "url": "https://www.coweta.ga.us/",
+        "email": "GIS@coweta.ga.us"
+      },
+      "notes": "Coweta County, Georgia (FIPS 13077; county seat Newnan). We don't index Coweta's parcels because the County lets services like ours use them only under a data agreement whose terms we declined. The County's GIS Department publishes its parcels, owner names included, as an ArcGIS Online feature service, and on 2026-12-01 it asked us to sign its Data Exchange Agreement (v080516) before using them. Clauses 11 and 18 of that agreement have the user defend and indemnify the County, with no cap, against claims arising from using or communicating the data, including claims brought wrongly, and clause 14 bars any assignment of the agreement, even to a successor company. On 2026-12-13 we asked the County to limit the indemnity to our own negligence, misconduct or breach and to allow assignment to a successor. On 2026-12-15 the County confirmed that our use would be allowed under the agreement but said it could not change the agreement, so we declined to sign for now. For parcel and owner records, use the Coweta County Tax Assessor's property search or contact the GIS Department (below).",
+      "addedAt": "2026-12-15",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Coweta County lets services like ours use its parcels only under an agreement that would have us cover any claim against the County over the data, with no limit, so we've declined it for now. For parcel and owner records, contact the County GIS Department at GIS@coweta.ga.us.",
+        "checked": "2026-12-15",
+        "requestable": false
+      }
     }
   ]
 }

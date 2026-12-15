@@ -429,8 +429,21 @@ describe("the bundled records carry their coverage", () => {
       expect(a?.reason, c.id).toBe(c.coverage?.reason);
       expect(a?.why, c.id).toBe(c.coverage?.summary);
       expect(a?.county_office?.url, c.id).toBe(c.contact?.url);
-      expect(a?.request && parseHintBody(a.request.body).ok, c.id).toBe(true);
+      if (c.coverage?.requestable === false) {
+        // A request cannot change the answer: no request, and the text names the county office instead.
+        expect(a?.requestable, c.id).toBe(false);
+        expect(a?.request, c.id).toBeNull();
+        expect(a?.message, c.id).not.toContain("request_county");
+        expect(a?.message, c.id).toContain("contact the county office above");
+      } else {
+        expect(a, c.id).not.toHaveProperty("requestable");
+        expect(a?.request && parseHintBody(a.request.body).ok, c.id).toBe(true);
+      }
     }
+  });
+
+  it("CONTROL: the not-requestable branch is not vacuous, Coweta GA sets it", () => {
+    expect(unserved.filter((c) => c.coverage?.requestable === false).map((c) => c.id)).toEqual(["ga-coweta"]);
   });
 
   it("no served county carries a coverage block", () => {

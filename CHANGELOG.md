@@ -1,5 +1,37 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.24 (2026-12-15)
+
+Coweta County, Georgia is recorded without an endpoint, and a record can now say that a request cannot change the answer.
+`totals` move from 602 counties, 564 endpoints and 535 counties with an endpoint to 603 counties, 564 endpoints and 535
+counties with an endpoint; 68 counties now ship without an endpoint (from 67).
+
+- **Coweta GA** (`ga-coweta`, FIPS 13077) is added with `hasPublicRest: false`, an empty `endpoints` array and
+  `coverage.reason` `licence-restricted`: the County lets services like ours use its parcels only under a data agreement
+  that would have us cover any claim against the County over the data, with no limit, and we declined those terms for
+  now. `findCounty()` resolves it and `coverageAnswer()` returns the record's own `coverage.summary` as `why`, so the
+  hosted MCP server and the REST API tell an agent why the county is not served. The summary reads: "Coweta County lets
+  services like ours use its parcels only under an agreement that would have us cover any claim against the County over
+  the data, with no limit, so we've declined it for now. For parcel and owner records, contact the County GIS Department
+  at GIS@coweta.ga.us." The record's `contact` names that office too.
+- **`coverage.requestable`** is a new optional field of `CountyCoverage`, and only ever `false`: set it when a request
+  cannot change our answer (we declined the county's terms). **`CoverageAnswer.requestable`** is the new optional key on
+  the answer, `requestable?: false`: present, and false, only when the record sets `coverage.requestable: false`. Every
+  other answer omits the key, so the answer for every other recorded county, and for a county the atlas has no record
+  for, is unchanged from 0.9.23 byte for byte. When it is false, `request` is null and `coverageAnswerText()` (and so
+  `message`) prints the county office, then "For these records, contact the county office above.", with no recheck line
+  and no request line. `validate-atlas` accepts the field only as `false`, only on a record with no endpoint, and only
+  with a county office email or url to point to. `ga-coweta` is the only record that sets it.
+- **Where the switch is honoured.** This package's `coverageAnswer()` and `coverageAnswerText()`. The hosted REST API and
+  the hosted MCP server, whose coverage blocks come from the same core: the `CoverageAnswer` schema documents the
+  optional key (OpenAPI 1.19.0; the schema is `additionalProperties: false`, so it now admits the key), and the radius
+  answer (`/api/atlas/radius` and the `radius_owners` tool) carries no top-level `request` for such a county. On the
+  site, the county atlas page shows the county office in place of the request line, the layer-URL help and the request
+  form, and the find-my-parcel-number and owner-lookup tools show the summary and the county office with no request
+  form. The `uks` CLI's copy of the core is synced and honours the field (CLI 0.1.10), but the CLI still depends on
+  `@urbankitstudio/atlas` ^0.6.30 for its data, so `uks` gives Coweta's answer only after that dependency moves to
+  ^0.9.24.
+
 ## 0.9.23 (2026-12-14)
 
 Montgomery County, Ohio gets an endpoint, and it is **the first record in the registry whose fields carry a

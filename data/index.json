@@ -1,9 +1,9 @@
 {
   "version": "0.3.0",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "totals": {
     "states": 51,
-    "counties": 602,
+    "counties": 603,
     "endpoints": 564,
     "countiesWithEndpoint": 535,
     "countiesUnprobeable": 1
@@ -93,7 +93,7 @@
       "slug": "georgia",
       "name": "Georgia",
       "abbrev": "GA",
-      "countyCount": 13,
+      "countyCount": 14,
       "endpointCount": 8,
       "populated": true
     },
