@@ -1,5 +1,19 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.25 (2026-12-15)
+
+Three counties that told us no now carry `coverage.requestable: false`. `totals` do not move: 603 counties, 564
+endpoints, 535 counties with an endpoint; 68 without.
+
+- **Charleston SC** (`sc-charleston`, County GIS told us it does not authorize sites like ours to use its parcel data),
+  **Lexington SC** (`sc-lexington`, its Planning & GIS Department told us it can't give permission) and **Thurston WA**
+  (`wa-thurston`, its data terms don't allow sites like ours) each declined, or their terms bar sites like ours, so a
+  request cannot change the answer. `coverageAnswer()` for each now returns `requestable: false` and `request: null`,
+  and `coverageAnswerText()` (and so `message`) prints the county office and "For these records, contact the county
+  office above.", with no recheck line and no request line. Their `coverage.summary` and `contact` are unchanged. The
+  answer for every other county is unchanged from 0.9.24 byte for byte. `ga-coweta` was the only record that set the
+  field before; the set is now those four.
+
 ## 0.9.24 (2026-12-15)
 
 Coweta County, Georgia is recorded without an endpoint, and a record can now say that a request cannot change the answer.

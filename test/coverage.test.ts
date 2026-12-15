@@ -442,8 +442,13 @@ describe("the bundled records carry their coverage", () => {
     }
   });
 
-  it("CONTROL: the not-requestable branch is not vacuous, Coweta GA sets it", () => {
-    expect(unserved.filter((c) => c.coverage?.requestable === false).map((c) => c.id)).toEqual(["ga-coweta"]);
+  it("CONTROL: the not-requestable branch is not vacuous, four counties set it", () => {
+    expect(unserved.filter((c) => c.coverage?.requestable === false).map((c) => c.id).sort()).toEqual([
+      "ga-coweta",
+      "sc-charleston",
+      "sc-lexington",
+      "wa-thurston",
+    ]);
   });
 
   it("no served county carries a coverage block", () => {

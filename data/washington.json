@@ -151,7 +151,8 @@
       "coverage": {
         "reason": "licence-restricted",
         "summary": "Thurston County's data terms don't allow sites like ours to show its parcel data, so we don't index it. If you'd like this to change, ask the county at GeoData@thurstoncountywa.gov.",
-        "checked": "2026-10-20"
+        "checked": "2026-10-20",
+        "requestable": false
       }
     },
     {
