@@ -263,7 +263,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Saunders County's parcels, has no owner-name column in its field list.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         },
@@ -271,7 +271,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Saunders County's parcels, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         }
@@ -374,7 +374,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Dodge County's parcels, has no owner-name column in its field list.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         },
@@ -382,7 +382,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Dodge County's parcels, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         }
@@ -485,7 +485,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Seward County's parcels, has no owner-name column in its field list.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         },
@@ -493,7 +493,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Seward County's parcels, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         }
@@ -596,7 +596,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Platte County's parcels, has no owner-name column in its field list.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         },
@@ -604,7 +604,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Platte County's parcels, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         }
@@ -707,7 +707,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Otoe County's parcels, has no owner-name column in its field list.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         },
@@ -715,7 +715,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Otoe County's parcels, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         }
@@ -818,7 +818,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Lincoln County's parcels, has no owner-name column in its field list.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         },
@@ -826,7 +826,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Lincoln County's parcels, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         }
@@ -929,7 +929,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Washington County's parcels, has no owner-name column in its field list.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         },
@@ -937,7 +937,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Washington County's parcels, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         }
@@ -1040,7 +1040,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Richardson County's parcels, has no owner-name column in its field list.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         },
@@ -1048,7 +1048,7 @@
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Richardson County's parcels, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
             "sourceUrl": "https://www.nebraskamap.gov/"
           }
         }

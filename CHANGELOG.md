@@ -1,5 +1,18 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.27 (2026-12-19)
+
+The eight Nebraska records added in 0.9.26 on the statewide layer (`ne-saunders`, `ne-dodge`, `ne-seward`,
+`ne-platte`, `ne-otoe`, `ne-lincoln`, `ne-washington`, `ne-richardson`) were copied from `ne-phelps`, and the basis notes
+under their `capabilityOverrides.owner_name` and `capabilityOverrides.owner_mailing_address` still named Phelps County.
+Each now names its own county. The notes say what the field list shows (the statewide `StatewideParcelsExternal` layer
+carries the county's parcels and has no owner-name or owner mailing-address column) and no longer claim that it is the
+only public REST layer carrying the county's attributes, which was not checked county by county. The owner-name note also
+dropped its second sentence, that the county's gWorks vendor server exposes only a parcel key and acreage and only to a
+browser: that was observed on Phelps only, and three of the eight counties (Seward, Washington, Richardson) use Schneider
+Beacon, not gWorks. `ne-phelps` is unchanged. No counts, endpoints, types or functions changed: `totals` stay at 622
+counties, 575 endpoints and 546 counties with an endpoint.
+
 ## 0.9.26 (2026-12-19)
 
 Eleven counties are added with an endpoint (three with owner names, eight on Nebraska's statewide layer with none) and
