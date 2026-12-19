@@ -2,7 +2,7 @@
   "stateSlug": "nebraska",
   "stateName": "Nebraska",
   "stateAbbrev": "NE",
-  "lastUpdated": "2026-10-03",
+  "lastUpdated": "2026-12-19",
   "counties": [
     {
       "id": "ne-douglas",
@@ -242,6 +242,1025 @@
         "email": null
       },
       "notes": "Phelps County, Nebraska (county seat Holdrege) has no county-run public REST parcel layer with attributes. Its parcels are carried on Nebraska's statewide StatewideParcelsExternal MapServer layer 0 (StatewideParcels) at giscat.ne.gov, which the Office of the Chief Information Officer compiles from each county's CAMA and GIS data. Scope with County_ID='137' (the three-digit county code): 7,664 of the layer's 1,154,898 rows on 2026-10-03, of which 59 are polygons with blank attributes (Parcel_ID=''); add AND Parcel_ID<>'' to skip them, as the sample query does. There is no owner name and no owner mailing address in the layer's field list. Ownership_Type and Parcel_URL exist but were blank on the Phelps rows sampled, and Ownership_Type is deliberately not listed because the owner classifier would read it as an owner column. Searchable: Parcel_ID (e.g. 0000002.00), State_PID (county code plus parcel ID, e.g. 1370000002.00), Situs_Address (e.g. 123 EXAMPLE RD) and Legal_Description. Ph_Full_Address joins the situs with city and ZIP but was blank on most rows sampled. Assessed, land and improvement values, classification code, deeded acres, sale date and sale value are carried. CORS reflects the request Origin (Access-Control-Allow-Origin echoed back, credentials true) and maxRecordCount is 2000. The layer states no license; its description says the data is compiled for official, internal use by the State of Nebraska. The county's own vendor server (mapserver01.gworks.com, Phelps_County_NE_Assessor) exposes only a parcel key and acreage and answers 403 without a browser referer, so it is not registered. The older TaxParcels2023 and HistoricalParcels services that search results list now return 404. Owner search is available only through the county's gWorks property search. Verified live 2026-10-03: County_ID='137' AND Parcel_ID<>'' returned rows (first Parcel_ID 0000002.00, Overton)."
+    },
+    {
+      "id": "ne-saunders",
+      "state": "NE",
+      "stateName": "Nebraska",
+      "stateSlug": "nebraska",
+      "county": "Saunders",
+      "countySlug": "saunders-county",
+      "countyFips": "31155",
+      "ownerFieldNote": {
+        "body": "Saunders County's parcels are published only through Nebraska's statewide parcel layer, which carries the parcel ID, situs address, legal description and assessed values but no owner name and no owner mailing address. Search by address or parcel ID here. Owner records are on the county assessor's gWorks property search.",
+        "source": {
+          "label": "Saunders County property search (gWorks)",
+          "url": "https://saunders.gworks.com/"
+        }
+      },
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        }
+      },
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "StatewideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "State_PID",
+              "label": "State Parcel ID (county code + parcel ID)",
+              "searchable": true
+            },
+            {
+              "name": "Situs_Address",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "Ph_City",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "Legal_Description",
+              "label": "Legal Description",
+              "searchable": true
+            },
+            {
+              "name": "Total_Assessed_Value",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "Land_Value",
+              "label": "Land Value",
+              "searchable": false
+            },
+            {
+              "name": "Improvements_Value",
+              "label": "Improvements Value",
+              "searchable": false
+            },
+            {
+              "name": "Classification_Code",
+              "label": "Property Classification Code",
+              "searchable": false
+            },
+            {
+              "name": "Acres_Deeded",
+              "label": "Deeded Acres",
+              "searchable": false
+            }
+          ],
+          "scopeWhere": "County_ID='155'",
+          "sampleQuery": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0/query?where=County_ID%3D%27155%27%20AND%20Parcel_ID%3C%3E%27%27%20AND%20UPPER(Situs_Address)%20LIKE%20%27%25COUNTY%20ROAD%2031%25%27&outFields=State_PID,Parcel_ID,Situs_Address,Ph_Full_Address,Total_Assessed_Value&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://www.nebraskamap.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-19",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Saunders County Assessor (statewide layer compiled by the Nebraska Office of the CIO)",
+        "url": "https://saunders.gworks.com/",
+        "email": null
+      },
+      "notes": "Saunders County, Nebraska (county seat Wahoo; FIPS 31155) has no county-run public REST parcel layer with attributes that we found. Its parcels are carried on Nebraska's statewide StatewideParcelsExternal MapServer layer 0 (StatewideParcels) at giscat.ne.gov, which the Office of the Chief Information Officer compiles from each county's CAMA and GIS data. Scope with County_ID='155' (the three-digit county code): 17,923 of the layer's rows on 2026-12-19, of which 29 are polygons with blank attributes (Parcel_ID=''); add AND Parcel_ID<>'' to skip them, as the sample query does. There is no owner name and no owner mailing address in the layer's field list. Ownership_Type and Parcel_URL exist and are deliberately not listed, because the owner classifier would read Ownership_Type as an owner column. Searchable: Parcel_ID (e.g. 000001500), State_PID (county code plus parcel ID, e.g. 1551500), Situs_Address (e.g. 123 EXAMPLE RD) and Legal_Description. 11,314 of the 17,923 rows carry a situs address. Assessed, land and improvement values, classification code, deeded acres, sale date and sale value are carried. CORS reflects the request Origin (Access-Control-Allow-Origin echoed back, credentials true) and maxRecordCount is 2000. The layer states no license; its description says the data is compiled for official, internal use by the State of Nebraska. Owner search is available only through the county's gWorks property search (saunders.gworks.com), which is not a REST layer and is not registered. The parcel-search host is the one the Nebraska Department of Revenue's county contact and parcel search list gives for the county (read 2026-12-19). Verified live 2026-12-19: County_ID='155' AND Parcel_ID<>'' returned rows (first Parcel_ID 000001500).",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "ne-dodge",
+      "state": "NE",
+      "stateName": "Nebraska",
+      "stateSlug": "nebraska",
+      "county": "Dodge",
+      "countySlug": "dodge-county",
+      "countyFips": "31053",
+      "ownerFieldNote": {
+        "body": "Dodge County's parcels are published only through Nebraska's statewide parcel layer, which carries the parcel ID, situs address, legal description and assessed values but no owner name and no owner mailing address. Search by address or parcel ID here. Owner records are on the county assessor's gWorks property search.",
+        "source": {
+          "label": "Dodge County property search (gWorks)",
+          "url": "https://dodge.gworks.com/"
+        }
+      },
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        }
+      },
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "StatewideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "State_PID",
+              "label": "State Parcel ID (county code + parcel ID)",
+              "searchable": true
+            },
+            {
+              "name": "Situs_Address",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "Ph_City",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "Legal_Description",
+              "label": "Legal Description",
+              "searchable": true
+            },
+            {
+              "name": "Total_Assessed_Value",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "Land_Value",
+              "label": "Land Value",
+              "searchable": false
+            },
+            {
+              "name": "Improvements_Value",
+              "label": "Improvements Value",
+              "searchable": false
+            },
+            {
+              "name": "Classification_Code",
+              "label": "Property Classification Code",
+              "searchable": false
+            },
+            {
+              "name": "Acres_Deeded",
+              "label": "Deeded Acres",
+              "searchable": false
+            }
+          ],
+          "scopeWhere": "County_ID='053'",
+          "sampleQuery": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0/query?where=County_ID%3D%27053%27%20AND%20Parcel_ID%3C%3E%27%27%20AND%20UPPER(Situs_Address)%20LIKE%20%27%25N%20I%20ST%25%27&outFields=State_PID,Parcel_ID,Situs_Address,Ph_Full_Address,Total_Assessed_Value&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://www.nebraskamap.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-19",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Dodge County Assessor (statewide layer compiled by the Nebraska Office of the CIO)",
+        "url": "https://dodge.gworks.com/",
+        "email": null
+      },
+      "notes": "Dodge County, Nebraska (county seat Fremont; FIPS 31053) has no county-run public REST parcel layer with attributes that we found. Its parcels are carried on Nebraska's statewide StatewideParcelsExternal MapServer layer 0 (StatewideParcels) at giscat.ne.gov, which the Office of the Chief Information Officer compiles from each county's CAMA and GIS data. Scope with County_ID='053' (the three-digit county code): 21,049 of the layer's rows on 2026-12-19, of which 215 are polygons with blank attributes (Parcel_ID=''); add AND Parcel_ID<>'' to skip them, as the sample query does. There is no owner name and no owner mailing address in the layer's field list. Ownership_Type and Parcel_URL exist and are deliberately not listed, because the owner classifier would read Ownership_Type as an owner column. Searchable: Parcel_ID (e.g. 270000014), State_PID (county code plus parcel ID, e.g. 053270000014), Situs_Address (e.g. 123 EXAMPLE RD) and Legal_Description. 15,674 of the 21,049 rows carry a situs address. Assessed, land and improvement values, classification code, deeded acres, sale date and sale value are carried. CORS reflects the request Origin (Access-Control-Allow-Origin echoed back, credentials true) and maxRecordCount is 2000. The layer states no license; its description says the data is compiled for official, internal use by the State of Nebraska. Owner search is available only through the county's gWorks property search (dodge.gworks.com), which is not a REST layer and is not registered. The parcel-search host is the one the Nebraska Department of Revenue's county contact and parcel search list gives for the county (read 2026-12-19). Verified live 2026-12-19: County_ID='053' AND Parcel_ID<>'' returned rows (first Parcel_ID 270000014).",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "ne-seward",
+      "state": "NE",
+      "stateName": "Nebraska",
+      "stateSlug": "nebraska",
+      "county": "Seward",
+      "countySlug": "seward-county",
+      "countyFips": "31159",
+      "ownerFieldNote": {
+        "body": "Seward County's parcels are published only through Nebraska's statewide parcel layer, which carries the parcel ID, situs address, legal description and assessed values but no owner name and no owner mailing address. Search by address or parcel ID here. Owner records are on the county assessor's Beacon property search.",
+        "source": {
+          "label": "Seward County property search (Beacon)",
+          "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1244&LayerID=40167&PageTypeID=1&PageID=14959"
+        }
+      },
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        }
+      },
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "StatewideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "State_PID",
+              "label": "State Parcel ID (county code + parcel ID)",
+              "searchable": true
+            },
+            {
+              "name": "Situs_Address",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "Ph_City",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "Legal_Description",
+              "label": "Legal Description",
+              "searchable": true
+            },
+            {
+              "name": "Total_Assessed_Value",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "Land_Value",
+              "label": "Land Value",
+              "searchable": false
+            },
+            {
+              "name": "Improvements_Value",
+              "label": "Improvements Value",
+              "searchable": false
+            },
+            {
+              "name": "Classification_Code",
+              "label": "Property Classification Code",
+              "searchable": false
+            },
+            {
+              "name": "Acres_Deeded",
+              "label": "Deeded Acres",
+              "searchable": false
+            }
+          ],
+          "scopeWhere": "County_ID='159'",
+          "sampleQuery": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0/query?where=County_ID%3D%27159%27%20AND%20Parcel_ID%3C%3E%27%27%20AND%20UPPER(Situs_Address)%20LIKE%20%27%25FLETCHER%20RD%25%27&outFields=State_PID,Parcel_ID,Situs_Address,Ph_Full_Address,Total_Assessed_Value&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://www.nebraskamap.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-19",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Seward County Assessor (statewide layer compiled by the Nebraska Office of the CIO)",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1244&LayerID=40167&PageTypeID=1&PageID=14959",
+        "email": null
+      },
+      "notes": "Seward County, Nebraska (county seat Seward; FIPS 31159) has no county-run public REST parcel layer with attributes that we found. Its parcels are carried on Nebraska's statewide StatewideParcelsExternal MapServer layer 0 (StatewideParcels) at giscat.ne.gov, which the Office of the Chief Information Officer compiles from each county's CAMA and GIS data. Scope with County_ID='159' (the three-digit county code): 11,461 of the layer's rows on 2026-12-19, of which 30 are polygons with blank attributes (Parcel_ID=''); add AND Parcel_ID<>'' to skip them, as the sample query does. There is no owner name and no owner mailing address in the layer's field list. Ownership_Type and Parcel_URL exist and are deliberately not listed, because the owner classifier would read Ownership_Type as an owner column. Searchable: Parcel_ID (e.g. 800000005), State_PID (county code plus parcel ID, e.g. 159800000005), Situs_Address (e.g. 123 EXAMPLE RD) and Legal_Description. 8,229 of the 11,461 rows carry a situs address. Assessed, land and improvement values, classification code, deeded acres, sale date and sale value are carried. CORS reflects the request Origin (Access-Control-Allow-Origin echoed back, credentials true) and maxRecordCount is 2000. The layer states no license; its description says the data is compiled for official, internal use by the State of Nebraska. Owner search is available only through the county's Beacon property search, which is not a REST layer and is not registered. The parcel-search host is the one the Nebraska Department of Revenue's county contact and parcel search list gives for the county (read 2026-12-19). Verified live 2026-12-19: County_ID='159' AND Parcel_ID<>'' returned rows (first Parcel_ID 800000005).",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "ne-platte",
+      "state": "NE",
+      "stateName": "Nebraska",
+      "stateSlug": "nebraska",
+      "county": "Platte",
+      "countySlug": "platte-county",
+      "countyFips": "31141",
+      "ownerFieldNote": {
+        "body": "Platte County's parcels are published only through Nebraska's statewide parcel layer, which carries the parcel ID, situs address, legal description and assessed values but no owner name and no owner mailing address. Search by address or parcel ID here. Owner records are on the county assessor's gWorks property search.",
+        "source": {
+          "label": "Platte County property search (gWorks)",
+          "url": "https://platte.gworks.com/"
+        }
+      },
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        }
+      },
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "StatewideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "State_PID",
+              "label": "State Parcel ID (county code + parcel ID)",
+              "searchable": true
+            },
+            {
+              "name": "Situs_Address",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "Ph_City",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "Legal_Description",
+              "label": "Legal Description",
+              "searchable": true
+            },
+            {
+              "name": "Total_Assessed_Value",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "Land_Value",
+              "label": "Land Value",
+              "searchable": false
+            },
+            {
+              "name": "Improvements_Value",
+              "label": "Improvements Value",
+              "searchable": false
+            },
+            {
+              "name": "Classification_Code",
+              "label": "Property Classification Code",
+              "searchable": false
+            },
+            {
+              "name": "Acres_Deeded",
+              "label": "Deeded Acres",
+              "searchable": false
+            }
+          ],
+          "scopeWhere": "County_ID='141'",
+          "sampleQuery": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0/query?where=County_ID%3D%27141%27%20AND%20Parcel_ID%3C%3E%27%27%20AND%20UPPER(Situs_Address)%20LIKE%20%27%2512%20AVE%25%27&outFields=State_PID,Parcel_ID,Situs_Address,Ph_Full_Address,Total_Assessed_Value&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://www.nebraskamap.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-19",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Platte County Assessor (statewide layer compiled by the Nebraska Office of the CIO)",
+        "url": "https://platte.gworks.com/",
+        "email": null
+      },
+      "notes": "Platte County, Nebraska (county seat Columbus; FIPS 31141) has no county-run public REST parcel layer with attributes that we found. Its parcels are carried on Nebraska's statewide StatewideParcelsExternal MapServer layer 0 (StatewideParcels) at giscat.ne.gov, which the Office of the Chief Information Officer compiles from each county's CAMA and GIS data. Scope with County_ID='141' (the three-digit county code): 19,851 of the layer's rows on 2026-12-19, of which 40 are polygons with blank attributes (Parcel_ID=''); add AND Parcel_ID<>'' to skip them, as the sample query does. There is no owner name and no owner mailing address in the layer's field list. Ownership_Type and Parcel_URL exist and are deliberately not listed, because the owner classifier would read Ownership_Type as an owner column. Searchable: Parcel_ID (e.g. 710000014), State_PID (county code plus parcel ID, e.g. 141710000014), Situs_Address (e.g. 123 EXAMPLE RD) and Legal_Description. 10,603 of the 19,851 rows carry a situs address. Assessed, land and improvement values, classification code, deeded acres, sale date and sale value are carried. CORS reflects the request Origin (Access-Control-Allow-Origin echoed back, credentials true) and maxRecordCount is 2000. The layer states no license; its description says the data is compiled for official, internal use by the State of Nebraska. Owner search is available only through the county's gWorks property search (platte.gworks.com), which is not a REST layer and is not registered. The parcel-search host is the one the Nebraska Department of Revenue's county contact and parcel search list gives for the county (read 2026-12-19). Verified live 2026-12-19: County_ID='141' AND Parcel_ID<>'' returned rows (first Parcel_ID 710000014).",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "ne-otoe",
+      "state": "NE",
+      "stateName": "Nebraska",
+      "stateSlug": "nebraska",
+      "county": "Otoe",
+      "countySlug": "otoe-county",
+      "countyFips": "31131",
+      "ownerFieldNote": {
+        "body": "Otoe County's parcels are published only through Nebraska's statewide parcel layer, which carries the parcel ID, situs address, legal description and assessed values but no owner name and no owner mailing address. Search by address or parcel ID here. Owner records are on the county assessor's gWorks property search.",
+        "source": {
+          "label": "Otoe County property search (gWorks)",
+          "url": "https://otoe.gworks.com/"
+        }
+      },
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        }
+      },
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "StatewideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "State_PID",
+              "label": "State Parcel ID (county code + parcel ID)",
+              "searchable": true
+            },
+            {
+              "name": "Situs_Address",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "Ph_City",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "Legal_Description",
+              "label": "Legal Description",
+              "searchable": true
+            },
+            {
+              "name": "Total_Assessed_Value",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "Land_Value",
+              "label": "Land Value",
+              "searchable": false
+            },
+            {
+              "name": "Improvements_Value",
+              "label": "Improvements Value",
+              "searchable": false
+            },
+            {
+              "name": "Classification_Code",
+              "label": "Property Classification Code",
+              "searchable": false
+            },
+            {
+              "name": "Acres_Deeded",
+              "label": "Deeded Acres",
+              "searchable": false
+            }
+          ],
+          "scopeWhere": "County_ID='131'",
+          "sampleQuery": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0/query?where=County_ID%3D%27131%27%20AND%20Parcel_ID%3C%3E%27%27%20AND%20UPPER(Situs_Address)%20LIKE%20%27%25S%206TH%20ST%25%27&outFields=State_PID,Parcel_ID,Situs_Address,Ph_Full_Address,Total_Assessed_Value&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://www.nebraskamap.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-19",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Otoe County Assessor (statewide layer compiled by the Nebraska Office of the CIO)",
+        "url": "https://otoe.gworks.com/",
+        "email": null
+      },
+      "notes": "Otoe County, Nebraska (county seat Nebraska City; FIPS 31131) has no county-run public REST parcel layer with attributes that we found. Its parcels are carried on Nebraska's statewide StatewideParcelsExternal MapServer layer 0 (StatewideParcels) at giscat.ne.gov, which the Office of the Chief Information Officer compiles from each county's CAMA and GIS data. Scope with County_ID='131' (the three-digit county code): 12,548 of the layer's rows on 2026-12-19, of which 78 are polygons with blank attributes (Parcel_ID=''); add AND Parcel_ID<>'' to skip them, as the sample query does. There is no owner name and no owner mailing address in the layer's field list. Ownership_Type and Parcel_URL exist and are deliberately not listed, because the owner classifier would read Ownership_Type as an owner column. Searchable: Parcel_ID (e.g. 000101000), State_PID (county code plus parcel ID, e.g. 131101000), Situs_Address (e.g. 123 EXAMPLE RD) and Legal_Description. 12,455 of the 12,548 rows carry a situs address. Assessed, land and improvement values, classification code, deeded acres, sale date and sale value are carried. CORS reflects the request Origin (Access-Control-Allow-Origin echoed back, credentials true) and maxRecordCount is 2000. The layer states no license; its description says the data is compiled for official, internal use by the State of Nebraska. Owner search is available only through the county's gWorks property search (otoe.gworks.com), which is not a REST layer and is not registered. The parcel-search host is the one the Nebraska Department of Revenue's county contact and parcel search list gives for the county (read 2026-12-19). Verified live 2026-12-19: County_ID='131' AND Parcel_ID<>'' returned rows (first Parcel_ID 000101000).",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "ne-lincoln",
+      "state": "NE",
+      "stateName": "Nebraska",
+      "stateSlug": "nebraska",
+      "county": "Lincoln",
+      "countySlug": "lincoln-county",
+      "countyFips": "31111",
+      "ownerFieldNote": {
+        "body": "Lincoln County's parcels are published only through Nebraska's statewide parcel layer, which carries the parcel ID, situs address, legal description and assessed values but no owner name and no owner mailing address. Search by address or parcel ID here. Owner records are on the county assessor's gWorks property search.",
+        "source": {
+          "label": "Lincoln County property search (gWorks)",
+          "url": "https://lincoln.gworks.com/"
+        }
+      },
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        }
+      },
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "StatewideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "State_PID",
+              "label": "State Parcel ID (county code + parcel ID)",
+              "searchable": true
+            },
+            {
+              "name": "Situs_Address",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "Ph_City",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "Legal_Description",
+              "label": "Legal Description",
+              "searchable": true
+            },
+            {
+              "name": "Total_Assessed_Value",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "Land_Value",
+              "label": "Land Value",
+              "searchable": false
+            },
+            {
+              "name": "Improvements_Value",
+              "label": "Improvements Value",
+              "searchable": false
+            },
+            {
+              "name": "Classification_Code",
+              "label": "Property Classification Code",
+              "searchable": false
+            },
+            {
+              "name": "Acres_Deeded",
+              "label": "Deeded Acres",
+              "searchable": false
+            }
+          ],
+          "scopeWhere": "County_ID='111'",
+          "sampleQuery": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0/query?where=County_ID%3D%27111%27%20AND%20Parcel_ID%3C%3E%27%27%20AND%20UPPER(Situs_Address)%20LIKE%20%27%25RODEO%20RD%25%27&outFields=State_PID,Parcel_ID,Situs_Address,Ph_Full_Address,Total_Assessed_Value&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://www.nebraskamap.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-19",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Lincoln County Assessor (statewide layer compiled by the Nebraska Office of the CIO)",
+        "url": "https://lincoln.gworks.com/",
+        "email": null
+      },
+      "notes": "Lincoln County, Nebraska (county seat North Platte; FIPS 31111) has no county-run public REST parcel layer with attributes that we found. Its parcels are carried on Nebraska's statewide StatewideParcelsExternal MapServer layer 0 (StatewideParcels) at giscat.ne.gov, which the Office of the Chief Information Officer compiles from each county's CAMA and GIS data. Scope with County_ID='111' (the three-digit county code): 23,404 of the layer's rows on 2026-12-19, of which 94 are polygons with blank attributes (Parcel_ID=''); add AND Parcel_ID<>'' to skip them, as the sample query does. There is no owner name and no owner mailing address in the layer's field list. Ownership_Type and Parcel_URL exist and are deliberately not listed, because the owner classifier would read Ownership_Type as an owner column. Searchable: Parcel_ID (e.g. 0000010.00), State_PID (county code plus parcel ID, e.g. 1110000010.00), Situs_Address (e.g. 123 EXAMPLE RD) and Legal_Description. 14,772 of the 23,404 rows carry a situs address. Assessed, land and improvement values, classification code, deeded acres, sale date and sale value are carried. CORS reflects the request Origin (Access-Control-Allow-Origin echoed back, credentials true) and maxRecordCount is 2000. The layer states no license; its description says the data is compiled for official, internal use by the State of Nebraska. Owner search is available only through the county's gWorks property search (lincoln.gworks.com), which is not a REST layer and is not registered. The parcel-search host is the one the Nebraska Department of Revenue's county contact and parcel search list gives for the county (read 2026-12-19). Verified live 2026-12-19: County_ID='111' AND Parcel_ID<>'' returned rows (first Parcel_ID 0000010.00).",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "ne-washington",
+      "state": "NE",
+      "stateName": "Nebraska",
+      "stateSlug": "nebraska",
+      "county": "Washington",
+      "countySlug": "washington-county",
+      "countyFips": "31177",
+      "ownerFieldNote": {
+        "body": "Washington County's parcels are published only through Nebraska's statewide parcel layer, which carries the parcel ID, situs address, legal description and assessed values but no owner name and no owner mailing address. Search by address or parcel ID here. Owner records are on the county assessor's Beacon property search.",
+        "source": {
+          "label": "Washington County property search (Beacon)",
+          "url": "https://beacon.schneidercorp.com/Application.aspx?App=WashingtonCountyNE&PageType=Search"
+        }
+      },
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        }
+      },
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "StatewideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "State_PID",
+              "label": "State Parcel ID (county code + parcel ID)",
+              "searchable": true
+            },
+            {
+              "name": "Situs_Address",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "Ph_City",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "Legal_Description",
+              "label": "Legal Description",
+              "searchable": true
+            },
+            {
+              "name": "Total_Assessed_Value",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "Land_Value",
+              "label": "Land Value",
+              "searchable": false
+            },
+            {
+              "name": "Improvements_Value",
+              "label": "Improvements Value",
+              "searchable": false
+            },
+            {
+              "name": "Classification_Code",
+              "label": "Property Classification Code",
+              "searchable": false
+            },
+            {
+              "name": "Acres_Deeded",
+              "label": "Deeded Acres",
+              "searchable": false
+            }
+          ],
+          "scopeWhere": "County_ID='177'",
+          "sampleQuery": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0/query?where=County_ID%3D%27177%27%20AND%20Parcel_ID%3C%3E%27%27%20AND%20UPPER(Situs_Address)%20LIKE%20%27%25CO%20RD%209%25%27&outFields=State_PID,Parcel_ID,Situs_Address,Ph_Full_Address,Total_Assessed_Value&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://www.nebraskamap.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-19",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Washington County Assessor (statewide layer compiled by the Nebraska Office of the CIO)",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?App=WashingtonCountyNE&PageType=Search",
+        "email": null
+      },
+      "notes": "Washington County, Nebraska (county seat Blair; FIPS 31177) has no county-run public REST parcel layer with attributes that we found. Its parcels are carried on Nebraska's statewide StatewideParcelsExternal MapServer layer 0 (StatewideParcels) at giscat.ne.gov, which the Office of the Chief Information Officer compiles from each county's CAMA and GIS data. Scope with County_ID='177' (the three-digit county code): 13,248 of the layer's rows on 2026-12-19, of which 85 are polygons with blank attributes (Parcel_ID=''); add AND Parcel_ID<>'' to skip them, as the sample query does. There is no owner name and no owner mailing address in the layer's field list. Ownership_Type and Parcel_URL exist and are deliberately not listed, because the owner classifier would read Ownership_Type as an owner column. Searchable: Parcel_ID (e.g. 890000014), State_PID (county code plus parcel ID, e.g. 177890000014), Situs_Address (e.g. 123 EXAMPLE RD) and Legal_Description. 8,782 of the 13,248 rows carry a situs address. Assessed, land and improvement values, classification code, deeded acres, sale date and sale value are carried. CORS reflects the request Origin (Access-Control-Allow-Origin echoed back, credentials true) and maxRecordCount is 2000. The layer states no license; its description says the data is compiled for official, internal use by the State of Nebraska. Owner search is available only through the county's Beacon property search, which is not a REST layer and is not registered. The parcel-search host is the one the Nebraska Department of Revenue's county contact and parcel search list gives for the county (read 2026-12-19). Verified live 2026-12-19: County_ID='177' AND Parcel_ID<>'' returned rows (first Parcel_ID 890000014).",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "ne-richardson",
+      "state": "NE",
+      "stateName": "Nebraska",
+      "stateSlug": "nebraska",
+      "county": "Richardson",
+      "countySlug": "richardson-county",
+      "countyFips": "31147",
+      "ownerFieldNote": {
+        "body": "Richardson County's parcels are published only through Nebraska's statewide parcel layer, which carries the parcel ID, situs address, legal description and assessed values but no owner name and no owner mailing address. Search by address or parcel ID here. Owner records are on the county assessor's Beacon property search.",
+        "source": {
+          "label": "Richardson County property search (Beacon)",
+          "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1312&LayerID=44856&PageTypeID=2&PageID=17241"
+        }
+      },
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner-name column in its field list. The county's gWorks vendor server exposes only a parcel key and acreage, and only to a browser.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        },
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "Nebraska's statewide StatewideParcelsExternal layer, the only public REST layer carrying Phelps County attributes, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
+            "sourceUrl": "https://www.nebraskamap.gov/"
+          }
+        }
+      },
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "StatewideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "State_PID",
+              "label": "State Parcel ID (county code + parcel ID)",
+              "searchable": true
+            },
+            {
+              "name": "Situs_Address",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "Ph_City",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "Legal_Description",
+              "label": "Legal Description",
+              "searchable": true
+            },
+            {
+              "name": "Total_Assessed_Value",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "Land_Value",
+              "label": "Land Value",
+              "searchable": false
+            },
+            {
+              "name": "Improvements_Value",
+              "label": "Improvements Value",
+              "searchable": false
+            },
+            {
+              "name": "Classification_Code",
+              "label": "Property Classification Code",
+              "searchable": false
+            },
+            {
+              "name": "Acres_Deeded",
+              "label": "Deeded Acres",
+              "searchable": false
+            }
+          ],
+          "scopeWhere": "County_ID='147'",
+          "sampleQuery": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0/query?where=County_ID%3D%27147%27%20AND%20Parcel_ID%3C%3E%27%27%20AND%20UPPER(Situs_Address)%20LIKE%20%27%25631%20BLVD%25%27&outFields=State_PID,Parcel_ID,Situs_Address,Ph_Full_Address,Total_Assessed_Value&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://www.nebraskamap.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-19",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Richardson County Assessor (statewide layer compiled by the Nebraska Office of the CIO)",
+        "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1312&LayerID=44856&PageTypeID=2&PageID=17241",
+        "email": null
+      },
+      "notes": "Richardson County, Nebraska (county seat Falls City; FIPS 31147) has no county-run public REST parcel layer with attributes that we found. Its parcels are carried on Nebraska's statewide StatewideParcelsExternal MapServer layer 0 (StatewideParcels) at giscat.ne.gov, which the Office of the Chief Information Officer compiles from each county's CAMA and GIS data. Scope with County_ID='147' (the three-digit county code): 9,616 of the layer's rows on 2026-12-19, of which 68 are polygons with blank attributes (Parcel_ID=''); add AND Parcel_ID<>'' to skip them, as the sample query does. There is no owner name and no owner mailing address in the layer's field list. Ownership_Type and Parcel_URL exist and are deliberately not listed, because the owner classifier would read Ownership_Type as an owner column. Searchable: Parcel_ID (e.g. 740000063), State_PID (county code plus parcel ID, e.g. 147740000063), Situs_Address (e.g. 123 EXAMPLE RD) and Legal_Description. 1,141 of the 9,616 rows carry a situs address. Assessed, land and improvement values, classification code, deeded acres, sale date and sale value are carried. CORS reflects the request Origin (Access-Control-Allow-Origin echoed back, credentials true) and maxRecordCount is 2000. The layer states no license; its description says the data is compiled for official, internal use by the State of Nebraska. Owner search is available only through the county's Beacon property search, which is not a REST layer and is not registered. The county's map viewer is hosted by Equator Studios (gis.equatorstudios.com/nebraska_richardson/); it is not registered either. The parcel-search host is the one the Nebraska Department of Revenue's county contact and parcel search list gives for the county (read 2026-12-19). Verified live 2026-12-19: County_ID='147' AND Parcel_ID<>'' returned rows (first Parcel_ID 740000063).",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "ne-cass",
+      "state": "NE",
+      "stateName": "Nebraska",
+      "stateSlug": "nebraska",
+      "county": "Cass",
+      "countySlug": "cass-county",
+      "countyFips": "31025",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services3.arcgis.com/oIhWXTph9P1clNT3/arcgis/rest/services/Tax_Parcels_(Cass_County)/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OwnerName1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "OwnerName2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "SitusAddress",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "FullSitusAddress",
+              "label": "Site Address (full, with city and ZIP)",
+              "searchable": true
+            },
+            {
+              "name": "SitusNumber",
+              "label": "Site House Number",
+              "searchable": false
+            },
+            {
+              "name": "SitusStreet",
+              "label": "Site Street Name",
+              "searchable": false
+            },
+            {
+              "name": "SitusStreetType",
+              "label": "Site Street Type",
+              "searchable": false
+            },
+            {
+              "name": "SitusCity",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "SitusZipcode",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OwnerAddress1",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "OwnerAddress2",
+              "label": "Owner Mailing Address Line 2",
+              "searchable": false
+            },
+            {
+              "name": "OwnerCity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OwnerState",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OwnerZip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "LegalAcres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "PropertyValue",
+              "label": "Property Value",
+              "searchable": false
+            },
+            {
+              "name": "SaleDate",
+              "label": "Sale Date",
+              "searchable": false
+            },
+            {
+              "name": "SaleAmount",
+              "label": "Sale Price",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services3.arcgis.com/oIhWXTph9P1clNT3/arcgis/rest/services/Tax_Parcels_(Cass_County)/FeatureServer/0/query?where=UPPER(OwnerName1)+LIKE+UPPER('%25SMITH%25')&outFields=PID,OwnerName1,SitusAddress,OwnerAddress1,OwnerCity&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=a1ddbaeeaa7548fc8a1b5df222fc922e",
+          "status": "live",
+          "lastVerified": "2026-12-19",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Cass County Assessor, Cass County GIS",
+        "url": "https://gis-cass.hub.arcgis.com/",
+        "email": null
+      },
+      "notes": "Cass County, Nebraska (county seat Plattsmouth; FIPS 31025). Served by the county's own ArcGIS Online feature service Tax_Parcels_(Cass_County) FeatureServer layer 0 ('Parcels'), published by the county GIS account CassNEGIS as the public item 'Tax Parcels (Cass County, NE)', last modified 2025-12-23. Verified 2026-12-19: 20,484 rows; owner OwnerName1 on 20,402 rows, with OwnerName2; the owner mailing address is OwnerAddress1 and OwnerAddress2 with OwnerCity, OwnerState and OwnerZip (OwnerAddress1 on 20,370 rows; 1,057 rows read a state other than NE, so it is the owner's address, not the situs); the situs is SitusNumber, SitusStreet and SitusStreetType with SitusCity and SitusZipcode, composed in SitusAddress (13,620 rows) and FullSitusAddress; the parcel id is PID (an exact query returns 1 row, for example 130000027). LegalAcres, PropertyValue, LandValue, SaleDate (15,781 rows, the newest 2026-12-16) and SaleAmount are carried. UPPER(OwnerName1) LIKE '%SMITH%' returns 113. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin. License: the item is public and its licence text is empty, and the service has no copyright text, so license is unknown. Informational only and not a legal record: verify with the Cass County Assessor.",
+      "addedAt": "2026-12-19"
     }
   ]
 }

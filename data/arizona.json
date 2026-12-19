@@ -2,7 +2,7 @@
   "stateSlug": "arizona",
   "stateName": "Arizona",
   "stateAbbrev": "AZ",
-  "lastUpdated": "2026-11-13",
+  "lastUpdated": "2026-12-19",
   "counties": [
     {
       "id": "az-maricopa",
@@ -150,6 +150,29 @@
         "email": null
       },
       "notes": "Pinal County, Arizona (FIPS 04021; Florence is the county seat; Casa Grande, Maricopa, Queen Creek, Apache Junction and Eloy lie inside it). Re-pointed on 2026-11-13 to the county's own ArcGIS server: gis.pinal.gov, TaxParcels FeatureServer layer 3 ('TaxParcels', layer name as served). The previous host, rogue.casagrandeaz.gov (the City of Casa Grande's ArcGIS server, which had mirrored the county's parcels), is retired: it now redirects to the city's homepage. Verified live 2026-11-13, anonymous and without a token: 288,912 parcel rows; maxRecordCount 2000 with pagination (resultOffset answered); capabilities Query only; the server echoes the request Origin in Access-Control-Allow-Origin; LASTUPDATE maximum 2026-11-10. The layer's 68 fields include OBJECTID, PARCELID, BUILDING, UNIT, CVTTXCD, CVTTXDSCRP, SCHLTXCD, SCHLDSCRP, USECD, USEDSCRP, NGHBRHDCD, CLASSCD, CLASSDSCRP, SITEADDRESS, PRPRTYDSCRP, CNVYNAME, OWNERNME1, OWNERNME2, PSTLADDRESS, PSTLCITY, PSTLSTATE, PSTLZIP5, PSTLZIP4, valuation and tax fields, SALEDATE, SALEPRICE and LASTUPDATE. Field names are the short forms the county used before its September 2026 rename (PARCELID, OWNERNME1, SITEADDRESS, CLASSCD); this layer never carried the long-form names (Parcel_Identification_Number, First_Owner_Name) that the Casa Grande copy briefly used, and it has no lowest-parcel-id column. Owner names (OWNERNME1, OWNERNME2) and the owner mailing address (PSTLADDRESS, PSTLCITY, PSTLSTATE, PSTLZIP5, PSTLZIP4) are published. SITEADDRESS carries city, state and ZIP in one string (e.g. 123 EXAMPLE RD ARIZONA CITY, AZ 85123). PARCELID is a 9-digit numeric string, stored as text, so a prefix match such as LIKE '302%' returns nothing and the sample query keeps the leading wildcard (LIKE '%302%'); a where=1=1 probe returns a placeholder row with PARCELID 'NAP', which is still a valid features array. The layer holds redundant geometry where several condominium units sit on one tax parcel, so a parcel id can repeat. The coordinate system is NAD 1983 State Plane Arizona Central, international feet. The layer publishes no license or terms text of its own. The county's older hostname gismaps.pinalcountyaz.gov was not externally accessible when last checked (before 2026-10-03)."
+    },
+    {
+      "id": "az-yavapai",
+      "state": "AZ",
+      "stateName": "Arizona",
+      "stateSlug": "arizona",
+      "county": "Yavapai",
+      "countySlug": "yavapai-county",
+      "countyFips": "04025",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Yavapai County Assessor's Office",
+        "url": "https://www.yavapaiaz.gov/Mapping-and-Properties/Assessors-Office",
+        "email": null
+      },
+      "notes": "Yavapai County, Arizona (county seat Prescott; FIPS 04025) has no ArcGIS REST parcel layer we can use as of 2026-12-19. The county's GIS REST host answers automated requests with a bot challenge (HTTP 403), so no layer can be read or verified from our servers and nothing is registered. Parcel and owner records are available from the county assessor's office.",
+      "addedAt": "2026-12-19",
+      "coverage": {
+        "reason": "technical",
+        "summary": "Yavapai County's GIS REST host answers our requests with a bot challenge (HTTP 403), so we can't serve it and don't index it. Use the county assessor's pages, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-19"
+      }
     }
   ]
 }

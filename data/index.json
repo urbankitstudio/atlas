@@ -1,11 +1,11 @@
 {
   "version": "0.3.0",
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-19",
   "totals": {
     "states": 51,
-    "counties": 603,
-    "endpoints": 564,
-    "countiesWithEndpoint": 535,
+    "counties": 622,
+    "endpoints": 575,
+    "countiesWithEndpoint": 546,
     "countiesUnprobeable": 1
   },
   "states": [
@@ -29,7 +29,7 @@
       "slug": "arizona",
       "name": "Arizona",
       "abbrev": "AZ",
-      "countyCount": 3,
+      "countyCount": 4,
       "endpointCount": 3,
       "populated": true
     },
@@ -125,7 +125,7 @@
       "slug": "indiana",
       "name": "Indiana",
       "abbrev": "IN",
-      "countyCount": 14,
+      "countyCount": 15,
       "endpointCount": 5,
       "populated": true
     },
@@ -133,7 +133,7 @@
       "slug": "iowa",
       "name": "Iowa",
       "abbrev": "IA",
-      "countyCount": 4,
+      "countyCount": 6,
       "endpointCount": 3,
       "populated": true
     },
@@ -141,7 +141,7 @@
       "slug": "kansas",
       "name": "Kansas",
       "abbrev": "KS",
-      "countyCount": 2,
+      "countyCount": 4,
       "endpointCount": 2,
       "populated": true
     },
@@ -189,7 +189,7 @@
       "slug": "michigan",
       "name": "Michigan",
       "abbrev": "MI",
-      "countyCount": 10,
+      "countyCount": 11,
       "endpointCount": 5,
       "populated": true
     },
@@ -229,8 +229,8 @@
       "slug": "nebraska",
       "name": "Nebraska",
       "abbrev": "NE",
-      "countyCount": 4,
-      "endpointCount": 4,
+      "countyCount": 13,
+      "endpointCount": 13,
       "populated": true
     },
     {
@@ -357,7 +357,7 @@
       "slug": "texas",
       "name": "Texas",
       "abbrev": "TX",
-      "countyCount": 20,
+      "countyCount": 21,
       "endpointCount": 19,
       "populated": true
     },
@@ -389,8 +389,8 @@
       "slug": "washington",
       "name": "Washington",
       "abbrev": "WA",
-      "countyCount": 8,
-      "endpointCount": 7,
+      "countyCount": 9,
+      "endpointCount": 8,
       "populated": true
     },
     {
@@ -405,8 +405,8 @@
       "slug": "wisconsin",
       "name": "Wisconsin",
       "abbrev": "WI",
-      "countyCount": 5,
-      "endpointCount": 5,
+      "countyCount": 6,
+      "endpointCount": 6,
       "populated": true
     },
     {

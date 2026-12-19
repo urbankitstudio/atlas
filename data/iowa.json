@@ -2,7 +2,7 @@
   "stateSlug": "iowa",
   "stateName": "Iowa",
   "stateAbbrev": "IA",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-19",
   "counties": [
     {
       "id": "ia-johnson",
@@ -218,6 +218,52 @@
       },
         "notes": "Linn County, Iowa (FIPS 19113; Cedar Rapids, Marion, Hiawatha, Robins and Mount Vernon lie inside it). Served by the county's Open Data program on ArcGIS Online: the Real Estate Parcel item (7c99f1a69ce14bdbaed102439cadc70e, public, owner lc.ago.user, last modified 2026-12-11), FeatureServer layer 0 'RealEstateParcel', on the county's hub opendata-linncounty-gis.opendata.arcgis.com. Verified 2026-12-13: 105,958 parcels; GPN (the parcel number) on all of them, and an exact GPN query returned 1 row. OwnerDeed (the deed holder) is non-blank on 105,837; OwnerContract (a contract buyer) on 917 and is not listed; OwnerType reads DEED on 104,922, CONTRACT on 915 and is null on 121 (the parcels with no owner). OwnerAddress, OwnerCity, OwnerState and OwnerZip (the owner's mailing address) are non-blank on 105,837 to 105,829; OwnerAttention (an attention line, on 8,566) is not listed. SitusAddress is non-blank on 94,213, with SitusCity and SitusZip (91,108). UPPER(OwnerDeed) LIKE '%SMITH%' returns 740; UPPER(SitusAddress) LIKE '%MAIN%' 739. 49 owner values contain the word PROTECTED and every one read is an LLC's protected series, not a withheld marker. Also carries the legal description, class, assessed total (ValueAssessedTotal), acres and the assessor's links; the exemption columns (Exemption, ValueExempt*, ExemptionAcres), the taxable values, the tax bills and the earlier years' values are not listed. maxRecordCount 2000 with pagination; native spatial reference Web Mercator (wkid 102100), so a point query passes inSR=4326; CORS answers '*'. Terms: the item's licence reads 'No person shall sell, give, reproduce, or receive for the purpose of selling or offering for sale, any portion of the data provided herein. Linn County makes every effort to produce and publish the most current and accurate information possible. Linn County assumes no liability whatsoever associated with the use or misuse of such data, and disclaims any representation or warranty as to the accuracy and currency of the data.' We asked the county GIS on 2026-11-28 whether a per-lookup service that shows one parcel at a time and keeps no copy fits that licence. On 2026-12-02 its GIS Manager answered: 'Linn County provides GIS data through our Open Data program so that current information can be used to benefit the community. Based on your description, your proposed use is consistent with that intent.' The reply is the county's consent to that use, and the endpoint's license is restricted for anyone else. No copy of the dataset is kept and none is offered for download. Informational only, not a survey: verify with the Linn County Assessor.",
       "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ia-audubon",
+      "state": "IA",
+      "stateName": "Iowa",
+      "stateSlug": "iowa",
+      "county": "Audubon",
+      "countySlug": "audubon-county",
+      "countyFips": "19009",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Audubon County Assessor",
+        "url": "https://www.auduboncountyia.gov/county-information/assessor.aspx",
+        "email": null
+      },
+      "notes": "Audubon County, Iowa (county seat Audubon; FIPS 19009) has no public ArcGIS REST parcel layer we can use as of 2026-12-19. The county's parcel and owner search is a Beacon (Schneider Geospatial) property site, which refuses automated access, so it is not queried and not registered. The only statewide layer that carries Audubon County, Iowa_Parcels_2017, is deprecated and its owner names are about nine years old, so it is not registered either. Parcel and owner records are available from the county assessor's office.",
+      "addedAt": "2026-12-19",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Audubon County publishes parcels only through a Beacon site that refuses automated access, and Iowa's statewide parcel layer is deprecated, with owner data about nine years old, so we don't index it. Contact the assessor, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-19"
+      }
+    },
+    {
+      "id": "ia-harrison",
+      "state": "IA",
+      "stateName": "Iowa",
+      "stateSlug": "iowa",
+      "county": "Harrison",
+      "countySlug": "harrison-county",
+      "countyFips": "19085",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Harrison County Assessor",
+        "url": "https://harrisoncounty.iowa.gov/assessor/",
+        "email": null
+      },
+      "notes": "Harrison County, Iowa (county seat Logan; FIPS 19085) has no public ArcGIS REST parcel layer we can use as of 2026-12-19. The county's parcel and owner search is a Beacon (Schneider Geospatial) property site, which refuses automated access, so it is not queried and not registered. The only statewide layer that carries Harrison County, Iowa_Parcels_2017, is deprecated and its owner names are about nine years old, so it is not registered either. Parcel and owner records are available from the county assessor's office.",
+      "addedAt": "2026-12-19",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Harrison County publishes parcels only through a Beacon site that refuses automated access, and Iowa's statewide parcel layer is deprecated, with owner data about nine years old, so we don't index it. Contact the assessor, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-19"
+      }
     }
   ]
 }

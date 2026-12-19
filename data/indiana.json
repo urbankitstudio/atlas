@@ -2,7 +2,7 @@
   "stateSlug": "indiana",
   "stateName": "Indiana",
   "stateAbbrev": "IN",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-19",
   "counties": [
     {
       "id": "in-hamilton",
@@ -559,6 +559,29 @@
         "reason": "no-public-service",
         "summary": "Shelby County, Indiana publishes parcels through a ThinkGIS web map and has no public query service with owner names, so we don't index it. Search the county's ThinkGIS map, or request it and we'll tell you if that changes.",
         "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "in-lawrence",
+      "state": "IN",
+      "stateName": "Indiana",
+      "stateSlug": "indiana",
+      "county": "Lawrence",
+      "countySlug": "lawrence-county",
+      "countyFips": "18093",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Lawrence County Assessor",
+        "url": "https://lawrencecounty.in.gov/186/Assessor",
+        "email": null
+      },
+      "notes": "Lawrence County, Indiana (county seat Bedford; FIPS 18093) has no public ArcGIS REST parcel layer we can use as of 2026-12-19. The county's parcels are on a legacy vendor map (WTH) that has no REST or GeoServices interface, so nothing is registered. Parcel and owner records are available from the county assessor's office. Not to be confused with Lawrence County, Pennsylvania, which is a separate record.",
+      "addedAt": "2026-12-19",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Lawrence County publishes parcels only through a legacy vendor map, with no REST or GeoServices layer to query, so we don't index it. Contact the assessor, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-19"
       }
     }
   ]

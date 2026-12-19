@@ -2,7 +2,7 @@
   "stateSlug": "texas",
   "stateName": "Texas",
   "stateAbbrev": "TX",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-19",
   "counties": [
     {
       "id": "tx-harris",
@@ -972,6 +972,29 @@
       },
       "notes": "Johnson County, Texas (county seat Cleburne; FIPS 48251; the Johnson County Appraisal District (JCAD) appraises it). Served by the district's own ArcGIS Server on jcadgis.johnsoncad.com (ArcGIS 11.5): Public_Map_Parcels MapServer layer 1 'Parcels'. Verified 2026-12-14: 103,589 parcels; OwnerName on 102,380; Situs (one padded text line) on 102,379; ParcelID is the property id and GeoAccountNum the geographic id (an exact GeoAccountNum query returns 1 row); AppraisalYear 2026 on every row. The layer publishes no owner mailing address, so owner mailing lists cannot be built from it. UPPER(OwnerName) LIKE '%SMITH%' returns 852, and 850 after the confidential filter. Point queries with inSR=4326 return the parcel (native Texas North Central state plane, wkid 102738). maxRecordCount 2000 with pagination; CORS echoes the request Origin. The district's ArcGIS Online copy (JohnsonCADWebService) has blank owner, mailing and situs fields on every row, and its public proxy item fails to authenticate, so neither is used. Withheld owners: Texas Tax Code section 25.025 lets protected persons have their information withheld from appraisal records. JCAD marks those accounts with OwnerConf = 'Confidential Owner' (548 rows on 2026-12-14) but still publishes the name in OwnerName, so the registry's confidentialFlag (marker CONFIDENTIAL, which the cell 'Confidential Owner' contains) withholds every row whose OwnerConf is not blank; the 1,206 rows with a null OwnerConf carry no owner. The sampleQuery excludes flagged rows with AND CAST(OwnerConf AS VARCHAR(255)) <> 'CONFIDENTIAL' AND OwnerConf IN (''), where the IN clause does the work (measured 2026-12-14 on this layer: 852 owners match SMITH, 850 survive it, and the 2 it drops carry a CONFIDENTIAL OwnerConf); add the same clause to any query of your own. Terms: the district's property search terms (BIS Consultants) say its website and data 'shall not be used in connection with any commercial endeavors except for those that are specifically endorsed or approved', so paid lookups are paused (county-access floor) while we ask the district for written permission; the map viewer's disclaimer limits warranty only. Informational only, not a survey: verify details with the Johnson County Appraisal District.",
       "addedAt": "2026-12-14"
+    },
+    {
+      "id": "tx-jefferson",
+      "state": "TX",
+      "stateName": "Texas",
+      "stateSlug": "texas",
+      "county": "Jefferson",
+      "countySlug": "jefferson-county",
+      "countyFips": "48245",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Jefferson Central Appraisal District",
+        "url": "https://jcad.org/",
+        "email": null
+      },
+      "notes": "Jefferson County, Texas (county seat Beaumont; FIPS 48245) has no public ArcGIS REST parcel layer we can use as of 2026-12-19. The appraisal district offers its data only as a downloadable appraisal file, with no live REST or GeoServices layer to query, so nothing is registered. Parcel and owner records are available from the appraisal district.",
+      "addedAt": "2026-12-19",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Jefferson County's appraisal district publishes its parcel data only as a downloadable file, with no live REST layer to query, so we don't index it. Contact the appraisal district, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-19"
+      }
     }
   ]
 }

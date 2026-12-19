@@ -2,7 +2,7 @@
   "stateSlug": "michigan",
   "stateName": "Michigan",
   "stateAbbrev": "MI",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-19",
   "counties": [
     {
       "id": "mi-kent",
@@ -527,6 +527,29 @@
           "url": "https://www.geneseecountymi.gov/departments/gis/gis_data_pricing.php"
         },
         "checked": "2026-11-21"
+      }
+    },
+    {
+      "id": "mi-saginaw",
+      "state": "MI",
+      "stateName": "Michigan",
+      "stateSlug": "michigan",
+      "county": "Saginaw",
+      "countySlug": "saginaw-county",
+      "countyFips": "26145",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Saginaw County Equalization Department",
+        "url": "https://saginawcountymi.gov/departments/equalization/",
+        "email": null
+      },
+      "notes": "Saginaw County, Michigan (county seat Saginaw; FIPS 26145) has no public ArcGIS REST parcel layer we can use as of 2026-12-19. The county's map vendor (FETCH) disallows all crawlers in its robots.txt, so its map is not queried and not registered, and the area GIS authority sells its bulk parcel data. Parcel and owner records are available from the county equalization department.",
+      "addedAt": "2026-12-19",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Saginaw County's map vendor disallows all crawlers in its robots.txt, and the area GIS authority sells bulk parcel data, so we don't index it. Contact the county equalization department, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-19"
       }
     }
   ]

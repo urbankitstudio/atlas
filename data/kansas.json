@@ -2,7 +2,7 @@
   "stateSlug": "kansas",
   "stateName": "Kansas",
   "stateAbbrev": "KS",
-  "lastUpdated": "2026-11-21",
+  "lastUpdated": "2026-12-19",
   "counties": [
     {
       "id": "ks-shawnee",
@@ -93,6 +93,52 @@
       },
       "notes": "Sedgwick County, Kansas (FIPS 20173; county seat Wichita). Not Sedgwick County, Colorado: an ArcGIS Online web map titled 'Sedgwick County Assessor Map' belongs to the Colorado county. Served by the county GIS server's My Local Taxes parcel service (Map/Op_MyLocalTaxes_Cached_SP, layer 0 'Parcels'), the service behind the county's 'My Local Taxes 2025' viewer (gismaps.sedgwickcounty.org/tax/parcelviewer). The service text still says '2015 Tax Parcel service' but AssessmentYear is 2025 on 238,732 of 238,753 rows (2026 on none), so it carries the 2025 roll. Verified 2026-11-21: 238,753 rows; owner name (Owner) on 238,745 (null on 8); owner mailing address (Owner_madd, Owner_City, Owner_Stat, Owner_Zip) on 238,744; property address (Prop_Addr, Prop_City, Prop_zip) on 194,978 (82%). PIN is the 8-digit county parcel id (00589556); AIN is the appraiser number. Owner LIKE %SMITH% returns 1,869 rows; Prop_Addr LIKE %MAIN% 1,296; an exact PIN query returns 1; a point query inside PIN 00589556 (37.6811, -97.3387, downtown Wichita) returns it, while a point on a street right-of-way returns none. The layer also has legal description, land, improvement and total appraised and assessed values, land use, building details, sale year and validity, tax unit, specials and solid-waste fee. maxRecordCount 1000 with pagination; native spatial reference Kansas State Plane South feet, so a point query passes inSR=4326. CORS: the server reflects the request Origin. A web firewall fronts the server: on 2026-11-21 it answered 'Request Rejected' (an HTML page, HTTP 200) to where clauses containing <> with an empty string and to outStatistics queries, while LIKE, =, IS NULL and geometry queries passed. Build queries without <> '' (use LIKE '_%' for non-blank). The county's open-data Land Records parcels (services7.arcgis.com/McLat6HlPl45bNBv Sedgwick_County_Land_Records FeatureServer 4) carry ids and geometry only, no owner. License: no license text on the service; the county's GIS terms are a no-warranty disclaimer with an indemnity. Paid mailing lists paused: Kansas law (K.S.A. 45-230) bars selling or giving a list of names and addresses taken from public records for selling to the people listed, so owner mailing lists are paused on paid plans (county-access floor, 2026-11-21, as for Shawnee County); single-parcel lookups still work. Informational only, not a survey: verify with the Sedgwick County Appraiser. Credit Sedgwick County Geographic Information Services.",
       "addedAt": "2026-11-21"
+    },
+    {
+      "id": "ks-brown",
+      "state": "KS",
+      "stateName": "Kansas",
+      "stateSlug": "kansas",
+      "county": "Brown",
+      "countySlug": "brown-county",
+      "countyFips": "20013",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Brown County Appraiser",
+        "url": "https://brcoks.org/1210/Appraiser",
+        "email": null
+      },
+      "notes": "Brown County, Kansas (county seat Hiawatha; FIPS 20013) has no public ArcGIS REST parcel layer we can use as of 2026-12-19. The county's parcel search is a login page, so it needs an account and is not registered. The state's ORKA parcel service carries the county, but its host disallows all crawlers in its robots.txt, so it is not queried and not registered. Parcel and owner records are available from the county appraiser's office.",
+      "addedAt": "2026-12-19",
+      "coverage": {
+        "reason": "login-required",
+        "summary": "Brown County's parcel search is behind a login page, and the state's ORKA service host disallows all crawlers in its robots.txt, so we don't index it. Contact the county appraiser, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-19"
+      }
+    },
+    {
+      "id": "ks-sumner",
+      "state": "KS",
+      "stateName": "Kansas",
+      "stateSlug": "kansas",
+      "county": "Sumner",
+      "countySlug": "sumner-county",
+      "countyFips": "20191",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Sumner County Appraiser",
+        "url": "https://www.co.sumner.ks.us/departments/appraiser/index.php",
+        "email": null
+      },
+      "notes": "Sumner County, Kansas (county seat Wellington; FIPS 20191) has no public ArcGIS REST parcel layer we can use as of 2026-12-19. The county's parcel search is a login page, so it needs an account and is not registered, and the county sells its maps for a fee. Parcel and owner records are available from the county appraiser's office.",
+      "addedAt": "2026-12-19",
+      "coverage": {
+        "reason": "login-required",
+        "summary": "Sumner County's parcel search is behind a login page, and the county sells its maps for a fee, so we don't index it. Contact the county appraiser, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-19"
+      }
     }
   ]
 }

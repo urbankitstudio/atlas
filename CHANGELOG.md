@@ -1,5 +1,46 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.26 (2026-12-19)
+
+Eleven counties are added with an endpoint (three with owner names, eight on Nebraska's statewide layer with none) and
+eight are recorded without one. `totals` move from 603 counties, 564 endpoints and 535 counties with an endpoint to 622
+counties, 575 endpoints and 546 counties with an endpoint; 76 counties now ship without an endpoint (from 68). No type
+or function changed.
+
+- **Cass NE** (`ne-cass`, FIPS 31025) is the county's own ArcGIS Online parcel layer (`Tax_Parcels_(Cass_County)`
+  FeatureServer layer 0, 20,484 parcels, last modified 2025-12-23). It lists the owner name (`OwnerName1`,
+  `OwnerName2`), the owner's mailing address and the site address, and carries sale dates through 2026-12-16. Its
+  `license` is `unknown`: the public item has no licence text.
+- **Yakima WA** (`wa-yakima`, FIPS 53077) is the county's own `Assessor/Taxlots` layer 2 (99,260 parcels). **The
+  owner is split across columns**: `LAST_NAME` (with `FIRST_NAME`) on 75,629 rows when the owner is a person, and
+  `ORG_NAME` on 23,590 rows when the owner is an organization, with no row carrying both. A search on `LAST_NAME`
+  does not find organization-owned parcels; search those on `ORG_NAME`. `LAST_NAME` is declared first because
+  readers that take the first owner-matching field would otherwise search given names. It lists the mailing address
+  and the site address, and no sale date. Its `license` is `unknown`.
+- **Winnebago WI** (`wi-winnebago`, FIPS 55139) is the Wisconsin statewide V12 parcel layer
+  (`Wisconsin_Statewide_Parcels_DB` layer 0) scoped with `CONAME='WINNEBAGO'`, 80,772 parcels. It lists the owner
+  names (`OWNERNME1`, `OWNERNME2`), the full mailing address as one string (`PSTLADRESS`) and the site address. Its
+  `license` is `public` (the item reads "This data free for public consumption as of: 06/30/2026"), and the record
+  carries the item's credit line in `credit` and in `notes`: the Wisconsin State Cartographer's Office V12 project,
+  administered by the Wisconsin Land Information Program at the Department of Administration.
+- **Eight Nebraska counties are added on the statewide layer, with no owner** (`ne-saunders`, `ne-dodge`,
+  `ne-seward`, `ne-platte`, `ne-otoe`, `ne-lincoln`, `ne-washington`, `ne-richardson`; FIPS 31155, 31053, 31159,
+  31141, 31131, 31111, 31177 and 31147). Each is the `StatewideParcelsExternal` MapServer layer 0 scoped with
+  `County_ID`, exactly as `ne-phelps`: parcel id, site address, legal description and values, no owner name and no
+  owner mailing address (`capabilityOverrides` mark both `not_published`, and `ownerFieldNote` says where the county
+  keeps its owner records). Rows on 2026-12-19: Saunders 17,923, Dodge 21,049, Seward 11,461, Platte 19,851, Otoe
+  12,548, Lincoln 23,404, Washington 13,248 and Richardson 9,616 (only 1,141 of them with a site address). `license`
+  is `unknown`, as on Phelps.
+- **Eight counties are recorded without an endpoint**, each with a `coverage` block, a county office as its contact,
+  and a noindexed page: Audubon IA (`ia-audubon`, 19009) and Harrison IA (`ia-harrison`, 19085), `no-public-service`
+  (a Beacon site that refuses automated access, and a deprecated statewide layer with owners about nine years old);
+  Brown KS (`ks-brown`, 20013) and Sumner KS (`ks-sumner`, 20191), `login-required` (a login page, and for Brown a
+  state service host that disallows all crawlers); Jefferson TX (`tx-jefferson`, 48245), `no-public-service` (a
+  downloadable appraisal-district file only); Lawrence IN (`in-lawrence`, 18093), `no-public-service` (a legacy vendor
+  map with no REST layer); Yavapai AZ (`az-yavapai`, 04025), `technical` (the GIS REST host answers with a bot
+  challenge, HTTP 403); and Saginaw MI (`mi-saginaw`, 26145), `no-public-service` (the map vendor disallows all
+  crawlers, and the area GIS authority sells bulk data).
+
 ## 0.9.25 (2026-12-15)
 
 Three counties that told us no now carry `coverage.requestable: false`. `totals` do not move: 603 counties, 564

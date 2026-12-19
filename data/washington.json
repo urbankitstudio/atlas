@@ -2,7 +2,7 @@
   "stateSlug": "washington",
   "stateName": "Washington",
   "stateAbbrev": "WA",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-19",
   "counties": [
     {
       "id": "wa-king",
@@ -434,6 +434,127 @@
       "credit": "Jefferson County GIS. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Jefferson County does not attest to the accuracy of the data contained herein and makes no warranty with respect to its correctness or validity.",
       "notes": "Jefferson County, Washington (FIPS 53031; county seat Port Townsend; Port Hadlock, Chimacum, Quilcene, Brinnon, and the west end at Forks' edge) publishes its parcels from the county's own ArcGIS Server 10.91 at gisweb.jeffcowa.us. The record uses OpenData/OpenData MapServer layer 4 'Tax Parcels', the source of the county's open data item 'Public Parcels' (c0fa49b507ed4d57b9aa2dbc4314c4f0, owner JeffersonCountyWA, contentStatus public_authoritative, 'Data is updated nightly'); FeatureServer/4 on the same service is its twin. 32,830 rows on 2026-11-28; max(Down_Date) about 2026-11-27. PIN_STRING is the 9-digit text parcel number ('990700044'), PIN its integer. Owner_Name is non-blank on 32,083 rows, BUT the county replaces every individual's name with the literal 'INDIVIDUAL OWNER' (25,787 rows, exactly the rows with Owner_Type 'I'); business (B, 3,179), government (G, 2,322) and non-profit (N, 792) owners are named; 747 rows have no Owner_Type. UPPER(Owner_Name) LIKE UPPER('%SMITH%') counts 2. The atlas's redaction-marker rule does not read 'INDIVIDUAL OWNER' as a withheld value, so this record registers neither Owner_Name nor Owner_Type, so there is no owner search, no owner card and no owner billing for Jefferson. The all-fields views (Parcel Lookup, Find My Parcel Number and the GeoJSON converter) ask the county for every column and show them as the county publishes them under CC BY 4.0: Owner_Name (INDIVIDUAL OWNER on individuals' parcels, businesses and public owners named), Owner_Type, Owner_ID and Mailing_Line2. Mailing_Line2 is the owner's mailing city, state and ZIP only, so there is no owner mailing address. Situs_Addr non-blank on 20,396 rows; also land use, acres, legal description, certified market values, taxable value, last sale (REET, deed, price, date) and planning area. maxRecordCount 1000 with pagination; CORS reflects the caller's Origin. Terms: the item and its DCAT entry license the data under CC BY 4.0, with the county's accuracy disclaimer; the county GIS page adds an AS-IS website disclaimer. The county's 'Tax Parcel Viewer' web map item says 'For Internal County use only.', which is that web map, not the data. The county's terms do not cite RCW 42.56.070(8), unlike Clark and Snohomish. Verified live 2026-11-28: count, UPPER(Situs_Addr) LIKE '%MAIN%' returned 9 rows, PIN_STRING='990700044' returned exactly 1 row, and a point in Port Townsend returned parcel 989713601. Contact: the county GIS team through its GIS page (no role mailbox is published). Credit: Jefferson County GIS. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Jefferson County does not attest to the accuracy of the data contained herein and makes no warranty with respect to its correctness or validity.",
       "addedAt": "2026-11-28"
+    },
+    {
+      "id": "wa-yakima",
+      "state": "WA",
+      "stateName": "Washington",
+      "stateSlug": "washington",
+      "county": "Yakima",
+      "countySlug": "yakima-county",
+      "countyFips": "53077",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://maps.yakimacounty.us/server/rest/services/Assessor/Taxlots/FeatureServer/2",
+          "serviceType": "FeatureServer",
+          "layerIndex": 2,
+          "layerName": "Taxlots",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ASSESSOR_N",
+              "label": "Assessor Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "TAXLOT_N",
+              "label": "Taxlot Number (hyphenated)",
+              "searchable": true
+            },
+            {
+              "name": "LAST_NAME",
+              "label": "Owner Last Name",
+              "searchable": true
+            },
+            {
+              "name": "FIRST_NAME",
+              "label": "Owner First Name",
+              "searchable": true
+            },
+            {
+              "name": "MIDDLE_NAME",
+              "label": "Owner Middle Name",
+              "searchable": false
+            },
+            {
+              "name": "ORG_NAME",
+              "label": "Owner Organization Name (when the owner is an organization)",
+              "searchable": true
+            },
+            {
+              "name": "SITUS_ADDR",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "SITUS_CITY",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "SITUS_ZIP",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "MAILING_AD",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "MAILING_CI",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "MAILING_STATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "MAILING_ZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "ACRES",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "USE_CODE",
+              "label": "Land Use",
+              "searchable": false
+            },
+            {
+              "name": "MKT_LAND",
+              "label": "Market Land Value",
+              "searchable": false
+            },
+            {
+              "name": "MKT_IMPVT",
+              "label": "Market Improvement Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://maps.yakimacounty.us/server/rest/services/Assessor/Taxlots/FeatureServer/2/query?where=UPPER(LAST_NAME)+LIKE+UPPER('%25SMITH%25')&outFields=ASSESSOR_N,LAST_NAME,FIRST_NAME,ORG_NAME,SITUS_ADDR,MAILING_AD,MAILING_CI&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "unknown",
+          "licenseUrl": "https://maps.yakimacounty.us/portal/home/item.html?id=53dcc06ff47544488ba847b472b32366",
+          "status": "live",
+          "lastVerified": "2026-12-19",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Yakima County Assessor (with Yakima County GIS)",
+        "url": "https://yakimacounty.us/918/Parcel-Information",
+        "email": null
+      },
+      "notes": "Yakima County, Washington (county seat Yakima; FIPS 53077). Served by the county's own ArcGIS Enterprise on maps.yakimacounty.us: Assessor/Taxlots FeatureServer layer 2 ('Taxlots'). Verified 2026-12-19: 99,260 rows, all carrying tax year 2027 but 36. The owner is split across columns: LAST_NAME on 75,629 rows (with FIRST_NAME and MIDDLE_NAME) when the owner is a person, and ORG_NAME on 23,590 rows when the owner is an organization; 41 rows carry neither and no row carries both. A search on LAST_NAME therefore does not find organization-owned parcels, which are searched on ORG_NAME: UPPER(LAST_NAME) LIKE '%SMITH%' returns 391 and UPPER(ORG_NAME) LIKE '%SMITH%' returns 48. LAST_NAME is declared before FIRST_NAME and ORG_NAME because the site's owner-field classifier and the stdio MCP server search the first owner-matching field. The owner mailing address is MAILING_AD (99,219 rows) with MAILING_CI, MAILING_STATE and MAILING_ZIP; the situs is SITUS_ADDR (99,169 rows, 5,218 of them the placeholder 'UN-ASSIGNED') with SITUS_CITY and SITUS_ZIP; the parcel id is ASSESSOR_N, eleven digits (for example 11071211002; an exact query returns 1 row), and TAXLOT_N is the hyphenated form of it. ACRES, USE_CODE, market values and current-use values are carried; no sale date is published. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS echoes the request Origin. License: the layer carries no licence text, so license is unknown. Informational only and not a legal record: verify with the Yakima County Assessor.",
+      "addedAt": "2026-12-19"
     }
   ]
 }
