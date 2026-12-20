@@ -2,7 +2,7 @@
   "stateSlug": "colorado",
   "stateName": "Colorado",
   "stateAbbrev": "CO",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-20",
   "counties": [
     {
       "id": "co-denver",
@@ -1192,6 +1192,29 @@
       "notes": "Morgan County, Colorado (northeastern plains: Fort Morgan, Brush, Wiggins; FIPS 08087) is served by the Colorado OIT statewide parcel composite, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Morgan' to scope to Morgan County; the stored countyFips value is '87' (the layer keeps a county-only code, and for Morgan it has no leading zero: countyFips = '087' matches 0 rows, '87' matches all 15,956; Weld's is '123'). Same schema and endpoint as El Paso, Weld and Park counties. Verified 2026-12-13 with an Origin: https://urbankitstudio.com header, which the server echoed in Access-Control-Allow-Origin: countyName='Morgan' counts 15,956 rows, owner populated on 15,950 (99.96%), owner mailing address on 15,926 (99.8%) and situs address on 11,010 (69%), and an owner-name SMITH search matches 77 rows. No withheld-owner placeholder appears in owner. This is a state roll-up, not the county's own layer: every Morgan row carries dateReceived 3/27/2026, the day the state loaded the county's data, so ownership can trail the Assessor's live roll. The county's own website answered an automated request with HTTP 403 (CloudFront) on 2026-12-13 and was not read. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' A lookup returns one parcel at a time with the State named as the source and keeps no copy of the dataset. Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the attribution statement the State's service copyright text names as sufficient).",
       "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
       "addedAt": "2026-12-13"
+    },
+    {
+      "id": "co-saguache",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Saguache",
+      "countySlug": "saguache-county",
+      "countyFips": "08109",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Saguache County Assessor; San Luis Valley GIS/GPS Authority (publishes the county's parcel map)",
+        "url": "https://www.arcgis.com/home/item.html?id=ad2bf1585a494170b9578a4decf7ef0c",
+        "email": null
+      },
+      "notes": "Saguache County, Colorado (FIPS 08109). Colorado's statewide property tax parcel layer (gis.colorado.gov, Address_and_Parcel/Colorado_Public_Parcels FeatureServer layer 0), which this atlas uses for other Colorado counties, holds 14,388 Saguache County parcels (countyName = 'Saguache', data received 2026-05-05). Read 2026-12-19: the owner name is filled on every row and the owner mailing street on 13,258, but the site address fields (situsAdd, sitAddCty, sitAddZip) are empty on every row, so this atlas serves the other Colorado counties from that layer and leaves Saguache out, as it does Pueblo. The San Luis Valley GIS/GPS Authority's Saguache parcel layer (services1.arcgis.com, Parcels FeatureServer layer 300, 14,338 parcels) also has owner and mailing columns but no site-address column, and its terms are a warranty disclaimer that grants no license; it is not used.",
+      "addedAt": "2026-12-20",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Colorado's statewide parcel layer, which we use for other Colorado counties, carries Saguache County's parcels without site addresses, so we don't index it. Search the San Luis Valley GIS/GPS Authority's Saguache parcel map, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-19"
+      }
     }
   ]
 }

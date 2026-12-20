@@ -2,7 +2,7 @@
   "stateSlug": "illinois",
   "stateName": "Illinois",
   "stateAbbrev": "IL",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-20",
   "counties": [
     {
       "id": "il-kane",
@@ -583,6 +583,33 @@
       },
       "notes": "LaSalle County, Illinois (FIPS 17099; county seat Ottawa) is served by the county GIS server's TaxParcels map service, layer 0 'Tax Parcels' (ArcGIS Server 11.5), published as the item 'TaxParcels' (531e572c52d84d069257819bdfdbd029) in the county's ArcGIS Online organisation (owner LaSalleCoGIS) and drawn by the county's zoning and floodplain web viewers. The Supervisor of Assessments' 'GIS Property Maps' viewer (gis.lasallecounty.org/maps, the Property Assessment Tool of Bruce Harris & Associates) reads sibling services on the same server. Verified 2026-12-13: 72,300 parcels; PIN non-blank on 70,603 and blank on 1,697; owner TAXNAME on 70,588; mailing address TaxADDRESS1 on 70,583 with TaxADDRESS2 on 12,355, TaxCITY on 70,582, TaxSTATE and TaxZIP; site address SiteAddress on 63,712, one string that ends in the city, state and ZIP. TaxADDRESS1 holds a care-of line on part of the rows (3,780 rows carry a C/O line) and the street is then in TaxADDRESS2. TaxZIP carries a ZIP+4 on 2,141 rows and is blank on 1,723, and the mailing ZIP rule serves its first five digits. UPPER(TAXNAME) LIKE '%SMITH%' returns 474, UPPER(SiteAddress) LIKE '%MAIN%' 1,318, and an exact PIN query returns 1. PIN is the parcel id in the form 33-14-304-003; OLDPIN is the county's reference number and OwnershipPIN repeats it. Also carries the property class, township, acres, assessment year (2026 on the rows read), legal description, and the last sale's date, price, deed type and sale type. TAXNAME holds no withheld-owner marker (none of CONFIDENTIAL, WITHHELD, REDACTED, PRIVATE or SUPPRESS; UNKNOWN on 2 rows). maxRecordCount 2000 with pagination; the layer is in Web Mercator (wkid 102100), so a point query passes inSR=4326. CORS: the server sends no Access-Control-Allow-Origin header to a request that carries an Origin, so corsEnabled is false. Terms: the item and the service carry no license text; the viewer opens on a disclaimer that says 'Neither LaSalle County, IL nor Bruce Harris & Associates, Inc. guarantees the spatial or content accuracy of the data contained within this website', that the cadastral maps are 'for reference purposes only' and are 'NOT to be construed or used as a \"legal description\"', and that the data 'is subject to change without notice'. It states no restriction on use or redistribution and no fee, so the license is recorded as unknown, as for Augusta VA. The county's Land Use maps page carries a separate disclaimer for its zoning maps. Not LaSalle Parish, Louisiana, or La Salle County, Texas. Informational only, not a survey: verify with the LaSalle County Supervisor of Assessments.",
       "addedAt": "2026-12-13"
+    },
+    {
+      "id": "il-champaign",
+      "state": "IL",
+      "stateName": "Illinois",
+      "stateSlug": "illinois",
+      "county": "Champaign",
+      "countySlug": "champaign-county",
+      "countyFips": "17019",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Champaign County GIS Consortium (CCGISC)",
+        "url": "https://www.ccgisc.org/DataAndServices.aspx",
+        "email": null
+      },
+      "notes": "Champaign County, Illinois (county seat Urbana; FIPS 17019). Why no endpoint, as of 2026-12-19: the county's parcel and assessment data is kept by the Champaign County GIS Consortium (CCGISC; its members are Champaign County, the Cities of Champaign and Urbana, the University of Illinois and the Villages of Rantoul, Mahomet, Savoy and St Joseph), which sells it under a signed license. The consortium's ArcGIS server (services.ccgisc.org) lists no service to an anonymous caller: its ParcelFabric folder and the General/Pop_Ups parcel layer that its public web app searches answer 'Token Required', and the app's proxy answers 403, so there is no anonymous count. Its web map (maps.ccgisc.org) opens behind a click-through disclaimer. The consortium's price list (https://www.ccgisc.org/DataRequestForm.aspx) sells the Parcel Master Table, the assessment and owner table, at $0.05 a record or $1,500 for the whole county, and the parcel polygons at $100, and both purchase options need a signed license agreement. Its Digital Data License Agreement (CCGISC Data Policy, approved 2017-04-21) says 'Reproduction, resale, or redistribution of the digital data for use by others outside of the Licensee's organization or entity is expressly forbidden', and derived products need the consortium's written permission. We hold no license. The ArcGIS Online parcel items found for the name are not the county's (a 2016 layer with no parcel id, owner or address, university student copies, and Champaign County, Ohio). Not added unless the consortium agrees.",
+      "addedAt": "2026-12-20",
+      "coverage": {
+        "reason": "owner-data-sold",
+        "summary": "The Champaign County GIS Consortium sells the county's parcel and owner data under a license that forbids redistribution, and its map services need a login, so we don't index it. Request it and we'll tell you if that changes.",
+        "countyProduct": {
+          "name": "CCGISC Parcel Master Table, the assessment and owner table ($1,500 for the whole county)",
+          "url": "https://www.ccgisc.org/DataRequestForm.aspx"
+        },
+        "checked": "2026-12-19"
+      }
     }
   ]
 }

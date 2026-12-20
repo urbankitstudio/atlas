@@ -1,5 +1,29 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.28 (2026-12-20)
+
+Two counties are added with an endpoint, each with owner names, and two are recorded without one. `totals` move from
+622 counties, 575 endpoints and 546 counties with an endpoint to 626 counties, 577 endpoints and 548 counties with an
+endpoint; 78 counties now ship without an endpoint (from 76). No type or function changed.
+
+- **Anoka MN** (`mn-anoka`, FIPS 27003) is the Metropolitan Council's regional parcel service (MetroGIS),
+  `parcels/Parcels` FeatureServer layer 0, which holds Anoka County alone (140,343 parcels on 2026-12-20, the current
+  quarter's export). It lists the owner (`OWNER_NAME`) and taxpayer (`TAX_NAME`) names and the owner's mailing address
+  (`OWN_ADD_L1`). **The site address is split**, with no combined column: `ANUMBER` (house number) and `ST_NAME` (street
+  name) are listed as the composite pair, as on `mn-hennepin`, with `ANUMBERSUF` and `SUB_ID1` as qualifiers. Its
+  `license` is `public`: the Metropolitan Council item says the dataset is public domain under the Minnesota Government
+  Data Practices Act. The service advertises edit capabilities to anonymous callers; the atlas only reads it.
+- **Washington MN** (`mn-washington`, FIPS 27163) is the county's own ArcGIS Online `TaxParcel` FeatureServer layer 0
+  (118,461 rows, 18 of them blank). It lists the owner and taxpayer names, the owner's mailing address and the site
+  address (`SITUS_ADDRESS`, on 101,436 rows). The item is marked deprecated in ArcGIS Online although its data was
+  edited on 2026-12-14; no successor was found. Its `license` is `unknown` (an as-is disclaimer; the county provides
+  the data free of charge).
+- **Two counties are recorded without an endpoint**, each with a `coverage` block and a noindexed page: Champaign IL
+  (`il-champaign`, 17019), `owner-data-sold` (the Champaign County GIS Consortium sells the parcel and owner data under
+  a license that forbids redistribution, and its services need a token); and Saguache CO (`co-saguache`, 08109),
+  `attributes-missing` (Colorado's statewide layer carries its 14,388 parcels and owners with every site-address field
+  empty, as for `co-pueblo`).
+
 ## 0.9.27 (2026-12-19)
 
 The eight Nebraska records added in 0.9.26 on the statewide layer (`ne-saunders`, `ne-dodge`, `ne-seward`,
