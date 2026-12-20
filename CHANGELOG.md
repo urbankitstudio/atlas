@@ -1,5 +1,47 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.29 (2026-12-20)
+
+The county office now reaches the person on every answer for a county we do not serve, by phone as well, with what to
+ask it.
+
+- **`contact.phone`** (optional, string or null): a county record's contact may carry the office's published phone
+  number, in US format (`618-658-8010` or `(603) 994-3500`). `ContactInfo` gains the optional field. Records without one
+  are unchanged and carry no `phone` key.
+- **`coverageAnswer()`**: `county_office` gains `phone` (null when the record has none), so the block is
+  `{department, url, email, phone}`. `CoverageRecordLike.contact` reads it.
+- **`coverageAnswerText()`**: the `County office:` line lists the phone after the email. For a county the atlas records
+  (`status: "no-public-data"`) with an office to show, the line after it is new: "You can ask this office to publish a
+  public parcel map service or to let UrbanKit Studio use its parcel data." (exported as `COUNTY_OFFICE_ASK`). Every
+  other line, and their order, is unchanged; a county the atlas has no record for, or a record with no contact, gets no
+  such line. An agent printing `message` now tells the person whom to ask and what to ask for.
+- **`coverageAnswerText()` input `requested`**: true in the answer to a request already accepted. The text then ends at
+  the recheck line, with no offer to request the county again. The hosted `POST /api/atlas/request` and `request_county`
+  use it (below); `coverageAnswer()` never sets it.
+- **`pausedAnswer()`**: `county_office` gains `phone` (filtered under `free_discovery` like the other values), and the
+  block gains `office_ask`: the same sentence (`PAUSED_OFFICE_ASK`) when `county_office` has a value to show, null when
+  it has none, and for a reason where asking is wrong (`NO_OFFICE_ASK_REASONS`): the county's own server is down
+  (`upstream-broken`), the county asked us to stop (`county-request`), or a state law bars the use (`state-law`). The
+  block's other wording (`why`, `citation_url`) is unchanged.
+- **Hosted API** (not this package's code, but what it now returns): an accepted `POST /api/atlas/request`, and the
+  `request_county` MCP tool, carry a `coverage` block for ANY county the atlas records without an endpoint, so the
+  requester learns which office to ask. A record with `coverage.requestable: false` keeps its block, now with
+  `county_office.phone` and the ask line above, on every access view; every other record's block has `request: null`
+  and text ending at the recheck line. A county with an endpoint, or one the atlas does not record, still gets the plain
+  `{accepted, id}`. A licence-restricted county gets the block built from the same filtered record as the paid answers
+  when the access switch pauses it under `free_discovery`, and also when the access view is not live or cannot be read
+  (it may miss a runtime pause): the generic `why`, not the record's summary, unless the record is
+  `requestable: false`, whose coverage the filtered record keeps, its summary and office filtered like every withheld
+  value. Coweta GA, Charleston SC, Lexington SC and Thurston WA name no service there, so they answer byte for byte the
+  same on every view.
+- **Five counties recorded without an endpoint**, each with its office's contact and a summary that names the office
+  and how to reach it: Johnson IL (`il-johnson`, `no-public-service`, phone only: the Supervisor of Assessments),
+  Lawrence SD (`sd-lawrence`, `no-public-service`), Benton WA (`wa-benton`, `licence-restricted`: non-commercial
+  licence), Washington PA (`pa-washington`, `licence-restricted`: an indemnity clause on passing the data on; we asked
+  the county) and Strafford NH (`nh-strafford`, `licence-restricted`: the regional planning commission's town layers
+  are for planning purposes only). Totals move from 626 counties to 631, and 83 counties now ship without an endpoint
+  (from 78); endpoints (577) and counties with an endpoint (548) are unchanged.
+
 ## 0.9.28 (2026-12-20)
 
 Two counties are added with an endpoint, each with owner names, and two are recorded without one. `totals` move from

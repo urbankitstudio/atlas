@@ -2,7 +2,7 @@
   "stateSlug": "pennsylvania",
   "stateName": "Pennsylvania",
   "stateAbbrev": "PA",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-20",
   "counties": [
     {
       "id": "pa-allegheny",
@@ -763,6 +763,30 @@
         "reason": "technical",
         "summary": "Lawrence County publishes parcels with owner names on its own GIS server, but only on port 6443. Our hosted lookups may not reach a non-standard port, so we don't index it until that is tested. Use the county's GIS data search, or request it and we'll tell you if that changes.",
         "checked": "2026-12-14"
+      }
+    },
+    {
+      "id": "pa-washington",
+      "state": "PA",
+      "stateName": "Pennsylvania",
+      "stateSlug": "pennsylvania",
+      "county": "Washington",
+      "countySlug": "washington-county",
+      "countyFips": "42125",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Washington County GIS",
+        "url": "https://wcpagis-washingtoncopa.hub.arcgis.com/",
+        "email": null,
+        "phone": "724-250-4652"
+      },
+      "notes": "Washington County, Pennsylvania (Washington, Canonsburg, Peters Township; FIPS 42125) was requested on the site. The county's ArcGIS Online layer, Parcel Boundaries of Washington County PA, carries 122,256 parcels with owner names, site and mailing addresses, and the same data is on PASDA. The terms on the county GIS hub say that a user who disseminates the data 'in any form or fashion to a third party' agrees to 'indemnify and hold harmless Washington County' from claims arising from its use. Our service would pass parcel records to the people who look them up, so we asked the county GIS office first, and the atlas lists no endpoint until it answers. Contact the county GIS office (below) by phone or through its GIS hub. Not to be confused with Washington County in Oregon, Minnesota, Maryland, New York or other states.",
+      "addedAt": "2026-12-20",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Washington County's GIS terms make anyone who passes its parcel data on indemnify the county, and we have asked the county first, so we don't index it yet. Call the county GIS office at 724-250-4652, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-20"
       }
     }
   ]

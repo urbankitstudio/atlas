@@ -8,6 +8,8 @@ import { describe, it, expect } from "vitest";
 import * as pkgEntry from "../src/index.js";
 import {
   ACCESS_FLAGS,
+  NO_OFFICE_ASK_REASONS,
+  PAUSED_OFFICE_ASK,
   ACCESS_PRESETS,
   ACCESS_REASONS,
   ATLAS_COUNTY_PAGE_BASE,
@@ -22,6 +24,7 @@ import {
   presetOf,
   type AccessFlags,
 } from "../src/access.js";
+import { COUNTY_OFFICE_ASK } from "../src/coverage.js";
 
 describe("countyDownMessage", () => {
   it("names the county's end, says nothing about money, and is exported from the package entry", () => {
@@ -86,10 +89,19 @@ describe("pausedAnswer", () => {
       why: entry.why,
       citation_url: entry.citation_url,
       since: "2026-10-17",
-      county_office: { department: "Assessor", url: null, email: null },
+      county_office: { department: "Assessor", url: null, email: null, phone: null },
+      office_ask: PAUSED_OFFICE_ASK,
       free_alternatives: { county_page: `${ATLAS_COUNTY_PAGE_BASE}/washington/clark-county` },
       request: null,
     });
+  });
+
+  it("office_ask for licence-terms, data-quality and other; null for county-request, state-law and upstream-broken", () => {
+    const rec = { contact: { department: "Assessor", url: null } };
+    const asks = ACCESS_REASONS.filter((reason) => pausedAnswer({ ...entry, reason }, rec).office_ask === PAUSED_OFFICE_ASK);
+    const none = ACCESS_REASONS.filter((reason) => pausedAnswer({ ...entry, reason }, rec).office_ask === null);
+    expect(asks).toEqual(["licence-terms", "data-quality", "other"]);
+    expect(none).toEqual(["state-law", "county-request", "upstream-broken"]);
   });
 
   it("no free page when the free lookup or discovery is paused", () => {
@@ -104,28 +116,28 @@ describe("pausedAnswer", () => {
       contact: { department: "County GIS, Parcels MapServer", url: "https://gis.example.gov/portal" },
       endpoints: [{ url: "https://gis.example.gov/arcgis/rest/services/Parcels/MapServer/0" }],
     };
-    expect(pausedAnswer({ ...entry, flags: flagsFor("all-off") }, record).county_office).toEqual({ department: null, url: null, email: null });
-    expect(pausedAnswer({ ...entry, flags: only("free_discovery") }, record).county_office).toEqual({ department: null, url: null, email: null });
+    expect(pausedAnswer({ ...entry, flags: flagsFor("all-off") }, record).county_office).toEqual({ department: null, url: null, email: null, phone: null });
+    expect(pausedAnswer({ ...entry, flags: only("free_discovery") }, record).county_office).toEqual({ department: null, url: null, email: null, phone: null });
     // A neutral office page stays; and with the endpoints served the office is shown as is.
     const neutral = { ...record, contact: { department: "Assessor", url: "https://www.example.gov/assessor" } };
-    expect(pausedAnswer({ ...entry, flags: flagsFor("all-off") }, neutral).county_office).toEqual({ ...neutral.contact, email: null });
-    expect(pausedAnswer({ ...entry, flags: flagsFor("paid-off") }, record).county_office).toEqual({ ...record.contact, email: null });
+    expect(pausedAnswer({ ...entry, flags: flagsFor("all-off") }, neutral).county_office).toEqual({ ...neutral.contact, email: null, phone: null });
+    expect(pausedAnswer({ ...entry, flags: flagsFor("paid-off") }, record).county_office).toEqual({ ...record.contact, email: null, phone: null });
   });
 
   it("the county office carries the record's email: shown under every preset, all-off included; under free_discovery an email at the endpoint host is null, as any other value naming the service", () => {
     const endpoints = [{ url: "https://gis.example.gov/arcgis/rest/services/Parcels/MapServer/0" }];
     const county = { endpoints, contact: { department: "GeoData Center", url: "https://www.example.gov/geodata", email: "geodata@example.gov" } };
     for (const preset of ["paid-off", "paid-lists-off", "all-off"] as const) {
-      expect(pausedAnswer({ ...entry, flags: flagsFor(preset) }, county).county_office, preset).toEqual(county.contact);
+      expect(pausedAnswer({ ...entry, flags: flagsFor(preset) }, county).county_office, preset).toEqual({ ...county.contact, phone: null });
     }
     // A retired record (no endpoint) has no host to name: everything is shown, all-off included.
-    expect(pausedAnswer({ ...entry, flags: flagsFor("all-off") }, { ...county, endpoints: [] }).county_office).toEqual(county.contact);
+    expect(pausedAnswer({ ...entry, flags: flagsFor("all-off") }, { ...county, endpoints: [] }).county_office).toEqual({ ...county.contact, phone: null });
     // At the endpoint host, withheld: null. CONTROL: paid-off serves it, and the other fields stay.
     const onService = { ...county, contact: { ...county.contact, email: "parcels@gis.example.gov" } };
-    expect(pausedAnswer({ ...entry, flags: flagsFor("all-off") }, onService).county_office).toEqual({ ...county.contact, email: null });
-    expect(pausedAnswer({ ...entry, flags: flagsFor("paid-off") }, onService).county_office).toEqual(onService.contact);
+    expect(pausedAnswer({ ...entry, flags: flagsFor("all-off") }, onService).county_office).toEqual({ ...county.contact, email: null, phone: null });
+    expect(pausedAnswer({ ...entry, flags: flagsFor("paid-off") }, onService).county_office).toEqual({ ...onService.contact, phone: null });
     // No email on the record: null, never a missing key.
-    expect(pausedAnswer(entry, { contact: { department: "Assessor", url: null, email: null } }).county_office).toEqual({ department: "Assessor", url: null, email: null });
+    expect(pausedAnswer(entry, { contact: { department: "Assessor", url: null, email: null } }).county_office).toEqual({ department: "Assessor", url: null, email: null, phone: null });
   });
 
   it("with the endpoint URLs withheld, a citation naming the service is null; otherwise it is shown as is", () => {
@@ -284,7 +296,7 @@ describe("discoverySafeUrl: a url as the URL parser reads it", () => {
     const withheld = { ...entry, flags: flagsFor("all-off"), citation_url: "https://169090600/terms" };
     const out = pausedAnswer(withheld, { ...IP, contact: { department: "GIS", url: "https://169090600/" } });
     expect(out.citation_url).toBeNull();
-    expect(out.county_office).toEqual({ department: "GIS", url: null, email: null });
+    expect(out.county_office).toEqual({ department: "GIS", url: null, email: null, phone: null });
   });
 });
 
@@ -300,5 +312,12 @@ describe("the package entry", () => {
     expect(pkgEntry.PRESET_FLAGS).toBe(PRESET_FLAGS);
     expect(pkgEntry.ACCESS_REASONS).toBe(ACCESS_REASONS);
     expect(pkgEntry.ATLAS_COUNTY_PAGE_BASE).toBe(ATLAS_COUNTY_PAGE_BASE);
+  });
+
+  it("exports the ask constants: PAUSED_OFFICE_ASK, NO_OFFICE_ASK_REASONS and the coverage core's COUNTY_OFFICE_ASK", () => {
+    expect(pkgEntry.PAUSED_OFFICE_ASK).toBe(PAUSED_OFFICE_ASK);
+    expect(pkgEntry.NO_OFFICE_ASK_REASONS).toBe(NO_OFFICE_ASK_REASONS);
+    expect(pkgEntry.COUNTY_OFFICE_ASK).toBe(COUNTY_OFFICE_ASK);
+    expect(pkgEntry.COUNTY_OFFICE_ASK).toBe(pkgEntry.PAUSED_OFFICE_ASK);
   });
 });

@@ -610,6 +610,30 @@
         },
         "checked": "2026-12-19"
       }
+    },
+    {
+      "id": "il-johnson",
+      "state": "IL",
+      "stateName": "Illinois",
+      "stateSlug": "illinois",
+      "county": "Johnson",
+      "countySlug": "johnson-county",
+      "countyFips": "17087",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Johnson County Supervisor of Assessments",
+        "url": "https://johnsonil.devnetwedge.com/",
+        "email": null,
+        "phone": "618-658-8010"
+      },
+      "notes": "Johnson County, Illinois (county seat Vienna; FIPS 17087) was requested on the site. The county publishes no GIS service, open data page or official parcel map. The one public parcel layer found, checked 2026-12-19, is an unlabelled ArcGIS Online upload by an engineering consultant's account, not the county: 12,995 parcels with owner names, mailing and site addresses, apparently exported from the county's DEVNET wEdge assessment system. The item, service and layer carry no description, licence or credit text, so nobody has granted its use, and the data belongs to the county's assessment office. It is not registered. The county's property tax inquiry is johnsonil.devnetwedge.com (the contact link below), which offers no map service. The Supervisor of Assessments publishes a phone number (618-658-8010, listed on the Village of Goreville's county officials page and re-read 2026-12-20) and no email. Not to be confused with Johnson County in Iowa, Kansas, Texas or other states.",
+      "addedAt": "2026-12-20",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Johnson County publishes no parcel map service, and the only parcel layer we found is a consultant's copy with no terms, so we don't index it. Ask the Supervisor of Assessments at 618-658-8010, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-20"
+      }
     }
   ]
 }

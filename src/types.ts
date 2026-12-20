@@ -441,6 +441,8 @@ export interface ContactInfo {
   department: string;
   url: string | null;
   email: string | null;
+  /** The office's published phone number, when the record carries one. */
+  phone?: string | null;
 }
 
 /** A short curated caveat about a county, written by a human. */

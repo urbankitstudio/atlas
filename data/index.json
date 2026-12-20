@@ -3,7 +3,7 @@
   "lastUpdated": "2026-12-20",
   "totals": {
     "states": 51,
-    "counties": 626,
+    "counties": 631,
     "endpoints": 577,
     "countiesWithEndpoint": 548,
     "countiesUnprobeable": 1
@@ -117,7 +117,7 @@
       "slug": "illinois",
       "name": "Illinois",
       "abbrev": "IL",
-      "countyCount": 15,
+      "countyCount": 16,
       "endpointCount": 13,
       "populated": true
     },
@@ -245,7 +245,7 @@
       "slug": "new-hampshire",
       "name": "New Hampshire",
       "abbrev": "NH",
-      "countyCount": 2,
+      "countyCount": 3,
       "endpointCount": 1,
       "populated": true
     },
@@ -317,7 +317,7 @@
       "slug": "pennsylvania",
       "name": "Pennsylvania",
       "abbrev": "PA",
-      "countyCount": 16,
+      "countyCount": 17,
       "endpointCount": 11,
       "populated": true
     },
@@ -341,7 +341,7 @@
       "slug": "south-dakota",
       "name": "South Dakota",
       "abbrev": "SD",
-      "countyCount": 2,
+      "countyCount": 3,
       "endpointCount": 1,
       "populated": true
     },
@@ -389,7 +389,7 @@
       "slug": "washington",
       "name": "Washington",
       "abbrev": "WA",
-      "countyCount": 9,
+      "countyCount": 10,
       "endpointCount": 8,
       "populated": true
     },

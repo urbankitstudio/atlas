@@ -2,7 +2,7 @@
   "stateSlug": "washington",
   "stateName": "Washington",
   "stateAbbrev": "WA",
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-20",
   "counties": [
     {
       "id": "wa-king",
@@ -555,6 +555,30 @@
       },
       "notes": "Yakima County, Washington (county seat Yakima; FIPS 53077). Served by the county's own ArcGIS Enterprise on maps.yakimacounty.us: Assessor/Taxlots FeatureServer layer 2 ('Taxlots'). Verified 2026-12-19: 99,260 rows, all carrying tax year 2027 but 36. The owner is split across columns: LAST_NAME on 75,629 rows (with FIRST_NAME and MIDDLE_NAME) when the owner is a person, and ORG_NAME on 23,590 rows when the owner is an organization; 41 rows carry neither and no row carries both. A search on LAST_NAME therefore does not find organization-owned parcels, which are searched on ORG_NAME: UPPER(LAST_NAME) LIKE '%SMITH%' returns 391 and UPPER(ORG_NAME) LIKE '%SMITH%' returns 48. LAST_NAME is declared before FIRST_NAME and ORG_NAME because the site's owner-field classifier and the stdio MCP server search the first owner-matching field. The owner mailing address is MAILING_AD (99,219 rows) with MAILING_CI, MAILING_STATE and MAILING_ZIP; the situs is SITUS_ADDR (99,169 rows, 5,218 of them the placeholder 'UN-ASSIGNED') with SITUS_CITY and SITUS_ZIP; the parcel id is ASSESSOR_N, eleven digits (for example 11071211002; an exact query returns 1 row), and TAXLOT_N is the hyphenated form of it. ACRES, USE_CODE, market values and current-use values are carried; no sale date is published. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS echoes the request Origin. License: the layer carries no licence text, so license is unknown. Informational only and not a legal record: verify with the Yakima County Assessor.",
       "addedAt": "2026-12-19"
+    },
+    {
+      "id": "wa-benton",
+      "state": "WA",
+      "stateName": "Washington",
+      "stateSlug": "washington",
+      "county": "Benton",
+      "countySlug": "benton-county",
+      "countyFips": "53005",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Benton County Geographic Information Systems",
+        "url": "https://www.bentoncountywa.gov/departments/geographic_information_systems/index.php",
+        "email": "GIS@co.benton.wa.us",
+        "phone": "509-786-5485"
+      },
+      "notes": "Benton County, Washington (Kennewick, Richland, Prosser; FIPS 53005) was requested on the site. The county's own ArcGIS Online layer, Parcels_and_Assess, carries 80,312 parcels with owner names, owner addresses and site addresses, refreshed daily (checked 2026-12-19). The atlas lists no endpoint for Benton because the layer's licence reads 'Benton County authorizes the user access, for non-commercial use only', and the county website's terms say any use other than personal, educational or non-commercial use 'requires prior written permission from Benton County, WA'. A paid lookup service is commercial use, and we have no permission. The Washington State Geoportal's open Current Parcels layer covers the county but has no owner fields, so it is not registered for owner lookups. Contact the county GIS office (below) about access.",
+      "addedAt": "2026-12-20",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Benton County licenses its parcel data for non-commercial use only, and we don't have its written permission, so we don't index it. Ask the county GIS office at GIS@co.benton.wa.us or 509-786-5485, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-20"
+      }
     }
   ]
 }

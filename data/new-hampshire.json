@@ -2,7 +2,7 @@
   "stateSlug": "new-hampshire",
   "stateName": "New Hampshire",
   "stateAbbrev": "NH",
-  "lastUpdated": "2026-10-17",
+  "lastUpdated": "2026-12-20",
   "counties": [
     {
       "id": "nh-hillsborough",
@@ -117,6 +117,30 @@
         "reason": "attributes-missing",
         "summary": "New Hampshire's statewide parcel layer is public but carries no owner names; owner records are kept by each town's assessor, and only a few towns (Salem, Windham) publish owners. Search the town's assessor viewer, or request Rockingham County and we'll tell you if that changes.",
         "checked": "2026-12-14"
+      }
+    },
+    {
+      "id": "nh-strafford",
+      "state": "NH",
+      "stateName": "New Hampshire",
+      "stateSlug": "new-hampshire",
+      "county": "Strafford",
+      "countySlug": "strafford-county",
+      "countyFips": "33017",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Strafford Regional Planning Commission",
+        "url": "https://straffordrpcnh.gov/measure/mapping/",
+        "email": "data@straffordrpcnh.gov",
+        "phone": "(603) 994-3500"
+      },
+      "notes": "Strafford County, New Hampshire (Dover, Rochester, Somersworth, Durham; FIPS 33017) was requested on the site. New Hampshire towns, not counties, keep assessing records, and no county-wide parcel layer with owners exists. The Strafford Regional Planning Commission publishes one ArcGIS Online parcel layer per town; the layers for Barrington, Durham, Farmington, Lee, Milton, Rochester, Rollinsford and Strafford carry owner names (31,058 parcels, assessing data from 2021 and 2022), while Dover, Somersworth, New Durham, Middleton and Madbury carry none. Every one of those items says 'Data should be used for planning purposes only', a use limit a paid lookup service does not meet, so none is registered. The NH GRANIT statewide parcel mosaic covers the county but has no owner field. Contact the planning commission (below) about access.",
+      "addedAt": "2026-12-20",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Strafford County's owner data comes from the regional planning commission's town layers, licensed for planning purposes only, so we don't index it. Ask the commission at data@straffordrpcnh.gov or (603) 994-3500, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-20"
       }
     }
   ]

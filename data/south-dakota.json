@@ -2,7 +2,7 @@
   "stateSlug": "south-dakota",
   "stateName": "South Dakota",
   "stateAbbrev": "SD",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-20",
   "counties": [
     {
       "id": "sd-minnehaha",
@@ -75,6 +75,29 @@
         "reason": "login-required",
         "summary": "Codington County's parcel map is a subscription web application that needs a sign-in, so we can't look up its parcels yet. Call the Director of Equalization at (605) 882-6274. Request the county and we'll tell you if that changes.",
         "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "sd-lawrence",
+      "state": "SD",
+      "stateName": "South Dakota",
+      "stateSlug": "south-dakota",
+      "county": "Lawrence",
+      "countySlug": "lawrence-county",
+      "countyFips": "46081",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Lawrence County GIS",
+        "url": "https://www.lawrence.sd.us/366/GIS-Data",
+        "email": "gis@lawrence.sd.us"
+      },
+      "notes": "Lawrence County, South Dakota (Deadwood, Spearfish, Lead; FIPS 46081) was requested on the site. The county publishes no ArcGIS REST parcel layer: its GIS Data page offers no data download or service, and its parcel map is a Beacon vendor app with no REST interface. The only queryable parcel layer found is an unlisted copy on a planning consultant's ArcGIS Online account, with no licence text and data dated 2024-04-23, so it is not registered. The county's GIS office publishes gis@lawrence.sd.us and a general request form on the county site. Not to be confused with Lawrence County in Indiana, Pennsylvania or other states.",
+      "addedAt": "2026-12-20",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Lawrence County publishes no parcel map service we can query, only a vendor parcel viewer, so we don't index it. Ask the county GIS office at gis@lawrence.sd.us, or request it and we'll tell you if that changes.",
+        "checked": "2026-12-20"
       }
     }
   ]
