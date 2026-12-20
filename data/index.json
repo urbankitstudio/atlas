@@ -3,9 +3,9 @@
   "lastUpdated": "2026-12-20",
   "totals": {
     "states": 51,
-    "counties": 631,
-    "endpoints": 577,
-    "countiesWithEndpoint": 548,
+    "counties": 833,
+    "endpoints": 830,
+    "countiesWithEndpoint": 749,
     "countiesUnprobeable": 1
   },
   "states": [
@@ -285,8 +285,8 @@
       "slug": "north-dakota",
       "name": "North Dakota",
       "abbrev": "ND",
-      "countyCount": 1,
-      "endpointCount": 1,
+      "countyCount": 53,
+      "endpointCount": 105,
       "populated": true
     },
     {
@@ -373,8 +373,8 @@
       "slug": "vermont",
       "name": "Vermont",
       "abbrev": "VT",
-      "countyCount": 1,
-      "endpointCount": 1,
+      "countyCount": 14,
+      "endpointCount": 14,
       "populated": true
     },
     {
@@ -397,24 +397,24 @@
       "slug": "west-virginia",
       "name": "West Virginia",
       "abbrev": "WV",
-      "countyCount": 6,
-      "endpointCount": 6,
+      "countyCount": 55,
+      "endpointCount": 55,
       "populated": true
     },
     {
       "slug": "wisconsin",
       "name": "Wisconsin",
       "abbrev": "WI",
-      "countyCount": 6,
-      "endpointCount": 6,
+      "countyCount": 72,
+      "endpointCount": 71,
       "populated": true
     },
     {
       "slug": "wyoming",
       "name": "Wyoming",
       "abbrev": "WY",
-      "countyCount": 1,
-      "endpointCount": 1,
+      "countyCount": 23,
+      "endpointCount": 23,
       "populated": true
     }
   ]

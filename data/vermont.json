@@ -2,7 +2,7 @@
   "stateSlug": "vermont",
   "stateName": "Vermont",
   "stateAbbrev": "VT",
-  "lastUpdated": "2026-05-15",
+  "lastUpdated": "2026-12-20",
   "counties": [
     {
       "id": "vt-chittenden",
@@ -55,6 +55,1592 @@
         "email": null
       },
       "notes": "VCGI statewide VT parcel service, layer 1 is active parcels (layer 0 = inactive/historical). This single endpoint covers all 14 Vermont counties; filter Chittenden County municipalities by TNAME: BURLINGTON, SOUTH BURLINGTON, WILLISTON, ESSEX, COLCHESTER, WINOOSKI, SHELBURNE, etc. SPAN is the Vermont-standard parcel key joining to the Tax Department grand list. OWNER1/OWNER2 and E911ADDR are public. Data is joined from the annual grand list and updated by VCGI in coordination with municipalities. The Parcel Viewer v4 (released 2024-04-24) uses this service."
+    },
+    {
+      "id": "vt-addison",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Addison",
+      "countySlug": "addison-county",
+      "countyFips": "50001",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('ADDISON','BRIDPORT','BRISTOL','CORNWALL','FERRISBURGH','GOSHEN','GRANVILLE','HANCOCK','LEICESTER','LINCOLN','MIDDLEBURY','MONKTON','NEW HAVEN','ORWELL','PANTON','RIPTON','SALISBURY','SHOREHAM','STARKSBORO','VERGENNES','WALTHAM','WEYBRIDGE','WHITING')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('ADDISON','BRIDPORT','BRISTOL','CORNWALL','FERRISBURGH','GOSHEN','GRANVILLE','HANCOCK','LEICESTER','LINCOLN','MIDDLEBURY','MONKTON','NEW+HAVEN','ORWELL','PANTON','RIPTON','SALISBURY','SHOREHAM','STARKSBORO','VERGENNES','WALTHAM','WEYBRIDGE','WHITING'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Addison County, Vermont (FIPS 50001). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50001: Addison, Bridport, Bristol, Cornwall, Ferrisburgh, Goshen, Granville, Hancock, Leicester, Lincoln, Middlebury, Monkton, New Haven, Orwell, Panton, Ripton, Salisbury, Shoreham, Starksboro, Vergennes, Waltham, Weybridge, Whiting. Read 2026-12-20: 19,262 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 18,020 (93.6%). The extent of the scoped rows contains Addison County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-bennington",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Bennington",
+      "countySlug": "bennington-county",
+      "countyFips": "50003",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('ARLINGTON','BENNINGTON','DORSET','GLASTENBURY','LANDGROVE','MANCHESTER','PERU','POWNAL','READSBORO','RUPERT','SANDGATE','SEARSBURG','SHAFTSBURY','STAMFORD','SUNDERLAND','WINHALL','WOODFORD')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('ARLINGTON','BENNINGTON','DORSET','GLASTENBURY','LANDGROVE','MANCHESTER','PERU','POWNAL','READSBORO','RUPERT','SANDGATE','SEARSBURG','SHAFTSBURY','STAMFORD','SUNDERLAND','WINHALL','WOODFORD'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Bennington County, Vermont (FIPS 50003). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50003: Arlington, Bennington, Dorset, Glastenbury, Landgrove, Manchester, Peru, Pownal, Readsboro, Rupert, Sandgate, Searsburg, Shaftsbury, Stamford, Sunderland, Winhall, Woodford. Read 2026-12-20: 22,567 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 21,096 (93.5%). The extent of the scoped rows contains Bennington County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-caledonia",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Caledonia",
+      "countySlug": "caledonia-county",
+      "countyFips": "50005",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('BARNET','BURKE','DANVILLE','GROTON','HARDWICK','KIRBY','LYNDON','NEWARK','PEACHAM','RYEGATE','SAINT JOHNSBURY','SHEFFIELD','STANNARD','SUTTON','WALDEN','WATERFORD','WHEELOCK')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('BARNET','BURKE','DANVILLE','GROTON','HARDWICK','KIRBY','LYNDON','NEWARK','PEACHAM','RYEGATE','SAINT+JOHNSBURY','SHEFFIELD','STANNARD','SUTTON','WALDEN','WATERFORD','WHEELOCK'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Caledonia County, Vermont (FIPS 50005). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50005: Barnet, Burke, Danville, Groton, Hardwick, Kirby, Lyndon, Newark, Peacham, Ryegate, Saint Johnsbury, Sheffield, Stannard, Sutton, Walden, Waterford, Wheelock. Read 2026-12-20: 18,535 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 17,535 (94.6%). The extent of the scoped rows contains Caledonia County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-essex",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Essex",
+      "countySlug": "essex-county",
+      "countyFips": "50009",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('AVERILL','AVERYS GORE','BLOOMFIELD','BRIGHTON','BRUNSWICK','CANAAN','CONCORD','EAST HAVEN','FERDINAND','GRANBY','GUILDHALL','LEMINGTON','LEWIS','LUNENBURG','MAIDSTONE','NORTON','VICTORY','WARNERS GRANT','WARREN GORE')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('AVERILL','AVERYS+GORE','BLOOMFIELD','BRIGHTON','BRUNSWICK','CANAAN','CONCORD','EAST+HAVEN','FERDINAND','GRANBY','GUILDHALL','LEMINGTON','LEWIS','LUNENBURG','MAIDSTONE','NORTON','VICTORY','WARNERS+GRANT','WARREN+GORE'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Essex County, Vermont (FIPS 50009). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50009: Averill, Averys Gore, Bloomfield, Brighton, Brunswick, Canaan, Concord, East Haven, Ferdinand, Granby, Guildhall, Lemington, Lewis, Lunenburg, Maidstone, Norton, Victory, Warners Grant, Warren Gore. Read 2026-12-20: 6,365 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 5,929 (93.2%). The extent of the scoped rows contains Essex County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-franklin",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Franklin",
+      "countySlug": "franklin-county",
+      "countyFips": "50011",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('BAKERSFIELD','BERKSHIRE','ENOSBURGH','FAIRFAX','FAIRFIELD','FLETCHER','FRANKLIN','GEORGIA','HIGHGATE','MONTGOMERY','RICHFORD','SAINT ALBANS CITY','SAINT ALBANS TOWN','SHELDON','SWANTON')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('BAKERSFIELD','BERKSHIRE','ENOSBURGH','FAIRFAX','FAIRFIELD','FLETCHER','FRANKLIN','GEORGIA','HIGHGATE','MONTGOMERY','RICHFORD','SAINT+ALBANS+CITY','SAINT+ALBANS+TOWN','SHELDON','SWANTON'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Franklin County, Vermont (FIPS 50011). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50011: Bakersfield, Berkshire, Enosburgh, Fairfax, Fairfield, Fletcher, Franklin, Georgia, Highgate, Montgomery, Richford, Saint Albans City, Saint Albans Town, Sheldon, Swanton. Read 2026-12-20: 23,935 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 22,481 (93.9%). The extent of the scoped rows contains Franklin County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-grand-isle",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Grand Isle",
+      "countySlug": "grand-isle-county",
+      "countyFips": "50013",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('ALBURGH','GRAND ISLE','ISLE LA MOTTE','NORTH HERO','SOUTH HERO')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('ALBURGH','GRAND+ISLE','ISLE+LA+MOTTE','NORTH+HERO','SOUTH+HERO'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Grand Isle County, Vermont (FIPS 50013). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50013: Alburgh, Grand Isle, Isle La Motte, North Hero, South Hero. Read 2026-12-20: 6,390 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 6,125 (95.9%). The extent of the scoped rows contains Grand Isle County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-lamoille",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Lamoille",
+      "countySlug": "lamoille-county",
+      "countyFips": "50015",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('BELVIDERE','CAMBRIDGE','EDEN','ELMORE','HYDE PARK','JOHNSON','MORRISTOWN','STOWE','WATERVILLE','WOLCOTT')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('BELVIDERE','CAMBRIDGE','EDEN','ELMORE','HYDE+PARK','JOHNSON','MORRISTOWN','STOWE','WATERVILLE','WOLCOTT'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Lamoille County, Vermont (FIPS 50015). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50015: Belvidere, Cambridge, Eden, Elmore, Hyde Park, Johnson, Morristown, Stowe, Waterville, Wolcott. Read 2026-12-20: 15,680 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 14,639 (93.4%). The extent of the scoped rows contains Lamoille County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-orange",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Orange",
+      "countySlug": "orange-county",
+      "countyFips": "50017",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('BRADFORD','BRAINTREE','BROOKFIELD','CHELSEA','CORINTH','FAIRLEE','NEWBURY','ORANGE','RANDOLPH','STRAFFORD','THETFORD','TOPSHAM','TUNBRIDGE','VERSHIRE','WASHINGTON','WEST FAIRLEE','WILLIAMSTOWN')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('BRADFORD','BRAINTREE','BROOKFIELD','CHELSEA','CORINTH','FAIRLEE','NEWBURY','ORANGE','RANDOLPH','STRAFFORD','THETFORD','TOPSHAM','TUNBRIDGE','VERSHIRE','WASHINGTON','WEST+FAIRLEE','WILLIAMSTOWN'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Orange County, Vermont (FIPS 50017). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50017: Bradford, Braintree, Brookfield, Chelsea, Corinth, Fairlee, Newbury, Orange, Randolph, Strafford, Thetford, Topsham, Tunbridge, Vershire, Washington, West Fairlee, Williamstown. Read 2026-12-20: 17,522 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 16,682 (95.2%). The extent of the scoped rows contains Orange County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-orleans",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Orleans",
+      "countySlug": "orleans-county",
+      "countyFips": "50019",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('ALBANY','BARTON','BROWNINGTON','CHARLESTON','COVENTRY','CRAFTSBURY','DERBY','GLOVER','GREENSBORO','HOLLAND','IRASBURG','JAY','LOWELL','MORGAN','NEWPORT CITY','NEWPORT TOWN','TROY','WESTFIELD','WESTMORE')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('ALBANY','BARTON','BROWNINGTON','CHARLESTON','COVENTRY','CRAFTSBURY','DERBY','GLOVER','GREENSBORO','HOLLAND','IRASBURG','JAY','LOWELL','MORGAN','NEWPORT+CITY','NEWPORT+TOWN','TROY','WESTFIELD','WESTMORE'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Orleans County, Vermont (FIPS 50019). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50019: Albany, Barton, Brownington, Charleston, Coventry, Craftsbury, Derby, Glover, Greensboro, Holland, Irasburg, Jay, Lowell, Morgan, Newport City, Newport Town, Troy, Westfield, Westmore. Read 2026-12-20: 18,994 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 18,143 (95.5%). The extent of the scoped rows contains Orleans County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-rutland",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Rutland",
+      "countySlug": "rutland-county",
+      "countyFips": "50021",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('BENSON','BRANDON','CASTLETON','CHITTENDEN','CLARENDON','DANBY','FAIR HAVEN','HUBBARDTON','IRA','KILLINGTON','MENDON','MIDDLETOWN SPRINGS','MOUNT HOLLY','MOUNT TABOR','PAWLET','PITTSFIELD','PITTSFORD','POULTNEY','PROCTOR','RUTLAND CITY','RUTLAND TOWN','SHREWSBURY','SUDBURY','TINMOUTH','WALLINGFORD','WELLS','WEST HAVEN','WEST RUTLAND')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('BENSON','BRANDON','CASTLETON','CHITTENDEN','CLARENDON','DANBY','FAIR+HAVEN','HUBBARDTON','IRA','KILLINGTON','MENDON','MIDDLETOWN+SPRINGS','MOUNT+HOLLY','MOUNT+TABOR','PAWLET','PITTSFIELD','PITTSFORD','POULTNEY','PROCTOR','RUTLAND+CITY','RUTLAND+TOWN','SHREWSBURY','SUDBURY','TINMOUTH','WALLINGFORD','WELLS','WEST+HAVEN','WEST+RUTLAND'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Rutland County, Vermont (FIPS 50021). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50021: Benson, Brandon, Castleton, Chittenden, Clarendon, Danby, Fair Haven, Hubbardton, Ira, Killington, Mendon, Middletown Springs, Mount Holly, Mount Tabor, Pawlet, Pittsfield, Pittsford, Poultney, Proctor, Rutland City, Rutland Town, Shrewsbury, Sudbury, Tinmouth, Wallingford, Wells, West Haven, West Rutland. Read 2026-12-20: 34,906 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 33,299 (95.4%). The extent of the scoped rows contains Rutland County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-washington",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Washington",
+      "countySlug": "washington-county",
+      "countyFips": "50023",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('BARRE CITY','BARRE TOWN','BERLIN','CABOT','CALAIS','DUXBURY','EAST MONTPELIER','FAYSTON','MARSHFIELD','MIDDLESEX','MONTPELIER','MORETOWN','NORTHFIELD','PLAINFIELD','ROXBURY','WAITSFIELD','WARREN','WATERBURY','WOODBURY','WORCESTER')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('BARRE+CITY','BARRE+TOWN','BERLIN','CABOT','CALAIS','DUXBURY','EAST+MONTPELIER','FAYSTON','MARSHFIELD','MIDDLESEX','MONTPELIER','MORETOWN','NORTHFIELD','PLAINFIELD','ROXBURY','WAITSFIELD','WARREN','WATERBURY','WOODBURY','WORCESTER'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Washington County, Vermont (FIPS 50023). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50023: Barre City, Barre Town, Berlin, Cabot, Calais, Duxbury, East Montpelier, Fayston, Marshfield, Middlesex, Montpelier, Moretown, Northfield, Plainfield, Roxbury, Waitsfield, Warren, Waterbury, Woodbury, Worcester. Read 2026-12-20: 31,571 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 29,853 (94.6%). The extent of the scoped rows contains Washington County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-windham",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Windham",
+      "countySlug": "windham-county",
+      "countyFips": "50025",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('ATHENS','BRATTLEBORO','BROOKLINE','DOVER','DUMMERSTON','GRAFTON','GUILFORD','HALIFAX','JAMAICA','LONDONDERRY','MARLBORO','NEWFANE','PUTNEY','ROCKINGHAM','SOMERSET','STRATTON','TOWNSHEND','VERNON','WARDSBORO','WESTMINSTER','WHITINGHAM','WILMINGTON','WINDHAM')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('ATHENS','BRATTLEBORO','BROOKLINE','DOVER','DUMMERSTON','GRAFTON','GUILFORD','HALIFAX','JAMAICA','LONDONDERRY','MARLBORO','NEWFANE','PUTNEY','ROCKINGHAM','SOMERSET','STRATTON','TOWNSHEND','VERNON','WARDSBORO','WESTMINSTER','WHITINGHAM','WILMINGTON','WINDHAM'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Windham County, Vermont (FIPS 50025). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50025: Athens, Brattleboro, Brookline, Dover, Dummerston, Grafton, Guilford, Halifax, Jamaica, Londonderry, Marlboro, Newfane, Putney, Rockingham, Somerset, Stratton, Townshend, Vernon, Wardsboro, Westminster, Whitingham, Wilmington, Windham. Read 2026-12-20: 31,512 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 30,309 (96.2%). The extent of the scoped rows contains Windham County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "vt-windsor",
+      "state": "VT",
+      "stateName": "Vermont",
+      "stateSlug": "vermont",
+      "county": "Windsor",
+      "countySlug": "windsor-county",
+      "countyFips": "50027",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "SPAN",
+              "label": "SPAN (School Property Account Number, the Vermont parcel key)",
+              "searchable": true
+            },
+            {
+              "name": "PARCID",
+              "label": "Town Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name 1",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "E911ADDR",
+              "label": "E911 Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCAPROP",
+              "label": "Property Location (grand list)",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL1",
+              "label": "Owner Mailing Address 1",
+              "searchable": false
+            },
+            {
+              "name": "ADDRGL2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITYGL",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STGL",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPGL",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TOWN",
+              "label": "Town",
+              "searchable": true
+            },
+            {
+              "name": "TNAME",
+              "label": "Grand List Town Name",
+              "searchable": false
+            },
+            {
+              "name": "DESCPROP",
+              "label": "Property Description",
+              "searchable": false
+            },
+            {
+              "name": "ACRESGL",
+              "label": "Total Acres",
+              "searchable": false
+            },
+            {
+              "name": "REAL_FLV",
+              "label": "Listed Real Value (Full)",
+              "searchable": false
+            },
+            {
+              "name": "GLYEAR",
+              "label": "Grand List Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "TOWN IN ('ANDOVER','BALTIMORE','BARNARD','BETHEL','BRIDGEWATER','CAVENDISH','CHESTER','HARTFORD','HARTLAND','LUDLOW','NORWICH','PLYMOUTH','POMFRET','READING','ROCHESTER','ROYALTON','SHARON','SPRINGFIELD','STOCKBRIDGE','WEATHERSFIELD','WEST WINDSOR','WESTON','WINDSOR','WOODSTOCK')",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1/FeatureServer/0/query?where=(TOWN+IN+('ANDOVER','BALTIMORE','BARNARD','BETHEL','BRIDGEWATER','CAVENDISH','CHESTER','HARTFORD','HARTLAND','LUDLOW','NORWICH','PLYMOUTH','POMFRET','READING','ROCHESTER','ROYALTON','SHARON','SPRINGFIELD','STOCKBRIDGE','WEATHERSFIELD','WEST+WINDSOR','WESTON','WINDSOR','WOODSTOCK'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,ADDRGL1,CITYGL,STGL,ZIPGL,TOWN&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Vermont Center for Geographic Information (VCGI), with the town listers",
+        "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
+        "email": null
+      },
+      "notes": "Windsor County, Vermont (FIPS 50027). Vermont's towns, not its counties, keep the grand list, and the Vermont Center for Geographic Information (VCGI) publishes every municipality's standardized parcels, joined to the grand list, as one statewide layer on ArcGIS Online (FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1 FeatureServer layer 0). The layer has no county column, so this record selects the county's towns, cities, gores and grants by TOWN, the municipality name in capitals (TNAME, the grand list's own name, is empty or a village on some rows). They are the county subdivisions the Census 2024 Gazetteer lists under FIPS 50027: Andover, Baltimore, Barnard, Bethel, Bridgewater, Cavendish, Chester, Hartford, Hartland, Ludlow, Norwich, Plymouth, Pomfret, Reading, Rochester, Royalton, Sharon, Springfield, Stockbridge, Weathersfield, West Windsor, Weston, Windsor, Woodstock. Read 2026-12-20: 35,663 rows under the scope, equal to the sum of those towns' own counts; OWNER1 is non-empty on 33,826 (94.8%). The extent of the scoped rows contains Windsor County's internal point in the Census 2024 county gazetteer. Fields: SPAN (the Vermont parcel key), PARCID, OWNER1 and OWNER2, E911ADDR (the E911 site address) and LOCAPROP, ADDRGL1 and ADDRGL2 with CITYGL, STGL and ZIPGL (the owner mailing address), DESCPROP, ACRESGL, REAL_FLV and GLYEAR. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin (read 2026-12-20). Terms: the Vermont Open Geodata Policy reads 'For all data, services, and products that are provided through the Vermont Open Geodata Portal, direct, non-value added, reproduction of those data, services, and products with intent to sell is prohibited.' That bars only resale of unmodified copies; the policy also says the data can be downloaded, shared and used with other data. The item's licence text reads 'This data layer is not a legal survey. It is not a legal conveyance or description of property and is intended for planning purposes only.' Method, 2026-12-20: count queries only, sent as atlas-endpoint-check/1.0. services1.arcgis.com answers robots.txt with HTTP 403 'Invalid URL', ArcGIS Online's reply for any path that is not a service, which RFC 9309 section 2.3.1.3 reads as unavailable, so no robots rule applies. The sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the town clerk or listers.",
+      "addedAt": "2026-12-20"
     }
   ]
 }

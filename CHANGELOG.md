@@ -1,5 +1,56 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.30 (2026-12-20)
+
+Two hundred and one counties are added with an endpoint, each a county record on its state's shared statewide
+parcel layer, scoped with `scopeWhere`: the other 49 West Virginia counties, 22 Wyoming counties, 65 Wisconsin counties,
+52 North Dakota counties and 13 Vermont counties; Kenosha, Wisconsin, is recorded without one. `totals` move from 631
+counties, 577 endpoints and 548 counties with an endpoint to 833 counties, 830 endpoints and 749 counties with an
+endpoint; 84 counties ship without an endpoint. No type or function changed.
+
+- **West Virginia** (49 records, `wv-barbour` to `wv-wyoming`): the WV GIS Technical Center's statewide `WV_Parcels`
+  MapServer layer 0, the layer the six existing West Virginia records already use, scoped with `COUNTY = 'NN'`. The
+  code is the state's own alphabetical county number as a zero-padded string, in plain alphabetical order (Marion 24,
+  Marshall 25, Mason 26, McDowell 27). Each code was tied to its county on 2026-12-20: the extent of its rows contains the
+  county's internal point in the Census 2024 gazetteer. The data is for **Tax Year 2023** (the layer's own description),
+  so ownership can trail the county's roll by years. Owner (`FullOwnerName`), owner mailing address (`FullOwnerAddress`,
+  one string) and site address (`FullPhysicalAddress`). The six existing records are unchanged.
+- **Wyoming** (22 records; `wy-laramie` keeps its own county layer): the Office of State Lands and Investments'
+  `oslisde/Parcels2025` MapServer layer 0, its copy of the county assessors' parcel data, scoped with
+  `jurisdicti='<COUNTY>'` (the county name in capitals with no space, e.g. `jurisdicti='HOTSPRINGS'`). Its 23 values are
+  the 23 counties and sum to the layer's 373,048 rows, all tax year 2025. Owner (`ownername1`, `ownername2`), owner mailing
+  address (`mailaddres`, `mailcity`, `mailstate`, `mailzipcod`) and site address (`locationad`). The layer stores a
+  missing owner as an empty string, not NULL. `license` is `unknown`: the layer carries no licence text, and the state
+  office's data page gives a disclaimer only.
+- **Wisconsin** (65 records; `wi-dane`, `wi-milwaukee`, `wi-waukesha`, `wi-brown` and `wi-racine` keep their own
+  layers): the State Cartographer's Office V12 statewide layer, `Wisconsin_Statewide_Parcels_DB` FeatureServer layer 0,
+  the layer `wi-winnebago` already uses, scoped with `CONAME='<COUNTY>'` (the county name in capitals, e.g.
+  `CONAME='ST CROIX'`), with Winnebago's fields, licence and credit. Owner (`OWNERNME1`, `OWNERNME2`), owner mailing
+  address (`PSTLADRESS`, one string) and site address (`SITEADRESS`). Some counties write a placeholder such as NOT
+  AVAILABLE for some owners; each record's notes give the count. The State Cartographer's Office asks every user of the
+  data to complete its parcel feedback form; each record's notes quote the request. **Kenosha** (`wi-kenosha`) has no
+  endpoint: a placeholder stands in for the owner name on 64,144 of its 68,499 rows, so it carries `coverage.reason`
+  `owner-blank`.
+- **North Dakota** (52 records; `nd-cass` keeps its own county layer): the North Dakota GIS Hub's statewide
+  `NDGISHUB_Parcels` FeatureServer. Layer 0 holds the parcel polygons, scoped with `CountyName = '<County>'` (e.g.
+  `CountyName = 'Golden Valley'`); table 1 (`Parcels_TaxRoll`, no geometry) holds the owner (`OwnerName`, `Owner2Name`)
+  and the owner mailing address (`OwnerMailingAddress`, `OwnerCity`, `OwnerState`, `OwnerZip`). Each polygon endpoint
+  carries an `ownerJoin` on `UniqueGISID` in Maine's scoped shape (`tableWhere`, `layerScope` and one `places` entry,
+  the county itself), and each record registers the table as its second endpoint under the same scope, so each record
+  adds two endpoints. A key with several tax-roll rows is withheld by the join, which serves one row per key. Grant
+  County's tax roll names an owner on 43.2% of its rows and gives a mailing address on 86; its notes say so. The item is
+  CC0 1.0 and encourages crediting the source, so each record carries a credit. Because each join has `places`, the
+  notice-list gate treats these counties as it treats Maine's three: they take no entries until the follow-up. The
+  state's pages stay noindexed under vercel.json's state-level rule.
+- **Vermont** (13 records; `vt-chittenden` keeps its own record): the Vermont Center for Geographic Information's
+  statewide standardized parcels layer, `FS_VCGI_OPENDATA_Cadastral_VTPARCELS_poly_standardized_parcels_SP_v1`
+  FeatureServer layer 0. The layer has no county column, so each record is scoped with `TOWN IN (...)`, the county's
+  towns, cities, gores and grants as the Census 2024 Gazetteer lists them, by the layer's own TOWN values. All 256 TOWN
+  values map to a county, each county's scoped count equals the sum of its towns' counts, and the 14 counties sum to the
+  layer's 344,249 rows. Owner (`OWNER1`, `OWNER2`), owner mailing address (`ADDRGL1`, `ADDRGL2`, `CITYGL`, `STGL`,
+  `ZIPGL`), site address (`E911ADDR`) and the parcel key `SPAN`. `license` is `open-data`: the Vermont Open Geodata
+  Policy prohibits only direct, non-value-added reproduction with intent to sell, and each record's notes quote it.
+
 ## 0.9.29 (2026-12-20)
 
 The county office now reaches the person on every answer for a county we do not serve, by phone as well, with what to

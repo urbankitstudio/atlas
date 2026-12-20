@@ -2,7 +2,7 @@
   "stateSlug": "wyoming",
   "stateName": "Wyoming",
   "stateAbbrev": "WY",
-  "lastUpdated": "2026-06-20",
+  "lastUpdated": "2026-12-20",
   "counties": [
     {
       "id": "wy-laramie",
@@ -53,6 +53,2360 @@
         "email": null
       },
       "notes": "Laramie County WY (Cheyenne; county seat Cheyenne; state capital; FIPS 56021; most populous county in WY, pop. 100,000) provides parcel data via maps.laramiecounty.com. The Planning/SmartGovParcels/MapServer layer at layerIndex=1 (not layer 0) exposes 20 fields: objectid, statepidn (14-digit state parcel ID, e.g., '12600210000200'), accountno, fema_zone, trsec, site_address1/2, site_town, site_state, site_zip, owner_name1, owner_name2, owner_address, owner_town, owner_state, owner_zip, latitude, and shape fields. Critical: use layerIndex=1 (the /1 suffix). Layer 0 is a different geometry layer. Owner search via UPPER(owner_name1) LIKE works well. Verified 2026-06-20: SMITH query returns Cheyenne-area rows (e.g., one in Pine Bluffs). Laramie County WY (FIPS 56021) must not be confused with the City of Laramie (Albany County WY). The county seat is Cheyenne, not Laramie city."
+    },
+    {
+      "id": "wy-albany",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Albany",
+      "countySlug": "albany-county",
+      "countyFips": "56001",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='ALBANY'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'ALBANY'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Albany County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Albany County, Wyoming (FIPS 56001). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='ALBANY' (the county name in capitals, with no space). Read 2026-12-20: 18,203 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 17,121 (94.1%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Albany County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-big-horn",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Big Horn",
+      "countySlug": "big-horn-county",
+      "countyFips": "56003",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='BIGHORN'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'BIGHORN'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Big Horn County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Big Horn County, Wyoming (FIPS 56003). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='BIGHORN' (the county name in capitals, with no space). Read 2026-12-20: 8,401 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 7,775 (92.5%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Big Horn County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-campbell",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Campbell",
+      "countySlug": "campbell-county",
+      "countyFips": "56005",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='CAMPBELL'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'CAMPBELL'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Campbell County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Campbell County, Wyoming (FIPS 56005). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='CAMPBELL' (the county name in capitals, with no space). Read 2026-12-20: 20,513 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 18,280 (89.1%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Campbell County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-carbon",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Carbon",
+      "countySlug": "carbon-county",
+      "countyFips": "56007",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='CARBON'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'CARBON'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Carbon County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Carbon County, Wyoming (FIPS 56007). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='CARBON' (the county name in capitals, with no space). Read 2026-12-20: 12,512 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 11,570 (92.5%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Carbon County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-converse",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Converse",
+      "countySlug": "converse-county",
+      "countyFips": "56009",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='CONVERSE'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'CONVERSE'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Converse County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Converse County, Wyoming (FIPS 56009). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='CONVERSE' (the county name in capitals, with no space). Read 2026-12-20: 13,964 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 11,905 (85.3%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Converse County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-crook",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Crook",
+      "countySlug": "crook-county",
+      "countyFips": "56011",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='CROOK'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'CROOK'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Crook County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Crook County, Wyoming (FIPS 56011). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='CROOK' (the county name in capitals, with no space). Read 2026-12-20: 6,807 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 6,333 (93.0%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Crook County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-fremont",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Fremont",
+      "countySlug": "fremont-county",
+      "countyFips": "56013",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='FREMONT'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'FREMONT'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Fremont County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Fremont County, Wyoming (FIPS 56013). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='FREMONT' (the county name in capitals, with no space). Read 2026-12-20: 24,246 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 21,343 (88.0%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Fremont County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-goshen",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Goshen",
+      "countySlug": "goshen-county",
+      "countyFips": "56015",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='GOSHEN'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'GOSHEN'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Goshen County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Goshen County, Wyoming (FIPS 56015). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='GOSHEN' (the county name in capitals, with no space). Read 2026-12-20: 8,627 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 7,845 (90.9%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Goshen County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-hot-springs",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Hot Springs",
+      "countySlug": "hot-springs-county",
+      "countyFips": "56017",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='HOTSPRINGS'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'HOTSPRINGS'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Hot Springs County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Hot Springs County, Wyoming (FIPS 56017). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='HOTSPRINGS' (the county name in capitals, with no space). Read 2026-12-20: 6,837 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 6,164 (90.2%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Hot Springs County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-johnson",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Johnson",
+      "countySlug": "johnson-county",
+      "countyFips": "56019",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='JOHNSON'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'JOHNSON'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Johnson County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Johnson County, Wyoming (FIPS 56019). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='JOHNSON' (the county name in capitals, with no space). Read 2026-12-20: 6,316 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 6,123 (96.9%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Johnson County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-lincoln",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Lincoln",
+      "countySlug": "lincoln-county",
+      "countyFips": "56023",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='LINCOLN'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'LINCOLN'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Lincoln County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Lincoln County, Wyoming (FIPS 56023). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='LINCOLN' (the county name in capitals, with no space). Read 2026-12-20: 30,573 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 23,972 (78.4%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. ownername1 is empty on a larger share of rows here than in most Wyoming counties; those rows were not examined. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Lincoln County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-natrona",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Natrona",
+      "countySlug": "natrona-county",
+      "countyFips": "56025",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='NATRONA'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'NATRONA'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Natrona County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Natrona County, Wyoming (FIPS 56025). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='NATRONA' (the county name in capitals, with no space). Read 2026-12-20: 42,723 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 40,878 (95.7%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Natrona County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-niobrara",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Niobrara",
+      "countySlug": "niobrara-county",
+      "countyFips": "56027",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='NIOBRARA'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'NIOBRARA'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Niobrara County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Niobrara County, Wyoming (FIPS 56027). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='NIOBRARA' (the county name in capitals, with no space). Read 2026-12-20: 3,853 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 2,952 (76.6%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. ownername1 is empty on a larger share of rows here than in most Wyoming counties; those rows were not examined. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Niobrara County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-park",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Park",
+      "countySlug": "park-county",
+      "countyFips": "56029",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='PARK'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'PARK'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Park County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Park County, Wyoming (FIPS 56029). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='PARK' (the county name in capitals, with no space). Read 2026-12-20: 18,586 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 17,545 (94.4%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Park County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-platte",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Platte",
+      "countySlug": "platte-county",
+      "countyFips": "56031",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='PLATTE'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'PLATTE'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Platte County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Platte County, Wyoming (FIPS 56031). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='PLATTE' (the county name in capitals, with no space). Read 2026-12-20: 7,334 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 6,592 (89.9%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Platte County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-sheridan",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Sheridan",
+      "countySlug": "sheridan-county",
+      "countyFips": "56033",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='SHERIDAN'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'SHERIDAN'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Sheridan County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Sheridan County, Wyoming (FIPS 56033). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='SHERIDAN' (the county name in capitals, with no space). Read 2026-12-20: 18,800 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 17,080 (90.9%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Sheridan County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-sublette",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Sublette",
+      "countySlug": "sublette-county",
+      "countyFips": "56035",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='SUBLETTE'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'SUBLETTE'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Sublette County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Sublette County, Wyoming (FIPS 56035). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='SUBLETTE' (the county name in capitals, with no space). Read 2026-12-20: 9,764 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 9,039 (92.6%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Sublette County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-sweetwater",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Sweetwater",
+      "countySlug": "sweetwater-county",
+      "countyFips": "56037",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='SWEETWATER'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'SWEETWATER'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Sweetwater County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Sweetwater County, Wyoming (FIPS 56037). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='SWEETWATER' (the county name in capitals, with no space). Read 2026-12-20: 27,184 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 18,041 (66.4%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. ownername1 is empty on a larger share of rows here than in most Wyoming counties; those rows were not examined. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Sweetwater County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-teton",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Teton",
+      "countySlug": "teton-county",
+      "countyFips": "56039",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='TETON'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'TETON'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Teton County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Teton County, Wyoming (FIPS 56039). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='TETON' (the county name in capitals, with no space). Read 2026-12-20: 15,980 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 14,327 (89.7%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Teton County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-uinta",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Uinta",
+      "countySlug": "uinta-county",
+      "countyFips": "56041",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='UINTA'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'UINTA'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Uinta County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Uinta County, Wyoming (FIPS 56041). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='UINTA' (the county name in capitals, with no space). Read 2026-12-20: 14,807 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 12,886 (87.0%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Uinta County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-washakie",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Washakie",
+      "countySlug": "washakie-county",
+      "countyFips": "56043",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='WASHAKIE'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'WASHAKIE'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Washakie County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Washakie County, Wyoming (FIPS 56043). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='WASHAKIE' (the county name in capitals, with no space). Read 2026-12-20: 5,125 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 4,891 (95.4%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Washakie County Assessor.",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wy-weston",
+      "state": "WY",
+      "stateName": "Wyoming",
+      "stateSlug": "wyoming",
+      "county": "Weston",
+      "countySlug": "weston-county",
+      "countyFips": "56045",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels2025",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcelnb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "accountno",
+              "label": "Assessor Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ownername1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownername2",
+              "label": "Owner Name 2",
+              "searchable": false
+            },
+            {
+              "name": "locationad",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "mailaddres",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "mailcity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "mailstate",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "mailzipcod",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "actualvalu",
+              "label": "Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "assessedva",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "jurisdicti",
+              "label": "County (jurisdiction) name",
+              "searchable": false
+            },
+            {
+              "name": "taxyear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "scopeWhere": "jurisdicti='WESTON'",
+          "sampleQuery": "https://gis2.statelands.wyo.gov/arcgis/rest/services/oslisde/Parcels2025/MapServer/0/query?where=jurisdicti%3D'WESTON'+AND+UPPER(ownername1)+LIKE+UPPER('%25SMITH%25')&outFields=parcelnb,ownername1,locationad,mailaddres,mailcity,mailstate,mailzipcod&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+          "status": "live",
+          "lastVerified": "2026-12-20",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Weston County Assessor (statewide layer hosted by the Wyoming Office of State Lands and Investments)",
+        "url": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
+        "email": null
+      },
+      "notes": "Weston County, Wyoming (FIPS 56045). Served from the statewide parcel layer of the Wyoming Office of State Lands and Investments (OSLI), oslisde/Parcels2025 MapServer layer 0 at gis2.statelands.wyo.gov: OSLI's copy of the county assessors' parcel data, which the Wyoming Department of Revenue compiles. Scoped with jurisdicti='WESTON' (the county name in capitals, with no space). Read 2026-12-20: 5,822 rows under that scope, all with taxyear 2025; ownername1 is non-empty on 5,363 (92.1%). The layer stores a missing owner as an empty string, so an IS NOT NULL count reads every row. The layer's 23 jurisdicti values are Wyoming's 23 counties and sum to its 373,048 rows, and the extent of this county's rows contains its internal point in the Census 2024 county gazetteer. Fields: parcelnb (parcel number), accountno (assessor account), ownername1 and ownername2, mailaddres with mailcity, mailstate and mailzipcod (the owner mailing address), locationad (site address), legal, actualvalu, assessedva, taxyear. maxRecordCount 2000 with pagination; Map, Query and Data are enabled; the server echoes the request Origin in Access-Control-Allow-Origin (read 2026-12-20). The layer carries no description and no licence text. Terms: OSLI's land and lease map viewer page reads 'The information that is supplied by OSLI is public information data and must be accepted and used with the understanding that the data was collected primarily for the use and purpose of OSLI.' and 'OSLI furthermore assumes no liability whatsoever associated with the use or misuse of this public information data.' It states no limit on commercial use or redistribution. The service is named for its year (Parcels2025), so a later year may arrive under a new service name. The 2026-12-20 check ran count queries only, so the sample query's SMITH predicate was not run. Informational only and not a legal record: verify with the Weston County Assessor.",
+      "addedAt": "2026-12-20"
     }
   ]
 }

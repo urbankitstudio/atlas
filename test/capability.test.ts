@@ -227,14 +227,25 @@ describe("queryFieldName", () => {
   // below; on every other record, the join tables' columns included, `name` is
   // still the literal query column. When another record ships a wireName, or
   // another join, these tests go red and are rewritten with it.
-  it("six bundled records carry an ownerJoin (Sussex DE, Maine's three, Hillsborough NH, Deschutes OR), and every field outside Montgomery OH queries by its name", () => {
+  it("58 bundled records carry an ownerJoin (Sussex DE, Maine's three, North Dakota's 52, Hillsborough NH, Deschutes OR), and every field outside Montgomery OH queries by its name", () => {
     const records = [...atlas.byStateSlug.values()]
       .flatMap((s) => s.counties)
       .flatMap((c) => c.endpoints.map((e: EndpointRecord) => ({ id: c.id, e })));
     const endpoints: EndpointRecord[] = records.map((r) => r.e);
     expect(endpoints.length, "the bundled atlas did not load").toBeGreaterThan(100);
     const joined = records.filter((r) => "ownerJoin" in r.e);
-    expect(joined.map((r) => r.id).sort()).toEqual(["de-sussex", "me-cumberland", "me-kennebec", "me-york", "nh-hillsborough", "or-deschutes"]);
+    // North Dakota's joined records (statewide layers, 2026-12-20), sorted.
+    const nd = [
+      "nd-adams", "nd-barnes", "nd-benson", "nd-billings", "nd-bottineau", "nd-bowman", "nd-burke", "nd-burleigh",
+      "nd-cavalier", "nd-dickey", "nd-divide", "nd-dunn", "nd-eddy", "nd-emmons", "nd-foster", "nd-golden-valley",
+      "nd-grand-forks", "nd-grant", "nd-griggs", "nd-hettinger", "nd-kidder", "nd-lamoure", "nd-logan", "nd-mchenry",
+      "nd-mcintosh", "nd-mckenzie", "nd-mclean", "nd-mercer", "nd-morton", "nd-mountrail", "nd-nelson", "nd-oliver",
+      "nd-pembina", "nd-pierce", "nd-ramsey", "nd-ransom", "nd-renville", "nd-richland", "nd-rolette", "nd-sargent",
+      "nd-sheridan", "nd-sioux", "nd-slope", "nd-stark", "nd-steele", "nd-stutsman", "nd-towner", "nd-traill",
+      "nd-walsh", "nd-ward", "nd-wells", "nd-williams",
+    ];
+    expect(nd).toHaveLength(52);
+    expect(joined.map((r) => r.id).sort()).toEqual(["de-sussex", "me-cumberland", "me-kennebec", "me-york", ...nd, "nh-hillsborough", "or-deschutes"]);
     const sussex = joined.find((r) => r.id === "de-sussex")!.e;
     expect(sussex.url).toBe("https://map.sussexcountyde.gov/trdserver/rest/services/Geographic_Information_Office/Parcels_PIN/MapServer/0");
     const join = sussex.ownerJoin!;
