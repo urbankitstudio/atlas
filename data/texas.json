@@ -33,11 +33,13 @@
             { "name": "mail_addr_1", "label": "Mailing Address", "searchable": true }
           ],
           "confidentialFlag": { "field": "confidential_flag", "values": ["Y"], "safeValues": ["          ", "N         ", "NNN       ", "NNNNNNNNNN"] },
-          "sampleQuery": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0/query?where=UPPER(owner_name_1)%20LIKE%20UPPER('%25SMITH%25')%20AND%20CAST(confidential_flag%20AS%20VARCHAR(255))%20NOT%20LIKE%20'%25Y%25'%20AND%20confidential_flag%20IN%20('%20%20%20%20%20%20%20%20%20%20',%20'N%20%20%20%20%20%20%20%20%20',%20'NNN%20%20%20%20%20%20%20',%20'NNNNNNNNNN')&outFields=HCAD_NUM,owner_name_1,site_str_num,site_str_name,site_city,confidential_flag&returnGeometry=false&f=json&resultRecordCount=10",
+          "supportsPagination": false,
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0/query?where=UPPER(owner_name_1)%20LIKE%20UPPER('%25SMITH%25')%20AND%20CAST(confidential_flag%20AS%20VARCHAR(255))%20NOT%20LIKE%20'%25Y%25'%20AND%20confidential_flag%20IN%20('%20%20%20%20%20%20%20%20%20%20',%20'N%20%20%20%20%20%20%20%20%20',%20'NNN%20%20%20%20%20%20%20',%20'NNNNNNNNNN')&outFields=HCAD_NUM,owner_name_1,site_str_num,site_str_name,site_city,confidential_flag&returnGeometry=false&f=json",
           "license": "public",
           "licenseUrl": "https://geo-harriscounty.opendata.arcgis.com/",
           "status": "live",
-          "lastVerified": "2026-10-25",
+          "lastVerified": "2026-12-20",
           "verifiedBy": "manual"
         }
       ],

@@ -1,5 +1,19 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.31 (2026-12-20)
+
+Two endpoint records are corrected from the 2026-12-20 liveness board. No counts, types or functions changed: `totals`
+stay at 833 counties, 830 endpoints and 749 counties with an endpoint.
+
+- **Harris TX** (`tx-harris`): the HCAD parcel layer's metadata says it pages, but it answers any `resultRecordCount` or
+  `resultOffset` with `{"error":{"code":400,"message":"Pagination is not supported."}}` (2026-12-20: an offset query,
+  and the record's own sampleQuery with `resultRecordCount=10`). The endpoint now carries `supportsPagination: false`
+  and `maxRecordCount: 1000`, so `offersPagination()` returns false for it, and its `sampleQuery` drops
+  `resultRecordCount=10`; the query is otherwise unchanged, confidential-owner clauses included. `lastVerified` is
+  2026-12-20.
+- **Pottawattamie IA** (`ia-pottawattamie`): the county's parcel layer no longer has a `DEEDDATE` column, so the `Deed
+  Date` entry leaves `searchFields`. Every other field is unchanged. `lastVerified` is 2026-12-20.
+
 ## 0.9.30 (2026-12-20)
 
 Two hundred and one counties are added with an endpoint, each a county record on its state's shared statewide

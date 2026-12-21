@@ -74,7 +74,6 @@
             { "name": "PROPCLASS", "label": "Property Class", "searchable": false },
             { "name": "NETACRES", "label": "Net Acres", "searchable": false },
             { "name": "TOTALVALUE", "label": "Total Assessed Value", "searchable": false },
-            { "name": "DEEDDATE", "label": "Deed Date", "searchable": false },
             { "name": "SCHOOLDIST", "label": "School District", "searchable": false }
           ],
           "maxRecordCount": 2000,
@@ -82,7 +81,7 @@
           "license": "public",
           "licenseUrl": "https://www.pottcounty-ia.gov/gis/download_data/",
           "status": "live",
-          "lastVerified": "2026-11-28",
+          "lastVerified": "2026-12-20",
           "verifiedBy": "manual"
         }
       ],
