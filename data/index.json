@@ -3,9 +3,9 @@
   "lastUpdated": "2026-12-22",
   "totals": {
     "states": 51,
-    "counties": 833,
-    "endpoints": 828,
-    "countiesWithEndpoint": 747,
+    "counties": 897,
+    "endpoints": 892,
+    "countiesWithEndpoint": 811,
     "countiesUnprobeable": 1
   },
   "states": [
@@ -37,8 +37,8 @@
       "slug": "arkansas",
       "name": "Arkansas",
       "abbrev": "AR",
-      "countyCount": 11,
-      "endpointCount": 11,
+      "countyCount": 75,
+      "endpointCount": 75,
       "populated": true
     },
     {

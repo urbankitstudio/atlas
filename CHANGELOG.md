@@ -1,5 +1,25 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.33 (2026-12-22)
+
+The other 64 Arkansas counties are added with an endpoint, so all 75 have one. `totals` move from 833 counties, 828
+endpoints and 747 counties with an endpoint to 897, 892 and 811; 86 counties still ship without an endpoint. No type or
+function changed.
+
+- **Arkansas** (64 records, `ar-arkansas` to `ar-yell`): the Arkansas GIS Office's statewide `Planning_Cadastre`
+  FeatureServer layer 6 (`PARCEL_POLYGON_CAMP`), the layer the eleven existing Arkansas records already use, scoped with
+  `countyfips = 'NNN'`, the 3-digit county code. Read 2026-12-22: each code and county name pair matches the Census, the
+  extent of each county's rows contains its internal point in the Census 2024 gazetteer, and the 64 hold 1,279,597 parcels,
+  1,279,579 of them with an owner name. Owner (`ownername`), parcel ID (`parcelid`) and site address (`adrlabel` and its
+  parts); **no owner mailing address**. The server returns at most 200 rows per request, with pagination. `license` is
+  `public`, with the state's metadata page as `licenseUrl`: "This dataset may be downloaded and utilized in any manner."
+- **Arkansas correction, all 75 records**: the house-number column `adrnum` is now labelled "House Number". The eleven
+  existing records (`ar-pulaski`, `ar-benton`, `ar-washington`, `ar-clay`, `ar-saline`, `ar-garland`, `ar-faulkner`,
+  `ar-sebastian`, `ar-craighead`, `ar-randolph`, `ar-carroll`) called it "Address Number", so code that picks columns by
+  label could take a bare house number for the whole site address and match a lot with the same number on another
+  street. The site address is `adrlabel`. If you choose an address column by label, update to this version. Nothing else
+  in the eleven records changed.
+
 ## 0.9.32 (2026-12-22)
 
 Two Nebraska counties refused our request to use their parcel data and lose their endpoint, and the five Montana
