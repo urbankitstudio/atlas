@@ -74,7 +74,7 @@
             { "name": "PROP_MAIL", "label": "Property Mailing Address", "searchable": false },
             { "name": "Street_Name", "label": "Street Name", "searchable": true },
             { "name": "Bldg_Number", "label": "Building Number", "searchable": false },
-            { "name": "ADDR_PSPR", "label": "Address (Street Number+Prefix)", "searchable": false },
+            { "name": "ADDR_PSPR", "label": "Site Address", "searchable": true },
             { "name": "APARTMENT", "label": "Apartment", "searchable": false },
             { "name": "CITYMAIL", "label": "Mailing City", "searchable": false },
             { "name": "ZIP_MAIL", "label": "Mailing ZIP", "searchable": false },

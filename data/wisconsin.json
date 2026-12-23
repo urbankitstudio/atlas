@@ -177,6 +177,11 @@
               "searchable": false
             },
             {
+              "name": "ADDRESS",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
               "name": "HOUSENR",
               "label": "Property House Number",
               "searchable": true

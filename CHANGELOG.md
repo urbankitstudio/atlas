@@ -1,5 +1,24 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.34 (2026-12-23)
+
+Ten records describe their site address columns correctly. Counts, endpoints, types and functions are unchanged. If you
+choose an address column by its label, update to this version. Each column was read on the live layer on 2026-12-23.
+
+- **A whole address, now labelled "Site Address"**: Jefferson AL (`al-jefferson`) `ADDR_PSPR` was called "Address
+  (Street Number+Prefix)", and Snohomish WA (`wa-snohomish`) `SITUSLINE1` was called "Situs Street Name". Milwaukee WI
+  (`wi-milwaukee`) gains `ADDRESS`. Jefferson pads the value with trailing spaces.
+- **Santa Clara CA** (`ca-santa-clara`): `situs_stre` holds the direction (N, S, E, W) and was labelled "Situs Street
+  Name". The street name is `situs_st_1` and its type `situs_st_2`; both are added.
+- **Street type and direction columns added** beside the house number and street name: Umatilla OR (`or-umatilla`, with
+  its unit column), Madison IL (`il-madison`, with its house-number suffix), Montgomery MD (`md-montgomery`), Prince
+  George's MD (`md-prince-georges`) and Anoka MN (`mn-anoka`). Without them, Oak St and Oak Ct look the same.
+- **Umatilla OR**: `M_ADDRESS`, the mailing address, now comes before `MAILING_NA`, which holds the owner's name.
+- **Curry NM** (`nm-curry`): the record said that `GACOM` pads the house number with spaces. It does not (0 of 22,263
+  rows), and most rows leave out the street type, so search on the house number and the street name.
+- **README**: the hosted status check skips counties whose server asks automated programs to stay away; they answer
+  `found: false`.
+
 ## 0.9.33 (2026-12-22)
 
 The other 64 Arkansas counties are added with an endpoint, so all 75 have one. `totals` move from 833 counties, 828

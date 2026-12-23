@@ -43,9 +43,19 @@
               "searchable": true
             },
             {
+              "name": "PREMISE_ADDR_DIRECTION",
+              "label": "Site Pre-direction",
+              "searchable": false
+            },
+            {
               "name": "PREMISE_ADDR_STREET",
               "label": "Site Street Name",
               "searchable": true
+            },
+            {
+              "name": "PREMISE_ADDR_STREET_TYPE",
+              "label": "Site Street Type",
+              "searchable": false
             },
             {
               "name": "PREMISE_ADDR_CITY",
@@ -137,6 +147,11 @@
               "name": "STREET_TYPE",
               "label": "Site Street Type",
               "searchable": true
+            },
+            {
+              "name": "STREET_DIRECTION",
+              "label": "Site Street Direction",
+              "searchable": false
             },
             {
               "name": "MAIL_STREET",

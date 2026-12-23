@@ -300,13 +300,13 @@
               "searchable": true
             },
             {
-              "name": "MAILING_NA",
-              "label": "Mailing Name (Owner)",
+              "name": "M_ADDRESS",
+              "label": "Mailing Address",
               "searchable": true
             },
             {
-              "name": "M_ADDRESS",
-              "label": "Mailing Address",
+              "name": "MAILING_NA",
+              "label": "Mailing Name (Owner)",
               "searchable": true
             },
             {
@@ -330,9 +330,29 @@
               "searchable": false
             },
             {
+              "name": "SITUS_PRE_",
+              "label": "Situs Pre-direction",
+              "searchable": false
+            },
+            {
               "name": "SITUS_STRE",
               "label": "Situs Street Name",
               "searchable": true
+            },
+            {
+              "name": "SITUS_ST_1",
+              "label": "Situs Street Suffix",
+              "searchable": false
+            },
+            {
+              "name": "SITUS_DIRE",
+              "label": "Situs Post-direction",
+              "searchable": false
+            },
+            {
+              "name": "SITUS_UNIT",
+              "label": "Situs Unit",
+              "searchable": false
             },
             {
               "name": "SITUS_CITY",
