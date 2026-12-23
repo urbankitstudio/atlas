@@ -2,7 +2,7 @@
   "stateSlug": "nebraska",
   "stateName": "Nebraska",
   "stateAbbrev": "NE",
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-22",
   "counties": [
     {
       "id": "ne-douglas",
@@ -251,108 +251,22 @@
       "county": "Saunders",
       "countySlug": "saunders-county",
       "countyFips": "31155",
-      "ownerFieldNote": {
-        "body": "Saunders County's parcels are published only through Nebraska's statewide parcel layer, which carries the parcel ID, situs address, legal description and assessed values but no owner name and no owner mailing address. Search by address or parcel ID here. Owner records are on the county assessor's gWorks property search.",
-        "source": {
-          "label": "Saunders County property search (gWorks)",
-          "url": "https://saunders.gworks.com/"
-        }
-      },
-      "capabilityOverrides": {
-        "owner_name": {
-          "status": "not_published",
-          "basis": {
-            "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Saunders County's parcels, has no owner-name column in its field list.",
-            "sourceUrl": "https://www.nebraskamap.gov/"
-          }
-        },
-        "owner_mailing_address": {
-          "status": "not_published",
-          "basis": {
-            "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Saunders County's parcels, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
-            "sourceUrl": "https://www.nebraskamap.gov/"
-          }
-        }
-      },
-      "hasPublicRest": true,
-      "endpoints": [
-        {
-          "url": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0",
-          "serviceType": "MapServer",
-          "layerIndex": 0,
-          "layerName": "StatewideParcels",
-          "supportsQuery": true,
-          "corsEnabled": true,
-          "searchFields": [
-            {
-              "name": "Parcel_ID",
-              "label": "Parcel ID",
-              "searchable": true
-            },
-            {
-              "name": "State_PID",
-              "label": "State Parcel ID (county code + parcel ID)",
-              "searchable": true
-            },
-            {
-              "name": "Situs_Address",
-              "label": "Situs Address",
-              "searchable": true
-            },
-            {
-              "name": "Ph_City",
-              "label": "Situs City",
-              "searchable": false
-            },
-            {
-              "name": "Legal_Description",
-              "label": "Legal Description",
-              "searchable": true
-            },
-            {
-              "name": "Total_Assessed_Value",
-              "label": "Total Assessed Value",
-              "searchable": false
-            },
-            {
-              "name": "Land_Value",
-              "label": "Land Value",
-              "searchable": false
-            },
-            {
-              "name": "Improvements_Value",
-              "label": "Improvements Value",
-              "searchable": false
-            },
-            {
-              "name": "Classification_Code",
-              "label": "Property Classification Code",
-              "searchable": false
-            },
-            {
-              "name": "Acres_Deeded",
-              "label": "Deeded Acres",
-              "searchable": false
-            }
-          ],
-          "scopeWhere": "County_ID='155'",
-          "sampleQuery": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0/query?where=County_ID%3D%27155%27%20AND%20Parcel_ID%3C%3E%27%27%20AND%20UPPER(Situs_Address)%20LIKE%20%27%25COUNTY%20ROAD%2031%25%27&outFields=State_PID,Parcel_ID,Situs_Address,Ph_Full_Address,Total_Assessed_Value&returnGeometry=false&resultRecordCount=10&f=json",
-          "license": "unknown",
-          "licenseUrl": "https://www.nebraskamap.gov/",
-          "status": "live",
-          "lastVerified": "2026-12-19",
-          "verifiedBy": "manual"
-        }
-      ],
+      "hasPublicRest": false,
+      "endpoints": [],
       "contact": {
-        "department": "Saunders County Assessor (statewide layer compiled by the Nebraska Office of the CIO)",
-        "url": "https://saunders.gworks.com/",
-        "email": null
+        "department": "Saunders County Assessor",
+        "url": "https://saunderscounty.ne.gov/county-assessor/",
+        "email": null,
+        "phone": "402-443-5600"
       },
-      "notes": "Saunders County, Nebraska (county seat Wahoo; FIPS 31155) has no county-run public REST parcel layer with attributes that we found. Its parcels are carried on Nebraska's statewide StatewideParcelsExternal MapServer layer 0 (StatewideParcels) at giscat.ne.gov, which the Office of the Chief Information Officer compiles from each county's CAMA and GIS data. Scope with County_ID='155' (the three-digit county code): 17,923 of the layer's rows on 2026-12-19, of which 29 are polygons with blank attributes (Parcel_ID=''); add AND Parcel_ID<>'' to skip them, as the sample query does. There is no owner name and no owner mailing address in the layer's field list. Ownership_Type and Parcel_URL exist and are deliberately not listed, because the owner classifier would read Ownership_Type as an owner column. Searchable: Parcel_ID (e.g. 000001500), State_PID (county code plus parcel ID, e.g. 1551500), Situs_Address (e.g. 123 EXAMPLE RD) and Legal_Description. 11,314 of the 17,923 rows carry a situs address. Assessed, land and improvement values, classification code, deeded acres, sale date and sale value are carried. CORS reflects the request Origin (Access-Control-Allow-Origin echoed back, credentials true) and maxRecordCount is 2000. The layer states no license; its description says the data is compiled for official, internal use by the State of Nebraska. Owner search is available only through the county's gWorks property search (saunders.gworks.com), which is not a REST layer and is not registered. The parcel-search host is the one the Nebraska Department of Revenue's county contact and parcel search list gives for the county (read 2026-12-19). Verified live 2026-12-19: County_ID='155' AND Parcel_ID<>'' returned rows (first Parcel_ID 000001500).",
-      "addedAt": "2026-12-19"
+      "notes": "Saunders County, Nebraska (county seat Wahoo; FIPS 31155) is not served by this atlas as of 2026-12-22. From 2026-12-19 the atlas listed the county on Nebraska's statewide parcel layer, which carries no owner names. On 2026-12-19 UrbanKit asked the county for permission to use its parcel data. On 2026-12-21 the Saunders County Assessor answered that we may not use it at this time. UrbanKit lists no parcel service for the county, and its own lookups, owner search and mailing lists are off there.",
+      "addedAt": "2026-12-19",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "The Saunders County Assessor told us we may not use its parcel data at this time, so we don't index it.",
+        "checked": "2026-12-22",
+        "requestable": false
+      }
     },
     {
       "id": "ne-dodge",
@@ -917,108 +831,22 @@
       "county": "Washington",
       "countySlug": "washington-county",
       "countyFips": "31177",
-      "ownerFieldNote": {
-        "body": "Washington County's parcels are published only through Nebraska's statewide parcel layer, which carries the parcel ID, situs address, legal description and assessed values but no owner name and no owner mailing address. Search by address or parcel ID here. Owner records are on the county assessor's Beacon property search.",
-        "source": {
-          "label": "Washington County property search (Beacon)",
-          "url": "https://beacon.schneidercorp.com/Application.aspx?App=WashingtonCountyNE&PageType=Search"
-        }
-      },
-      "capabilityOverrides": {
-        "owner_name": {
-          "status": "not_published",
-          "basis": {
-            "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Washington County's parcels, has no owner-name column in its field list.",
-            "sourceUrl": "https://www.nebraskamap.gov/"
-          }
-        },
-        "owner_mailing_address": {
-          "status": "not_published",
-          "basis": {
-            "type": "endpoint_schema",
-            "note": "Nebraska's statewide StatewideParcelsExternal layer, which carries Washington County's parcels, has no owner mailing-address column in its field list. It carries the parcel ID, situs address, values and legal description only.",
-            "sourceUrl": "https://www.nebraskamap.gov/"
-          }
-        }
-      },
-      "hasPublicRest": true,
-      "endpoints": [
-        {
-          "url": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0",
-          "serviceType": "MapServer",
-          "layerIndex": 0,
-          "layerName": "StatewideParcels",
-          "supportsQuery": true,
-          "corsEnabled": true,
-          "searchFields": [
-            {
-              "name": "Parcel_ID",
-              "label": "Parcel ID",
-              "searchable": true
-            },
-            {
-              "name": "State_PID",
-              "label": "State Parcel ID (county code + parcel ID)",
-              "searchable": true
-            },
-            {
-              "name": "Situs_Address",
-              "label": "Situs Address",
-              "searchable": true
-            },
-            {
-              "name": "Ph_City",
-              "label": "Situs City",
-              "searchable": false
-            },
-            {
-              "name": "Legal_Description",
-              "label": "Legal Description",
-              "searchable": true
-            },
-            {
-              "name": "Total_Assessed_Value",
-              "label": "Total Assessed Value",
-              "searchable": false
-            },
-            {
-              "name": "Land_Value",
-              "label": "Land Value",
-              "searchable": false
-            },
-            {
-              "name": "Improvements_Value",
-              "label": "Improvements Value",
-              "searchable": false
-            },
-            {
-              "name": "Classification_Code",
-              "label": "Property Classification Code",
-              "searchable": false
-            },
-            {
-              "name": "Acres_Deeded",
-              "label": "Deeded Acres",
-              "searchable": false
-            }
-          ],
-          "scopeWhere": "County_ID='177'",
-          "sampleQuery": "https://giscat.ne.gov/enterprise/rest/services/StatewideParcelsExternal/MapServer/0/query?where=County_ID%3D%27177%27%20AND%20Parcel_ID%3C%3E%27%27%20AND%20UPPER(Situs_Address)%20LIKE%20%27%25CO%20RD%209%25%27&outFields=State_PID,Parcel_ID,Situs_Address,Ph_Full_Address,Total_Assessed_Value&returnGeometry=false&resultRecordCount=10&f=json",
-          "license": "unknown",
-          "licenseUrl": "https://www.nebraskamap.gov/",
-          "status": "live",
-          "lastVerified": "2026-12-19",
-          "verifiedBy": "manual"
-        }
-      ],
+      "hasPublicRest": false,
+      "endpoints": [],
       "contact": {
-        "department": "Washington County Assessor (statewide layer compiled by the Nebraska Office of the CIO)",
-        "url": "https://beacon.schneidercorp.com/Application.aspx?App=WashingtonCountyNE&PageType=Search",
-        "email": null
+        "department": "Washington County Assessor's Office",
+        "url": "https://www.washingtoncountyne.gov/assessor",
+        "email": null,
+        "phone": "402-426-6800"
       },
-      "notes": "Washington County, Nebraska (county seat Blair; FIPS 31177) has no county-run public REST parcel layer with attributes that we found. Its parcels are carried on Nebraska's statewide StatewideParcelsExternal MapServer layer 0 (StatewideParcels) at giscat.ne.gov, which the Office of the Chief Information Officer compiles from each county's CAMA and GIS data. Scope with County_ID='177' (the three-digit county code): 13,248 of the layer's rows on 2026-12-19, of which 85 are polygons with blank attributes (Parcel_ID=''); add AND Parcel_ID<>'' to skip them, as the sample query does. There is no owner name and no owner mailing address in the layer's field list. Ownership_Type and Parcel_URL exist and are deliberately not listed, because the owner classifier would read Ownership_Type as an owner column. Searchable: Parcel_ID (e.g. 890000014), State_PID (county code plus parcel ID, e.g. 177890000014), Situs_Address (e.g. 123 EXAMPLE RD) and Legal_Description. 8,782 of the 13,248 rows carry a situs address. Assessed, land and improvement values, classification code, deeded acres, sale date and sale value are carried. CORS reflects the request Origin (Access-Control-Allow-Origin echoed back, credentials true) and maxRecordCount is 2000. The layer states no license; its description says the data is compiled for official, internal use by the State of Nebraska. Owner search is available only through the county's Beacon property search, which is not a REST layer and is not registered. The parcel-search host is the one the Nebraska Department of Revenue's county contact and parcel search list gives for the county (read 2026-12-19). Verified live 2026-12-19: County_ID='177' AND Parcel_ID<>'' returned rows (first Parcel_ID 890000014).",
-      "addedAt": "2026-12-19"
+      "notes": "Washington County, Nebraska (county seat Blair; FIPS 31177) is not served by this atlas as of 2026-12-22. From 2026-12-19 the atlas listed the county on Nebraska's statewide parcel layer, which carries no owner names. On 2026-12-19 UrbanKit asked the county for permission to use its parcel data. On 2026-12-22 the Washington County Assessor's Office answered that it does not give permission. UrbanKit lists no parcel service for the county, and its own lookups, owner search and mailing lists are off there.",
+      "addedAt": "2026-12-19",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "The Washington County Assessor's Office told us it does not give permission for our use of its parcel data, so we don't index it.",
+        "checked": "2026-12-22",
+        "requestable": false
+      }
     },
     {
       "id": "ne-richardson",

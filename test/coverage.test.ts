@@ -435,16 +435,20 @@ describe("the bundled records carry their coverage", () => {
         expect(a?.request, c.id).toBeNull();
         expect(a?.message, c.id).not.toContain("request_county");
         expect(a?.message, c.id).toContain("contact the county office above");
+        expect(a?.message, c.id).not.toContain("You can ask this office");
       } else {
         expect(a, c.id).not.toHaveProperty("requestable");
+        if (a?.county_office) expect(a.message, c.id).toContain("You can ask this office");
         expect(a?.request && parseHintBody(a.request.body).ok, c.id).toBe(true);
       }
     }
   });
 
-  it("CONTROL: the not-requestable branch is not vacuous, four counties set it", () => {
+  it("CONTROL: the not-requestable branch is not vacuous, six counties set it", () => {
     expect(unserved.filter((c) => c.coverage?.requestable === false).map((c) => c.id).sort()).toEqual([
       "ga-coweta",
+      "ne-saunders",
+      "ne-washington",
       "sc-charleston",
       "sc-lexington",
       "wa-thurston",

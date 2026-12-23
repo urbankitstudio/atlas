@@ -1,5 +1,27 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.32 (2026-12-22)
+
+Two Nebraska counties refused our request to use their parcel data and lose their endpoint, and the five Montana
+records credit the Montana State Library. `totals` stay at 833 counties and move from 830 endpoints and 749 counties
+with an endpoint to 828 and 747; 86 counties ship without an endpoint. No type changed; `coverageAnswerText()` drops one
+line for a county that is not requestable.
+
+- **Washington NE** (`ne-washington`, 31177) and **Saunders NE** (`ne-saunders`, 31155): `hasPublicRest` is `false` and
+  `endpoints` is empty. Each carries `coverage.reason` `licence-restricted` with `requestable: false`, and its `contact`
+  names the county assessor's office with its page and phone. We asked both counties on 2026-12-19. The Saunders County
+  Assessor answered on 2026-12-21 that we may not use its data at this time, and the Washington County Assessor's Office
+  answered on 2026-12-22 that it does not give permission. `ownerFieldNote` and `capabilityOverrides` leave both
+  records, since they described the endpoint. The other Nebraska records on the statewide layer are unchanged.
+- **Montana** (`mt-yellowstone`, `mt-missoula`, `mt-cascade`, `mt-flathead`, `mt-gallatin`): each record gains `credit`,
+  "Parcel data courtesy of the Montana State Library". The Library told us on 2026-12-21 that the parcel data in its web
+  services is public and may be used commercially, and asked to be credited. Show the line wherever you show the rows.
+- **`coverageAnswerText()`** (and so `coverageAnswer().message`) no longer prints `COUNTY_OFFICE_ASK`, "You can ask this
+  office to publish a public parcel map service or to let UrbanKit Studio use its parcel data.", when `requestable` is
+  `false`: the county refused us, or we declined its terms, so the line must not send people to ask for us. Six records
+  set it (Coweta GA, Charleston SC, Lexington SC, Thurston WA, Saunders NE, Washington NE). Their text still names the
+  county office and ends "For these records, contact the county office above." Every other answer is byte for byte the same.
+
 ## 0.9.31 (2026-12-20)
 
 Two endpoint records are corrected from the 2026-12-20 liveness board. No counts, types or functions changed: `totals`

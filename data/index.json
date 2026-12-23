@@ -1,11 +1,11 @@
 {
   "version": "0.3.0",
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-22",
   "totals": {
     "states": 51,
     "counties": 833,
-    "endpoints": 830,
-    "countiesWithEndpoint": 749,
+    "endpoints": 828,
+    "countiesWithEndpoint": 747,
     "countiesUnprobeable": 1
   },
   "states": [
@@ -230,7 +230,7 @@
       "name": "Nebraska",
       "abbrev": "NE",
       "countyCount": 13,
-      "endpointCount": 13,
+      "endpointCount": 11,
       "populated": true
     },
     {
