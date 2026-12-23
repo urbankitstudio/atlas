@@ -188,7 +188,8 @@ The distinction is not hypothetical: on 2026-08-04 a county was being served as
 afternoon.
 
 For the current answer, ask the health endpoint — no API key, refreshed every
-two hours:
+two hours, except for counties whose server asks automated programs to stay
+away (those answer `found: false`):
 
 ```ts
 import { LIVE_STATUS_URL } from "@urbankitstudio/atlas";
