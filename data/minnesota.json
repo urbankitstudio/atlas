@@ -6239,6 +6239,108 @@
         "summary": "We can't offer a lookup because Blue Earth County's parcel search runs on a vendor's website, which we can't connect to. We've written to the county and are waiting for its answer. Call the County Assessor at (507) 304-4251, or request the county and we'll tell you if we add it.",
         "checked": "2026-12-24"
       }
+    },
+    {
+      "id": "mn-beltrami",
+      "state": "MN",
+      "stateName": "Minnesota",
+      "stateSlug": "minnesota",
+      "county": "Beltrami",
+      "countySlug": "beltrami-county",
+      "countyFips": "27007",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://arcgis.co.beltrami.mn.us/arcgis/rest/services/BeltramiData/BeltramiOpenData/MapServer/2",
+          "serviceType": "MapServer",
+          "layerIndex": 2,
+          "layerName": "Tax Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OWNERNAME1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "OWNERNAME2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "PROP_ADD1",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "PROP_CITY",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "PROP_ZIP",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNER1_ADD",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1_ADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNER_CITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNER_ST",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNER_ZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "ACRES_DEED",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "TTL_MV",
+              "label": "Total Market Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://arcgis.co.beltrami.mn.us/arcgis/rest/services/BeltramiData/BeltramiOpenData/MapServer/2/query?where=UPPER(OWNERNAME1)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,OWNERNAME1,PROP_ADD1,OWNER1_ADD&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=0a8f80d07f3044bab1395c59674dc4ad",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Beltrami County Assessor",
+        "url": "https://www.co.beltrami.mn.us",
+        "email": null,
+        "phone": "(218) 333-8448"
+      },
+      "notes": "Beltrami County, Minnesota (FIPS 27007). Published by the county on arcgis.co.beltrami.mn.us, in the layer 'Tax Parcels'. On 2026-12-24 the layer had 41,632 rows, with the owner (column 'OWNERNAME1') on 36,533 (88%), the owner's mailing address on 31,520 (76%) and a site address that starts with a house number on 19,332 (46%). The parcel number (column 'PIN') is 9 digits long. 41,632 rows have a parcel number, but only 36,570 of the numbers are different, so one parcel can be on several rows. 2,185 rows have a sale from 2026. As a test, an owner search for SMITH matched 189 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Beltrami County Assessor before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

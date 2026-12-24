@@ -2,7 +2,7 @@
   "stateSlug": "new-mexico",
   "stateName": "New Mexico",
   "stateAbbrev": "NM",
-  "lastUpdated": "2026-11-21",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "nm-bernalillo",
@@ -87,6 +87,190 @@
       },
       "notes": "Curry County, New Mexico (county seat Clovis; FIPS 35009), not to be confused with Curry County, Oregon (41015), was searched on the site in November 2026. The county publishes its parcels on its own ArcGIS Enterprise server as the Parcel_Layer MapServer layer 0 (portal item 'Parcel Layer', 'Curry County Parcels', modified 2026-11-20), the layer behind the county's Parcel Look Up App: 25,859 parcels on 2026-11-21, 25,824 with an owner. The owner is GONAM, with co-owners in GOCON; the parcel id is UPCPRP (13-digit property code, e.g. 1211011254046), with the 15-digit form in UPCPRP_1. The owner mailing address is GOMA, one line (25,718 rows). The site address is GACOM (22,261 rows), one line with single spaces, and most rows leave out the street type (read 2026-12-23), so search on the house number and the street name without the type. The layer has no value, sale or date columns. CORS reflects the caller's Origin. maxRecordCount 2000 with pagination; New Mexico East state plane, US feet (wkid 102712/2257). Terms: the item, service and layer carry no license text; the Parcel Look Up App's disclaimer says the map is for illustrative purposes only and must not be used to settle boundary disputes. New Mexico law (NMSA 14-3-18) lets a county charge fees for GIS products by ordinance but sets no commercial-use condition for county records. The older path maps.currycounty.org/arcgis/rest/services/Parcels/MapServer/0 answers 404. Verified 2026-11-21: a count, an owner LIKE query (174 rows for %SMITH%), a GACOM LIKE query (315 rows for MAIN), an exact UPCPRP round trip and a point query in downtown Clovis.",
       "addedAt": "2026-11-21"
+    },
+    {
+      "id": "nm-los-alamos",
+      "state": "NM",
+      "stateName": "New Mexico",
+      "stateSlug": "new-mexico",
+      "county": "Los Alamos",
+      "countySlug": "los-alamos-county",
+      "countyFips": "35028",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.losalamosnm.us/securegis/rest/services/parcelviewer/ParcelViewerBaseLayers_AGOL/MapServer/2",
+          "serviceType": "MapServer",
+          "layerIndex": 2,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true,
+              "wireName": "LAC_GIS.LACGIS.Parcels.PIN"
+            },
+            {
+              "name": "ACCT",
+              "label": "Account Number",
+              "searchable": true,
+              "wireName": "LAC_GIS.LACGIS.Parcels.ACCT"
+            },
+            {
+              "name": "OWNERNAME",
+              "label": "Owner Name",
+              "searchable": true,
+              "wireName": "LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.OWNERNAME"
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Site Address",
+              "searchable": true,
+              "wireName": "LAC_GIS.LACGIS.Parcels.ADDRESS"
+            },
+            {
+              "name": "OWNERADDRESS_ADDRESS1",
+              "label": "Owner Mailing Address",
+              "searchable": true,
+              "wireName": "LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.OWNERADDRESS_ADDRESS1"
+            },
+            {
+              "name": "OWNERADDRESS_CITY",
+              "label": "Owner Mailing City",
+              "searchable": false,
+              "wireName": "LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.OWNERADDRESS_CITY"
+            },
+            {
+              "name": "OWNERADDRESS_STATE",
+              "label": "Owner Mailing State",
+              "searchable": false,
+              "wireName": "LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.OWNERADDRESS_STATE"
+            },
+            {
+              "name": "OWNERADDRESS_ZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false,
+              "wireName": "LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.OWNERADDRESS_ZIP"
+            },
+            {
+              "name": "TOTAL_ACTUAL",
+              "label": "Total Actual Value",
+              "searchable": false,
+              "wireName": "LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.TOTAL_ACTUAL"
+            },
+            {
+              "name": "TAXYEAR",
+              "label": "Tax Year",
+              "searchable": false,
+              "wireName": "LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.TAXYEAR"
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gis.losalamosnm.us/securegis/rest/services/parcelviewer/ParcelViewerBaseLayers_AGOL/MapServer/2/query?where=UPPER(LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.OWNERNAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=LAC_GIS.LACGIS.Parcels.PIN,LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.OWNERNAME,LAC_GIS.LACGIS.Parcels.ADDRESS,LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.OWNERADDRESS_ADDRESS1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://eagleweb.losalamosnm.us/assessor/web/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Los Alamos County Assessor",
+        "url": "https://www.losalamosnm.us/Government/Leadership/Assessor-Office",
+        "email": null,
+        "phone": "(505) 662-8030"
+      },
+      "notes": "Los Alamos County, New Mexico (FIPS 35028). Published by the county on gis.losalamosnm.us, in the layer 'Parcels'. On 2026-12-24 the layer had 8,620 rows, with the owner (column 'OWNERNAME') on 8,535 (99%), the owner's mailing address on 8,535 (99%) and a site address that starts with a house number on 8,482 (98%). The parcel number (column 'PIN') is 13 digits long. The rows are for tax year 2026. As a test, an owner search for SMITH matched 66 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. The server accepts only full column names, such as 'LAC_GIS.LACGIS.Parcels.PIN' for 'PIN', and its answers use them too. In our data package, each column's full name is in its wireName field. Terms: the county describes the data as a working database for appraisers that casual users can misread, and posts no limit on use. Check a result with the Los Alamos County Assessor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "nm-otero",
+      "state": "NM",
+      "stateName": "New Mexico",
+      "stateSlug": "new-mexico",
+      "county": "Otero",
+      "countySlug": "otero-county",
+      "countyFips": "35035",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services6.arcgis.com/Qzsv71UymdXsOPnR/arcgis/rest/services/Parcel_OteroNM/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcel_OteroNM_polygons",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "GIS_Parcel_Number",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "GIS_Account_Number",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "GIS_Owner1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "GIS_Site_Address",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "Site",
+              "label": "Site Address 2",
+              "searchable": false
+            },
+            {
+              "name": "SiteCity",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "SiteZip",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "GIS_Owner1_Address",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "GIS_Final_Actual_Value",
+              "label": "Total Actual Value",
+              "searchable": false
+            },
+            {
+              "name": "GIS_Tax_Year",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services6.arcgis.com/Qzsv71UymdXsOPnR/arcgis/rest/services/Parcel_OteroNM/FeatureServer/0/query?where=UPPER(GIS_Owner1)%20LIKE%20UPPER('%25SMITH%25')&outFields=GIS_Parcel_Number,GIS_Owner1,GIS_Site_Address,GIS_Owner1_Address&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://co.otero.nm.us/213/Assessor",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Otero County Assessor",
+        "url": "https://co.otero.nm.us/213/Assessor",
+        "email": null,
+        "phone": "(575) 437-5310"
+      },
+      "notes": "Otero County, New Mexico (FIPS 35035). Published by the county on ArcGIS Online, in the layer 'Parcel_OteroNM_polygons'. On 2026-12-24 the layer had 50,729 rows, with the owner (column 'GIS_Owner1') on 49,696 (98%), the owner's mailing address on 49,696 (98%) and a site address that starts with a house number on 32,530 (64%). The parcel number is in the column 'GIS_Parcel_Number'. 50,728 rows have a parcel number, but only 49,305 of the numbers are different, so one parcel can be on several rows. ArcGIS shows that the layer was last edited on 2026-03-06. As a test, an owner search for SMITH matched 323 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Otero County Assessor before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

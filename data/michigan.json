@@ -623,6 +623,216 @@
         "summary": "Van Buren County doesn't allow its GIS data to be passed on without written permission, so we can't offer a lookup here unless it agrees. We've asked. Call the Equalization Department at (269) 657-8234, or request the county and we'll tell you if that changes.",
         "checked": "2026-12-24"
       }
+    },
+    {
+      "id": "mi-midland",
+      "state": "MI",
+      "stateName": "Michigan",
+      "stateSlug": "michigan",
+      "county": "Midland",
+      "countySlug": "midland-county",
+      "countyFips": "26111",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services6.arcgis.com/9ALftzD3ElQ7KAgT/arcgis/rest/services/Land_Information/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "TaxParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ParcelNumber",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OwnerName",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PropAddressCombined",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "PropAddressCity",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "PropAddressZip",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OwnerStreetAddress",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OwnerCity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OwnerState",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OwnerZip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "SummaryTotalAcreage",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "PropertyClassDesc",
+              "label": "Property Class",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services6.arcgis.com/9ALftzD3ElQ7KAgT/arcgis/rest/services/Land_Information/FeatureServer/0/query?where=UPPER(OwnerName)%20LIKE%20UPPER('%25SMITH%25')&outFields=ParcelNumber,OwnerName,PropAddressCombined,OwnerStreetAddress&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://geohub-midlandcounty.hub.arcgis.com/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Midland County Equalization Department",
+        "url": "https://midlandcountymi.gov/equalization",
+        "email": null
+      },
+      "notes": "Midland County, Michigan (FIPS 26111). Published by the county on ArcGIS Online, in the layer 'TaxParcels'. On 2026-12-24 the layer had 24,702 rows, with the owner (column 'OwnerName') on 24,636 (over 99%), the owner's mailing address on 24,629 (over 99%) and a site address that starts with a house number on 18,710 (76%). The parcel number (column 'ParcelNumber') has the form 999-999-999-999-99, where each 9 stands for a digit. ArcGIS shows that the layer was last edited on 2026-01-20. As a test, an owner search for SMITH matched 249 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Partial coverage: the layer holds Coleman, Sanford and the county's 16 townships (Edenville, Geneva, Greendale, Homer, Hope, Ingersoll, Jasper, Jerome, Larkin, Lee, Lincoln, Midland Township, Mills, Mount Haley, Porter and Warren). It has no parcels in the City of Midland. Terms: the county offers the data free as part of its Open Data Initiative and wants it freely shared, including with the public. Check a result with the Midland County Equalization Department before you rely on it.",
+      "addedAt": "2026-12-24",
+      "partialCoverage": {
+        "covers": [
+          "Coleman",
+          "Sanford",
+          "Edenville",
+          "Geneva",
+          "Greendale",
+          "Homer",
+          "Hope",
+          "Ingersoll",
+          "Jasper",
+          "Jerome",
+          "Larkin",
+          "Lee",
+          "Lincoln",
+          "Midland Township",
+          "Mills",
+          "Mount Haley",
+          "Porter",
+          "Warren"
+        ],
+        "notCovered": [
+          "City of Midland"
+        ],
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "mi-ottawa",
+      "state": "MI",
+      "stateName": "Michigan",
+      "stateSlug": "michigan",
+      "county": "Ottawa",
+      "countySlug": "ottawa-county",
+      "countyFips": "26139",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.miottawa.org/arcgis/rest/services/HostedServices/ParcelsPublic/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Ottawa County Parcels (Public)",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "FinalPIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "FinalPackedPIN",
+              "label": "Parcel Number without hyphens",
+              "searchable": true
+            },
+            {
+              "name": "OwnerName",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PropertyAddress",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "PropertyCity",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "PropertyZip",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "MailingAddress",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MailingCity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "MailingState",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "MailingZip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Acreage",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gis.miottawa.org/arcgis/rest/services/HostedServices/ParcelsPublic/MapServer/0/query?where=UPPER(OwnerName)%20LIKE%20UPPER('%25SMITH%25')&outFields=FinalPIN,OwnerName,PropertyAddress,MailingAddress&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=507876aecff547d9ad902f3ae611eeed",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Ottawa County Geospatial Insights & Solutions",
+        "url": "https://www.miottawa.org/Property/",
+        "email": null,
+        "phone": "(616) 738-4600"
+      },
+      "notes": "Ottawa County, Michigan (FIPS 26139). Published by the county on gis.miottawa.org, in the layer 'Ottawa County Parcels (Public)'. On 2026-12-24 the layer had 115,429 rows, with the owner (column 'OwnerName') on 115,274 (over 99%), the owner's mailing address on 115,112 (over 99%) and a site address that starts with a house number on 106,542 (92%). The parcel number (column 'FinalPIN') has the form 99-99-99-999-999, where each 9 stands for a digit. The layer gives no date, so we can't tell how old its rows are. As a test, an owner search for SMITH matched 719 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county's open data license allows any use, commercial applications included. It requires a credit, the date of retrieval and a note when the data was altered, filtered or combined with other sources. Users must not imply that the county endorses them. The credit below has the date of our copy, so replace it with yours. Check a result with Ottawa County Geospatial Insights & Solutions before you rely on it. Credit: Data provided by Ottawa County, Michigan (Geospatial Insights & Solutions). Retrieved 2026-12-24. This is a filtered selection of the county's columns, not a live or official County record.",
+      "credit": "Data provided by Ottawa County, Michigan (Geospatial Insights & Solutions). Retrieved 2026-12-24. This is a filtered selection of the county's columns, not a live or official County record.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

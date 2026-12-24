@@ -1043,6 +1043,911 @@
         "summary": "Chesapeake's open data license bars commercial use of its parcel data, so we can't offer a lookup here unless the city agrees. We've asked for permission. Call the Real Estate Assessor at (757) 382-6235, or request the city and we'll tell you if that changes.",
         "checked": "2026-12-24"
       }
+    },
+    {
+      "id": "va-franklin",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Franklin",
+      "countySlug": "franklin-county",
+      "countyFips": "51067",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services9.arcgis.com/AzdpqVmJ5GjGWCoI/arcgis/rest/services/FranklinCoVA_TaxParcels_View/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FranklinCoVA_TaxParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "owner_name",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "FULLADDR",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "ZipCode",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner_addr",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "owner_city",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "owner_stat",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "owner_zip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "acreage",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "total_asse",
+              "label": "Total Assessed Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services9.arcgis.com/AzdpqVmJ5GjGWCoI/arcgis/rest/services/FranklinCoVA_TaxParcels_View/FeatureServer/0/query?where=UPPER(owner_name)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,owner_name,FULLADDR,owner_addr&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=4becd764cf9f4471a2ee35e1152a8558",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Franklin County Commissioner of the Revenue",
+        "url": null,
+        "email": null,
+        "phone": "(540) 483-3085"
+      },
+      "notes": "Franklin County, Virginia (FIPS 51067). Published by the county on ArcGIS Online, in the layer 'FranklinCoVA_TaxParcels'. On 2026-12-24 the layer had 49,475 rows, with the owner (column 'owner_name') on 48,990 (99%), the owner's mailing address on 47,907 (97%) and a site address that starts with a house number on 34,459 (70%). The parcel number (column 'PIN') is 10 digits long. 49,149 rows have a parcel number, but only 43,186 of the numbers are different, so one parcel can be on several rows. ArcGIS shows that the layer was last edited on 2026-06-17. As a test, an owner search for SMITH matched 798 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Franklin County Commissioner of the Revenue before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "va-king-and-queen",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "King and Queen",
+      "countySlug": "king-and-queen-county",
+      "countyFips": "51097",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services5.arcgis.com/3nxbJkEr3Ec1aN0g/arcgis/rest/services/KingAndQueen_WL_P/FeatureServer/11",
+          "serviceType": "FeatureServer",
+          "layerIndex": 11,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_ID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "AMNAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ParcelAddress1",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "ParcelAddress2",
+              "label": "Site Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OwnerAddress1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OwnerAddress2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "SumTotalValue",
+              "label": "Total Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services5.arcgis.com/3nxbJkEr3Ec1aN0g/arcgis/rest/services/KingAndQueen_WL_P/FeatureServer/11/query?where=UPPER(AMNAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=Parcel_ID,AMNAME,ParcelAddress1,OwnerAddress1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://experience.arcgis.com/experience/4b560958e7004f898bf38888e1c279a7/page/Disclaimer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "King and Queen County Commissioner of the Revenue",
+        "url": null,
+        "email": null,
+        "phone": "(804) 785-5976"
+      },
+      "notes": "King and Queen County, Virginia (FIPS 51097). Published by the county on ArcGIS Online, in the layer 'Parcels'. On 2026-12-24 the layer had 7,914 rows, with the owner (column 'AMNAME') on 7,864 (99%), the owner's mailing address on 7,770 (98%) and a site address that starts with a house number on 3,839 (49%). The parcel number is in the column 'Parcel_ID'. ArcGIS shows that the layer was last edited on 2026-11-06. As a test, an owner search for SMITH matched 92 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the map is an approximate picture that is not a legal record or a substitute for a professional survey, and no limit on use is posted. Check a result with the King and Queen County Commissioner of the Revenue before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "va-king-george",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "King George",
+      "countySlug": "king-george-county",
+      "countyFips": "51099",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services2.arcgis.com/S8zMJrpz61FbvL5t/arcgis/rest/services/Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "PINNOSPACE",
+              "label": "Parcel Number without spaces",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Parcel",
+              "searchable": true
+            },
+            {
+              "name": "LNAM",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "FNAM",
+              "label": "Owner Name (second line)",
+              "searchable": true
+            },
+            {
+              "name": "PHYSICALAD",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "ADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIP5",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "ACRENUM",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services2.arcgis.com/S8zMJrpz61FbvL5t/arcgis/rest/services/Parcels/FeatureServer/0/query?where=UPPER(LNAM)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,LNAM,PHYSICALAD,ADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=576914faba1542c186f25e25fabc5039",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "King George County Commissioner of the Revenue",
+        "url": "https://www.kinggeorgecountyva.gov/172/Commissioner-of-the-Revenue",
+        "email": null,
+        "phone": "(540) 775-4664"
+      },
+      "notes": "King George County, Virginia (FIPS 51099). Published by the county on ArcGIS Online, in the layer 'Parcels'. On 2026-12-24 the layer had 15,062 rows, with the owner (column 'LNAM') on 14,771 (98%), the owner's mailing address on 14,743 (98%) and a site address that starts with a house number on 10,745 (71%). The parcel number is in the column 'PIN'. 15,049 rows have a parcel number, but only 14,658 of the numbers are different, so one parcel can be on several rows. 978 rows have a sale from 2026. As a test, an owner search for SMITH matched 124 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for information only and not a legal description, and no other limit on use is posted. Check a result with the King George County Commissioner of the Revenue before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "va-mathews",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Mathews",
+      "countySlug": "mathews-county",
+      "countyFips": "51115",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services5.arcgis.com/DvUHhhcJDK6FHDIv/arcgis/rest/services/Mathews_WL_P/FeatureServer/6",
+          "serviceType": "FeatureServer",
+          "layerIndex": 6,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "MapID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "Owner1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ParcelAddress1",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "OwnerAddress1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OwnerAddress2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "Acres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "TotVal1",
+              "label": "Total Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services5.arcgis.com/DvUHhhcJDK6FHDIv/arcgis/rest/services/Mathews_WL_P/FeatureServer/6/query?where=UPPER(Owner1)%20LIKE%20UPPER('%25SMITH%25')&outFields=MapID,Owner1,ParcelAddress1,OwnerAddress1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://experience.arcgis.com/experience/fec71d0cfd1841ee9a2be41ebb5ba525/page/Disclaimer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Mathews County Commissioner of the Revenue",
+        "url": "https://www.mathewscountyva.gov/223/Commissioner-of-Revenue",
+        "email": null,
+        "phone": "(804) 725-7168"
+      },
+      "notes": "Mathews County, Virginia (FIPS 51115). Published by the county on ArcGIS Online, in the layer 'Parcels'. On 2026-12-24 the layer had 12,163 rows, with the owner (column 'Owner1') on 12,019 (99%), the owner's mailing address on 11,923 (98%) and a site address that starts with a house number on 6,433 (53%). The parcel number is in the column 'MapID'. 12,161 rows have a parcel number, but only 11,492 of the numbers are different, so one parcel can be on several rows. 227 rows have a sale from 2026. As a test, an owner search for SMITH matched 180 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county calls the data a matter of public record. It says the data is for illustration and doesn't replace a survey. No limit on use is posted. Check a result with the Mathews County Commissioner of the Revenue before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "va-middlesex",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Middlesex",
+      "countySlug": "middlesex-county",
+      "countyFips": "51119",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services9.arcgis.com/UrElc2PRESEUr5jw/arcgis/rest/services/Parcels/FeatureServer/14",
+          "serviceType": "FeatureServer",
+          "layerIndex": 14,
+          "layerName": "taxparcels_cama",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "TaxMapNo",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "VisionPID",
+              "label": "Parcel ID in the county's Vision property cards",
+              "searchable": true
+            },
+            {
+              "name": "OwnerName",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "CoOwnerName",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "Location",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "City_1",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "Zip_1",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "MAD_Address",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAD_City",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "MAD_State",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "MAD_Zip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "LegalAcreage",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services9.arcgis.com/UrElc2PRESEUr5jw/arcgis/rest/services/Parcels/FeatureServer/14/query?where=UPPER(OwnerName)%20LIKE%20UPPER('%25SMITH%25')&outFields=TaxMapNo,OwnerName,Location,MAD_Address&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=29a5989e9d3a4c1786614657444498c9",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Middlesex County Commissioner of the Revenue",
+        "url": "https://www.co.middlesex.va.us/234/Commissioner-of-Revenue",
+        "email": null,
+        "phone": "(804) 758-5332"
+      },
+      "notes": "Middlesex County, Virginia (FIPS 51119). Published by the county on ArcGIS Online, in the layer 'taxparcels_cama'. On 2026-12-24 the layer had 13,964 rows, with the owner (column 'OwnerName') on 13,719 (98%), the owner's mailing address on 12,674 (91%) and a site address that starts with a house number on 7,722 (55%). The parcel number is in the column 'TaxMapNo'. ArcGIS shows that the layer was last edited on 2026-12-16. As a test, an owner search for SMITH matched 159 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Middlesex County Commissioner of the Revenue before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "va-pulaski",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Pulaski",
+      "countySlug": "pulaski-county",
+      "countyFips": "51155",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services5.arcgis.com/cnJiyVVCFyUslPPa/arcgis/rest/services/Parcel_Web/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "Parcel_Test",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "Parc_lbl",
+              "label": "Parcel Number on the map",
+              "searchable": true
+            },
+            {
+              "name": "Account",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "owner1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "prop_stree",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "prop_city",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "prop_zip",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "own_street",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "own_city",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "own_state",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "own_zip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal_acre",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://services5.arcgis.com/cnJiyVVCFyUslPPa/arcgis/rest/services/Parcel_Web/FeatureServer/1/query?where=UPPER(owner1)%20LIKE%20UPPER('%25SMITH%25')&outFields=parcel_id,owner1,prop_stree,own_street&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://pulaskicounty.maps.arcgis.com/apps/webappviewer/index.html?id=577c945792274a479ec67b0e95c8c08e",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Pulaski County Commissioner of the Revenue",
+        "url": null,
+        "email": null,
+        "phone": "(540) 980-7753"
+      },
+      "notes": "Pulaski County, Virginia (FIPS 51155). Published by the county on ArcGIS Online, in the layer 'Parcel_Test'. On 2026-12-24 the layer had 26,763 rows, with the owner (column 'owner1') on 23,018 (86%), the owner's mailing address on 26,623 (99%) and a site address that starts with a house number on 18,652 (70%). The parcel number (column 'parcel_id') has the form 999-999-9999-9999, where each 9 stands for a digit. The newest sale in the layer is dated 2025-04-04. As a test, an owner search for SMITH matched 301 rows. The server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Pulaski County Commissioner of the Revenue before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "va-roanoke",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Roanoke",
+      "countySlug": "roanoke-county",
+      "countyFips": "51161",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/VlZ73DcE2ya6FnSK/arcgis/rest/services/Parcels_Hosted/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ParcelID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "GPIN",
+              "label": "Grid Parcel Number (GPIN)",
+              "searchable": true
+            },
+            {
+              "name": "Owner1_LastAndFirst",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Owner2_LastAndFirst",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "LocationAddressForDisplay",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "Full_Address_String",
+              "label": "Site Address with City",
+              "searchable": false
+            },
+            {
+              "name": "Address_String",
+              "label": "Site Address (short form)",
+              "searchable": false
+            },
+            {
+              "name": "Zip_City",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "Zip_Code",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "MailingAddressLine1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MailingAddressLine2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "MailingAddressLine3",
+              "label": "Owner Mailing Address 3",
+              "searchable": false
+            },
+            {
+              "name": "MailingAddressZipCode",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Calc_Acreage",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "Jurisdiction",
+              "label": "Jurisdiction",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "confidentialFlag": {
+            "field": "OwnerInfoIsProtected",
+            "values": [
+              "YES"
+            ],
+            "safeValues": [
+              "NO"
+            ]
+          },
+          "sampleQuery": "https://services1.arcgis.com/VlZ73DcE2ya6FnSK/arcgis/rest/services/Parcels_Hosted/FeatureServer/0/query?where=UPPER(Owner1_LastAndFirst)%20LIKE%20UPPER('%25SMITH%25')%20AND%20CAST(OwnerInfoIsProtected%20AS%20VARCHAR(255))%20%3C%3E%20'YES'%20AND%20OwnerInfoIsProtected%20IN%20('NO')&outFields=ParcelID,Owner1_LastAndFirst,LocationAddressForDisplay,MailingAddressLine1,OwnerInfoIsProtected&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://data-roanoke-virginia.opendata.arcgis.com/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Roanoke County Real Estate Valuation",
+        "url": null,
+        "email": null,
+        "phone": "(540) 772-2035"
+      },
+      "notes": "Roanoke County, Virginia (FIPS 51161). Published by the county on ArcGIS Online, in the layer 'Parcels'. On 2026-12-24 the layer had 47,575 rows, with the owner (column 'Owner1_LastAndFirst') on 46,900 (99%), the owner's mailing address on 46,869 (99%) and a site address that starts with a house number on 38,189 (80%). Most site addresses have more than one space between the house number and the street, so search for a whole address with a wildcard after the first space, for example LIKE '123 %MAIN%'. The parcel number (column 'ParcelID') has the form 999.99-99-99.99-9999, where each 9 stands for a digit. 47,369 rows have a parcel number, but only 46,353 of the numbers are different, so one parcel can be on several rows. The county marks 455 rows as protected (column 'OwnerInfoIsProtected') and leaves out their owners and mailing addresses. Our tools hide the site address on them too, so do the same if you query the layer yourself. The layer's newest row was updated on 2026-12-18. As a test, an owner search for SMITH matched 427 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with Roanoke County Real Estate Valuation before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "va-charlottesville",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Charlottesville city",
+      "countySlug": "charlottesville-city",
+      "countyFips": "51540",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gisweb.charlottesville.org/arcgis/rest/services/OpenData_1/MapServer/74",
+          "serviceType": "MapServer",
+          "layerIndex": 74,
+          "layerName": "Parcel Owner Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ParcelNumber",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OwnerName",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "FullAddress",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "ZipCode",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OwnerAddress",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OwnerZipCode",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OwnerCityState",
+              "label": "Owner Mailing City and State",
+              "searchable": false
+            },
+            {
+              "name": "CurrentAssessedValue",
+              "label": "Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "CurrentTaxYear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://gisweb.charlottesville.org/arcgis/rest/services/OpenData_1/MapServer/74/query?where=UPPER(OwnerName)%20LIKE%20UPPER('%25SMITH%25')&outFields=ParcelNumber,OwnerName,FullAddress,OwnerAddress&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=d11cb8b656164c85bce532cd2f2809ea",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Charlottesville City Assessor",
+        "url": null,
+        "email": null,
+        "phone": "(434) 970-3136"
+      },
+      "notes": "Charlottesville city, Virginia (FIPS 51540). Published by the city on gisweb.charlottesville.org, in the layer 'Parcel Owner Points'. On 2026-12-24 the layer had 15,817 rows, with the owner (column 'OwnerName') on 15,793 (over 99%), the owner's mailing address on 15,783 (over 99%) and a site address that starts with a house number on 15,468 (98%). The parcel number (column 'ParcelNumber') is 9 digits long. The rows are for tax year 2026. As a test, an owner search for SMITH matched 144 rows. The server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, which allows any use with credit. Check a result with the Charlottesville City Assessor before you rely on it. Credit: City of Charlottesville, Virginia. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "credit": "City of Charlottesville, Virginia. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "va-colonial-heights",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Colonial Heights city",
+      "countySlug": "colonial-heights-city",
+      "countyFips": "51570",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services.arcgis.com/xg1QZ4hgUiwl9v6R/arcgis/rest/services/City_Of_Colonial_Heights_Published_Parcel_Map_WFL1/FeatureServer/3",
+          "serviceType": "FeatureServer",
+          "layerIndex": 3,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ParcelID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OwnerName1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "OwnerName2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "Street_Address",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "Address1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "Address2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "City",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "State",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZipCode",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "TotalAcres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "TotalAssessedValue",
+              "label": "Total Assessed Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services.arcgis.com/xg1QZ4hgUiwl9v6R/arcgis/rest/services/City_Of_Colonial_Heights_Published_Parcel_Map_WFL1/FeatureServer/3/query?where=UPPER(OwnerName1)%20LIKE%20UPPER('%25SMITH%25')&outFields=ParcelID,OwnerName1,Street_Address,Address1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.colonialheightsva.gov/646/Mapping-GIS",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Colonial Heights City Assessor",
+        "url": null,
+        "email": null,
+        "phone": "(804) 520-9272"
+      },
+      "notes": "Colonial Heights city, Virginia (FIPS 51570). Published by the city on ArcGIS Online, in the layer 'Parcels'. On 2026-12-24 the layer had 7,663 rows, with the owner (column 'OwnerName1') on 7,580 (99%), the owner's mailing address on 7,559 (99%) and a site address that starts with a house number on 7,275 (95%). The parcel number is in the column 'ParcelID'. ArcGIS shows that the layer was last edited on 2025-06-20. As a test, an owner search for SMITH matched 62 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the city lets anyone copy, change and distribute the data, even for commercial purposes, without asking permission. Check a result with the Colonial Heights City Assessor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "va-harrisonburg",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Harrisonburg city",
+      "countySlug": "harrisonburg-city",
+      "countyFips": "51660",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.harrisonburgva.gov/arcgis/rest/services/CityServices/Real_Estate_and_Ownership/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Real Estate and Ownership",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "REISTaxNum",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "REISParcelID",
+              "label": "Real Estate Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "Owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SiteAddress",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "SiteZIPCODE",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OwnAddress",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OwnZIPCODE",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OwnCityState",
+              "label": "Owner Mailing City and State",
+              "searchable": false
+            },
+            {
+              "name": "Acres_GIS",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 15000,
+          "sampleQuery": "https://gis.harrisonburgva.gov/arcgis/rest/services/CityServices/Real_Estate_and_Ownership/FeatureServer/0/query?where=UPPER(Owner)%20LIKE%20UPPER('%25SMITH%25')&outFields=REISTaxNum,Owner,SiteAddress,OwnAddress&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=7344f73eb568438e9171f777f552a670",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Harrisonburg Commissioner of the Revenue",
+        "url": null,
+        "email": null,
+        "phone": "(540) 432-7795"
+      },
+      "notes": "Harrisonburg city, Virginia (FIPS 51660). Published by the city on gis.harrisonburgva.gov, in the layer 'Real Estate and Ownership'. On 2026-12-24 the layer had 13,639 rows, with the owner (column 'Owner') on 13,524 (99%), the owner's mailing address on 13,508 (99%) and a site address that starts with a house number on 13,238 (97%). The parcel number is in the column 'REISTaxNum'. The layer gives no date, so we can't tell how old its rows are. As a test, an owner search for SMITH matched 108 rows. The server returns at most 15,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Harrisonburg Commissioner of the Revenue before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

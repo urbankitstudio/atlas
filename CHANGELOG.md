@@ -1,5 +1,58 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.37 (2026-12-24)
+
+53 more counties in 19 states have an endpoint. Each endpoint reads a parcel layer that the county or another public
+body publishes openly, and each layer has an owner column you can search. `totals` now show 1078 counties (was 1025),
+1062 endpoints (was 1010) and 963 counties with an endpoint (was 910). Of those 963, 802 have an owner search (was 749).
+The other 115 counties still ship without an endpoint. We read the row counts in the notes on 2026-12-24. The only
+change to an older record is in Palm Beach FL (see the protected owners below). No type or function changed.
+
+- **The new counties**: Montrose CO; Ben Hill, Clarke and Echols GA; Adams, Clinton, Hancock, Morgan and Randolph IL;
+  Posey IN; Acadia, De Soto and St. James Parish LA; Anne Arundel and Dorchester MD; Midland and Ottawa MI; Beltrami MN;
+  Adams NE; Lincoln NV; Los Alamos and Otero NM; Saratoga NY; Belmont, Butler, Erie, Fayette, Holmes, Lake, Morgan,
+  Muskingum, Pickaway, Tuscarawas and Wayne OH; Wagoner OK; Josephine OR; Coffee, Humphreys, Jefferson, Marshall and
+  Washington TN; Smith TX; Sevier UT; Franklin, King and Queen, King George, Mathews, Middlesex, Pulaski and Roanoke VA;
+  and the Virginia cities of Charlottesville, Colonial Heights and Harrisonburg.
+- **Two layers leave out a city**: Anne Arundel's has no parcels in Annapolis (`md-anne-arundel`), and Midland's has
+  none in the City of Midland (`mi-midland`). Both records carry `partialCoverage`, so check it before you tell someone
+  that a property isn't there.
+- **Owners the county protects**: Posey IN, Belmont OH, Coffee, Jefferson and Washington TN, and Roanoke VA mark some
+  rows as private, unlisted, redacted or protected. Those records carry `confidentialFlag` with the column and its
+  marker. Palm Beach FL (`fl-palm-beach`), which was already in the package, now carries it too. That record has one
+  endpoint now instead of two, because Florida's statewide layer doesn't mark protected owners. Our tools hide the
+  owner, the mailing address and the site address on the marked rows, so do the same if you query one of these layers
+  yourself.
+- **House number and street in separate columns** (7 records): Ben Hill and Echols GA, De Soto LA, Anne Arundel MD, and
+  Coffee, Jefferson and Washington TN. Compare both columns when you match an address. In Ben Hill, Echols and Anne
+  Arundel the direction, such as N or SW, has a column of its own with `role: "situs-directional"`, so compare that one
+  as well. The three Tennessee layers have spaces in front of the house number, so use `LIKE '% 123'` to find number
+  123.
+- **Extra spaces in the address** (7 records): in Montrose CO, Adams, Hancock, Morgan and Randolph IL, Holmes OH and
+  Roanoke VA, most addresses have more than one space after the house number. Search for a whole address with a wildcard
+  after the first space, for example `LIKE '123 %MAIN%'`.
+- **Street first, house number last**: Humphreys and Marshall TN write an address as "MAIN ST 101". Our paid address
+  lookup can't read that yet, so it usually finds no parcel there and doesn't charge. On a numbered street such as 5TH
+  AVE it can mistake the 5 for the house number, and then it returns the wrong parcel and charges for it. Always check
+  that the address in the answer is the one you asked for. The free address search on our website does find these
+  addresses, and you can also search by owner or parcel number.
+- **Few house numbers**: in Hancock IL, De Soto LA, Beltrami MN, Lincoln NV, Morgan OH, Wagoner OK, and King and Queen
+  VA, fewer than half the rows have one. Many address lookups there will find nothing, and we don't charge for those.
+- **No mailing address**: the layers for Clinton IL, Morgan OH, Josephine OR, Marshall TN and Smith TX give the owner's
+  name without a mailing address.
+- **Data from June 2025 or earlier**: Humphreys TN's newest sale is from January 2025 and Pulaski VA's is from April
+  2025. Washington TN's newest row was updated in January 2025. ArcGIS shows the last edit to Ben Hill GA's layer in
+  March 2025 and to Colonial Heights VA's in June 2025.
+- **No date in the layer**: the layers for Montrose CO, Ottawa MI, Adams NE, Josephine OR and Harrisonburg VA don't say
+  how old their rows are. For every other new county, the notes give the date or year we found.
+- **Full column names**: the Los Alamos NM server (`nm-los-alamos`) accepts only full column names, such as
+  `LAC_GIS.LACGIS.Parcels.PIN` for `PIN`. Each column in the record has its full name in `wireName`, and
+  `queryFieldName(field)` returns the name to send, as with `oh-montgomery`.
+- **No direct browser calls**: Smith TX refuses requests from web pages on other sites, so call it from a server.
+- **Credit lines**: Clarke GA, Ottawa MI and Charlottesville VA require a credit, Anne Arundel MD asks for a citation,
+  and Lincoln NV appreciates one. The line to show is in `credit`. For Ottawa, put your own retrieval date in it. The
+  README's Attribution table gives each publisher's terms.
+
 ## 0.9.36 (2026-12-24)
 
 99 more counties have an endpoint, most of them on a layer their state publishes, and 29 more are recorded without one.

@@ -2,7 +2,7 @@
   "stateSlug": "florida",
   "stateName": "Florida",
   "stateAbbrev": "FL",
-  "lastUpdated": "2026-09-20",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "fl-miami-dade",
@@ -1330,130 +1330,13 @@
               "searchable": true
             }
           ],
-          "sampleQuery": "https://services1.arcgis.com/ZWOoUZbtaYePLlPw/arcgis/rest/services/Parcels_and_Property_Details_WebMercator/FeatureServer/0/query?where=UPPER(OWNER_NAME1)%20LIKE%20UPPER('%25SMITH%25')&outFields=PARID,OWNER_NAME1,SITE_ADDR_STR,MUNICIPALITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "confidentialFlag": { "field": "CONFID_FLG", "values": ["Y"], "safeValues": ["N"] },
+          "sampleQuery": "https://services1.arcgis.com/ZWOoUZbtaYePLlPw/arcgis/rest/services/Parcels_and_Property_Details_WebMercator/FeatureServer/0/query?where=UPPER(OWNER_NAME1)%20LIKE%20UPPER('%25SMITH%25')%20AND%20CAST(CONFID_FLG%20AS%20VARCHAR(255))%20NOT%20LIKE%20'%25Y%25'%20AND%20CONFID_FLG%20IN%20('N')&outFields=PARID,OWNER_NAME1,SITE_ADDR_STR,MUNICIPALITY,CONFID_FLG&returnGeometry=false&f=json&resultRecordCount=10",
           "license": "public",
           "licenseUrl": "https://opendata2-pbcgov.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-05-30",
           "verifiedBy": "manual"
-        },
-        {
-          "url": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0",
-          "serviceType": "FeatureServer",
-          "layerIndex": 0,
-          "layerName": "FDOR Cadastral 2025",
-          "supportsQuery": true,
-          "corsEnabled": null,
-          "searchFields": [
-            {
-              "name": "CO_NO",
-              "label": "County Number (FDOR code for Palm Beach: 60)",
-              "searchable": true
-            },
-            {
-              "name": "OWN_NAME",
-              "label": "Owner Name",
-              "searchable": true
-            },
-            {
-              "name": "PARCEL_ID",
-              "label": "Parcel ID (FDOR statewide parcel identifier)",
-              "searchable": true
-            },
-            {
-              "name": "PHY_ADDR1",
-              "label": "Physical (Situs) Address",
-              "searchable": true
-            },
-            {
-              "name": "PHY_CITY",
-              "label": "Physical Address City",
-              "searchable": true
-            },
-            {
-              "name": "PHY_ZIPCD",
-              "label": "Physical Address ZIP Code",
-              "searchable": false
-            },
-            {
-              "name": "OWN_ADDR1",
-              "label": "Owner Mailing Address",
-              "searchable": true
-            },
-            {
-              "name": "OWN_ADDR2",
-              "label": "Owner Mailing Address Line 2",
-              "searchable": false
-            },
-            {
-              "name": "OWN_CITY",
-              "label": "Owner Mailing City",
-              "searchable": true
-            },
-            {
-              "name": "OWN_STATE",
-              "label": "Owner Mailing State",
-              "searchable": false
-            },
-            {
-              "name": "OWN_ZIPCD",
-              "label": "Owner Mailing ZIP Code",
-              "searchable": false
-            },
-            {
-              "name": "ALT_KEY",
-              "label": "Alternate Key (county-assigned key)",
-              "searchable": true
-            },
-            {
-              "name": "S_LEGAL",
-              "label": "Short Legal Description",
-              "searchable": false
-            },
-            {
-              "name": "DOR_UC",
-              "label": "DOR Land Use Code",
-              "searchable": false
-            },
-            {
-              "name": "JV",
-              "label": "Just (Market) Value",
-              "searchable": false
-            },
-            {
-              "name": "LND_VAL",
-              "label": "Land Value",
-              "searchable": false
-            },
-            {
-              "name": "TOT_LVG_AR",
-              "label": "Total Living Area (sq ft)",
-              "searchable": false
-            },
-            {
-              "name": "ACT_YR_BLT",
-              "label": "Actual Year Built",
-              "searchable": false
-            },
-            {
-              "name": "SALE_PRC1",
-              "label": "Most Recent Sale Price",
-              "searchable": false
-            },
-            {
-              "name": "SALE_YR1",
-              "label": "Most Recent Sale Year",
-              "searchable": false
-            }
-          ],
-          "sampleQuery": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query?where=(CO_NO%3D60)&outFields=*&resultRecordCount=1&f=json",
-          "license": "public",
-          "licenseUrl": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer",
-          "status": "live",
-          "lastVerified": "2026-09-20",
-          "verifiedBy": "automated",
-          "scopeWhere": "CO_NO=60",
-          "attributeSearch": "unsupported"
         }
       ],
       "contact": {
@@ -1461,7 +1344,7 @@
         "url": "https://opendata2-pbcgov.opendata.arcgis.com/",
         "email": null
       },
-      "notes": "Palm Beach County, Florida (West Palm Beach / Boca Raton, pop. ~1.49M, 3rd most populous FL county) publishes a Property Appraiser parcels FeatureServer through the PBCGOV open-data portal. Owner search uses OWNER_NAME1 (with OWNER_NAME2 as a second owner slot); the combined site address is SITE_ADDR_STR; the parcel control number is PARID; MUNICIPALITY filters by city. Owner LIKE query confirmed live 2026-05-30. Records flagged CONFIDENTIAL under Florida public-records exemptions (s. 119.071, F.S., for law enforcement, judges, and similar protected persons) have owner/mailing data suppressed; the majority of parcels are public. The Florida Department of Revenue statewide cadastral layer is also registered for this county, filter with CO_NO=60, as a second endpoint. The county's own layer is queried first: it is refreshed far more often than the annual state tax roll, and the statewide layer refuses a query carrying a small resultRecordCount, which is the shape a billed lookup sends."
+      "notes": "Palm Beach County, Florida (West Palm Beach / Boca Raton, pop. ~1.49M, 3rd most populous FL county) publishes a Property Appraiser parcels FeatureServer through the PBCGOV open-data portal. Owner search uses OWNER_NAME1 (with OWNER_NAME2 as a second owner slot); the combined site address is SITE_ADDR_STR; the parcel control number is PARID; MUNICIPALITY filters by city. Owner LIKE query confirmed live 2026-05-30. Records flagged CONFIDENTIAL under Florida public-records exemptions (s. 119.071, F.S., for law enforcement, judges, and similar protected persons) have owner/mailing data suppressed; the majority of parcels are public. The county puts a Y in the column CONFID_FLG on the confidential records (4,689 rows on 2026-12-24), so our tools hide the owner, the mailing address and the site address on them. Do the same if you query the layer yourself. Florida's statewide layer covers this county too, but it has no column that marks protected owners, so our tools don't use it here."
     },
     {
       "id": "fl-pinellas",

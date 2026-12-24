@@ -95,7 +95,7 @@ For single-address owner lookups in the browser, the free [Owner Lookup](https:/
 | `offersAttributeSearch(endpoint)` | `false` when the layer refuses a `where` clause (`attributeSearch: "unsupported"`); query it by geometry instead |
 | `countyOffersAttributeSearch(county)` | `true` when any of the county's layers takes a `where` clause |
 | `offersPagination(endpoint)` | `false` when the layer refuses `resultRecordCount` and `resultOffset` (`supportsPagination: false`); send one request without them, see below |
-| `queryFieldName(field)` | the column to send for a field, in a `where` clause or `outFields`: its `wireName` when it has one (Montgomery County, Ohio), else its `name`, see below |
+| `queryFieldName(field)` | the column to send for a field, in a `where` clause or `outFields`: its `wireName` when it has one (Montgomery County, Ohio, and Los Alamos County, New Mexico), else its `name`, see below |
 | `slugify(s)`, `countySlugFromName(s)` | string helpers matching the atlas slug convention |
 | `statePath(slug)`, `countyPath(state, county)` | URL paths under `/parcel-atlas` |
 | `listCities(filter?)` | `CitySummary[]` — every covered city, narrowed by `state`, `kind` (`violations`, `permits`, `zoning`) or `countySlug` |
@@ -342,8 +342,11 @@ From 0.6.46 every flagged record carries a non-empty `safeValues`; the registry'
 validator refuses a marker without one, or with a safe value that is itself
 flagged.
 
-An absent `confidentialFlag` means the layer publishes no such column, not that no
-owner there is protected.
+Since 0.9.37 seven more records outside Texas carry `confidentialFlag`: Posey IN,
+Belmont OH, Coffee, Jefferson and Washington TN, Roanoke VA and Palm Beach FL.
+
+If a record has no `confidentialFlag`, we found no column there that marks
+protected owners. An owner in that county can still be protected.
 
 ## Some counties keep owners in a separate table
 
@@ -426,13 +429,14 @@ join with `places`, the key the parcel's place builds.
 
 A `SearchField` may carry `wireName`: the column's fully qualified name on a
 layer that answers with `table.column` names, while `name` stays the bare last
-segment. Montgomery County, Ohio (`oh-montgomery`, since 0.9.23) is the first
-record that carries it, on every one of its fields: its layer is a server-side
-join that answers `outFields=OWNER_NAME1` with error 400 "Failed to execute
-query." and `outFields=SDE.WEB_CAMA.OWNER_NAME1` with rows keyed by that
-qualified name. So never send `field.name` to a layer. `queryFieldName(field)`
-returns the name to send, in `outFields`, in a `where` clause and in
-`orderByFields`, and it is the key to read each row by:
+segment. Montgomery County, Ohio (`oh-montgomery`, since 0.9.23) was the first
+record with it, on every one of its fields. Its layer is a server-side join, so
+`outFields=OWNER_NAME1` gets error 400 "Failed to execute query.", while
+`outFields=SDE.WEB_CAMA.OWNER_NAME1` gets rows keyed by that qualified name. Los
+Alamos County, New Mexico (`nm-los-alamos`, since 0.9.37) is the second. A query
+with `field.name` fails on both, so call `queryFieldName(field)` for every
+layer. It returns the name to use in `outFields`, `where` and `orderByFields`,
+and the rows in the answer use it as their key:
 
 ```ts
 import { findCountyByFips, queryFieldName } from "@urbankitstudio/atlas";
@@ -445,9 +449,11 @@ const outFields = endpoint.searchFields.map(queryFieldName).join(",");
 On every other record `queryFieldName(field)` is `field.name`. Keep reading
 `name` and `label` to decide what a column is (parcel id, owner, address).
 
-A `SearchField` may also carry `role` (type `SearchFieldRole`, since 0.9.7), an
-opt-in role beside the ones its name and label suggest. Dooly County, Georgia
-(`ga-dooly`) is the only record that declares any:
+A `SearchField` may also carry `role` (type `SearchFieldRole`, since 0.9.7). We
+set it by hand, and it adds to the roles that the name and label suggest. Dooly
+County, Georgia (`ga-dooly`) declares both roles below. Since 0.9.37 Ben Hill
+and Echols GA (`ga-ben-hill`, `ga-echols`) and Anne Arundel MD
+(`md-anne-arundel`) declare the second one:
 
 - `"mailing-fallback"` (Dooly's `address1`): a second owner-mailing line. Read
   it only when the primary mailing column (Dooly's `address2`) is blank or a
@@ -482,7 +488,7 @@ opt-in role beside the ones its name and label suggest. Dooly County, Georgia
 
 Every other column reads as it would without the tag.
 
-Billing on the hosted paid paths moves only on Dooly: a row whose mailing
+Billing on the hosted paid paths moves only on those records: a row whose mailing
 address comes from the fallback bills like any delivered row; a row withheld
 on a marker in the fallback or the directional bills 0; a geocoded address
 carrying the directional can match exactly. Some unbilled rows change only
@@ -518,17 +524,25 @@ interface PartialCoverage {
 }
 ```
 
-Four records carry it: `ri-providence` (the City of Providence's own layer,
-none of the county's other 15 cities and towns), and `me-cumberland`, `me-york`
-and `me-kennebec` (Maine's statewide service holds owners for only some of each
-county's towns). Names are the Census Bureau's county subdivision names
-without their "town" or "city" suffix, and every name in both lists is also in
-the record's `notes`. A `notCovered` place is one where the record's parcel layer
-does not return owners: an address there may find no parcel, or a parcel with no
-owner. Owners there may still be searchable by name on another of the record's
-endpoints; `notes` says where. Match an address to a place by its city or town,
-not its ZIP code. The shape is stable. Fields may be added, never renamed or removed, within
-0.x.
+Nine records carry it:
+
+- `ri-providence`, `ri-kent` and `ri-washington` each read the layer of a single
+  city or town.
+- `me-cumberland`, `me-york` and `me-kennebec` read Maine's statewide service,
+  which holds owners for only some of each county's towns.
+- `nh-hillsborough` covers the 13 towns of its regional planning commission.
+- `mi-midland` covers the whole county except the City of Midland.
+- `md-anne-arundel` covers the whole county except Annapolis.
+
+Most place names in `covers` and `notCovered` are the names the Census Bureau
+uses for the towns and cities of a county, without "town" or "city" at the end.
+You'll also find every one of them in the record's `notes`. A `notCovered` place
+is one where the record's parcel layer does not return owners. If you look up an
+address there, you may find no parcel, or a parcel with no owner. Some records
+have another endpoint where you can search those owners by name. If so, `notes`
+says which one.
+Match an address to a place by its city or town, not its ZIP code. The shape is
+stable. Fields may be added, never renamed or removed, within 0.x.
 
 ```ts
 import { findCountyByFips } from "@urbankitstudio/atlas";
@@ -546,9 +560,9 @@ in `note`. A ring that reaches into a `notCovered` place is missing those owners
 
 ## Coverage today
 
-The atlas bundles **1025 counties across all 50 US states and DC** (1010 verified endpoints), covering the largest counties in each state, every county in Mississippi and all 100 of North Carolina's. Call `listStates()` to enumerate the full set.
+The atlas bundles **1078 counties across all 50 US states and DC** (1062 verified endpoints), covering the largest counties in each state, every county in Mississippi and all 100 of North Carolina's. Call `listStates()` to enumerate the full set.
 
-Every state has at least one county on record, and 910 of the 1025 carry a verified endpoint. The other 115 have `hasPublicRest: false` and an empty `endpoints` array, with a `coverage` block that gives the reason code and one sentence to show as is, `notes` with the detail, and a `contact` for the county office (its `department`, `url` and, where the county publishes them, `email` and `phone`). The reasons vary. A county sells its owner data, runs no public query service, puts one behind a login or under terms that bar us from serving it, publishes a layer without owner names or with them blank, or runs a service that is down, stale or technically unusable. They ship rather than being omitted, so `findCounty()` still resolves them, and `coverageAnswer()` turns any of them into the answer the hosted MCP server and the REST API give. **Check `hasPublicRest`** rather than assuming every county has an endpoint; `totals.countiesWithEndpoint` gives the queryable count directly.
+Every state has at least one county on record, and 963 of the 1078 carry a verified endpoint. The other 115 have `hasPublicRest: false` and an empty `endpoints` array, with a `coverage` block that gives the reason code and one sentence to show as is, `notes` with the detail, and a `contact` for the county office (its `department`, `url` and, where the county publishes them, `email` and `phone`). The reasons vary. A county sells its owner data, runs no public query service, puts one behind a login or under terms that bar us from serving it, publishes a layer without owner names or with them blank, or runs a service that is down, stale or technically unusable. They ship rather than being omitted, so `findCounty()` still resolves them, and `coverageAnswer()` turns any of them into the answer the hosted MCP server and the REST API give. **Check `hasPublicRest`** rather than assuming every county has an endpoint; `totals.countiesWithEndpoint` gives the queryable count directly.
 
 The city registries cover 30 cities with code-violation or building-permit datasets, 19 with zoning-case datasets. Call `listCities()` for the current set.
 
@@ -605,6 +619,11 @@ The parcel layers the atlas points to belong to their publishers. These publishe
 | `nd-adams`, `nd-barnes`, `nd-benson`, `nd-billings`, `nd-bottineau`, `nd-bowman`, `nd-burke`, `nd-burleigh`, `nd-cavalier`, `nd-dickey`, `nd-divide`, `nd-dunn`, `nd-eddy`, `nd-emmons`, `nd-foster`, `nd-golden-valley`, `nd-grand-forks`, `nd-grant`, `nd-griggs`, `nd-hettinger`, `nd-kidder`, `nd-lamoure`, `nd-logan`, `nd-mchenry`, `nd-mcintosh`, `nd-mckenzie`, `nd-mclean`, `nd-mercer`, `nd-morton`, `nd-mountrail`, `nd-nelson`, `nd-oliver`, `nd-pembina`, `nd-pierce`, `nd-ramsey`, `nd-ransom`, `nd-renville`, `nd-richland`, `nd-rolette`, `nd-sargent`, `nd-sheridan`, `nd-sioux`, `nd-slope`, `nd-stark`, `nd-steele`, `nd-stutsman`, `nd-towner`, `nd-traill`, `nd-walsh`, `nd-ward`, `nd-wells`, `nd-williams` (0.9.30) | The North Dakota GIS Hub's NDGISHUB_Parcels item, read 2026-12-20: released to the public domain under CC0 1.0, 'Although attribution is not required, users are encouraged to credit the source of this data as a professional courtesy', so `license` is `public` and each record credits the source | North Dakota GIS Hub, State Parcel Program (North Dakota Information Technology) |
 | `mt-yellowstone`, `mt-missoula`, `mt-cascade`, `mt-flathead`, `mt-gallatin` (0.9.32, the Montana State Library's statewide parcel layer) | The Montana State Library told UrbanKit in writing on 2026-12-21 that the parcel data in its web services is public and may be used commercially, and asked to be credited | Parcel data courtesy of the Montana State Library |
 | `az-navajo` (0.9.36) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) on the county's [Parcels item](https://www.arcgis.com/home/item.html?id=eea9c80f2ca24d67a1280f9a9e48ffea), credited to the Navajo County Assessor and IT GIS, with the county's general-reference statement | Navajo County Assessor, IT GIS. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). For general reference only and not suitable for legal, engineering, or surveying purposes. |
+| `ga-clarke` (0.9.37) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) on the county's [Parcels dataset](https://data-athensclarke.opendata.arcgis.com/datasets/c27812795a3a46cdb95819d05df7d8e9/about) | Athens-Clarke County, Georgia (Unified Government of Athens-Clarke County). Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). |
+| `md-anne-arundel` (0.9.37) | The county's [GIS Data Disclaimer](https://gis.aacounty.org/portal/apps/experiencebuilder/experience/?id=1cf5858e54ff4b9e888ee8c9fbaf34a1): the material is in the public domain and may be copied without permission, and the county asks for a citation | Anne Arundel County, Maryland, Office of Planning and Zoning |
+| `mi-ottawa` (0.9.37) | The county's license on its [parcels item](https://www.arcgis.com/home/item.html?id=507876aecff547d9ad902f3ae611eeed): any use, commercial applications included. You have to give the credit and the date of retrieval, and add a note if you altered, filtered or combined the data with other sources. You must not imply that the county endorses you. Put your own retrieval date in the credit | Data provided by Ottawa County, Michigan (Geospatial Insights & Solutions). Retrieved 2026-12-24. This is a filtered selection of the county's columns, not a live or official County record. |
+| `nv-lincoln` (0.9.37) | The notice on the county's [Tax Parcel Viewer](https://experience.arcgis.com/experience/ccf138160c3841bbab71a6c0020cc15d/): the information is in the public domain and may be copied without permission, and citations are appreciated | Lincoln County, Nevada GIS |
+| `va-charlottesville` (0.9.37) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) on the city's [Parcel Owner Points item](https://www.arcgis.com/home/item.html?id=d11cb8b656164c85bce532cd2f2809ea) | City of Charlottesville, Virginia. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). |
 | `md-montgomery` | Reuse allowed, attribution requested | Montgomery County Planning Department (M-NCPPC) |
 | `md-prince-georges` | Reuse allowed, attribution requested | Prince George's County Planning Department (M-NCPPC) |
 | `nc-wake` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Wake County (Wake County GIS, Wake County Revenue) |

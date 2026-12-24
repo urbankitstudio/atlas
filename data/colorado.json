@@ -3272,6 +3272,103 @@
         "summary": "Colorado's statewide parcel data, which we use for other counties, has no property addresses or owner names for Washington County, so we can't offer a lookup here. Call the Washington County Assessor at (970) 345-6662, or request the county and we'll tell you if that changes.",
         "checked": "2026-12-24"
       }
+    },
+    {
+      "id": "co-montrose",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Montrose",
+      "countySlug": "montrose-county",
+      "countyFips": "08085",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mcmap.montrosecounty.net/server/rest/services/MontroseCounty/FeatureServer/47",
+          "serviceType": "FeatureServer",
+          "layerIndex": 47,
+          "layerName": "Parcel Line",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "accountno",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "assessorsi",
+              "label": "Assessor's Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "name",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "full_add",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "loccity",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "zipcode_1",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "address1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "city",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "state",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "zipcode",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "accttype",
+              "label": "Account Type",
+              "searchable": false
+            },
+            {
+              "name": "legal",
+              "label": "Legal Description",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 100,
+          "sampleQuery": "https://mcmap.montrosecounty.net/server/rest/services/MontroseCounty/FeatureServer/47/query?where=UPPER(name)%20LIKE%20UPPER('%25SMITH%25')&outFields=accountno,name,full_add,address1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://mcmap.montrosecounty.net/parcel/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Montrose County Assessor",
+        "url": "https://www.montrosecounty.net/68/Assessor",
+        "email": null,
+        "phone": "(970) 249-3753"
+      },
+      "notes": "Montrose County, Colorado (FIPS 08085). Published by the county on mcmap.montrosecounty.net, in the layer 'Parcel Line'. On 2026-12-24 the layer had 29,216 rows, with the owner (column 'name') on 24,750 (85%), the owner's mailing address on 24,656 (84%) and a site address that starts with a house number on 20,018 (69%). Most site addresses have more than one space between the house number and the street, so search for a whole address with a wildcard after the first space, for example LIKE '123 %MAIN%'. The parcel number is in the column 'accountno'. 24,885 rows have a parcel number, but only 23,237 of the numbers are different, so one parcel can be on several rows. The layer gives no date, so we can't tell how old its rows are. As a test, an owner search for SMITH matched 153 rows. The server returns at most 100 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Montrose County Assessor before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "stateSlug": "nebraska",
   "stateName": "Nebraska",
   "stateAbbrev": "NE",
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "ne-douglas",
@@ -1089,6 +1089,88 @@
       },
       "notes": "Cass County, Nebraska (county seat Plattsmouth; FIPS 31025). Served by the county's own ArcGIS Online feature service Tax_Parcels_(Cass_County) FeatureServer layer 0 ('Parcels'), published by the county GIS account CassNEGIS as the public item 'Tax Parcels (Cass County, NE)', last modified 2025-12-23. Verified 2026-12-19: 20,484 rows; owner OwnerName1 on 20,402 rows, with OwnerName2; the owner mailing address is OwnerAddress1 and OwnerAddress2 with OwnerCity, OwnerState and OwnerZip (OwnerAddress1 on 20,370 rows; 1,057 rows read a state other than NE, so it is the owner's address, not the situs); the situs is SitusNumber, SitusStreet and SitusStreetType with SitusCity and SitusZipcode, composed in SitusAddress (13,620 rows) and FullSitusAddress; the parcel id is PID (an exact query returns 1 row, for example 130000027). LegalAcres, PropertyValue, LandValue, SaleDate (15,781 rows, the newest 2026-12-16) and SaleAmount are carried. UPPER(OwnerName1) LIKE '%SMITH%' returns 113. maxRecordCount 2000 with pagination; Query and Extract are enabled; CORS allows any origin. License: the item is public and its licence text is empty, and the service has no copyright text, so license is unknown. Informational only and not a legal record: verify with the Cass County Assessor.",
       "addedAt": "2026-12-19"
+    },
+    {
+      "id": "ne-adams",
+      "state": "NE",
+      "stateName": "Nebraska",
+      "stateSlug": "nebraska",
+      "county": "Adams",
+      "countySlug": "adams-county",
+      "countyFips": "31001",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.adamscounty.org/arcgis/rest/services/land_use/MapServer/4",
+          "serviceType": "MapServer",
+          "layerIndex": 4,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "PartyName",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Property_Address",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "Mailing_address_line1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "Mailing_address_line2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "Mailing_address_City",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "Mailing_address_State",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "Mailing_address_postal_code",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "acres",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://gis.adamscounty.org/arcgis/rest/services/land_use/MapServer/4/query?where=UPPER(PartyName)%20LIKE%20UPPER('%25SMITH%25')&outFields=PID,PartyName,Property_Address,Mailing_address_line1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://gis.adamscounty.org/map/landuse/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Adams County Assessor",
+        "url": "https://www.adamscounty.org/county-assessor",
+        "email": null,
+        "phone": "(402) 461-7116"
+      },
+      "notes": "Adams County, Nebraska (FIPS 31001). Published by the county, the City of Hastings and Hastings Utilities on gis.adamscounty.org, in the layer 'Parcels'. On 2026-12-24 the layer had 17,847 rows, with the owner (column 'PartyName') on 17,665 (99%), the owner's mailing address on 17,690 (99%) and a site address that starts with a house number on 12,740 (71%). The parcel number (column 'PID') is 9 digits long. The layer gives no date, so we can't tell how old its rows are. As a test, an owner search for SMITH matched 63 rows. The server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Adams County Assessor before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "stateSlug": "ohio",
   "stateName": "Ohio",
   "stateAbbrev": "OH",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "oh-montgomery",
@@ -816,6 +816,957 @@
           "url": "https://beacon.schneidercorp.com/Application.aspx?App=WoodCountyOH&PageType=Search"
         }
       }
+    },
+    {
+      "id": "oh-belmont",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Belmont",
+      "countySlug": "belmont-county",
+      "countyFips": "39013",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.belcogis.com/hosting/rest/services/Hosted/Belmont_County_Web_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Belmont County Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_no",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "pin",
+              "label": "Parcel Number (PIN)",
+              "searchable": true
+            },
+            {
+              "name": "name",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "propadd1",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "ownadd1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "ownadd3",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "ac",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "total_value",
+              "label": "Total Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "confidentialFlag": {
+            "field": "redact",
+            "values": [
+              "1"
+            ],
+            "safeValues": [
+              0
+            ]
+          },
+          "sampleQuery": "https://gis.belcogis.com/hosting/rest/services/Hosted/Belmont_County_Web_Parcels/FeatureServer/0/query?where=UPPER(name)%20LIKE%20UPPER('%25SMITH%25')%20AND%20CAST(redact%20AS%20VARCHAR(255))%20NOT%20LIKE%20'%251%25'%20AND%20redact%20IN%20(0)&outFields=parcel_no,name,propadd1,ownadd1,redact&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://gis.belcogis.com/ParcelMap/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Belmont County Auditor",
+        "url": "https://belmontcountyauditor.org/",
+        "email": null,
+        "phone": "(740) 699-2130"
+      },
+      "notes": "Belmont County, Ohio (FIPS 39013). Published by the county on gis.belcogis.com, in the layer 'Belmont County Parcels'. On 2026-12-24 the layer had 65,904 rows, with the owner (column 'name') on 64,353 (98%), the owner's mailing address on 64,353 (98%) and a site address that starts with a house number on 34,842 (53%). The parcel number (column 'parcel_no') has the form 99-99999.999, where each 9 stands for a digit. 64,488 rows have a parcel number, but only 59,200 of the numbers are different, so one parcel can be on several rows. The county marks 25 rows for redaction (column 'redact'), so our tools hide the owner, the mailing address and the site address on them. Do the same if you query the layer yourself. 4,162 rows have a transfer from 2026. As a test, an owner search for SMITH matched 489 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Belmont County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "oh-butler",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Butler",
+      "countySlug": "butler-county",
+      "countyFips": "39017",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gismaps.bceo.org/server/rest/services/ReadOnly/AccelaMobile/MapServer/3",
+          "serviceType": "MapServer",
+          "layerIndex": 3,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OWNER",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "LOCATION",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "MAILADR1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAILADR3",
+              "label": "Owner Mailing Address 3",
+              "searchable": false
+            },
+            {
+              "name": "ACRES",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "CLASS",
+              "label": "Property Class",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gismaps.bceo.org/server/rest/services/ReadOnly/AccelaMobile/MapServer/3/query?where=UPPER(OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,OWNER,LOCATION,MAILADR1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://experience.arcgis.com/experience/1a0204fe51364d4b82c6ceb2c66c8969",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Butler County Auditor",
+        "url": "https://auditor.bcohio.gov/",
+        "email": null,
+        "phone": "(513) 887-3154"
+      },
+      "notes": "Butler County, Ohio (FIPS 39017). Published by the Butler County Engineer's Office on gismaps.bceo.org, in the layer 'Parcels'. On 2026-12-24 the layer had 167,909 rows, with the owner (column 'OWNER') on 167,837 (over 99%), the owner's mailing address on 162,846 (97%) and a site address that starts with a house number on 141,807 (84%). The parcel number is in the column 'PIN'. 11,855 rows have a sale from 2026. As a test, an owner search for SMITH matched 1,494 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for information only and not a survey, and no other limit on use is posted. Check a result with the Butler County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "oh-erie",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Erie",
+      "countySlug": "erie-county",
+      "countyFips": "39043",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://arcgis.eriecounty.oh.gov/arcgisdev/rest/services/WMAS/Parcels/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_Number",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "Parcel_Number_No_Dash",
+              "label": "Parcel Number without hyphens",
+              "searchable": true
+            },
+            {
+              "name": "Deeded_Name",
+              "label": "Deeded Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Contact_Name",
+              "label": "Owner Contact Name",
+              "searchable": true
+            },
+            {
+              "name": "FullAddress",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "City",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "ZipCode",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Contact_Address",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Contact_City",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Contact_State",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Contact_ZipCode",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Acres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "Land_Use",
+              "label": "Land Use",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://arcgis.eriecounty.oh.gov/arcgisdev/rest/services/WMAS/Parcels/MapServer/0/query?where=UPPER(Deeded_Name)%20LIKE%20UPPER('%25SMITH%25')&outFields=Parcel_Number,Deeded_Name,FullAddress,Owner_Contact_Address&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://data2016-12-21t032207618z-ecgisab.opendata.arcgis.com/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Erie County Auditor",
+        "url": "https://erie.iviewauditor.com/",
+        "email": null,
+        "phone": "(419) 627-6653"
+      },
+      "notes": "Erie County, Ohio (FIPS 39043). Published by the county on arcgis.eriecounty.oh.gov, in the layer 'Parcels'. On 2026-12-24 the layer had 46,813 rows, with the owner (column 'Deeded_Name') on 46,325 (99%), the owner's mailing address on 46,325 (99%) and a site address that starts with a house number on 34,853 (74%). The parcel number (column 'Parcel_Number') has the form 99-99999.999, where each 9 stands for a digit. The newest sale in the layer is dated 2026-12-15. As a test, an owner search for SMITH matched 426 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county's hub presents the data as open data to explore, download and build applications with. Check a result with the Erie County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "oh-fayette",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Fayette",
+      "countySlug": "fayette-county",
+      "countyFips": "39047",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services8.arcgis.com/CJpiu5T88EYxY793/arcgis/rest/services/Fayette_County_Ohio_GIS_Tax_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "FayetteParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_N_1",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "Parcel_No1",
+              "label": "Parcel Number (other form)",
+              "searchable": true
+            },
+            {
+              "name": "Parcel_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "Listed_Nam",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Cont",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "Location_A",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "Location_C",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Co_1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Co_2",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Co_3",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Co_4",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Land_Use_N",
+              "label": "Land Use",
+              "searchable": false
+            },
+            {
+              "name": "Class",
+              "label": "Class",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services8.arcgis.com/CJpiu5T88EYxY793/arcgis/rest/services/Fayette_County_Ohio_GIS_Tax_Parcels/FeatureServer/0/query?where=UPPER(Listed_Nam)%20LIKE%20UPPER('%25SMITH%25')&outFields=Parcel_N_1,Listed_Nam,Location_A,Owner_Co_1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.fayettecountyauditor.org/Disclaimer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Fayette County Auditor",
+        "url": "https://www.fayettecountyauditor.org",
+        "email": null,
+        "phone": "(740) 335-6461"
+      },
+      "notes": "Fayette County, Ohio (FIPS 39047). Published by the county auditor on ArcGIS Online, in the layer 'FayetteParcels'. On 2026-12-24 the layer had 18,702 rows, with the owner (column 'Listed_Nam') on 17,951 (96%), the owner's mailing address on 17,951 (96%) and a site address that starts with a house number on 12,986 (69%). The parcel number is in the column 'Parcel_N_1'. The newest sale in the layer is from 2026. As a test, an owner search for SMITH matched 210 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Fayette County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "oh-holmes",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Holmes",
+      "countySlug": "holmes-county",
+      "countyFips": "39075",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services6.arcgis.com/JuJ3otBHQoYlrmJI/arcgis/rest/services/parcels_cama/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "parcels_cama",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_Number",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "GISPIN",
+              "label": "Parcel Number on the map",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Name",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Deeded_Name",
+              "label": "Deeded Name",
+              "searchable": true
+            },
+            {
+              "name": "OWNER_PRIMARY",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Property_Address",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Street",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "Owner_City",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "Owner_State",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Postal_Code",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Acres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "Classification",
+              "label": "Property Class",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services6.arcgis.com/JuJ3otBHQoYlrmJI/arcgis/rest/services/parcels_cama/FeatureServer/0/query?where=UPPER(Owner_Name)%20LIKE%20UPPER('%25SMITH%25')&outFields=Parcel_Number,Owner_Name,Property_Address,Owner_Street&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=77665034e8f8480b9bb34a0367fa3de6",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Holmes County Auditor",
+        "url": "https://www.holmescountyauditor.org",
+        "email": null,
+        "phone": "(330) 674-1896"
+      },
+      "notes": "Holmes County, Ohio (FIPS 39075). Published by the county on ArcGIS Online, in the layer 'parcels_cama'. On 2026-12-24 the layer had 28,904 rows, with the owner (column 'Owner_Name') on 28,814 (over 99%), the owner's mailing address on 28,798 (over 99%) and a site address that starts with a house number on 15,082 (52%). Most site addresses have more than one space between the house number and the street, so search for a whole address with a wildcard after the first space, for example LIKE '123 %MAIN%'. The parcel number (column 'Parcel_Number') has the form 99-99999-999, where each 9 stands for a digit. The newest sale in the layer is dated 2026-12-22. As a test, an owner search for SMITH matched 126 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Holmes County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "oh-lake",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Lake",
+      "countySlug": "lake-county",
+      "countyFips": "39085",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.lakecountyohio.gov/arcgis/rest/services/Sharing/LCGIS_SHARE_2023/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "PIN_NODASH",
+              "label": "Parcel Number without hyphens",
+              "searchable": true
+            },
+            {
+              "name": "A_OWNER_NAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "G_FULLADDRESS",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "A_USPS_CITY",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "A_ZIPCODE",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "G_O_FLADDRESS",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "G_O_FLCITY",
+              "label": "Owner Mailing City, State and ZIP",
+              "searchable": false
+            },
+            {
+              "name": "A_ACRES",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gis.lakecountyohio.gov/arcgis/rest/services/Sharing/LCGIS_SHARE_2023/FeatureServer/0/query?where=UPPER(A_OWNER_NAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,A_OWNER_NAME,G_FULLADDRESS,G_O_FLADDRESS&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://gis.lakecountyohio.gov/lakenavigator3_2/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Lake County Auditor",
+        "url": "https://www.lakecountyohio.gov",
+        "email": null,
+        "phone": "(440) 350-2532"
+      },
+      "notes": "Lake County, Ohio (FIPS 39085). Published by the county on gis.lakecountyohio.gov, in the layer 'Parcels'. On 2026-12-24 the layer had 114,620 rows, with the owner (column 'A_OWNER_NAME') on 112,847 (98%), the owner's mailing address on 110,877 (97%) and a site address that starts with a house number on 98,072 (86%). The parcel number is in the column 'PIN'. The newest sale in the layer is dated 2026-12-23. As a test, an owner search for SMITH matched 669 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Lake County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "oh-morgan",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Morgan",
+      "countySlug": "morgan-county",
+      "countyFips": "39115",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services8.arcgis.com/cYuOLPdETvKbspkC/arcgis/rest/services/Morgan_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Morgan Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ParcelNumb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "Parcel_Num",
+              "label": "Parcel Number on the map",
+              "searchable": true
+            },
+            {
+              "name": "PIN",
+              "label": "Parcel Number (PIN)",
+              "searchable": true
+            },
+            {
+              "name": "ListedName",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "LocationAd",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "Acres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "LandUse",
+              "label": "Land Use",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services8.arcgis.com/cYuOLPdETvKbspkC/arcgis/rest/services/Morgan_Parcels/FeatureServer/0/query?where=UPPER(ListedName)%20LIKE%20UPPER('%25SMITH%25')&outFields=ParcelNumb,ListedName,LocationAd&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://experience.arcgis.com/experience/fc61d1b0683f4a0b8ada90a208846c24/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Morgan County Auditor",
+        "url": "https://www.morgancountyauditor.org/",
+        "email": null,
+        "phone": "(740) 962-4475"
+      },
+      "notes": "Morgan County, Ohio (FIPS 39115). Published by the Morgan County Engineer's Office on ArcGIS Online, in the layer 'Morgan Parcels'. On 2026-12-24 the layer had 19,133 rows, with the owner (column 'ListedName') on 19,026 (99%) and a site address that starts with a house number on 8,324 (44%). The layer has no mailing address. The parcel number (column 'ParcelNumb') has the form 999-999-999-9, where each 9 stands for a digit. The newest sale in the layer is dated 2026-12-11. As a test, an owner search for SMITH matched 249 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for general information only, not for legal, engineering or surveying work, and no other limit on use is posted. Check a result with the Morgan County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "oh-muskingum",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Muskingum",
+      "countySlug": "muskingum-county",
+      "countyFips": "39119",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services5.arcgis.com/N1ybEAKiuuUIL8Mz/arcgis/rest/services/Parcel/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "TAXPARCEL18",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ParcelNumb",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "PARCELNUM",
+              "label": "Parcel Number on the map",
+              "searchable": true
+            },
+            {
+              "name": "ListedName",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "OwnerConta",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "LocationAd",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LocationCi",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "OwnerCon_1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OwnerCon_2",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OwnerCon_3",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OwnerCon_4",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Acres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "LandUseNam",
+              "label": "Land Use",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://services5.arcgis.com/N1ybEAKiuuUIL8Mz/arcgis/rest/services/Parcel/FeatureServer/0/query?where=UPPER(ListedName)%20LIKE%20UPPER('%25SMITH%25')&outFields=ParcelNumb,ListedName,LocationAd,OwnerCon_1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.muskingumcountyauditor.org/Disclaimer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Muskingum County Auditor",
+        "url": "https://www.muskingumcountyauditor.org",
+        "email": null,
+        "phone": "(740) 455-7109"
+      },
+      "notes": "Muskingum County, Ohio (FIPS 39119). Published by the county on ArcGIS Online, in the layer 'TAXPARCEL18'. On 2026-12-24 the layer had 57,710 rows, with the owner (column 'ListedName') on 57,363 (99%), the owner's mailing address on 57,271 (99%) and a site address that starts with a house number on 41,195 (71%). The parcel number (column 'ParcelNumb') has the form 99-99-99-99-999, where each 9 stands for a digit. The newest sale in the layer is from 2026. As a test, an owner search for SMITH matched 756 rows. The server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Muskingum County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "oh-pickaway",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Pickaway",
+      "countySlug": "pickaway-county",
+      "countyFips": "39129",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services6.arcgis.com/FhJ42byMw3LmPYCN/arcgis/rest/services/Parcels_Search/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCELID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "PARCELCAMA",
+              "label": "Parcel Number (auditor)",
+              "searchable": true
+            },
+            {
+              "name": "OWNER",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "PPOwnerAdd",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "PPOwnerA_2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "PPAcres",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services6.arcgis.com/FhJ42byMw3LmPYCN/arcgis/rest/services/Parcels_Search/FeatureServer/1/query?where=UPPER(OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PARCELID,OWNER,ADDRESS,PPOwnerAdd&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=2c624482b04f48d1a7e7b6e773b13f28",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Pickaway County Auditor",
+        "url": "https://auditor.pickawaycountyohio.gov",
+        "email": null,
+        "phone": "(740) 474-4765"
+      },
+      "notes": "Pickaway County, Ohio (FIPS 39129). Published by the county's GIS department on ArcGIS Online, in the layer 'Parcels'. On 2026-12-24 the layer had 32,203 rows, with the owner (column 'OWNER') on 31,457 (98%), the owner's mailing address on 20,354 (63%) and a site address that starts with a house number on 23,041 (72%). The parcel number is in the column 'PARCELID'. 31,943 rows have a parcel number, but only 30,743 of the numbers are different, so one parcel can be on several rows. ArcGIS shows that the layer was last edited on 2026-11-25. As a test, an owner search for SMITH matched 280 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Pickaway County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "oh-tuscarawas",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Tuscarawas",
+      "countySlug": "tuscarawas-county",
+      "countyFips": "39157",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services9.arcgis.com/9TS9JAXFNg3gQQuK/arcgis/rest/services/Tuscarawas_County_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Tuscarawas County Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_Num",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "Listed_Nam",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Cont",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "Location_A",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Co_1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Co_2",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Co_3",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Co_4",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Acres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "Land_Use_N",
+              "label": "Land Use",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://services9.arcgis.com/9TS9JAXFNg3gQQuK/arcgis/rest/services/Tuscarawas_County_Parcels/FeatureServer/0/query?where=UPPER(Listed_Nam)%20LIKE%20UPPER('%25SMITH%25')&outFields=Parcel_Num,Listed_Nam,Location_A,Owner_Co_1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://gis.co.tuscarawas.oh.us/taxmap/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Tuscarawas County Auditor",
+        "url": "https://www.co.tuscarawas.oh.us",
+        "email": null,
+        "phone": "(330) 365-3220"
+      },
+      "notes": "Tuscarawas County, Ohio (FIPS 39157). Published by the county on ArcGIS Online, in the layer 'Tuscarawas County Parcels'. On 2026-12-24 the layer had 60,765 rows, with the owner (column 'Listed_Nam') on 60,055 (99%), the owner's mailing address on 59,278 (98%) and a site address that starts with a house number on 39,951 (66%). The parcel number (column 'Parcel_Num') has the form 99-99999-999, where each 9 stands for a digit. The newest sale in the layer is from 2026. As a test, an owner search for SMITH matched 413 rows. The server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Tuscarawas County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "oh-wayne",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Wayne",
+      "countySlug": "wayne-county",
+      "countyFips": "39169",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services6.arcgis.com/WiOy9S7NUTWyXUe4/arcgis/rest/services/WayneCo_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "parcel_joined_ExportFeatures",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "Parcel2",
+              "label": "Parcel Number (other form)",
+              "searchable": true
+            },
+            {
+              "name": "PPOwner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PPDeeded",
+              "label": "Deeded Name",
+              "searchable": true
+            },
+            {
+              "name": "PPAddress",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "PPOwnerAddress",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "PPAcres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "PPTotalValue",
+              "label": "Total Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services6.arcgis.com/WiOy9S7NUTWyXUe4/arcgis/rest/services/WayneCo_Parcels/FeatureServer/0/query?where=UPPER(PPOwner)%20LIKE%20UPPER('%25SMITH%25')&outFields=Parcel,PPOwner,PPAddress,PPOwnerAddress&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://auditor-waynecountygis.opendata.arcgis.com/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Wayne County Auditor",
+        "url": "https://www.waynecountyauditor.org",
+        "email": null,
+        "phone": "(330) 287-5430"
+      },
+      "notes": "Wayne County, Ohio (FIPS 39169). Published by the county auditor's GIS department on ArcGIS Online, in the layer 'parcel_joined_ExportFeatures'. On 2026-12-24 the layer had 57,808 rows, with the owner (column 'PPOwner') on 57,417 (99%), the owner's mailing address on 57,417 (99%) and a site address that starts with a house number on 42,942 (74%). The parcel number (column 'Parcel') has the form 99-99999.999, where each 9 stands for a digit. The newest sale in the layer is dated 2026-10-23. As a test, an owner search for SMITH matched 523 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the auditor's open data site says anyone can use the data at no cost, new applications included. Check a result with the Wayne County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

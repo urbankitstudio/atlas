@@ -223,11 +223,11 @@ describe("queryFieldName", () => {
   // record using either. 0.9.1 ships the first ownerJoin (Sussex County,
   // Delaware); 0.9.13 adds Maine's three, each keyed on STATE_ID (also the
   // layer's parcel id) and scoped to its covered towns by tableWhere. 0.9.23
-  // ships the first wireName record (Montgomery County, Ohio), held in the test
-  // below; on every other record, the join tables' columns included, `name` is
+  // ships the first wireName record (Montgomery County, Ohio) and 0.9.37 the
+  // second (Los Alamos County, New Mexico), both held in the test below; on every other record, the join tables' columns included, `name` is
   // still the literal query column. When another record ships a wireName, or
   // another join, these tests go red and are rewritten with it.
-  it("58 bundled records carry an ownerJoin (Sussex DE, Maine's three, North Dakota's 52, Hillsborough NH, Deschutes OR), and every field outside Montgomery OH queries by its name", () => {
+  it("58 bundled records carry an ownerJoin (Sussex DE, Maine's three, North Dakota's 52, Hillsborough NH, Deschutes OR), and every field outside Montgomery OH and Los Alamos NM queries by its name", () => {
     const records = [...atlas.byStateSlug.values()]
       .flatMap((s) => s.counties)
       .flatMap((c) => c.endpoints.map((e: EndpointRecord) => ({ id: c.id, e })));
@@ -262,18 +262,18 @@ describe("queryFieldName", () => {
       const own = new Set(e.searchFields.map((f) => f.name));
       expect(j.fields.filter((f) => own.has(f.name)).map((f) => f.name), id).toEqual(["STATE_ID"]);
     }
-    const fields = records.filter((r) => r.id !== "oh-montgomery").flatMap(({ e }) => [...e.searchFields, ...(e.ownerJoin?.fields ?? [])]);
+    const fields = records.filter((r) => !["oh-montgomery", "nm-los-alamos"].includes(r.id)).flatMap(({ e }) => [...e.searchFields, ...(e.ownerJoin?.fields ?? [])]);
     expect(fields.length).toBeGreaterThan(endpoints.length);
     expect(fields.filter((f) => "wireName" in f || queryFieldName(f) !== f.name)).toEqual([]);
   });
 
-  it("one bundled record carries wire names (Montgomery OH): each field queries by its qualified name, and so does its sampleQuery", () => {
+  it("two bundled records carry wire names (Los Alamos NM, Montgomery OH): each field queries by its qualified name, and so does its sampleQuery", () => {
     const wired = [...atlas.byStateSlug.values()]
       .flatMap((s) => s.counties)
       .filter((c) => c.endpoints.some((e: EndpointRecord) => e.searchFields.some((f) => "wireName" in f)));
-    expect(wired.map((c) => c.id)).toEqual(["oh-montgomery"]);
-    const [endpoint] = wired[0].endpoints;
-    expect(wired[0].endpoints).toHaveLength(1);
+    expect(wired.map((c) => c.id)).toEqual(["nm-los-alamos", "oh-montgomery"]);
+    for (const c of wired) expect(c.endpoints, c.id).toHaveLength(1);
+    const [losAlamos, endpoint] = wired.map((c) => c.endpoints[0]);
     expect(endpoint.url).toBe("https://gis.mcohio.org/server/rest/services/VantagePoints/AUDGIS_B1/MapServer/7");
     // The short column stays in `name`, which is what a consumer reads to decide what a column is.
     expect(endpoint.searchFields.map((f) => f.name)).toEqual(["TAXPINNO", "OWNER_NAME1", "OWNER_NAME2", "PARLOC", "MAILING_ADDR1", "MAILING_ADDR2", "MAILING_ADDR3"]);
@@ -286,14 +286,21 @@ describe("queryFieldName", () => {
       "SDE.WEB_CAMA.MAILING_ADDR2",
       "SDE.WEB_CAMA.MAILING_ADDR3",
     ]);
-    for (const f of endpoint.searchFields) expect(queryFieldName(f).endsWith(`.${f.name}`), f.name).toBe(true);
-    // The layer answers a short name with error 400, so the sample asks for qualified names only.
-    const sample = new URL(endpoint.sampleQuery!).searchParams;
-    const declared = new Set(endpoint.searchFields.map(queryFieldName));
-    const asked = sample.get("outFields")!.split(",");
-    expect(asked.length).toBeGreaterThan(0);
-    expect(asked.filter((f) => !declared.has(f))).toEqual([]);
-    expect(sample.get("where")).toContain("SDE.WEB_CAMA.OWNER_NAME1");
+    expect(losAlamos.searchFields.slice(0, 3).map(queryFieldName)).toEqual([
+      "LAC_GIS.LACGIS.Parcels.PIN",
+      "LAC_GIS.LACGIS.Parcels.ACCT",
+      "LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.OWNERNAME",
+    ]);
+    for (const [e, owner] of [[endpoint, "SDE.WEB_CAMA.OWNER_NAME1"], [losAlamos, "LAC_GIS.LACGIS.Eagle_PARCEL_CURRENT_YEAR_SUM.OWNERNAME"]] as const) {
+      for (const f of e.searchFields) expect(queryFieldName(f).endsWith(`.${f.name}`), f.name).toBe(true);
+      // The layer answers a short name with error 400, so the sample asks for qualified names only.
+      const sample = new URL(e.sampleQuery!).searchParams;
+      const declared = new Set(e.searchFields.map(queryFieldName));
+      const asked = sample.get("outFields")!.split(",");
+      expect(asked.length).toBeGreaterThan(0);
+      expect(asked.filter((f) => !declared.has(f))).toEqual([]);
+      expect(sample.get("where")).toContain(owner);
+    }
     expect(endpoint.license).toBe("unknown");
     expect("ownerJoin" in endpoint || "scopeWhere" in endpoint || "confidentialFlag" in endpoint).toBe(false);
   });

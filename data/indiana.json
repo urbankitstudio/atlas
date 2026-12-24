@@ -607,6 +607,101 @@
         "summary": "We can't offer a lookup because Tippecanoe County's parcel search runs on a vendor's website, Beacon, which we can't connect to. We've written to the county and are waiting for its answer. Call the Assessor at (765) 423-9255, or request the county and we'll tell you if we add it.",
         "checked": "2026-12-24"
       }
+    },
+    {
+      "id": "in-posey",
+      "state": "IN",
+      "stateName": "Indiana",
+      "stateSlug": "indiana",
+      "county": "Posey",
+      "countySlug": "posey-county",
+      "countyFips": "18129",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services6.arcgis.com/y6TIO0vqbm8Ixd4w/arcgis/rest/services/Posey_Parcels_(Public)/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Posey_Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ParcelID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "StateCombi",
+              "label": "State Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "taxOwnerNa",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "taxPropert",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "taxOwnerAd",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "taxOwnerCi",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "taxOwnerSt",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "taxOwnerZi",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "taxAcreage",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "taxTaxYear",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "confidentialFlag": {
+            "field": "PrivateRec",
+            "values": [
+              "Y"
+            ],
+            "safeValues": [
+              "N"
+            ]
+          },
+          "sampleQuery": "https://services6.arcgis.com/y6TIO0vqbm8Ixd4w/arcgis/rest/services/Posey_Parcels_(Public)/FeatureServer/0/query?where=UPPER(taxOwnerNa)%20LIKE%20UPPER('%25SMITH%25')%20AND%20CAST(PrivateRec%20AS%20VARCHAR(255))%20NOT%20LIKE%20'%25Y%25'%20AND%20PrivateRec%20IN%20('N')&outFields=ParcelID,taxOwnerNa,taxPropert,taxOwnerAd,PrivateRec&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://poseyin.wthgis.com/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Posey County Auditor",
+        "url": null,
+        "email": null
+      },
+      "notes": "Posey County, Indiana (FIPS 18129). Published by the county on ArcGIS Online, in the layer 'Posey_Parcels'. On 2026-12-24 the layer had 19,603 rows, with the owner (column 'taxOwnerNa') on 19,541 (over 99%), the owner's mailing address on 19,595 (over 99%) and a site address that starts with a house number on 11,663 (59%). The parcel number (column 'ParcelID') has the form 999-99999-99, where each 9 stands for a digit. 19,178 rows have a parcel number, but only 17,710 of the numbers are different, so one parcel can be on several rows. The county marks 58 rows as private (column 'PrivateRec'), so our tools hide the owner, the mailing address and the site address on them. Do the same if you query the layer yourself. The layer's newest row was updated on 2026-12-21. As a test, an owner search for SMITH matched 98 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy, says the data is not a legal description, and posts no limit on use. Check a result with the Posey County Auditor before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

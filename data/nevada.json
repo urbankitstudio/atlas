@@ -162,6 +162,79 @@
         "summary": "Carson City's open parcel data has no property addresses or owner names, and we're still checking whether we may use a fuller set, so we can't offer a lookup here yet. Call the Carson City Assessor at (775) 887-2130, or request the city and we'll tell you if that changes.",
         "checked": "2026-12-24"
       }
+    },
+    {
+      "id": "nv-lincoln",
+      "state": "NV",
+      "stateName": "Nevada",
+      "stateSlug": "nevada",
+      "county": "Lincoln",
+      "countySlug": "lincoln-county",
+      "countyFips": "32017",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services7.arcgis.com/zEd0UM6DWpfqnURg/arcgis/rest/services/Tax_Parcels_Viewer/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Tax Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "APN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "owner_name",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "site_addr",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "owner_addr",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "acreage",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "use_dscr",
+              "label": "Land Use",
+              "searchable": false
+            },
+            {
+              "name": "bxcm_val",
+              "label": "Market Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services7.arcgis.com/zEd0UM6DWpfqnURg/arcgis/rest/services/Tax_Parcels_Viewer/FeatureServer/0/query?where=UPPER(owner_name)%20LIKE%20UPPER('%25SMITH%25')&outFields=APN,owner_name,site_addr,owner_addr&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://experience.arcgis.com/experience/ccf138160c3841bbab71a6c0020cc15d/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Lincoln County Assessor",
+        "url": "https://lincolncountynv.org/departments/assessors-office/",
+        "email": null,
+        "phone": "(775) 962-8075"
+      },
+      "notes": "Lincoln County, Nevada (FIPS 32017). Published by the county on ArcGIS Online, in the layer 'Tax Parcels'. On 2026-12-24 the layer had 5,193 rows, with the owner (column 'owner_name') on 5,191 (over 99%), the owner's mailing address on 4,967 (96%) and a site address that starts with a house number on 2,531 (49%). The parcel number (column 'APN') is 8 digits long. The layer's newest row was updated on 2026-12-22. As a test, an owner search for SMITH matched 19 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county says its GIS information is in the public domain and may be copied without permission, and it appreciates a citation. Check a result with the Lincoln County Assessor before you rely on it. Credit: Lincoln County, Nevada GIS",
+      "credit": "Lincoln County, Nevada GIS",
+      "addedAt": "2026-12-24"
     }
   ]
 }

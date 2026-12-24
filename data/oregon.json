@@ -2,7 +2,7 @@
   "stateSlug": "oregon",
   "stateName": "Oregon",
   "stateAbbrev": "OR",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "or-multnomah",
@@ -860,6 +860,77 @@
       },
       "notes": "Deschutes County, Oregon (FIPS 41017; Bend, Redmond, Sisters, La Pine). Served from the county's ArcGIS Online open data, the Taxlots FeatureServer (organisation DeschutesCo, item 901cdd4a5ca24cc3b72cc8e3e0f11f02, data last edited 2026-12-11). Layer 0, 'Taxlot', holds 109,645 polygons with the map and taxlot number (TAXLOT) only, no owner and no site address. The owners are rows of table 4, GIS_MAILING (112,472 rows), joined on MAP_TAXLOT = TAXLOT: OWNER is filled on every row, M_ADDRESS on 111,653, and ACCOUNT_ID is unique. A taxlot with more than one account (the Bend airport's hangars, condominiums, timeshares) has one row per account, up to 72 for one taxlot, and a joined parcel is served as one row per distinct owner and mailing address, so accounts that share both give one row. License: the item says 'Free to download and use', credited to the Deschutes County Assessor's Office; it sets no commercial-use limit, and the county website's General Disclaimer and User Agreement disclaims warranties and liability and states no commercial-use or resale limit. There is no site address on the polygon or the mailing table, so an address lookup cannot be answered from this record (site addresses are in table 1, GIS_ASSESSOR_ACCOUNT, and a join carries one table). Not used: the county's own server (maps.deschutes.org), whose Dial2_Taxlots layer answers only to table-qualified field names in outFields, and whose OpenData/TablesFD twin returns 400 on any paged query that leaves OBJECTID out of outFields. Read 2026-12-14. For site addresses, use the county's DIAL property search.",
       "addedAt": "2026-11-21"
+    },
+    {
+      "id": "or-josephine",
+      "state": "OR",
+      "stateName": "Oregon",
+      "stateSlug": "oregon",
+      "county": "Josephine",
+      "countySlug": "josephine-county",
+      "countyFips": "41033",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.co.josephine.or.us/arcgis/rest/services/Planning/JOCO_PLN_TAXLOTS/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "PLN_TL",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "MapNum",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "Taxlot",
+              "label": "Tax Lot",
+              "searchable": true
+            },
+            {
+              "name": "ACCOUNT",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "NAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SITUS",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LEGAL_ACRE",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "Zone",
+              "label": "Zoning",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://gis.co.josephine.or.us/arcgis/rest/services/Planning/JOCO_PLN_TAXLOTS/MapServer/1/query?where=UPPER(NAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=MapNum,NAME,SITUS&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://jcpa.josephinecounty.gov/Home",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Josephine County Assessor",
+        "url": null,
+        "email": null
+      },
+      "notes": "Josephine County, Oregon (FIPS 41033). Published by the county on gis.co.josephine.or.us, in the layer 'PLN_TL'. On 2026-12-24 the layer had 41,998 rows, with the owner (column 'NAME') on 41,927 (over 99%) and a site address that starts with a house number on 37,100 (88%). The layer has no mailing address. The parcel number is in the column 'MapNum'. The layer gives no date, so we can't tell how old its rows are. As a test, an owner search for SMITH matched 372 rows. The server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for general interest and reference only, without a warranty. The county says not to rely on it for a purchase or an investment. Check a result with the Josephine County Assessor before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

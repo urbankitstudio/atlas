@@ -2,7 +2,7 @@
   "stateSlug": "maryland",
   "stateName": "Maryland",
   "stateAbbrev": "MD",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "md-montgomery",
@@ -617,6 +617,222 @@
         }
       },
       "addedAt": "2026-11-28"
+    },
+    {
+      "id": "md-anne-arundel",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Anne Arundel",
+      "countySlug": "anne-arundel-county",
+      "countyFips": "24003",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.aacounty.org/arcgis/rest/services/OpenData/Planning_OpenData/MapServer/34",
+          "serviceType": "MapServer",
+          "layerIndex": 34,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ASST_ACCOUNT_NO",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "ASST_FIRST_OWNER",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ASST_SECND_OWNER",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ASST_HOUSE_NO",
+              "label": "House Number",
+              "searchable": true
+            },
+            {
+              "name": "ASST_STREET_NAME",
+              "label": "Street Name",
+              "searchable": true
+            },
+            {
+              "name": "ASST_STREET_DIR",
+              "label": "Street Direction",
+              "searchable": false,
+              "role": "situs-directional"
+            },
+            {
+              "name": "ASST_STREET_TYPE",
+              "label": "Street Type",
+              "searchable": false
+            },
+            {
+              "name": "ASST_APART_NO",
+              "label": "Apartment or Unit Number",
+              "searchable": false
+            },
+            {
+              "name": "ASST_POST_OFFICE",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "ASST_ZIP_CODE",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "MADR_LINE_1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MADR_LINE_2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "MADR_LINE_3",
+              "label": "Owner Mailing Address 3",
+              "searchable": false
+            },
+            {
+              "name": "ASST_PROP_SIZE",
+              "label": "Property Size",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gis.aacounty.org/arcgis/rest/services/OpenData/Planning_OpenData/MapServer/34/query?where=UPPER(ASST_FIRST_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=ASST_ACCOUNT_NO,ASST_FIRST_OWNER,ASST_HOUSE_NO,ASST_STREET_NAME,MADR_LINE_1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.aacounty.org/portal/apps/experiencebuilder/experience/?id=1cf5858e54ff4b9e888ee8c9fbaf34a1",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "SDAT Anne Arundel County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null,
+        "phone": "(410) 974-5709"
+      },
+      "notes": "Anne Arundel County, Maryland (FIPS 24003). Published by the county's Office of Planning and Zoning on gis.aacounty.org, in the layer 'Parcels'. On 2026-12-24 the layer had 267,615 rows, with the owner (column 'ASST_FIRST_OWNER') on every row, the owner's mailing address on 267,566 (over 99%) and a site address with a house number on 245,552 (92%). The house number and the street name are in separate columns ('ASST_HOUSE_NO' and 'ASST_STREET_NAME'), and the direction, such as N or SW, is in a third ('ASST_STREET_DIR'), so compare all three. The parcel number (column 'ASST_ACCOUNT_NO') is 12 digits long. 267,615 rows have a parcel number, but only 209,717 of the numbers are different, so one parcel can be on several rows. The newest sale in the layer is dated 2026-11-30. As a test, an owner search for SMITH matched 2,360 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Partial coverage: the layer holds Highland Beach and unincorporated Anne Arundel County. It has no parcels in the City of Annapolis. Terms: the county says the material is in the public domain and may be copied without permission, and it asks for a citation. Check a result with the SDAT Anne Arundel County Assessment Office before you rely on it. Credit: Anne Arundel County, Maryland, Office of Planning and Zoning",
+      "credit": "Anne Arundel County, Maryland, Office of Planning and Zoning",
+      "addedAt": "2026-12-24",
+      "partialCoverage": {
+        "covers": [
+          "Highland Beach",
+          "Unincorporated Anne Arundel County"
+        ],
+        "notCovered": [
+          "Annapolis"
+        ],
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "md-dorchester",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Dorchester",
+      "countySlug": "dorchester-county",
+      "countyFips": "24019",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services7.arcgis.com/yqhlYKSnzjiOzQig/arcgis/rest/services/PropParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "DORCPOLY25",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OWNNAME1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "OWNNAME2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "ACRES",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "DESCLU",
+              "label": "Land Use",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://services7.arcgis.com/yqhlYKSnzjiOzQig/arcgis/rest/services/PropParcels/FeatureServer/0/query?where=UPPER(OWNNAME1)%20LIKE%20UPPER('%25SMITH%25')&outFields=ACCTID,OWNNAME1,ADDRESS,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=e01129a17fae48af872161a1fbd75977",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "SDAT Dorchester County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null,
+        "phone": "(410) 228-3380"
+      },
+      "notes": "Dorchester County, Maryland (FIPS 24019). Published by the county's Department of Planning and Zoning on ArcGIS Online, in the layer 'DORCPOLY25'. On 2026-12-24 the layer had 23,581 rows, with the owner (column 'OWNNAME1') on 23,193 (98%), the owner's mailing address on 23,151 (98%) and a site address that starts with a house number on 16,335 (69%). The parcel number (column 'ACCTID') is 8 digits long. ArcGIS shows that the layer was last edited on 2026-09-23. As a test, an owner search for SMITH matched 286 rows. The server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the SDAT Dorchester County Assessment Office before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

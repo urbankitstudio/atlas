@@ -352,7 +352,7 @@ export interface EndpointRecord {
    * Declares that this layer CANNOT serve an ATTRIBUTE search - a `where`-clause
    * query on a column, which is what "search by owner name / APN / address text"
    * means everywhere on the site. Absent (the default, and true of every
-   * registration except 68: the 67 Florida counties on the shared FDOR layer,
+   * registration except 67: the 66 Florida counties on the shared FDOR layer,
    * see below, and Orleans Parish LA, whose own layer never finishes a table
    * scan) means an attribute search IS offered.
    *

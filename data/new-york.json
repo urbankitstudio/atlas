@@ -5101,6 +5101,118 @@
         "summary": "Rockland County decides whether its public parcel data can be reused, and we haven't confirmed that with the county yet, so we can't offer a lookup here. Call the Department of Finance at (845) 364-3870, or request the county and we'll tell you if that changes.",
         "checked": "2026-12-24"
       }
+    },
+    {
+      "id": "ny-saratoga",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Saratoga",
+      "countySlug": "saratoga-county",
+      "countyFips": "36091",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services8.arcgis.com/L31p4Kvi5t2HjDqc/arcgis/rest/services/Parcels/FeatureServer/57",
+          "serviceType": "FeatureServer",
+          "layerIndex": 57,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "SBL",
+              "label": "Section-Block-Lot Number",
+              "searchable": true
+            },
+            {
+              "name": "SWISSBL",
+              "label": "SWIS and SBL Number",
+              "searchable": true
+            },
+            {
+              "name": "OWNER",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PROP_ADDR",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "MUNI",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "MAIL_1ADDR",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_2ADDR",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "MAIL_STATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "MAIL_ZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "ACRES",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "ROLL_YEAR",
+              "label": "Roll Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services8.arcgis.com/L31p4Kvi5t2HjDqc/arcgis/rest/services/Parcels/FeatureServer/57/query?where=UPPER(OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,OWNER,PROP_ADDR,MAIL_1ADDR&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://spatial.vhb.com/SaratogaMapViewer/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Saratoga County Real Property Tax Service Agency",
+        "url": "https://saratogacountyny.gov/departments/real-property-tax-service-agency/",
+        "email": null,
+        "phone": "(518) 885-2219"
+      },
+      "notes": "Saratoga County, New York (FIPS 36091). Published by the county on ArcGIS Online, in the layer 'Parcels'. On 2026-12-24 the layer had 102,623 rows, with the owner (column 'OWNER') on 102,051 (99%), the owner's mailing address on 101,950 (99%) and a site address that starts with a house number on 90,622 (88%). The parcel number is in the column 'PRINT_KEY'. The rows are from the 2026 assessment roll. As a test, an owner search for SMITH matched 659 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Saratoga County Real Property Tax Service Agency before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

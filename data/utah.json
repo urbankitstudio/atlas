@@ -2,7 +2,7 @@
   "stateSlug": "utah",
   "stateName": "Utah",
   "stateAbbrev": "UT",
-  "lastUpdated": "2026-05-15",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "ut-salt-lake",
@@ -188,6 +188,98 @@
         "email": null
       },
       "notes": "Weber County (pop. 260,000, county seat Ogden) anchors the northern end of the Wasatch Front urban corridor, roughly 35 miles north of Salt Lake City. It contains Ogden, Roy, Layton (shared with Davis County), Riverdale, and portions of the Ogden metro. This layer follows the same UGRC LIR schema as all Utah county LIR layers (established under HB113, 2005). 29 fields confirmed: same structure as Salt Lake, Davis, and Utah County LIR layers, PARCEL_ID (14-digit serial number), PARCEL_ADD, PARCEL_CITY, CURRENT_ASOF (data currency date), TOTAL_MKT_VALUE, LAND_MKT_VALUE, PARCEL_ACRES, PROP_CLASS, PRIMARY_RES, HOUSE_CNT, SUBDIV_NAME, BLDG_SQFT, FLOORS_CNT, BUILT_YR, EFFBUILT_YR, CONST_MATERIAL, TAX_DISTRICT, and TAXEXEMPT_TYPE. Owner name is not included, a deliberate exclusion in the statewide LIR schema agreement between UGRC and county assessors. For ownership data, use the Weber County property search at webercountyutah.gov/assessor or the statewide UGRC parcel viewer at parcels.utah.gov. Endpoint hosted on ArcGIS Online (services1.arcgis.com/99lidPhWCzftIe9K). maxRecordCount=2000."
+    },
+    {
+      "id": "ut-sevier",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Sevier",
+      "countySlug": "sevier-county",
+      "countyFips": "49041",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://maps.sevier.utah.gov/server/rest/services/ParcelsTaxData/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "ParcelsTaxData",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Parcel_Number",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "Account_Number",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Name",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Situs_Address",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "Mailing_Address_Line_1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "Mailing_Address_Line_2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "Mailing_Address_City",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "Mailing_Address_State",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "Mailing_Address_Zip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Deeded_Acres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "Tax_Year",
+              "label": "Tax Year",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://maps.sevier.utah.gov/server/rest/services/ParcelsTaxData/FeatureServer/0/query?where=UPPER(Owner_Name)%20LIKE%20UPPER('%25SMITH%25')&outFields=Parcel_Number,Owner_Name,Situs_Address,Mailing_Address_Line_1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.sevier.utah.gov/departments/geographic_information_systems/index.php",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Sevier County Assessor",
+        "url": null,
+        "email": null,
+        "phone": "(435) 893-0431"
+      },
+      "notes": "Sevier County, Utah (FIPS 49041). Published by the county on maps.sevier.utah.gov, in the layer 'ParcelsTaxData'. On 2026-12-24 the layer had 19,760 rows, with the owner (column 'Owner_Name') on 19,561 (99%), the owner's mailing address on 19,560 (99%) and a site address that starts with a house number on 10,320 (52%). The parcel number is in the column 'Parcel_Number'. The rows are for tax year 2026. As a test, an owner search for SMITH matched 115 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for general information only, not for legal, engineering or surveying work, and no other limit on use is posted. Check a result with the Sevier County Assessor before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

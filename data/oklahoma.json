@@ -2,7 +2,7 @@
   "stateSlug": "oklahoma",
   "stateName": "Oklahoma",
   "stateAbbrev": "OK",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "ok-oklahoma",
@@ -187,6 +187,103 @@
         "summary": "Johnston County, Oklahoma publishes no parcel query service. The state's parcel data is offered for viewing only and has no mailing or site addresses, so we don't index it. Use the county Assessor's property search, or request it and we'll tell you if that changes.",
         "checked": "2026-12-14"
       }
+    },
+    {
+      "id": "ok-wagoner",
+      "state": "OK",
+      "stateName": "Oklahoma",
+      "stateSlug": "oklahoma",
+      "county": "Wagoner",
+      "countySlug": "wagoner-county",
+      "countyFips": "40145",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services3.arcgis.com/isyssYY3DsxBggm1/arcgis/rest/services/ENERGOV_FS/FeatureServer/6",
+          "serviceType": "FeatureServer",
+          "layerIndex": 6,
+          "layerName": "PARCELS",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCELID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_NUM",
+              "label": "Parcel Number on the map",
+              "searchable": true
+            },
+            {
+              "name": "ACCOUNT",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "OWNERS",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SITUS",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "ADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "ADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "CITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CLASS",
+              "label": "Property Class",
+              "searchable": false
+            },
+            {
+              "name": "TOTALV",
+              "label": "Total Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services3.arcgis.com/isyssYY3DsxBggm1/arcgis/rest/services/ENERGOV_FS/FeatureServer/6/query?where=UPPER(OWNERS)%20LIKE%20UPPER('%25SMITH%25')&outFields=PARCELID,OWNERS,SITUS,ADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://wagonercounty.ok.gov/164/Assessor",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Wagoner County Assessor",
+        "url": "https://wagonercounty.ok.gov/164/Assessor",
+        "email": null,
+        "phone": "(918) 485-2367"
+      },
+      "notes": "Wagoner County, Oklahoma (FIPS 40145). Published by the county on ArcGIS Online, in the layer 'PARCELS'. On 2026-12-24 the layer had 53,956 rows, with the owner (column 'OWNERS') on 52,943 (98%), the owner's mailing address on 52,176 (97%) and a site address that starts with a house number on 18,423 (34%). The parcel number (column 'PARCELID') has the form 999999-999999-999999, where each 9 stands for a digit. ArcGIS shows that the layer was last edited on 2026-11-11. As a test, an owner search for SMITH matched 560 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for informational reference only, not legal reference, and no other limit on use is posted. Check a result with the Wagoner County Assessor before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

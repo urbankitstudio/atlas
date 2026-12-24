@@ -1045,6 +1045,88 @@
         "summary": "Montgomery County's parcel data can't be used commercially without authorization, so we can't offer a lookup here unless we get it. We've asked for permission. Call the appraisal district at (936) 756-3354, or request the county and we'll tell you if that changes.",
         "checked": "2026-12-24"
       }
+    },
+    {
+      "id": "tx-smith",
+      "state": "TX",
+      "stateName": "Texas",
+      "stateSlug": "texas",
+      "county": "Smith",
+      "countySlug": "smith-county",
+      "countyFips": "48423",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://www.smithcountymapsite.org/publicgis/rest/services/Gallery/TaxParcelQuery/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "Tax Parcels",
+          "supportsQuery": true,
+          "corsEnabled": false,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "ACCOUNT",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "ParcelID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWN1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "OWN2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "POSTAL_CITY",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Calc_Acre",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://www.smithcountymapsite.org/publicgis/rest/services/Gallery/TaxParcelQuery/MapServer/1/query?where=UPPER(OWN1)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,OWN1,ADDRESS&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.smithcountymapsite.org/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Smith County Appraisal District",
+        "url": "https://www.smithcad.org/",
+        "email": null,
+        "phone": "(903) 510-8600"
+      },
+      "notes": "Smith County, Texas (FIPS 48423). Published by the Smith County GIS Consortium on www.smithcountymapsite.org, in the layer 'Tax Parcels'. On 2026-12-24 the layer had 142,400 rows, with the owner (column 'OWN1') on 140,281 (99%) and a site address that starts with a house number on 117,729 (83%). The layer has no mailing address. The parcel number (column 'PIN') is 6 digits long. 140,281 rows have a parcel number, but only 127,354 of the numbers are different, so one parcel can be on several rows. The layer's newest row was updated on 2026-12-23. As a test, an owner search for SMITH matched 1,644 rows. The server returns at most 2,000 rows a request and supports pagination. It refuses requests from web pages on other sites, so a browser can't call it directly. Terms: the county's map site tells visitors to use the data however they need to. Check a result with the Smith County Appraisal District before you rely on it.",
+      "addedAt": "2026-12-24"
     }
   ]
 }
