@@ -1,5 +1,24 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.35 (2026-12-24)
+
+Three counties whose parcel layer went away point at layers that answer. If you use one of these three, update to this
+version, because the column names changed with the layer. The county and endpoint counts, the types and the functions are
+unchanged. One county fewer has an owner column (673, was 674), because Stafford's new layer has none.
+
+- **Pinellas FL** (`fl-pinellas`): the county's own `Pinellas_ParcelPropertyInfo` on ArcGIS Online, layer 0, read
+  2026-12-24: 437,290 parcels, 437,257 with an owner. The old layer on `egis.pinellas.gov` has been stopped since
+  2026-12-15. `OWNER1`, `OWNER2`, `SITE_ADDRESS`, `PARCELID` and `STRAP` keep their names; the mailing address is now
+  `MAILING_ADDRESS_1` to `MAILING_ADDRESS_3`. The state tax roll stays the second endpoint.
+- **Washington MN** (`mn-washington`): layer 6 of the Metropolitan Council's regional parcel service, the service the Anoka
+  record already uses, public domain. 119,454 parcels, 119,435 with an owner. The county's own `TaxParcel` layer has asked
+  for a sign-in since 2026-12-23. The parcel id is now `COUNTY_PIN`. The site address is
+  split, with the house number in `ANUMBER`, the street name in `ST_NAME`, its type in `ST_POS_TYP` and its direction in
+  `ST_POS_DIR`. Compare all four when you match an address.
+- **Stafford VA** (`va-stafford`): the county's public `Parcels` layer on ArcGIS Online: 63,021 rows with parcel numbers,
+  site addresses and shapes, and **no owner or mailing address**. The county's server, which has the owners, has not
+  answered since 2026-12-13.
+
 ## 0.9.34 (2026-12-23)
 
 Ten records describe their site address columns correctly. Counts, endpoints, types and functions are unchanged. If you

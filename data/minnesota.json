@@ -388,42 +388,114 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://services1.arcgis.com/3fjYPqJf7qalQMlb/arcgis/rest/services/TaxParcel/FeatureServer/0",
+          "url": "https://arcgis.metc.state.mn.us/data1/rest/services/parcels/Parcels/FeatureServer/6",
           "serviceType": "FeatureServer",
-          "layerIndex": 0,
-          "layerName": "TaxParcel",
+          "layerIndex": 6,
+          "layerName": "Washington County Parcels",
           "supportsQuery": true,
-          "corsEnabled": true,
+          "corsEnabled": null,
           "searchFields": [
-            { "name": "PIN", "label": "Parcel ID (PIN)", "searchable": true },
-            { "name": "OWNER_NAME", "label": "Owner Name", "searchable": true },
-            { "name": "TAX_NAME", "label": "Taxpayer Name", "searchable": true },
-            { "name": "SITUS_ADDRESS", "label": "Site Address", "searchable": true },
-            { "name": "CITY", "label": "Site City", "searchable": true },
-            { "name": "ZIP", "label": "Site ZIP", "searchable": false },
-            { "name": "OWN_ADD_L1", "label": "Owner Mailing Address", "searchable": true },
-            { "name": "OWN_ADD_L2", "label": "Owner Mailing Address 2", "searchable": false },
-            { "name": "OWN_ADD_L3", "label": "Owner Mailing Address 3", "searchable": false },
-            { "name": "TAX_ADD_L1", "label": "Taxpayer Mailing Address", "searchable": false },
-            { "name": "PLAT_NAME", "label": "Plat Name", "searchable": false },
-            { "name": "ACRES_DEED", "label": "Deeded Acres", "searchable": false },
-            { "name": "EMV_TOTAL", "label": "Estimated Market Value Total", "searchable": false }
+            {
+              "name": "COUNTY_PIN",
+              "label": "County PIN (parcel id)",
+              "searchable": true
+            },
+            {
+              "name": "STATE_PIN",
+              "label": "State PIN",
+              "searchable": true
+            },
+            {
+              "name": "OWNER_NAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "TAX_NAME",
+              "label": "Taxpayer Name",
+              "searchable": true
+            },
+            {
+              "name": "ANUMBER",
+              "label": "House Number",
+              "searchable": true
+            },
+            {
+              "name": "ST_NAME",
+              "label": "Street Name",
+              "searchable": true
+            },
+            {
+              "name": "ST_POS_TYP",
+              "label": "Street Type",
+              "searchable": false
+            },
+            {
+              "name": "ST_POS_DIR",
+              "label": "Street Post-direction",
+              "searchable": false
+            },
+            {
+              "name": "SUB_ID1",
+              "label": "Unit",
+              "searchable": false
+            },
+            {
+              "name": "CTU_NAME",
+              "label": "City or Township",
+              "searchable": true
+            },
+            {
+              "name": "ZIP",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWN_ADD_L1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWN_ADD_L2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWN_ADD_L3",
+              "label": "Owner Mailing Address 3",
+              "searchable": false
+            },
+            {
+              "name": "TAX_ADD_L1",
+              "label": "Taxpayer Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "PLAT_NAME",
+              "label": "Plat Name",
+              "searchable": false
+            },
+            {
+              "name": "EMV_TOTAL",
+              "label": "Estimated Market Value Total",
+              "searchable": false
+            }
           ],
-          "maxRecordCount": 1000,
-          "sampleQuery": "https://services1.arcgis.com/3fjYPqJf7qalQMlb/arcgis/rest/services/TaxParcel/FeatureServer/0/query?where=UPPER(OWNER_NAME)%20LIKE%20%27%25SMITH%25%27&outFields=PIN,OWNER_NAME,SITUS_ADDRESS,CITY,OWN_ADD_L1&returnGeometry=false&resultRecordCount=10&f=json",
-          "license": "unknown",
-          "licenseUrl": "https://washingtoncountymn.gov/92/Maps",
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://arcgis.metc.state.mn.us/data1/rest/services/parcels/Parcels/FeatureServer/6/query?where=UPPER(OWNER_NAME)%20LIKE%20%27%25SMITH%25%27&outFields=COUNTY_PIN,OWNER_NAME,ANUMBER,ST_NAME,CTU_NAME&returnGeometry=false&resultRecordCount=10&f=json",
+          "license": "public",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=136b28bd0d874076b702ca55b9aafffc",
           "status": "live",
-          "lastVerified": "2026-12-20",
+          "lastVerified": "2026-12-24",
           "verifiedBy": "manual"
         }
       ],
       "contact": {
-        "department": "Washington County GIS",
+        "department": "Washington County GIS (supplies the data); Metropolitan Council, MetroGIS (hosts the regional layer)",
         "url": "https://washingtoncountymn.gov/92/Maps",
         "email": "gis@co.washington.mn.us"
       },
-      "notes": "Washington County, Minnesota (county seat Stillwater; FIPS 27163). Served by the county's own ArcGIS Online feature service TaxParcel, FeatureServer layer 0 (item 3f5e431c56b443c8a20cce4f080edaab, Washington County, MN), read-only (capabilities Query). The item is marked deprecated, yet its data was last edited 2026-12-14 and no documented successor was found (the county's only other candidate, PARCELS_20261203, is a dated item with no description), so watch for the layer going away. Read 2026-12-19 and re-checked 2026-12-20: 118,461 rows, 18 of them with no attributes at all (COUNTY_ID = '163' returns 118,443); OWNER_NAME (owner) on 118,443 and TAX_NAME (taxpayer) on 118,443, while OWNER_MORE is empty on every row and is not listed; the owner mailing address is OWN_ADD_L1 to OWN_ADD_L3 (L1 on 118,443), the taxpayer's TAX_ADD_L1 to TAX_ADD_L3; the site address is SITUS_ADDRESS on 101,436 rows, so about 17,000 parcels have none, with its parts in BLDG_NUM, PREFIX_DIR, STREETNAME, STREETTYPE, SUFFIX_DIR and UNIT_INFO and the site CITY and ZIP; the parcel id is PIN (118,443), with PARCELKEY. UPPER(OWNER_NAME) LIKE '%SMITH%' returns 528, the sample query's predicate. maxRecordCount 1000 with pagination; CORS allows any origin. Exemption columns, not listed: HOMESTEAD, TAX_EXEMPT and XUSE1_DESC to XUSE4_DESC. The statewide MnGeo opt-in parcel layer also carries the county (co_code = '27163', 119,096 rows) as a quarterly snapshot; the county's own layer is fresher and is the one used. Terms: the item's licence is an as-is, no-warranty and no-liability disclaimer that says the data 'is not suitable for legal, engineering or surveying purposes', and the county's Maps page says it provides its Tax Parcel data free of charge through the MN GeoCommons; no commercial-use, resale, credit or consent term was found, so license is unknown.",
+      "notes": "Washington County, Minnesota (county seat Stillwater; FIPS 27163). Served by the Metropolitan Council's regional parcel service (arcgis.metc.state.mn.us, parcels/Parcels FeatureServer), the MetroGIS Regionally Endorsed parcel dataset for the seven metro counties, one layer per county. Layer 6, 'Washington County Parcels', holds Washington County alone (CO_CODE has no other county), so no scope clause is needed. It replaces the county's own TaxParcel layer (item 3f5e431c56b443c8a20cce4f080edaab), which the county had marked deprecated and which has asked for a sign-in since 2026-12-23. Read 2026-12-24: 119,454 parcels; COUNTY_PIN (parcel id), OWNER_NAME (owner) and TAX_NAME (taxpayer) on 119,435 each, while OWNER_MORE is empty on every row and is not listed; the owner mailing address is OWN_ADD_L1 to OWN_ADD_L3 (L1 on 119,435; L3 holds city, state and ZIP) and the taxpayer's begins at TAX_ADD_L1. The site address is split across columns with no combined column (the Minnesota parcel data standard): ANUMBER (house number) and ST_NAME (street name) are both filled on 102,720 rows, so about 16,700 parcels have none; ST_POS_TYP (street type) is on 99,126, ST_POS_DIR (direction after the street) on 62,743 and SUB_ID1 (unit) on 5,205; ANUMBERSUF, ST_PRE_DIR and ACRES_DEED are empty on every row and are not listed. CTU_NAME (city or township) is on every row and ZIP on 102,717. It is a quarterly copy: the newest EXP_DATE was 2026-10-01 and the newest TAX_YEAR 2027. UPPER(OWNER_NAME) LIKE '%SMITH%' returns 541, the sample query's predicate. maxRecordCount 2000 with pagination. CORS was not tested. The service lists Create, Update, Delete and Editing among its capabilities to an anonymous caller; UrbanKit Studio sends it GET queries only and nothing that writes. Exemption columns, not listed: HOMESTEAD, TAX_EXEMPT and XUSECLASS1 to XUSECLASS4. Terms: the Metropolitan Council item (136b28bd0d874076b702ca55b9aafffc) gives its licence as 'None. This dataset is public domain under the Minnesota Government Data Practices Act (Minnesota Statutes Chapter 13)' and says the seven metro counties have made their parcel data freely available without a license or fees.",
       "addedAt": "2026-12-20"
     }
   ]

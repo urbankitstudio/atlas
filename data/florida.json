@@ -1474,10 +1474,10 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://egis.pinellas.gov/gis/rest/services/PublicWebGIS/Parcels/MapServer/1",
-          "serviceType": "MapServer",
-          "layerIndex": 1,
-          "layerName": "Parcels",
+          "url": "https://services.arcgis.com/f5HgUpxURgEzTccH/arcgis/rest/services/Pinellas_ParcelPropertyInfo/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "ParcelPropertyInfo",
           "supportsQuery": true,
           "corsEnabled": null,
           "searchFields": [
@@ -1507,17 +1507,48 @@
               "searchable": true
             },
             {
-              "name": "OWNADD_1",
-              "label": "Mailing Address",
+              "name": "STR_CITY",
+              "label": "Site City",
+              "searchable": true
+            },
+            {
+              "name": "STR_ZIP",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "MAILING_ADDRESS_1",
+              "label": "Owner Mailing Address",
+              "searchable": false
+            },
+            {
+              "name": "MAILING_ADDRESS_2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "MAILING_ADDRESS_3",
+              "label": "Owner Mailing Address 3",
+              "searchable": false
+            },
+            {
+              "name": "ACREAGE",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "CNTY_TAXABLE_VALUE",
+              "label": "County Taxable Value",
               "searchable": false
             }
           ],
-          "sampleQuery": "https://egis.pinellas.gov/gis/rest/services/PublicWebGIS/Parcels/MapServer/1/query?where=UPPER(OWNER1)%20LIKE%20UPPER('%25SMITH%25')&outFields=PARCELID,OWNER1,SITE_ADDRESS&returnGeometry=false&f=json&resultRecordCount=10",
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://services.arcgis.com/f5HgUpxURgEzTccH/arcgis/rest/services/Pinellas_ParcelPropertyInfo/FeatureServer/0/query?where=UPPER(OWNER1)%20LIKE%20UPPER('%25SMITH%25')&outFields=PARCELID,OWNER1,SITE_ADDRESS&returnGeometry=false&f=json&resultRecordCount=10",
           "license": "public",
-          "licenseUrl": "https://egis.pinellas.gov/",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=2721a99902ad4677ad094c155332a878",
           "status": "live",
-          "lastVerified": "2026-06-27",
-          "verifiedBy": "automated"
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
         },
         {
           "url": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0",
@@ -1643,7 +1674,7 @@
         "url": "https://www.pcpao.gov/",
         "email": null
       },
-      "notes": "Pinellas County, Florida (St. Petersburg / Clearwater, pop. ~960K) serves parcels through the Pinellas eGIS PublicWebGIS folder. The sibling AGO/Parcels/MapServer/0 layer on the same host exposes only survey/title fields (PGIS.ParcelsPublic.*) with no mailable owner name -- use PublicWebGIS/Parcels/MapServer/1, which carries OWNER1/OWNER2 plus owner mailing (OWNADD_1/OWNADD_2/OWNCITY/OWNSTATE/OWNZIP), SITE_ADDRESS, PARCELID (18-digit), STRAP, TAXABLE_VALUE, HOMESTEAD_EXEMP, USE_CODE, LAND_VALUE, IMP_VALUE, SALEDATE1, SALEPRICE1. Owner search uses UPPER(OWNER1) LIKE. Verified live 2026-05-30. Note 2026-06-27: all declared fields confirmed present in live schema; query endpoint responds in 13-35s (server-side slowness); liveness check at 12s timeout flags FAIL but endpoint is live. Metadata returns immediately. The Florida Department of Revenue statewide cadastral layer is also registered for this county, filter with CO_NO=62, as a second endpoint. The county's own layer is queried first: it is refreshed far more often than the annual state tax roll, and the statewide layer refuses a query carrying a small resultRecordCount, which is the shape a billed lookup sends."
+      "notes": "Pinellas County, Florida (St. Petersburg / Clearwater, pop. ~960K; FIPS 12103). Served by the county's own ArcGIS Online layer Pinellas_ParcelPropertyInfo (item 2721a99902ad4677ad094c155332a878, marked authoritative; the Property Appraiser is the data steward). It replaces PublicWebGIS/Parcels on egis.pinellas.gov, which has answered 'not started' since 2026-12-15 and is no longer in that folder's list. Read 2026-12-24: 437,290 parcels, edited 2026-12-06; PARCELID (18 digits) and STRAP on every row, OWNER1 on 437,257 and OWNER2 on 211,529; SITE_ADDRESS, one line with the unit behind a #, and STR_CITY on 437,276; the owner mailing address is MAILING_ADDRESS_1 (437,276), MAILING_ADDRESS_2 (437,277; city, state and ZIP on most rows) and MAILING_ADDRESS_3 (21,770). UPPER(OWNER1) LIKE '%SMITH%' returns 2,676, the sample query's predicate. maxRecordCount 1000 with pagination. CORS was not tested. Not used: Pinellas_Parcels_view and AGO/Parcels, which carry survey columns and no owner. Terms: offered 'as is', for reference only, with no warranty of accuracy and not of survey precision; no condition on use was found. The Florida Department of Revenue statewide cadastral layer is also registered for this county, filter with CO_NO=62, as a second endpoint. The county's own layer is queried first: it is refreshed far more often than the annual state tax roll, and the statewide layer refuses a query carrying a small resultRecordCount, which is the shape a billed lookup sends."
     },
     {
       "id": "fl-lee",
