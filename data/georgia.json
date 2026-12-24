@@ -2,7 +2,7 @@
   "stateSlug": "georgia",
   "stateName": "Georgia",
   "stateAbbrev": "GA",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "ga-fulton",
@@ -739,6 +739,30 @@
         "summary": "Coweta County lets services like ours use its parcels only under an agreement that would have us cover any claim against the County over the data, with no limit, so we've declined it for now. For parcel and owner records, contact the County GIS Department at GIS@coweta.ga.us.",
         "checked": "2026-12-15",
         "requestable": false
+      }
+    },
+    {
+      "id": "ga-barrow",
+      "state": "GA",
+      "stateName": "Georgia",
+      "stateSlug": "georgia",
+      "county": "Barrow",
+      "countySlug": "barrow-county",
+      "countyFips": "13013",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Barrow County Board of Tax Assessors (county main line)",
+        "url": "https://www.barrowga.org/",
+        "email": null,
+        "phone": "(770) 307-3000"
+      },
+      "notes": "Barrow County, Georgia (county seat Winder; FIPS 13013). The county's planning office publishes a parcel layer with owner names on ArcGIS Online, but the layer has no property address column. As of 2026-12-24 no terms of use are posted with it, and we are still checking which terms apply, so we haven't registered an endpoint.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Barrow County's public parcel data has owner names but no property addresses, and we're still checking its terms, so we can't offer a lookup here yet. Call the county at (770) 307-3000, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
       }
     }
   ]

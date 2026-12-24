@@ -2,7 +2,7 @@
   "stateSlug": "virginia",
   "stateName": "Virginia",
   "stateAbbrev": "VA",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "va-fairfax",
@@ -840,6 +840,209 @@
       "notes": "Lynchburg, Virginia (an independent city, FIPS 51680) was requested on the site. The City Assessor's parcels are published by the City's GIS Office on its own server, mapviewer.lynchburgva.gov, as layer 41 'Parcel' of the OpenData/ODPDynamic map service (ArcGIS Server 10.91), the layer behind the 'Parcels' dataset on the City's open data portal (ArcGIS Online item 56b924d2dd8a404a8830fc8b0612febe, modified 2025-05; its description says it holds assessment, sales and owner information). The ParcelViewer app's own layer, Apps/ParcelViewer/MapServer layer 31, carries the same rows with fewer columns and a 1,000-row cap and is not used. Read 2026-12-13: 32,622 parcels; Owner1 non-blank on 32,596 (26 empty strings); LocAddr on 32,596; MailAddr on 32,500; MailZip on 32,444; Parcel_ID on all 32,622 with 32,622 distinct values. UPPER(Owner1) LIKE '%SMITH%' returns 332, the sample query's predicate, and UPPER(LocAddr) LIKE '%MAIN%' 233. Parcel_ID is an eight-digit string (e.g. 26606003); an exact query returned 1 row, and a point inside that parcel returned the same parcel. The site address is LocAddr (house number, street and type in one line, with LocNum, LocStrtName, LocStrtType, LocCity and LocZip beside it); the owner mailing address is MailAddr with MailCity, MailStat and MailZip. MailZip is a ZIP+4 on 32,331 of 32,444 rows (23227-4424), and the free tools pass on the five digits only. No owner or mailing value reads SUPPRESSED, CONFIDENTIAL, PROTECTED, REDACTED, WITHHELD or NOT DISCLOSED. Also carried: the legal description (Legal1), property class, acreage, the assessed values by year (YR24 to YR26), the last sale date and amount and the grantor; the sale and grantor columns are not listed. maxRecordCount 50000 with pagination; native Virginia South state plane, US feet (wkid 102747), so a point query passes inSR=4326; CORS answers with the request Origin. Currency: the newest sale date (Sale1dt) is 2026-12-09 and the newest DateModify stamp 2026-12-10, so the layer follows the Assessor's roll within days. The City is independent, so no other county's parcels are on the layer. Terms: the City's GIS Data, Sharing and Distribution Policy (https://www.lynchburgva.gov/399/GIS-Data-Sharing-Distribution-Policy) says 'Data obtained from the City are Copyright © City of Lynchburg, Virginia', that the data are the City's property, and that all of it is provided without warranty. It also says 'The City of Lynchburg makes available access to our REST Endpoint. These services can be used within GIS and mapping applications in lieu of static, downloaded data.' It states no restriction on commercial use or redistribution and no fee for the services, and the item's license text only says the data is neither a legally recorded map nor a survey. Because a copyright is stated and no licence is, the license is recorded as unknown. Informational only, not a survey: the City says the information in the GIS system does not determine ownership, which is a matter for the land records of the Lynchburg Circuit Court. Credit: City of Lynchburg, Virginia GIS Office.",
       "credit": "City of Lynchburg, Virginia GIS Office",
       "addedAt": "2026-12-13"
+    },
+    {
+      "id": "va-alexandria",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Alexandria city",
+      "countySlug": "alexandria-city",
+      "countyFips": "51510",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services2.arcgis.com/ChYV69FhfjwkvRmy/arcgis/rest/services/Alexandria_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "RealEstate_Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PID_RE",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "ACCOUNTNO",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "OWN_NAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "OWNERNAME2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS_GIS",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "OWN_ADD",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWN_ADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWN_CITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWN_STAT",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWN_ZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "PRP_NAME",
+              "label": "Property Name",
+              "searchable": false
+            },
+            {
+              "name": "LANDDESC",
+              "label": "Land Use",
+              "searchable": false
+            },
+            {
+              "name": "ZONING",
+              "label": "Zoning",
+              "searchable": false
+            },
+            {
+              "name": "LAND_SF",
+              "label": "Land Area (square feet)",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services2.arcgis.com/ChYV69FhfjwkvRmy/arcgis/rest/services/Alexandria_Parcels/FeatureServer/0/query?where=UPPER(OWN_NAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=PID_RE,OWN_NAME,ADDRESS_GIS,OWN_ADD,OWN_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=ab8f3a147ddc47deb6d82c5afda65708",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "City of Alexandria Office of Real Estate Assessments",
+        "url": "https://realestate.alexandriava.gov/",
+        "email": null,
+        "phone": "(703) 838-4646"
+      },
+      "notes": "City of Alexandria, Virginia, an independent city (FIPS 51510). Served by the city GIS division's own 'Alexandria Parcels' layer on ArcGIS Online, which covers land parcels and condominium units. The city says it updates the layer every February. It was last edited on 2026-04-06, so a later sale can be missing. Read 2026-12-24: 47,414 rows, with PID_RE on 47,350 (over 99%), OWN_NAME on 47,290 (over 99%), OWN_ADD on 47,263 (over 99%) and ADDRESS_GIS on every row. ADDRESS_GIS holds the house number, the street and, for a condominium, the unit. Many rows can have the same house number and street, so compare the unit too. An owner search for SMITH matches 298 rows. The server returns at most 2,000 rows a request, supports pagination and allows browser requests from any site. The city publishes the layer under CC0.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "va-arlington",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Arlington",
+      "countySlug": "arlington-county",
+      "countyFips": "51013",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Arlington County Department of Real Estate Assessments",
+        "url": "https://propertysearch.arlingtonva.us/",
+        "email": null,
+        "phone": "(703) 228-3920"
+      },
+      "notes": "Arlington County, Virginia (FIPS 51013). The county runs its own map server with a parcel layer, but the server turned away our automated check, so we could not read the layer or its terms and it is not registered. The county offers a property search on its website. Its website terms allow downloads for personal, non-commercial use only. We've written to the county for permission, and we won't register an endpoint unless it agrees.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "technical",
+        "summary": "Arlington County's map server blocked our automated check, so we couldn't read its parcel data. We've written to the county and can't offer a lookup here until it answers. Call the county at (703) 228-3920, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "va-giles",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Giles",
+      "countySlug": "giles-county",
+      "countyFips": "51071",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Giles County Commissioner of the Revenue",
+        "url": "https://www.virginiasmtnplayground.com/treasurer/about-taxes/",
+        "email": null,
+        "phone": "(540) 921-3321"
+      },
+      "notes": "Giles County, Virginia (county seat Pearisburg; FIPS 51071). The county offers its parcel map through a vendor's web viewer. The one public parcel layer found with owner names is on a consultant's account. It carries no terms of use, isn't confirmed as the county's own and has no property address column, so we haven't registered an endpoint as of 2026-12-24. Not to be confused with Giles County, Tennessee.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "Giles County's parcel map runs on a vendor's website, and we found no public data that we can confirm is the county's own, so we can't offer a lookup here. Call the Commissioner of the Revenue at (540) 921-3321, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "va-spotsylvania",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Spotsylvania",
+      "countySlug": "spotsylvania-county",
+      "countyFips": "51177",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Spotsylvania County Assessment Office",
+        "url": "https://www.spotsylvania.va.us/502/Assessment-Office",
+        "email": null,
+        "phone": "(540) 507-7777"
+      },
+      "notes": "Spotsylvania County, Virginia (FIPS 51177). The county publishes a parcel layer with owner names and property addresses, and no license is posted with that layer. Another of the county's GIS items restricts resale, reproduction and publishing, and we don't know yet whether that also covers the parcels. We've written to the county for permission, and we won't register an endpoint unless it agrees.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Spotsylvania County restricts resale and publishing of some GIS data. We've asked if that covers parcels and can't offer a lookup here until the county answers. Call the Assessment Office at (540) 507-7777, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "va-chesapeake",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Chesapeake city",
+      "countySlug": "chesapeake-city",
+      "countyFips": "51550",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "City of Chesapeake Real Estate Assessor",
+        "url": "https://www.cityofchesapeake.net/",
+        "email": null,
+        "phone": "(757) 382-6235"
+      },
+      "notes": "City of Chesapeake, Virginia, an independent city (FIPS 51550). The city has a public parcel layer with owner names and property addresses on ArcGIS Online. Its name suggests a 2020 copy, and no terms of use are posted with it. The city's open data site publishes its parcels under CC BY-NC-ND 4.0, which doesn't allow commercial use. We've written to the city for permission, and we won't register an endpoint unless it agrees.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Chesapeake's open data license bars commercial use of its parcel data, so we can't offer a lookup here unless the city agrees. We've asked for permission. Call the Real Estate Assessor at (757) 382-6235, or request the city and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
     }
   ]
 }

@@ -2,7 +2,7 @@
   "stateSlug": "michigan",
   "stateName": "Michigan",
   "stateAbbrev": "MI",
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "mi-kent",
@@ -550,6 +550,78 @@
         "reason": "no-public-service",
         "summary": "Saginaw County's map vendor disallows all crawlers in its robots.txt, and the area GIS authority sells bulk parcel data, so we don't index it. Contact the county equalization department, or request it and we'll tell you if that changes.",
         "checked": "2026-12-19"
+      }
+    },
+    {
+      "id": "mi-otsego",
+      "state": "MI",
+      "stateName": "Michigan",
+      "stateSlug": "michigan",
+      "county": "Otsego",
+      "countySlug": "otsego-county",
+      "countyFips": "26137",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Otsego County Equalization Department",
+        "url": "https://www.otsegocountymi.gov/177/Equalization",
+        "email": null,
+        "phone": "(989) 731-7410"
+      },
+      "notes": "Otsego County, Michigan (county seat Gaylord; FIPS 26137) has no public ArcGIS REST parcel layer of its own that we could find as of 2026-12-24. The county offers its parcel map through a vendor's web viewer, FetchGIS, which has no public query service, so we haven't registered an endpoint. Not to be confused with Otsego County, New York, which is a separate record.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "We can't offer a lookup here because Otsego County's parcel map runs on a vendor's website, FetchGIS, which we can't connect to. Call the county Equalization Department at (989) 731-7410, or request the county and we'll tell you if we add it.",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "mi-sanilac",
+      "state": "MI",
+      "stateName": "Michigan",
+      "stateSlug": "michigan",
+      "county": "Sanilac",
+      "countySlug": "sanilac-county",
+      "countyFips": "26151",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Sanilac County Equalization Department",
+        "url": "http://www.sanilaccounty.net/PublicPages/Entity.aspx?ID=202",
+        "email": null,
+        "phone": "(810) 648-2955"
+      },
+      "notes": "Sanilac County, Michigan (county seat Sandusky; FIPS 26151) has no public ArcGIS REST parcel layer of its own that we could find as of 2026-12-24. The county offers its parcel map through a vendor's web viewer, FetchGIS, which has no public query service, so we haven't registered an endpoint.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "We can't offer a lookup here because Sanilac County's parcel map runs on a vendor's website, FetchGIS, which we can't connect to. Call the county Equalization Department at (810) 648-2955, or request the county and we'll tell you if we add it.",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "mi-van-buren",
+      "state": "MI",
+      "stateName": "Michigan",
+      "stateSlug": "michigan",
+      "county": "Van Buren",
+      "countySlug": "van-buren-county",
+      "countyFips": "26159",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Van Buren County Equalization Department",
+        "url": "https://vanburencountymi.gov/departments/departments-offices/equalization/",
+        "email": null,
+        "phone": "(269) 657-8234"
+      },
+      "notes": "Van Buren County, Michigan (county seat Paw Paw; FIPS 26159). The county's own web map reads a parcel layer with owner names and property addresses, and no terms of use are posted with it. The county's Data Sharing Agreement doesn't allow passing on its GIS data without written permission. We've written to the county for permission, and we won't register an endpoint unless it agrees. Not to be confused with Van Buren County in Arkansas, Iowa or Tennessee.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Van Buren County doesn't allow its GIS data to be passed on without written permission, so we can't offer a lookup here unless it agrees. We've asked. Call the Equalization Department at (269) 657-8234, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
       }
     }
   ]

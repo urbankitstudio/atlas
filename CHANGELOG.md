@@ -1,5 +1,56 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.36 (2026-12-24)
+
+99 more counties have an endpoint, most of them on a layer their state publishes, and 29 more are recorded without one.
+`totals` now show 1025 counties (was 897), 1010 endpoints (was 892) and 910 counties with an endpoint (was 811), so 115
+counties ship without one. 749 of the 910 have an owner column you can search (was 673). No type, function or
+existing record changed. The row counts in the notes were read on 2026-12-24.
+
+In 26 of the new counties (18 in Minnesota, five in Colorado, Haines and Yakutat AK, and Okanogan WA), under half the
+parcels have a house number, so many address lookups there will find nothing. Each record's `notes` say how many parcels
+have an address. UrbanKit Studio's hosted address lookup has two more limits, given under Minnesota and Cowlitz below.
+
+- **Minnesota** (50 records): the state's layer of counties that opted in to open parcel data,
+  `plan_parcels_open` MapServer layer 0, scoped with `co_name='Becker'` and so on. The site address is split, as in
+  `mn-washington`: house number `anumber`, street name `st_name`, type `st_pos_typ` (or `st_pre_typ` when it comes
+  first, as in County Road), and the direction before or after the name in `st_pre_dir` or `st_pos_dir`. Compare all of
+  them when you match an address. UrbanKit Studio's hosted address lookup compares only the number and the name. It
+  finds no parcel for an address with a direction, such as 101 1st St NE, or for one such as 1234 County Road 14.
+- **Minnesota counties without owners**: 21 of the 50 leave the layer's owner column empty on most or all of their rows,
+  so their records list no owner column: Benton, Big Stone, Carver, Clay, Clearwater, Grant, Houston, Itasca, Lake of the
+  Woods, Marshall, McLeod, Pope, Red Lake, Renville, Rice, Scott, Stearns, Traverse, Waseca, Wilkin and Yellow Medicine.
+  17 of them fill a taxpayer column. A taxpayer is not always the owner, so the notes mention that column but the record
+  doesn't list it. Rice and Stearns publish the owner's mailing address without the name.
+- **New York** (19 records): the state's `NYS_Tax_Parcels_Public` layer, which holds the counties that let the state share
+  their parcel data. Each record has the same two endpoints as `ny-cayuga`, scoped with `COUNTY_NAME='Broome'` and so on,
+  but the state's own server comes first. The copy on ArcGIS Online was much slower on 2026-12-24 when we searched a whole
+  county by owner name.
+- **Colorado** (21 records): the state's `Colorado_Public_Parcels` layer, scoped with `countyName = 'Archuleta'` and so
+  on. The state allows commercial use with credit and forbids resale of the data, so each record carries the State's
+  credit statement in `credit`. Show it beside the results.
+- **Okanogan and Stevens WA** (`wa-okanogan`, `wa-stevens`): the Washington State Geoportal's `Current_Parcels` layer,
+  scoped with `COUNTY_NM='47'` and `COUNTY_NM='65'`, because that column holds the county code. The layer has addresses,
+  land use and values, and no owners.
+- **Haines and Yakutat AK** (`ak-haines`, `ak-yakutat`): each borough's own layer, marked public domain. In Yakutat's
+  layer the owner's name is in `FirstOwner`, and the column called `Owner` holds the type of owner, not a name.
+- **Navajo AZ** (`az-navajo`): the county's own `Parcels` layer, licensed CC BY 4.0. `credit` holds the line to show.
+- **Taney MO** (`mo-taney`): the county's parcels, hosted by the Missouri Spatial Data Information Service. The parcel id
+  is `uniformparcel_key`; `PropertyNumber` is the same id padded with spaces.
+- **York PA** (`pa-york`): the parcel service behind the county's open data portal.
+- **Alexandria VA** (`va-alexandria`): the city's own layer, CC0. For a condominium, the address includes the unit.
+- **Cowlitz WA** (`wa-cowlitz`): the Assessor's own layer. The house number and the street name are in separate columns,
+  and the record lists only the street name as the site address, so UrbanKit Studio's hosted address lookup can't check
+  the house number and returns no owner there. Search by owner or parcel id.
+- **Without an endpoint, few or no house numbers in the public layer** (9 records): Fillmore and Norman MN; Custer, Eagle,
+  Hinsdale, Huerfano, Moffat and Washington CO; Lake and Peninsula Borough AK. The notes say what each layer does hold.
+- **The other 20 records without an endpoint**: Barrow GA, Vermilion IL, Tippecanoe IN, Page IA, Riley KS,
+  Otsego, Sanilac and Van Buren MI, Blue Earth MN, Carson City NV, Rockland NY, Clarion PA, Spartanburg SC, Cumberland TN,
+  Bell and Montgomery TX, and Arlington, Giles, Spotsylvania and Chesapeake VA.
+  The public layers we found for Barrow, Carson City and Giles have no property addresses either.
+- Each of the 29 records without an endpoint has a `coverage` block with the reason and the date we checked, and the
+  county office's name, web page and phone number in `contact`.
+
 ## 0.9.35 (2026-12-24)
 
 Three counties whose parcel layer went away point at layers that answer. If you use one of these three, update to this

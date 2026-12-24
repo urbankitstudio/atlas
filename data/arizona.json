@@ -2,7 +2,7 @@
   "stateSlug": "arizona",
   "stateName": "Arizona",
   "stateAbbrev": "AZ",
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "az-maricopa",
@@ -173,6 +173,98 @@
         "summary": "Yavapai County's GIS REST host answers our requests with a bot challenge (HTTP 403), so we can't serve it and don't index it. Use the county assessor's pages, or request it and we'll tell you if that changes.",
         "checked": "2026-12-19"
       }
+    },
+    {
+      "id": "az-navajo",
+      "state": "AZ",
+      "stateName": "Arizona",
+      "stateSlug": "arizona",
+      "county": "Navajo",
+      "countySlug": "navajo-county",
+      "countyFips": "04017",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services.arcgis.com/cghC2lEIpJ2TRrs5/arcgis/rest/services/Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "APN",
+              "label": "Parcel ID (APN)",
+              "searchable": true
+            },
+            {
+              "name": "AccountNumber",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "Owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SitusAddress",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "MailingAddress",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "Legal",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "Subdivision",
+              "label": "Subdivision",
+              "searchable": false
+            },
+            {
+              "name": "AccountType",
+              "label": "Account Type",
+              "searchable": false
+            },
+            {
+              "name": "Jurisdiction",
+              "label": "Jurisdiction",
+              "searchable": false
+            },
+            {
+              "name": "Zoning",
+              "label": "Zoning",
+              "searchable": false
+            },
+            {
+              "name": "Acreage",
+              "label": "Acreage",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services.arcgis.com/cghC2lEIpJ2TRrs5/arcgis/rest/services/Parcels/FeatureServer/0/query?where=UPPER(Owner)%20LIKE%20UPPER('%25SMITH%25')&outFields=APN,Owner,SitusAddress,MailingAddress&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=eea9c80f2ca24d67a1280f9a9e48ffea",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Navajo County Assessor's Office / Navajo County IT GIS",
+        "url": "https://apps.navajocountyaz.gov/webmap/WebMap",
+        "email": null
+      },
+      "notes": "Navajo County, Arizona (FIPS 04017). Served by the county's own public 'Parcels' view on ArcGIS Online, last edited 2026-12-15. Read 2026-12-24: 86,956 rows, with APN, Owner and MailingAddress on every row and SitusAddress on 60,358 (69%), so about 26,600 parcels have no site address. MailingAddress holds the whole mailing address in one column. An owner search for SMITH matches 764 rows. The server returns at most 2,000 rows a request, supports pagination and allows browser requests from any site. The county licenses the layer under CC BY 4.0. Credit: Navajo County Assessor, IT GIS. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). For general reference only and not suitable for legal, engineering, or surveying purposes.",
+      "credit": "Navajo County Assessor, IT GIS. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). For general reference only and not suitable for legal, engineering, or surveying purposes.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

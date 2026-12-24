@@ -2,7 +2,7 @@
   "stateSlug": "texas",
   "stateName": "Texas",
   "stateAbbrev": "TX",
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "tx-harris",
@@ -996,6 +996,54 @@
         "reason": "no-public-service",
         "summary": "Jefferson County's appraisal district publishes its parcel data only as a downloadable file, with no live REST layer to query, so we don't index it. Contact the appraisal district, or request it and we'll tell you if that changes.",
         "checked": "2026-12-19"
+      }
+    },
+    {
+      "id": "tx-bell",
+      "state": "TX",
+      "stateName": "Texas",
+      "stateSlug": "texas",
+      "county": "Bell",
+      "countySlug": "bell-county",
+      "countyFips": "48027",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Bell Appraisal District",
+        "url": "https://bellcad.org/",
+        "email": null,
+        "phone": "(254) 939-5841"
+      },
+      "notes": "Bell County, Texas (county seat Belton; FIPS 48027). The appraisal district's parcel layer has owner names and property addresses, but no terms of use are posted with it. We've written to the appraisal district for permission, and we won't register an endpoint unless it agrees.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "The Bell Appraisal District doesn't post any terms with its parcel data, so we can't offer a lookup here unless it agrees. We've asked for permission. Call the district at (254) 939-5841, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "tx-montgomery",
+      "state": "TX",
+      "stateName": "Texas",
+      "stateSlug": "texas",
+      "county": "Montgomery",
+      "countySlug": "montgomery-county",
+      "countyFips": "48339",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Montgomery Central Appraisal District",
+        "url": "https://mcad-tx.org/",
+        "email": null,
+        "phone": "(936) 756-3354"
+      },
+      "notes": "Montgomery County, Texas (county seat Conroe; FIPS 48339). The county publishes views of the appraisal district's tax parcels with owner names and property addresses. The license on one says it should not be used for general parcel mapping, and the license on another prohibits redistribution or commercial use without prior authorization. We've written for permission, and we won't register an endpoint unless we get it. Not to be confused with Montgomery County in other states.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Montgomery County's parcel data can't be used commercially without authorization, so we can't offer a lookup here unless we get it. We've asked for permission. Call the appraisal district at (936) 756-3354, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
       }
     }
   ]

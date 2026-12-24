@@ -2,7 +2,7 @@
   "stateSlug": "south-carolina",
   "stateName": "South Carolina",
   "stateAbbrev": "SC",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "sc-greenville",
@@ -269,6 +269,30 @@
         "reason": "licence-restricted",
         "summary": "Beaufort County provides its digital GIS data under written agreements that limit resale and redistribution, and we don't have one yet, so we don't index it. Contact the county's Mapping and Applications office, or request it and we'll tell you if that changes.",
         "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "sc-spartanburg",
+      "state": "SC",
+      "stateName": "South Carolina",
+      "stateSlug": "south-carolina",
+      "county": "Spartanburg",
+      "countySlug": "spartanburg-county",
+      "countyFips": "45083",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Spartanburg County Assessor",
+        "url": "http://www.spartanburgcounty.org/288/Assessor-Property-Records-Search",
+        "email": null,
+        "phone": "(864) 596-2544"
+      },
+      "notes": "Spartanburg County, South Carolina (county seat Spartanburg; FIPS 45083). We found no parcel service of the county's own as of 2026-12-24, only older copies published by other organizations, which are not registered. The county offers a property records search on its website. We've written to the county and are waiting for its answer, so we haven't registered an endpoint.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "We found no public parcel data from Spartanburg County itself, only older copies from other organizations, so we can't offer a lookup here. We've written to the county. Call the County Assessor at (864) 596-2544, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
       }
     }
   ]

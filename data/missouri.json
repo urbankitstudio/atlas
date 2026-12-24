@@ -2,7 +2,7 @@
   "stateSlug": "missouri",
   "stateName": "Missouri",
   "stateAbbrev": "MO",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "mo-jackson",
@@ -393,6 +393,103 @@
           "url": "https://www.franklinmo.gov/DocumentCenter/View/480"
         }
       }
+    },
+    {
+      "id": "mo-taney",
+      "state": "MO",
+      "stateName": "Missouri",
+      "stateSlug": "missouri",
+      "county": "Taney",
+      "countySlug": "taney-county",
+      "countyFips": "29213",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services2.arcgis.com/kNS2ppBA4rwAQQZy/arcgis/rest/services/Taney_County_NG911_Tax_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Taney_County_NG911_Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "uniformparcel_key",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PropertyNumber",
+              "label": "Property Number (the same id, padded with spaces)",
+              "searchable": false
+            },
+            {
+              "name": "OwnerName",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SitusAddress",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "MAddress1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAddress2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "MCity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "MState",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "MZip5",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "legal_desc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "subdivision",
+              "label": "Subdivision",
+              "searchable": false
+            },
+            {
+              "name": "AssessedTotal",
+              "label": "Total Assessed Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services2.arcgis.com/kNS2ppBA4rwAQQZy/arcgis/rest/services/Taney_County_NG911_Tax_Parcels/FeatureServer/0/query?where=UPPER(OwnerName)%20LIKE%20UPPER('%25SMITH%25')&outFields=uniformparcel_key,OwnerName,SitusAddress,MAddress1,MCity&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=7002789c164a4046b642d31f144f607f",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Taney County Assessor",
+        "url": null,
+        "email": null,
+        "phone": "(417) 546-7241"
+      },
+      "notes": "Taney County, Missouri (FIPS 29213). Served by 'Taney_County_NG911_Tax_Parcels' on ArcGIS Online, which the Missouri Spatial Data Information Service (MSDIS) hosts for the county's GIS office for public mapping, data access and download. Last edited 2026-12-03. Read 2026-12-24: 49,862 rows, with the parcel id and OwnerName on 49,857 and MAddress1 on 48,900 (98%). SitusAddress is filled on 41,140 (83%), but it starts with a house number on only 29,873 (60%); the others hold a road name alone, so an address lookup cannot match them. PropertyNumber is the same id as uniformparcel_key with spaces after it, so search on uniformparcel_key. An owner search for SMITH matches 423 rows. The server returns at most 2,000 rows a request, supports pagination and allows browser requests from any site. Terms: a no-warranty disclaimer that says the data is for general reference and is not a legal survey or proof of ownership. It sets no limit on use.",
+      "addedAt": "2026-12-24"
     }
   ]
 }

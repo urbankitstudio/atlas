@@ -2,7 +2,7 @@
   "stateSlug": "kansas",
   "stateName": "Kansas",
   "stateAbbrev": "KS",
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "ks-shawnee",
@@ -138,6 +138,30 @@
         "reason": "login-required",
         "summary": "Sumner County's parcel search is behind a login page, and the county sells its maps for a fee, so we don't index it. Contact the county appraiser, or request it and we'll tell you if that changes.",
         "checked": "2026-12-19"
+      }
+    },
+    {
+      "id": "ks-riley",
+      "state": "KS",
+      "stateName": "Kansas",
+      "stateSlug": "kansas",
+      "county": "Riley",
+      "countySlug": "riley-county",
+      "countyFips": "20161",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Riley County GIS",
+        "url": "https://gis.rileycountyks.gov/",
+        "email": null,
+        "phone": "(785) 537-6314"
+      },
+      "notes": "Riley County, Kansas (county seat Manhattan; FIPS 20161). The county's GIS office publishes a parcel layer with owner names and property addresses on ArcGIS Online, but its license bars selling the data or receiving it in order to sell it. A paid lookup service may fall under that. We've written to the county for permission, and we won't register an endpoint unless it agrees. The layer's value columns are from 2017 and 2018, so it may also be out of date.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Riley County's license bars selling its parcel data, so we can't offer a lookup here unless it agrees. We've asked for permission. Call Riley County GIS at (785) 537-6314, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
       }
     }
   ]

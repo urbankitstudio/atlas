@@ -2,7 +2,7 @@
   "stateSlug": "indiana",
   "stateName": "Indiana",
   "stateAbbrev": "IN",
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "in-hamilton",
@@ -582,6 +582,30 @@
         "reason": "no-public-service",
         "summary": "Lawrence County publishes parcels only through a legacy vendor map, with no REST or GeoServices layer to query, so we don't index it. Contact the assessor, or request it and we'll tell you if that changes.",
         "checked": "2026-12-19"
+      }
+    },
+    {
+      "id": "in-tippecanoe",
+      "state": "IN",
+      "stateName": "Indiana",
+      "stateSlug": "indiana",
+      "county": "Tippecanoe",
+      "countySlug": "tippecanoe-county",
+      "countyFips": "18157",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Tippecanoe County Assessor",
+        "url": "https://www.tippecanoe.in.gov/",
+        "email": null,
+        "phone": "(765) 423-9255"
+      },
+      "notes": "Tippecanoe County, Indiana (county seat Lafayette; FIPS 18157) has no public ArcGIS REST parcel layer of its own that we could find as of 2026-12-24. The county offers its parcel and owner search through a vendor's web viewer, Beacon (Schneider Geospatial), which has no public query service. We've written to the county and are waiting for its answer, so we haven't registered an endpoint.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "We can't offer a lookup because Tippecanoe County's parcel search runs on a vendor's website, Beacon, which we can't connect to. We've written to the county and are waiting for its answer. Call the Assessor at (765) 423-9255, or request the county and we'll tell you if we add it.",
+        "checked": "2026-12-24"
       }
     }
   ]

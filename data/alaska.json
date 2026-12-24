@@ -2,7 +2,7 @@
   "stateSlug": "alaska",
   "stateName": "Alaska",
   "stateAbbrev": "AK",
-  "lastUpdated": "2026-11-12",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "ak-anchorage",
@@ -166,6 +166,224 @@
         "reason": "licence-restricted",
         "summary": "The Matanuska-Susitna Borough's data license restricts passing its parcel data to third parties without its written authorization. We don't have it, so we don't index the Borough. Use the Borough's Parcel Viewer, or request it and we'll tell you if that changes.",
         "checked": "2026-11-11"
+      }
+    },
+    {
+      "id": "ak-haines",
+      "state": "AK",
+      "stateName": "Alaska",
+      "stateSlug": "alaska",
+      "county": "Haines Borough",
+      "countySlug": "haines-borough",
+      "countyFips": "02100",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services3.arcgis.com/pMlUMMROURtJLUZt/arcgis/rest/services/ParcelsOnline/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Haines Borough Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel ID (PIN)",
+              "searchable": true
+            },
+            {
+              "name": "OWNER1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "OWNER2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS2",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "LEGAL",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "Plat",
+              "label": "Plat",
+              "searchable": false
+            },
+            {
+              "name": "Acres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "TAXABLE",
+              "label": "Taxable Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services3.arcgis.com/pMlUMMROURtJLUZt/arcgis/rest/services/ParcelsOnline/FeatureServer/0/query?where=UPPER(OWNER1)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,OWNER1,ADDRESS2,ADDRESS1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b7b555577c49447490210a92aaf50704",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Haines Borough Lands Department, Assessing Division",
+        "url": "https://www.hainesalaska.gov/lands",
+        "email": null,
+        "phone": "(907) 766-6401"
+      },
+      "notes": "Haines Borough, Alaska (FIPS 02100). Served by the borough's own 'Haines Borough Parcels' layer on ArcGIS Online, last edited 2026-11-03, with tax year 2026. Read 2026-12-24: 4,726 rows, with PIN on 4,596 (97%), OWNER1 on 3,839 (81%) and the mailing address (ADDRESS1) on 3,896 (82%). On 134 of the rows without OWNER1 a company name is in a column of its own (Company), which this record doesn't list. PIN is not always unique: one value read that day was on 13 rows. The site address (ADDRESS2) starts with a house number on 1,360 (29%), so an address lookup can find only those 1,360 parcels. It also holds the town and ZIP. An owner search for SMITH matches 40 rows. The server returns at most 2,000 rows a request, supports pagination and allows browser requests from any site. The borough marks the item public domain and gives no warranty.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ak-yakutat",
+      "state": "AK",
+      "stateName": "Alaska",
+      "stateSlug": "alaska",
+      "county": "Yakutat City and Borough",
+      "countySlug": "yakutat-city-and-borough",
+      "countyFips": "02282",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services2.arcgis.com/gRKiTtxkoTx0gERB/ArcGIS/rest/services/ParcelsOnline/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Yakutat Tax Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ParcelID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "TaxParcel",
+              "label": "Tax Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "FirstOwner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SecondOwner",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "PhysicalAddress",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "MailingAddress",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "City",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "State",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "Zip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Subdivision",
+              "label": "Subdivision",
+              "searchable": false
+            },
+            {
+              "name": "Landuse",
+              "label": "Land Use",
+              "searchable": false
+            },
+            {
+              "name": "Zoning",
+              "label": "Zoning",
+              "searchable": false
+            },
+            {
+              "name": "GISAcres",
+              "label": "Acres (GIS)",
+              "searchable": false
+            },
+            {
+              "name": "TotalValue",
+              "label": "Total Assessed Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://services2.arcgis.com/gRKiTtxkoTx0gERB/ArcGIS/rest/services/ParcelsOnline/FeatureServer/0/query?where=UPPER(FirstOwner)%20LIKE%20UPPER('%25YAKUTAT%25')&outFields=ParcelID,FirstOwner,PhysicalAddress,MailingAddress&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=00e38183c1c24830a170cc80916f66f6",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "City and Borough of Yakutat Planning Department",
+        "url": "https://www.yakutatak.us/directory",
+        "email": null,
+        "phone": "(907) 784-3323"
+      },
+      "notes": "City and Borough of Yakutat, Alaska (FIPS 02282). Served by the borough's own 'Yakutat Tax Parcels' layer on ArcGIS Online, last edited 2026-10-29, with tax year 2026. Read 2026-12-24: 1,394 rows, with ParcelID on 1,393 (over 99%), the owner's name (FirstOwner) on 1,171 (84%) and the mailing address on 973 (70%). The column called Owner holds the type of owner (14 different values), not a name, so this record does not list it. The site address (PhysicalAddress) starts with a house number on 559 (40%), so an address lookup can find only those 559 parcels. The sample owner search, for YAKUTAT, matches 200 rows. The server returns at most 1,000 rows a request, supports pagination and allows browser requests from any site. The borough marks the item public domain.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ak-lake-and-peninsula",
+      "state": "AK",
+      "stateName": "Alaska",
+      "stateSlug": "alaska",
+      "county": "Lake and Peninsula Borough",
+      "countySlug": "lake-and-peninsula-borough",
+      "countyFips": "02164",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Lake and Peninsula Borough",
+        "url": "https://www.lakeandpen.com/contact",
+        "email": null,
+        "phone": "(907) 246-3421"
+      },
+      "notes": "Lake and Peninsula Borough, Alaska (FIPS 02164). The borough publishes a public domain cadastral service on ArcGIS Online with 4,186 parcels. Read 2026-12-24: the parcel id is on 3,795 and an owner name (FirstOwner) on 4,050, but the physical address, mailing address, city, state and ZIP columns are empty on every row. An address lookup would find nothing, so we haven't registered an endpoint. Contact the borough about access to addresses.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Lake and Peninsula Borough's public parcel data has owner names but no addresses at all, so we can't offer a lookup here. Call the borough at (907) 246-3421, or request the borough and we'll tell you if that changes.",
+        "checked": "2026-12-24"
       }
     }
   ]

@@ -2,7 +2,7 @@
   "stateSlug": "iowa",
   "stateName": "Iowa",
   "stateAbbrev": "IA",
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "ia-johnson",
@@ -262,6 +262,30 @@
         "reason": "no-public-service",
         "summary": "Harrison County publishes parcels only through a Beacon site that refuses automated access, and Iowa's statewide parcel layer is deprecated, with owner data about nine years old, so we don't index it. Contact the assessor, or request it and we'll tell you if that changes.",
         "checked": "2026-12-19"
+      }
+    },
+    {
+      "id": "ia-page",
+      "state": "IA",
+      "stateName": "Iowa",
+      "stateSlug": "iowa",
+      "county": "Page",
+      "countySlug": "page-county",
+      "countyFips": "19145",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Page County Assessor",
+        "url": "https://pagecounty.iowa.gov/offices/assessor/",
+        "email": null,
+        "phone": "(712) 542-2516"
+      },
+      "notes": "Page County, Iowa (county seat Clarinda; FIPS 19145) has no public ArcGIS REST parcel layer that we could find as of 2026-12-24. The county offers its parcel and owner search through a vendor's web viewer, Beacon (Schneider Geospatial), which has no public query service, so we haven't registered an endpoint.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "We can't offer a lookup here because Page County's parcel search runs on a vendor's website, Beacon, which we can't connect to. Call the Page County Assessor at (712) 542-2516, or request the county and we'll tell you if we add it.",
+        "checked": "2026-12-24"
       }
     }
   ]

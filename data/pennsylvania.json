@@ -2,7 +2,7 @@
   "stateSlug": "pennsylvania",
   "stateName": "Pennsylvania",
   "stateAbbrev": "PA",
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "pa-allegheny",
@@ -787,6 +787,127 @@
         "reason": "licence-restricted",
         "summary": "Washington County's GIS terms make anyone who passes its parcel data on indemnify the county, and we have asked the county first, so we don't index it yet. Call the county GIS office at 724-250-4652, or request it and we'll tell you if that changes.",
         "checked": "2026-12-20"
+      }
+    },
+    {
+      "id": "pa-york",
+      "state": "PA",
+      "stateName": "Pennsylvania",
+      "stateSlug": "pennsylvania",
+      "county": "York",
+      "countySlug": "york-county",
+      "countyFips": "42133",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://arcweb1.ycpc.org/server/rest/services/OPEN_DATA/Parcels/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIDN",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER_FULL",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PROPADR",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR_FULL",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "DISTRICT",
+              "label": "Municipality (district code)",
+              "searchable": false
+            },
+            {
+              "name": "ACRES",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "YRBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "APRLAND",
+              "label": "Appraised Land Value",
+              "searchable": false
+            },
+            {
+              "name": "APRBLDG",
+              "label": "Appraised Building Value",
+              "searchable": false
+            },
+            {
+              "name": "APRTOTAL",
+              "label": "Total Appraised Value",
+              "searchable": false
+            },
+            {
+              "name": "SALEDT",
+              "label": "Sale Date",
+              "searchable": false
+            },
+            {
+              "name": "PRICE",
+              "label": "Sale Price",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://arcweb1.ycpc.org/server/rest/services/OPEN_DATA/Parcels/MapServer/0/query?where=UPPER(OWNER_FULL)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIDN,OWNER_FULL,PROPADR,MAIL_ADDR_FULL&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://arcweb1.ycpc.org/server/rest/services/OPEN_DATA/Parcels/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "York County Assessment Office",
+        "url": "https://assessmentpublic.yorkcountypa.gov/",
+        "email": null,
+        "phone": "(717) 771-9232"
+      },
+      "notes": "York County, Pennsylvania (FIPS 42133). Served by the parcel map service behind the county's GIS open data portal, run by the York County Planning Commission with the Assessment Office's data. Read 2026-12-24: 176,507 rows, with PIDN and OWNER_FULL on every row, MAIL_ADDR_FULL on 176,480 and PROPADR on 176,506. PROPADR starts with a house number on 162,978 (92%) and has no city. The owner is a placeholder such as UNKNOWN on 19 rows. An owner search for SMITH matches 2,336 rows. The server returns at most 2,000 rows a request, supports pagination and allows browser requests from any site. The service posts no license or terms of use; its copyright line names York County Assessment and the Planning Commission (YCPC). York County, South Carolina, has its own record.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "pa-clarion",
+      "state": "PA",
+      "stateName": "Pennsylvania",
+      "stateSlug": "pennsylvania",
+      "county": "Clarion",
+      "countySlug": "clarion-county",
+      "countyFips": "42031",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Clarion County Mapping and GIS Department",
+        "url": "https://gis-clarioncounty.hub.arcgis.com/",
+        "email": null,
+        "phone": "(814) 226-4000"
+      },
+      "notes": "Clarion County, Pennsylvania (county seat Clarion; FIPS 42031). The county's GIS hub publishes a public Parcels layer with 26,054 parcels. Its Data Use Agreement allows personal or internal use only and doesn't allow passing the data on to anyone else, and our service shows the data to the people who look a parcel up. We asked the county's Mapping and GIS Department for permission on 2026-12-24, and we won't register an endpoint unless it agrees.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Clarion County allows only personal or internal use of its parcel data, so we can't offer a lookup unless it agrees. We asked on December 24, 2026. Call the Mapping and GIS Department at (814) 226-4000, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
       }
     }
   ]

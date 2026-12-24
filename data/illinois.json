@@ -2,7 +2,7 @@
   "stateSlug": "illinois",
   "stateName": "Illinois",
   "stateAbbrev": "IL",
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "il-kane",
@@ -637,6 +637,30 @@
         "reason": "no-public-service",
         "summary": "Johnson County publishes no parcel map service, and the only parcel layer we found is a consultant's copy with no terms, so we don't index it. Ask the Supervisor of Assessments at 618-658-8010, or request it and we'll tell you if that changes.",
         "checked": "2026-12-20"
+      }
+    },
+    {
+      "id": "il-vermilion",
+      "state": "IL",
+      "stateName": "Illinois",
+      "stateSlug": "illinois",
+      "county": "Vermilion",
+      "countySlug": "vermilion-county",
+      "countyFips": "17183",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Vermilion County Supervisor of Assessments",
+        "url": "https://www.vercounty.org/supervisor-of-assessments/",
+        "email": null,
+        "phone": "(217) 554-1940"
+      },
+      "notes": "Vermilion County, Illinois (county seat Danville; FIPS 17183). The City of Danville publishes a parcel layer with owner names and site addresses. It probably covers only the city's own mapping area, not the whole county. As of 2026-12-24 no terms of use are posted with it, and we are still checking which terms apply, so we haven't registered an endpoint. Not to be confused with Vermillion County, Indiana.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "The only public parcel data we found for Vermilion County is the City of Danville's, and we're still checking its terms, so we can't offer a lookup here yet. Call the Supervisor of Assessments at (217) 554-1940, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
       }
     }
   ]

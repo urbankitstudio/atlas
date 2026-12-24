@@ -2,7 +2,7 @@
   "stateSlug": "tennessee",
   "stateName": "Tennessee",
   "stateAbbrev": "TN",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "tn-davidson",
@@ -511,6 +511,30 @@
       },
       "notes": "Carter County, Tennessee (county seat Elizabethton; FIPS 47019) was searched on the site in November 2026. The county runs no public parcel REST layer of its own (ArcGIS Online searches on 2026-11-21 found only third-party copies). Its parcels are carried on the City of Johnson City's regional ParcelPublishing/TaxParcels MapServer layer 0, the same layer the Sullivan County record uses, which also holds Washington, Sullivan and Unicoi counties. Filter with COUNTYNAME='Carter County' (32,108 rows on 2026-11-21, 31,951 with an owner); 45 parcels whose GISLINK starts 010 carry a NULL or different COUNTYNAME and fall outside this scope (about 0.1 percent), and COUNTY_ID=10 returns a wider 32,189, so the name scope stays. The owner is OWNER (with OWNER2); the parcel ID is GISLINK (e.g. 010034N B 00800) with ID as the display form (034N B 008.00). ADDRESS stores the street name first and the house number last, so search on a street word. The owner mailing address is MAILADDR (31,963 rows) with MAILCITY, STATE and ZIP. CARDURL links each parcel to the state's TPAD property card. CORS reflects the request Origin. maxRecordCount 2000. Currency: the newest last_edited_date on Carter rows is 2026-09-18. License: restricted. The service's license text reads: \"Read access only for all city staff. Delivered products are not to be resold by the purchaser for any reason and may not be reproduced without the written permission of the staff of the Johnson City GIS Division.\" As for Sullivan, the atlas records only the query URL and serves the county by live query only, and paid lookups are off. The Tennessee Comptroller of the Treasury maintains Carter's property maps (Carter is not one of the nine counties it excludes) and its statewide 'Tennessee Property Boundaries Public Use' layer holds 32,019 Carter parcels (COUNTY_ID=10), but that service says it is not intended for commercial use; the Comptroller's weekly shapefile, which its Parcel Data page says any company may use 'including consumption in a commercial application/software', is the route for paid lookups once hosted (https://comptroller.tn.gov/office-functions/pa/gisredistricting/redistricting-and-land-use-maps/parcel-data.html; the Comptroller's statewide answer of 2026-11-04). Until then paid lookups stay off under the Johnson City license; we have not asked the City or the county for permission. Verified 2026-11-21: a scoped count, an owner LIKE query (429 rows for %SMITH%), an ADDRESS LIKE query (126 rows for MAIN) and an exact GISLINK round trip.",
       "addedAt": "2026-11-21"
+    },
+    {
+      "id": "tn-cumberland",
+      "state": "TN",
+      "stateName": "Tennessee",
+      "stateSlug": "tennessee",
+      "county": "Cumberland",
+      "countySlug": "cumberland-county",
+      "countyFips": "47035",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Cumberland County Assessor of Property",
+        "url": "https://cumberlandcountytn.gov/directory/assessor-of-property/",
+        "email": null,
+        "phone": "(931) 484-5745"
+      },
+      "notes": "Cumberland County, Tennessee (county seat Crossville; FIPS 47035). The one public parcel layer found for the county alone was uploaded by another organization, carries no terms of use, and isn't confirmed as the county's own. The Tennessee Comptroller's office also publishes a statewide parcel layer that covers the county. We've written to that office about using its data, and we won't register an endpoint until the permission is settled. Not to be confused with Cumberland County in Maine, New Jersey, North Carolina or Pennsylvania.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "no-public-service",
+        "summary": "We couldn't confirm that any parcel data we found is Cumberland County's own. We've asked the state Comptroller about its data and can't offer a lookup here until we know. Call the Assessor of Property at (931) 484-5745, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
     }
   ]
 }

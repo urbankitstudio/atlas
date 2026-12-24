@@ -2,7 +2,7 @@
   "stateSlug": "colorado",
   "stateName": "Colorado",
   "stateAbbrev": "CO",
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "co-denver",
@@ -1214,6 +1214,2063 @@
         "reason": "attributes-missing",
         "summary": "Colorado's statewide parcel layer, which we use for other Colorado counties, carries Saguache County's parcels without site addresses, so we don't index it. Search the San Luis Valley GIS/GPS Authority's Saguache parcel map, or request it and we'll tell you if that changes.",
         "checked": "2026-12-19"
+      }
+    },
+    {
+      "id": "co-archuleta",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Archuleta",
+      "countySlug": "archuleta-county",
+      "countyFips": "08007",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Archuleta')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '007')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "saleDate",
+              "label": "Sale Date",
+              "searchable": false
+            },
+            {
+              "name": "salePrice",
+              "label": "Sale Price",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Archuleta'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Archuleta'"
+        }
+      ],
+      "contact": {
+        "department": "Archuleta County Assessor",
+        "url": "https://www.archuletacounty.gov/county-government/elected-offices/assessor/",
+        "email": null,
+        "phone": "(970) 264-8310"
+      },
+      "notes": "Archuleta County, Colorado (FIPS 08007) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Archuleta'; the stored countyFips value is '007'. The state marks every Archuleta row sharing = Public. Read 2026-12-24: 17,892 rows, with the parcel id on 17,890 (over 99%), the owner on 17,136 (96%) and the owner's address (ownerAdd) on 17,136 (96%). The site address (situsAdd) starts with a house number on 15,430 (86%). Another 1,722 rows hold a street or a place there without a usable house number, so an address lookup cannot match them. situsAdd is empty on 740 rows. This is a state copy, not the county's own layer: the rows are dated 2026-03-27, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 145 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-broomfield",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Broomfield",
+      "countySlug": "broomfield-county",
+      "countyFips": "08014",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Broomfield')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '014')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "saleDate",
+              "label": "Sale Date",
+              "searchable": false
+            },
+            {
+              "name": "salePrice",
+              "label": "Sale Price",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Broomfield'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Broomfield'"
+        }
+      ],
+      "contact": {
+        "department": "Broomfield County Assessor",
+        "url": "https://www.broomfield.org/164/Assessor",
+        "email": null,
+        "phone": "(303) 464-5819"
+      },
+      "notes": "Broomfield County, Colorado (FIPS 08014) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Broomfield'; the stored countyFips value is '014'. The state marks every Broomfield row sharing = Public. Read 2026-12-24: 27,476 rows, with the parcel id on every row, the owner on 27,384 (over 99%) and the owner's address (ownerAdd) on 27,384 (over 99%). The site address (situsAdd) starts with a house number on 26,639 (97%). situsAdd is empty on 836 rows. This is a state copy, not the county's own layer: the rows are dated 2026-04-21, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 142 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-clear-creek",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Clear Creek",
+      "countySlug": "clear-creek-county",
+      "countyFips": "08019",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Clear Creek')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '019')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Clear+Creek'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Clear Creek'"
+        }
+      ],
+      "contact": {
+        "department": "Clear Creek County Assessor",
+        "url": "https://www.clearcreekcounty.us/188/Assessor",
+        "email": null,
+        "phone": "(303) 679-2322"
+      },
+      "notes": "Clear Creek County, Colorado (FIPS 08019) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Clear Creek'; the stored countyFips value is '019'. The state marks every Clear Creek row sharing = Public. Read 2026-12-24: 26,844 rows, with the parcel id on every row, the owner on every row and the owner's address (ownerAdd) on 26,803 (over 99%). The site address (situsAdd) starts with a house number on 10,642 (40%). situsAdd is empty on 16,202 rows. An address lookup can find only the 10,642 with a house number. This is a state copy, not the county's own layer: the rows are dated 2026-04-23, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 209 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-dolores",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Dolores",
+      "countySlug": "dolores-county",
+      "countyFips": "08033",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Dolores')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '033')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Dolores'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Dolores'"
+        }
+      ],
+      "contact": {
+        "department": "Dolores County Assessor",
+        "url": "https://dolocnty.colorado.gov/assessors-office",
+        "email": null,
+        "phone": "(970) 677-2385"
+      },
+      "notes": "Dolores County, Colorado (FIPS 08033) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Dolores'; the stored countyFips value is '033'. The state marks every Dolores row sharing = Public. Read 2026-12-24: 4,513 rows, with the parcel id on every row, the owner on 4,329 (96%) and the owner's address (ownerAdd) on 4,324 (96%). The site address (situsAdd) starts with a house number on 2,364 (52%). Another 1,088 rows hold a street or a place there without a usable house number, so an address lookup cannot match them. situsAdd is empty on 1,061 rows. This is a state copy, not the county's own layer: the rows are dated 2026-03-27, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 40 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-garfield",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Garfield",
+      "countySlug": "garfield-county",
+      "countyFips": "08045",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Garfield')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '45')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "saleDate",
+              "label": "Sale Date",
+              "searchable": false
+            },
+            {
+              "name": "salePrice",
+              "label": "Sale Price",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Garfield'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Garfield'"
+        }
+      ],
+      "contact": {
+        "department": "Garfield County Assessor",
+        "url": "https://www.garfieldcountyco.gov/",
+        "email": null,
+        "phone": "(970) 945-9134"
+      },
+      "notes": "Garfield County, Colorado (FIPS 08045) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Garfield'; the stored countyFips value is '45'. The state marks every Garfield row sharing = Public. Read 2026-12-24: 28,676 rows, with the parcel id on every row, the owner on 25,708 (90%) and the owner's address (ownerAdd) on 25,830 (90%). The site address (situsAdd) starts with a house number on 21,076 (73%). Another 7,596 rows hold a street or a place there without a usable house number, so an address lookup cannot match them. This is a state copy, not the county's own layer: the rows are dated 2026-03-27, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 164 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-gilpin",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Gilpin",
+      "countySlug": "gilpin-county",
+      "countyFips": "08047",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Gilpin')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '047')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "saleDate",
+              "label": "Sale Date",
+              "searchable": false
+            },
+            {
+              "name": "salePrice",
+              "label": "Sale Price",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Gilpin'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Gilpin'"
+        }
+      ],
+      "contact": {
+        "department": "Gilpin County Assessor",
+        "url": "https://gilpincounty.colorado.gov/elected-officials/assessor",
+        "email": null,
+        "phone": "(303) 582-5451"
+      },
+      "notes": "Gilpin County, Colorado (FIPS 08047) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Gilpin'; the stored countyFips value is '047'. The state marks every Gilpin row sharing = Public. Read 2026-12-24: 7,724 rows, with the parcel id on 7,715 (over 99%), the owner on 7,629 (99%) and the owner's address (ownerAdd) on 7,596 (98%). The site address (situsAdd) starts with a house number on 3,388 (44%). situsAdd is empty on 4,316 rows. An address lookup can find only the 3,388 with a house number. This is a state copy, not the county's own layer: the rows are dated 2026-05-18, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 92 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-grand",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Grand",
+      "countySlug": "grand-county",
+      "countyFips": "08049",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Grand')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '49')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Grand'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Grand'"
+        }
+      ],
+      "contact": {
+        "department": "Grand County Assessor",
+        "url": "https://www.co.grand.co.us/1080/County-Assessor",
+        "email": null,
+        "phone": "(970) 725-3060"
+      },
+      "notes": "Grand County, Colorado (FIPS 08049) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Grand'; the stored countyFips value is '49'. The state marks every Grand row sharing = Public. Read 2026-12-24: 28,955 rows, with the parcel id on 28,748 (over 99%), the owner on 28,453 (98%) and the owner's address (ownerAdd) on 28,347 (98%). The site address (situsAdd) starts with a house number on 24,600 (85%). situsAdd is empty on 4,312 rows. This is a state copy, not the county's own layer: the rows are dated 2026-03-27, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 162 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-gunnison",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Gunnison",
+      "countySlug": "gunnison-county",
+      "countyFips": "08051",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Gunnison')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '51')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Gunnison'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Gunnison'"
+        }
+      ],
+      "contact": {
+        "department": "Gunnison County Assessor",
+        "url": "https://www.gunnisoncounty.org/132/Assessors-Office",
+        "email": null,
+        "phone": "(970) 641-1085"
+      },
+      "notes": "Gunnison County, Colorado (FIPS 08051) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Gunnison'; the stored countyFips value is '51'. The state marks every Gunnison row sharing = Public. Read 2026-12-24: 21,291 rows, with the parcel id on every row, the owner on 21,165 (over 99%) and the owner's address (ownerAdd) on 21,044 (99%). The site address (situsAdd) starts with a house number on 16,376 (77%). Another 4,891 rows hold a street or a place there without a usable house number, so an address lookup cannot match them. owner2 holds a word of under four characters on every row, not a name, so this record doesn't list it. This is a state copy, not the county's own layer: the rows are dated 2026-04-01, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 171 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-lake",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Lake",
+      "countySlug": "lake-county",
+      "countyFips": "08065",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Lake')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '65')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "salePrice",
+              "label": "Sale Price",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Lake'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Lake'"
+        }
+      ],
+      "contact": {
+        "department": "Lake County Assessor",
+        "url": "https://www.lakecountyco.gov/182/Assessor",
+        "email": null,
+        "phone": "(719) 486-4110"
+      },
+      "notes": "Lake County, Colorado (FIPS 08065) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Lake'; the stored countyFips value is '65'. The state marks every Lake row sharing = Public. Read 2026-12-24: 9,904 rows, with the parcel id on every row, the owner on every row and the owner's address (ownerAdd) on 9,456 (95%). The site address (situsAdd) starts with a house number on 8,768 (89%). Another 509 rows hold a street or a place there without a usable house number, so an address lookup cannot match them. situsAdd is empty on 627 rows. The owner reads as unknown or confidential on 1 row, which is a placeholder and not a name. This is a state copy, not the county's own layer: the rows are dated 2026-03-27, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 70 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-la-plata",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "La Plata",
+      "countySlug": "la-plata-county",
+      "countyFips": "08067",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'La Plata')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '067')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "saleDate",
+              "label": "Sale Date",
+              "searchable": false
+            },
+            {
+              "name": "salePrice",
+              "label": "Sale Price",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'La+Plata'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'La Plata'"
+        }
+      ],
+      "contact": {
+        "department": "La Plata County Assessor",
+        "url": "https://www.lpcgov.org/departments/assessor_s_office/index.php",
+        "email": null,
+        "phone": "(970) 382-6221"
+      },
+      "notes": "La Plata County, Colorado (FIPS 08067) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='La Plata'; the stored countyFips value is '067'. The state marks every La Plata row sharing = Public. Read 2026-12-24: 35,635 rows, with the parcel id on every row, the owner on 35,426 (over 99%) and the owner's address (ownerAdd) on 35,159 (99%). The site address (situsAdd) starts with a house number on 28,530 (80%). situsAdd is empty on 7,102 rows. The owner reads as unknown or confidential on 3 rows, which is a placeholder and not a name. This is a state copy, not the county's own layer: the rows are dated 2026-03-27, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 267 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-logan",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Logan",
+      "countySlug": "logan-county",
+      "countyFips": "08075",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Logan')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '75')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "saleDate",
+              "label": "Sale Date",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Logan'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Logan'"
+        }
+      ],
+      "contact": {
+        "department": "Logan County Assessor",
+        "url": "https://logancounty.colorado.gov/elected-officials/logan-county-assessor",
+        "email": null,
+        "phone": "(970) 522-2797"
+      },
+      "notes": "Logan County, Colorado (FIPS 08075) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Logan'; the stored countyFips value is '75'. The state marks every Logan row sharing = Public. Read 2026-12-24: 12,139 rows, with the parcel id on every row, the owner on 11,371 (94%) and the owner's address (ownerAdd) on 11,371 (94%). The site address (situsAdd) starts with a house number on 9,018 (74%). Another 2,323 rows hold a street or a place there without a usable house number, so an address lookup cannot match them. situsAdd is empty on 798 rows. This is a state copy, not the county's own layer: the rows are dated 2026-03-27, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 57 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-ouray",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Ouray",
+      "countySlug": "ouray-county",
+      "countyFips": "08091",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Ouray')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '91')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Ouray'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Ouray'"
+        }
+      ],
+      "contact": {
+        "department": "Ouray County Assessor",
+        "url": "https://www.ouraycountyco.gov/139/Assessor",
+        "email": null,
+        "phone": "(970) 325-4371"
+      },
+      "notes": "Ouray County, Colorado (FIPS 08091) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Ouray'; the stored countyFips value is '91'. The state marks every Ouray row sharing = Public. Read 2026-12-24: 8,406 rows, with the parcel id on 7,708 (92%), the owner on 7,677 (91%) and the owner's address (ownerAdd) on 7,004 (83%). The site address (situsAdd) starts with a house number on 4,451 (53%). Another 3,955 rows hold a street or a place there without a usable house number, so an address lookup cannot match them. This is a state copy, not the county's own layer: the rows are dated 2026-04-01, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 26 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-pitkin",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Pitkin",
+      "countySlug": "pitkin-county",
+      "countyFips": "08097",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Pitkin')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '97')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "saleDate",
+              "label": "Sale Date",
+              "searchable": false
+            },
+            {
+              "name": "salePrice",
+              "label": "Sale Price",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Pitkin'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Pitkin'"
+        }
+      ],
+      "contact": {
+        "department": "Pitkin County Assessor",
+        "url": "https://www.pitkincounty.com/183/Assessor",
+        "email": null,
+        "phone": "(970) 920-5160"
+      },
+      "notes": "Pitkin County, Colorado (FIPS 08097) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Pitkin'; the stored countyFips value is '97'. The state marks every Pitkin row sharing = Public. Read 2026-12-24: 19,146 rows, with the parcel id on every row, the owner on 18,667 (97%) and the owner's address (ownerAdd) on 18,661 (97%). The site address (situsAdd) starts with a house number on 16,587 (87%). Another 1,147 rows hold a street or a place there without a usable house number, so an address lookup cannot match them. situsAdd is empty on 1,412 rows. This is a state copy, not the county's own layer: the rows are dated 2026-03-27, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 104 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-rio-blanco",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Rio Blanco",
+      "countySlug": "rio-blanco-county",
+      "countyFips": "08103",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Rio Blanco')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '103')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "salePrice",
+              "label": "Sale Price",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Rio+Blanco'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Rio Blanco'"
+        }
+      ],
+      "contact": {
+        "department": "Rio Blanco County Assessor",
+        "url": null,
+        "email": null,
+        "phone": "(970) 878-9410"
+      },
+      "notes": "Rio Blanco County, Colorado (FIPS 08103) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Rio Blanco'; the stored countyFips value is '103'. The state marks every Rio Blanco row sharing = Public. Read 2026-12-24: 5,103 rows, with the parcel id on every row, the owner on every row and the owner's address (ownerAdd) on 5,099 (over 99%). The site address (situsAdd) starts with a house number on 3,942 (77%). Another 361 rows hold a street or a place there without a usable house number, so an address lookup cannot match them. situsAdd is empty on 800 rows. This is a state copy, not the county's own layer: the rows are dated 2026-03-27, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 47 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-rio-grande",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Rio Grande",
+      "countySlug": "rio-grande-county",
+      "countyFips": "08105",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Rio Grande')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '105')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "saleDate",
+              "label": "Sale Date",
+              "searchable": false
+            },
+            {
+              "name": "salePrice",
+              "label": "Sale Price",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Rio+Grande'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Rio Grande'"
+        }
+      ],
+      "contact": {
+        "department": "Rio Grande County Assessor",
+        "url": "https://riograndecounty.colorado.gov/elected-officials/assessor",
+        "email": null,
+        "phone": "(719) 657-3326"
+      },
+      "notes": "Rio Grande County, Colorado (FIPS 08105) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Rio Grande'; the stored countyFips value is '105'. The state marks every Rio Grande row sharing = Public. Read 2026-12-24: 13,171 rows, with the parcel id on every row, the owner on 13,037 (99%) and the owner's address (ownerAdd) on 12,834 (97%). The site address (situsAdd) starts with a house number on 10,521 (80%). Another 1,240 rows hold a street or a place there without a usable house number, so an address lookup cannot match them. situsAdd is empty on 1,410 rows. This is a state copy, not the county's own layer: the rows are dated 2026-05-06, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 69 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-routt",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Routt",
+      "countySlug": "routt-county",
+      "countyFips": "08107",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Routt')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '107')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "saleDate",
+              "label": "Sale Date",
+              "searchable": false
+            },
+            {
+              "name": "salePrice",
+              "label": "Sale Price",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Routt'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Routt'"
+        }
+      ],
+      "contact": {
+        "department": "Routt County Assessor",
+        "url": "https://www.co.routt.co.us/115/Assessor",
+        "email": null,
+        "phone": "(970) 870-5544"
+      },
+      "notes": "Routt County, Colorado (FIPS 08107) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Routt'; the stored countyFips value is '107'. The state marks every Routt row sharing = Public. Read 2026-12-24: 25,414 rows, with the parcel id on every row, the owner on 25,377 (over 99%) and the owner's address (ownerAdd) on 25,055 (99%). The site address (situsAdd) starts with a house number on 18,766 (74%). situsAdd is empty on 6,563 rows. This is a state copy, not the county's own layer: the rows are dated 2026-03-27, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 198 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-san-juan",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "San Juan",
+      "countySlug": "san-juan-county",
+      "countyFips": "08111",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'San Juan')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '111')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "saleDate",
+              "label": "Sale Date",
+              "searchable": false
+            },
+            {
+              "name": "salePrice",
+              "label": "Sale Price",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'San+Juan'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'San Juan'"
+        }
+      ],
+      "contact": {
+        "department": "San Juan County Assessor",
+        "url": "https://sanjuancounty.colorado.gov/assessor",
+        "email": null,
+        "phone": "(970) 387-5632"
+      },
+      "notes": "San Juan County, Colorado (FIPS 08111) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='San Juan'; the stored countyFips value is '111'. The state marks every San Juan row sharing = Public. Read 2026-12-24: 2,781 rows, with the parcel id on every row, the owner on every row and the owner's address (ownerAdd) on every row. The site address (situsAdd) starts with a house number on 979 (35%). Another 465 rows hold a street or a place there without a usable house number, so an address lookup cannot match them. situsAdd is empty on 1,337 rows. An address lookup can find only the 979 with a house number. This is a state copy, not the county's own layer: the rows are dated 2026-04-01, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 23 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-san-miguel",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "San Miguel",
+      "countySlug": "san-miguel-county",
+      "countyFips": "08113",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'San Miguel')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '113')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'San+Miguel'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'San Miguel'"
+        }
+      ],
+      "contact": {
+        "department": "San Miguel County Assessor",
+        "url": "https://www.sanmiguelcountyco.gov/148/Assessor",
+        "email": null,
+        "phone": "(970) 728-3174"
+      },
+      "notes": "San Miguel County, Colorado (FIPS 08113) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='San Miguel'; the stored countyFips value is '113'. The state marks every San Miguel row sharing = Public. Read 2026-12-24: 10,732 rows, with the parcel id on every row, the owner on 10,444 (97%) and the owner's address (ownerAdd) on 10,108 (94%). The site address (situsAdd) starts with a house number on 7,260 (68%). situsAdd is empty on 3,472 rows. This is a state copy, not the county's own layer: the rows are dated 2026-04-01, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 44 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-sedgwick",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Sedgwick",
+      "countySlug": "sedgwick-county",
+      "countyFips": "08115",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Sedgwick')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '115')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Sedgwick'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Sedgwick'"
+        }
+      ],
+      "contact": {
+        "department": "Sedgwick County Assessor",
+        "url": "https://sedgwickcounty.colorado.gov/elected-officials/assessor",
+        "email": null,
+        "phone": "(970) 474-2531"
+      },
+      "notes": "Sedgwick County, Colorado (FIPS 08115) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Sedgwick'; the stored countyFips value is '115'. The state marks every Sedgwick row sharing = Public. Read 2026-12-24: 3,160 rows, with the parcel id on every row, the owner on 3,149 (over 99%) and the owner's address (ownerAdd) on 0 (under 1%). The site address (situsAdd) starts with a house number on 1,548 (49%). situsAdd is empty on 1,568 rows. An address lookup can find only the 1,548 with a house number. This is a state copy, not the county's own layer: the rows are dated 2026-05-11, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 22 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-teller",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Teller",
+      "countySlug": "teller-county",
+      "countyFips": "08119",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Teller')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '119')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            },
+            {
+              "name": "legalDesc",
+              "label": "Legal Description",
+              "searchable": false
+            },
+            {
+              "name": "apprValTot",
+              "label": "Total Appraised Value",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Teller'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Teller'"
+        }
+      ],
+      "contact": {
+        "department": "Teller County Assessor",
+        "url": "https://www.tellercounty.gov/Assessors-Office",
+        "email": null,
+        "phone": "(719) 689-2941"
+      },
+      "notes": "Teller County, Colorado (FIPS 08119) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Teller'; the stored countyFips value is '119'. The state marks every Teller row sharing = Public. Read 2026-12-24: 31,494 rows, with the parcel id on 27,232 (86%), the owner on 28,685 (91%) and the owner's address (ownerAdd) on 28,340 (90%). The site address (situsAdd) starts with a house number on 19,794 (63%). situsAdd is empty on 11,214 rows. The owner reads as unknown or confidential on 3 rows, which is a placeholder and not a name. This is a state copy, not the county's own layer: the rows are dated 2026-03-27, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 200 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-yuma",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Yuma",
+      "countySlug": "yuma-county",
+      "countyFips": "08125",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Colorado_Public_Parcel_Composite",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_id",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "countyName",
+              "label": "County Name (filter: 'Yuma')",
+              "searchable": true
+            },
+            {
+              "name": "countyFips",
+              "label": "County FIPS Code (filter: '125')",
+              "searchable": true
+            },
+            {
+              "name": "situsAdd",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "sitAddCty",
+              "label": "Situs City",
+              "searchable": false
+            },
+            {
+              "name": "sitAddZip",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "owner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ownerAdd",
+              "label": "Owner Address",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0/query?where=countyName+%3D+'Yuma'+AND+UPPER(owner)+LIKE+UPPER('%25SMITH%25')&outFields=parcel_id,owner,situsAdd,sitAddCty,countyFips&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.colorado.gov/",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "countyName = 'Yuma'"
+        }
+      ],
+      "contact": {
+        "department": "Yuma County Assessor",
+        "url": "https://yumacounty.net/assessor/",
+        "email": null,
+        "phone": "(970) 332-5032"
+      },
+      "notes": "Yuma County, Colorado (FIPS 08125) is served by the State of Colorado's statewide parcel layer, Colorado_Public_Parcels FeatureServer/0. Filter countyName='Yuma'; the stored countyFips value is '125'. The state marks every Yuma row sharing = Public. Read 2026-12-24: 11,862 rows, with the parcel id on every row, the owner on every row and the owner's address (ownerAdd) on 11,850 (over 99%). The site address (situsAdd) starts with a house number on 4,628 (39%). situsAdd is empty on 7,224 rows. An address lookup can find only the 4,628 with a house number. This is a state copy, not the county's own layer: the rows are dated 2026-05-08, the day the state received them, so a later sale can be missing. An owner search for SMITH matches 130 rows. The server returns at most 1,000 rows a request. Terms: the service's copyright text says 'Resale of this data is strictly forbidden. Commercial use of the data is allowed so long as the State of Colorado is attributed in relevant application documentation.' Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the state's copyright text says this credit is enough).",
+      "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-custer",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Custer",
+      "countySlug": "custer-county",
+      "countyFips": "08027",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Custer County Assessor",
+        "url": "https://custercounty-co.gov/government/elected-officials/assessor/",
+        "email": null,
+        "phone": "(719) 783-2218"
+      },
+      "notes": "Custer County, Colorado (FIPS 08027). Colorado's statewide property tax parcel layer holds 9,489 Custer County parcels. This atlas uses the same layer for other Colorado counties (gis.colorado.gov, Address_and_Parcel/Colorado_Public_Parcels FeatureServer layer 0). Read 2026-12-24: the owner name is on 9,484 and the owner's address on 9,275. The site address column (situsAdd) is empty on every row, so an address lookup would find nothing, and we haven't registered an endpoint. You can still search the state layer by owner with countyName='Custer', under the state's terms: commercial use with credit, and no resale of the data. For site addresses, ask the Custer County Assessor.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Colorado's statewide parcel data, which we use for other Colorado counties, has no property addresses for Custer County, so we can't offer a lookup here. Call the Custer County Assessor at (719) 783-2218, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "co-eagle",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Eagle",
+      "countySlug": "eagle-county",
+      "countyFips": "08037",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Eagle County Assessor",
+        "url": "https://www.eaglecounty.us/departments___services/assessor/index.php",
+        "email": null,
+        "phone": "(970) 328-8640"
+      },
+      "notes": "Eagle County, Colorado (FIPS 08037). Colorado's statewide property tax parcel layer holds 25,062 Eagle County parcels. This atlas uses the same layer for other Colorado counties (gis.colorado.gov, Address_and_Parcel/Colorado_Public_Parcels FeatureServer layer 0). Read 2026-12-24: the owner column says 'EAGLE COUNTY PROPERTY OWNER' on all 24,613 rows that fill it, so the layer names no owners here. The owner's address is on 24,582. The site address column (situsAdd) starts with a house number on only 161 rows, so an address lookup would miss nearly every parcel, and we haven't registered an endpoint. Ask the Eagle County Assessor for owners and site addresses.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Colorado's statewide parcel data, which we use for other Colorado counties, has almost no property addresses for Eagle County, so we can't offer a lookup here. Call the Eagle County Assessor at (970) 328-8640, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "co-hinsdale",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Hinsdale",
+      "countySlug": "hinsdale-county",
+      "countyFips": "08053",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Hinsdale County Assessor",
+        "url": "https://hinsdalecounty.colorado.gov/assessors-office",
+        "email": null,
+        "phone": "(970) 944-2225"
+      },
+      "notes": "Hinsdale County, Colorado (FIPS 08053). Colorado's statewide property tax parcel layer holds 2,712 Hinsdale County parcels. This atlas uses the same layer for other Colorado counties (gis.colorado.gov, Address_and_Parcel/Colorado_Public_Parcels FeatureServer layer 0). Read 2026-12-24: the owner name is on 2,650 and the owner's address on 2,438. The site address column (situsAdd) starts with a house number on only 255 rows, so an address lookup would miss most parcels, and we haven't registered an endpoint. You can still search the state layer by owner with countyName='Hinsdale', under the state's terms: commercial use with credit, and no resale of the data. For site addresses, ask the Hinsdale County Assessor.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Colorado's statewide parcel data, which we use for other counties, has a property address for fewer than one in ten Hinsdale County parcels, so we can't offer a lookup here. Call the County Assessor at (970) 944-2225, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "co-huerfano",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Huerfano",
+      "countySlug": "huerfano-county",
+      "countyFips": "08055",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Huerfano County Assessor",
+        "url": "https://huerfano.us/departments/assessor/",
+        "email": null,
+        "phone": "(719) 738-3000"
+      },
+      "notes": "Huerfano County, Colorado (FIPS 08055). Colorado's statewide property tax parcel layer holds 18,042 Huerfano County parcels. This atlas uses the same layer for other Colorado counties (gis.colorado.gov, Address_and_Parcel/Colorado_Public_Parcels FeatureServer layer 0). Read 2026-12-24: the owner name is on 13,695 and the owner's address on 16,461. The site address column (situsAdd) is filled on 7,400 rows, but it starts with a house number on only 69 of them, so an address lookup would miss nearly every parcel, and we haven't registered an endpoint. You can still search the state layer by owner with countyName='Huerfano', under the state's terms: commercial use with credit, and no resale of the data. For site addresses, ask the Huerfano County Assessor.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Colorado's statewide parcel data, which we use for other Colorado counties, has almost no house numbers for Huerfano County, so we can't offer a lookup here. Call the Huerfano County Assessor at (719) 738-3000, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "co-moffat",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Moffat",
+      "countySlug": "moffat-county",
+      "countyFips": "08081",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Moffat County Assessor",
+        "url": "https://moffatcounty.colorado.gov/government/elected-officials/county-assessor",
+        "email": null,
+        "phone": "(970) 824-9102"
+      },
+      "notes": "Moffat County, Colorado (FIPS 08081). Colorado's statewide property tax parcel layer holds 10,541 Moffat County parcels. This atlas uses the same layer for other Colorado counties (gis.colorado.gov, Address_and_Parcel/Colorado_Public_Parcels FeatureServer layer 0). Read 2026-12-24: the owner name is on 10,219 and the owner's address on 9,526. The site address column (situsAdd) is empty on every row, so an address lookup would find nothing, and we haven't registered an endpoint. You can still search the state layer by owner with countyName='Moffat', under the state's terms: commercial use with credit, and no resale of the data. For site addresses, ask the Moffat County Assessor.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Colorado's statewide parcel data, which we use for other Colorado counties, has no property addresses for Moffat County, so we can't offer a lookup here. Call the Moffat County Assessor at (970) 824-9102, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "co-washington",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Washington",
+      "countySlug": "washington-county",
+      "countyFips": "08121",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Washington County Assessor",
+        "url": "https://washingtoncounty.colorado.gov/departments/assessors-office",
+        "email": null,
+        "phone": "(970) 345-6662"
+      },
+      "notes": "Washington County, Colorado (FIPS 08121). Colorado's statewide property tax parcel layer holds 6,505 Washington County parcels. This atlas uses the same layer for other Colorado counties (gis.colorado.gov, Address_and_Parcel/Colorado_Public_Parcels FeatureServer layer 0). Read 2026-12-24: the parcel id is on every one. The site address, owner name and owner address columns are empty on every row, so a lookup would find nothing useful, and we haven't registered an endpoint. Ask the Washington County Assessor for parcel and owner records.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "attributes-missing",
+        "summary": "Colorado's statewide parcel data, which we use for other counties, has no property addresses or owner names for Washington County, so we can't offer a lookup here. Call the Washington County Assessor at (970) 345-6662, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
       }
     }
   ]

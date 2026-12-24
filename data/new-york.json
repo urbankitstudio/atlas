@@ -2,7 +2,7 @@
   "stateSlug": "new-york",
   "stateName": "New York",
   "stateAbbrev": "NY",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-24",
   "counties": [
     {
       "id": "ny-bronx",
@@ -2152,6 +2152,2955 @@
       "notes": "Cayuga County, New York (county seat Auburn; FIPS 36011) is served by the NYS Tax Parcels Public statewide layer, filter with COUNTY_NAME='Cayuga'. It is the layer Onondaga and the other statewide-served counties use: the first endpoint is the official NYSGIS mirror on ArcGIS Online (services6.arcgis.com, FeatureServer/1), the second the state server (nysgeohub.ny.gov, MapServer/1). The layer description names Cayuga among the counties that 'specifically authorized Geospatial Services to share their GIS tax parcel data with the public'; 2025 roll, published May 2026, dataLastEditDate 2026-10-19 on the mirror. Verified 2026-11-02 by metadata and returnCountOnly only: COUNTY_NAME='Cayuga' counts 39,127 rows on both endpoints, PRIMARY_OWNER and PARCEL_ADDR are populated on all 39,127 and MAIL_ADDR on 36,936 (the control, COUNTY_NAME='Onondaga', counts 181,909, the figure in the Onondaga record). A scoped owner search for SMITH counts 341 rows on both endpoints, which is the sample query. maxRecordCount is 1,000 on the mirror and 2,000 on the state server since its 2026-11-13 move (it was 50,000 on the retired legacy host), CORS is open on both, and a count query took 5.8 s on the legacy host, so keep every query scoped by COUNTY_NAME or spatial. Owner reads 'Unknown' on 1 row, a placeholder rather than a name. The county's own service (ccgis.cayugacounty.us TaxMapOnline/PARCEL) answers 'Token Required', so it is not used. The statewide layer carries 75 fields on the state server and 74 on the mirror, none of them an exemption column. The county's own GIS page (cayugacounty.gov) answered HTTP 403, so its terms were not read. Moved 2026-11-13: ITS GIS retired its legacy server that day and the state layer now lives at nysgeohub.ny.gov (Parcels/NYS_Tax_Parcels_Public/MapServer/1, same layer index and field names); it answered an anonymous scoped query on 2026-11-14 and the endpoint URL was updated.",
       "ownerFieldNote": null,
       "capabilityOverrides": null
+    },
+    {
+      "id": "ny-broome",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Broome",
+      "countySlug": "broome-county",
+      "countyFips": "36007",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Broome)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Broome'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Broome'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Broome)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Broome'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Broome'"
+        }
+      ],
+      "contact": {
+        "department": "Broome County Real Property Tax Service",
+        "url": null,
+        "email": null,
+        "phone": "(607) 778-2124"
+      },
+      "notes": "Broome County, New York (FIPS 36007) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Broome'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 85,058 rows. On the state server the parcel id (SWIS_SBL_ID) is on 84,877 (over 99%), the owner (PRIMARY_OWNER) on 84,877 (over 99%), the site address (PARCEL_ADDR) on 84,873 (over 99%) and the mailing address (MAIL_ADDR) on 81,819 (96%). A house number (LOC_ST_NBR) is on 84,611 (over 99%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 666 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-chautauqua",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Chautauqua",
+      "countySlug": "chautauqua-county",
+      "countyFips": "36013",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Chautauqua)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Chautauqua'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Chautauqua'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Chautauqua)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Chautauqua'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Chautauqua'"
+        }
+      ],
+      "contact": {
+        "department": "Chautauqua County Real Property Tax Service",
+        "url": "https://app.co.chautauqua.ny.us/cctaxonline/",
+        "email": null,
+        "phone": "(716) 753-4221"
+      },
+      "notes": "Chautauqua County, New York (FIPS 36013) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Chautauqua'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 88,396 rows. On the state server the parcel id (SWIS_SBL_ID) is on 87,997 (over 99%), the owner (PRIMARY_OWNER) on 87,997 (over 99%), the site address (PARCEL_ADDR) on 87,868 (over 99%) and the mailing address (MAIL_ADDR) on 81,612 (92%). A house number (LOC_ST_NBR) is on 60,027 (68%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 670 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-cortland",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Cortland",
+      "countySlug": "cortland-county",
+      "countyFips": "36023",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Cortland)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Cortland'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Cortland'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Cortland)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Cortland'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Cortland'"
+        }
+      ],
+      "contact": {
+        "department": "Cortland County Real Property Tax Service",
+        "url": null,
+        "email": null,
+        "phone": "(607) 753-5040"
+      },
+      "notes": "Cortland County, New York (FIPS 36023) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Cortland'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 22,662 rows. On the state server the parcel id (SWIS_SBL_ID) is on 22,575 (over 99%), the owner (PRIMARY_OWNER) on 22,575 (over 99%), the site address (PARCEL_ADDR) on 22,577 (over 99%) and the mailing address (MAIL_ADDR) on 20,940 (92%). A house number (LOC_ST_NBR) is on 17,997 (79%). The other rows have only a street name as their address, or no address at all. The owner reads 'Unknown' or a similar placeholder on 1 row. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 160 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-genesee",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Genesee",
+      "countySlug": "genesee-county",
+      "countyFips": "36037",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Genesee)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Genesee'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Genesee'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Genesee)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Genesee'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Genesee'"
+        }
+      ],
+      "contact": {
+        "department": "Genesee County Real Property Tax Service",
+        "url": null,
+        "email": null,
+        "phone": "(585) 344-2550"
+      },
+      "notes": "Genesee County, New York (FIPS 36037) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Genesee'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 28,266 rows. On the state server the parcel id (SWIS_SBL_ID) is on every row, the owner (PRIMARY_OWNER) on 28,236 (over 99%), the site address (PARCEL_ADDR) on 28,002 (over 99%) and the mailing address (MAIL_ADDR) on 26,753 (95%). A house number (LOC_ST_NBR) is on 22,222 (79%). The other rows have only a street name as their address, or no address at all. The owner reads 'Unknown' or a similar placeholder on 2 rows. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 223 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-greene",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Greene",
+      "countySlug": "greene-county",
+      "countyFips": "36039",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Greene)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Greene'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Greene'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Greene)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Greene'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Greene'"
+        }
+      ],
+      "contact": {
+        "department": "Greene County Real Property Tax Service",
+        "url": null,
+        "email": null,
+        "phone": "(518) 719-3525"
+      },
+      "notes": "Greene County, New York (FIPS 36039) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Greene'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 38,418 rows. On the state server the parcel id (SWIS_SBL_ID) is on every row, the owner (PRIMARY_OWNER) on 38,120 (over 99%), the site address (PARCEL_ADDR) on 38,119 (over 99%) and the mailing address (MAIL_ADDR) on 33,481 (87%). A house number (LOC_ST_NBR) is on 28,910 (75%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 200 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-hamilton",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Hamilton",
+      "countySlug": "hamilton-county",
+      "countyFips": "36041",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Hamilton)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Hamilton'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Hamilton'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Hamilton)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Hamilton'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Hamilton'"
+        }
+      ],
+      "contact": {
+        "department": "Hamilton County Real Property Tax Service",
+        "url": null,
+        "email": null,
+        "phone": "(518) 548-5531"
+      },
+      "notes": "Hamilton County, New York (FIPS 36041) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Hamilton'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 12,947 rows. On the state server the parcel id (SWIS_SBL_ID) is on 12,945 (over 99%), the owner (PRIMARY_OWNER) on 12,943 (over 99%), the site address (PARCEL_ADDR) on 11,501 (89%) and the mailing address (MAIL_ADDR) on 10,293 (80%). A house number (LOC_ST_NBR) is on 8,396 (65%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 77 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-livingston",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Livingston",
+      "countySlug": "livingston-county",
+      "countyFips": "36051",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Livingston)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Livingston'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Livingston'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Livingston)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Livingston'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Livingston'"
+        }
+      ],
+      "contact": {
+        "department": "Livingston County Real Property Tax Services",
+        "url": "https://www.livingstoncountyny.gov/232/Real-Property-Tax-Services",
+        "email": null,
+        "phone": "(585) 243-7192"
+      },
+      "notes": "Livingston County, New York (FIPS 36051) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Livingston'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 28,780 rows. On the state server the parcel id (SWIS_SBL_ID) is on 28,771 (over 99%), the owner (PRIMARY_OWNER) on 28,773 (over 99%), the site address (PARCEL_ADDR) on 28,753 (over 99%) and the mailing address (MAIL_ADDR) on 27,400 (95%). A house number (LOC_ST_NBR) is on 23,758 (83%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 220 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-montgomery",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Montgomery",
+      "countySlug": "montgomery-county",
+      "countyFips": "36057",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Montgomery)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Montgomery'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Montgomery'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Montgomery)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Montgomery'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Montgomery'"
+        }
+      ],
+      "contact": {
+        "department": "Montgomery County Real Property Tax Service",
+        "url": "https://www.montgomerycountyny.gov/web/sites/departments/realproperty/default.asp",
+        "email": null,
+        "phone": "(518) 853-3996"
+      },
+      "notes": "Montgomery County, New York (FIPS 36057) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Montgomery'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 25,260 rows. On the state server the parcel id (SWIS_SBL_ID) is on every row, the owner (PRIMARY_OWNER) on 25,257 (over 99%), the site address (PARCEL_ADDR) on 25,252 (over 99%) and the mailing address (MAIL_ADDR) on 23,818 (94%). A house number (LOC_ST_NBR) is on 19,390 (77%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 216 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-oneida",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Oneida",
+      "countySlug": "oneida-county",
+      "countyFips": "36065",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Oneida)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Oneida'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Oneida'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Oneida)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Oneida'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Oneida'"
+        }
+      ],
+      "contact": {
+        "department": "Oneida County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Oneida County, New York (FIPS 36065) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Oneida'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 105,058 rows. On the state server the parcel id (SWIS_SBL_ID) is on 103,274 (98%), the owner (PRIMARY_OWNER) on 103,272 (98%), the site address (PARCEL_ADDR) on 103,189 (98%) and the mailing address (MAIL_ADDR) on 97,841 (93%). A house number (LOC_ST_NBR) is on 85,198 (81%). The other rows have only a street name as their address, or no address at all. The owner reads 'Unknown' or a similar placeholder on 12 rows. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 826 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-ontario",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Ontario",
+      "countySlug": "ontario-county",
+      "countyFips": "36069",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Ontario)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Ontario'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Ontario'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Ontario)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Ontario'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Ontario'"
+        }
+      ],
+      "contact": {
+        "department": "Ontario County Real Property Tax Service",
+        "url": "https://www.ontariocountyny.gov/96/Real-Property-Tax",
+        "email": null,
+        "phone": "(585) 396-4382"
+      },
+      "notes": "Ontario County, New York (FIPS 36069) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Ontario'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 51,318 rows. On the state server the parcel id (SWIS_SBL_ID) is on 51,316 (over 99%), the owner (PRIMARY_OWNER) on 51,286 (over 99%), the site address (PARCEL_ADDR) on 51,300 (over 99%) and the mailing address (MAIL_ADDR) on 48,889 (95%). A house number (LOC_ST_NBR) is on 44,737 (87%). The other rows have only a street name as their address, or no address at all. The owner reads 'Unknown' or a similar placeholder on 10 rows. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 462 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-orange",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Orange",
+      "countySlug": "orange-county",
+      "countyFips": "36071",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Orange)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Orange'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Orange'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Orange)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Orange'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Orange'"
+        }
+      ],
+      "contact": {
+        "department": "Orange County Real Property Tax Service",
+        "url": "https://www.orangecountyny.gov/612/Parcel-Information",
+        "email": null,
+        "phone": "(845) 291-2490"
+      },
+      "notes": "Orange County, New York (FIPS 36071) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Orange'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 145,694 rows. On the state server the parcel id (SWIS_SBL_ID) is on 144,232 (99%), the owner (PRIMARY_OWNER) on 143,574 (99%), the site address (PARCEL_ADDR) on 143,381 (98%) and the mailing address (MAIL_ADDR) on 134,078 (92%). A house number (LOC_ST_NBR) is on 130,746 (90%). The other rows have only a street name as their address, or no address at all. The owner reads 'Unknown' or a similar placeholder on 4 rows. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 716 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-otsego",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Otsego",
+      "countySlug": "otsego-county",
+      "countyFips": "36077",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Otsego)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Otsego'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Otsego'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Otsego)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Otsego'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Otsego'"
+        }
+      ],
+      "contact": {
+        "department": "Otsego County Real Property Tax Service",
+        "url": null,
+        "email": null,
+        "phone": "(607) 547-4221"
+      },
+      "notes": "Otsego County, New York (FIPS 36077) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Otsego'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 39,706 rows. On the state server the parcel id (SWIS_SBL_ID) is on 39,704 (over 99%), the owner (PRIMARY_OWNER) on 39,704 (over 99%), the site address (PARCEL_ADDR) on 39,704 (over 99%) and the mailing address (MAIL_ADDR) on 34,610 (87%). A house number (LOC_ST_NBR) is on 28,557 (72%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 258 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-rensselaer",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Rensselaer",
+      "countySlug": "rensselaer-county",
+      "countyFips": "36083",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Rensselaer)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Rensselaer'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Rensselaer'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Rensselaer)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Rensselaer'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Rensselaer'"
+        }
+      ],
+      "contact": {
+        "department": "Rensselaer County Real Property Tax Service",
+        "url": null,
+        "email": null,
+        "phone": "(518) 270-2780"
+      },
+      "notes": "Rensselaer County, New York (FIPS 36083) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Rensselaer'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 64,346 rows. On the state server the parcel id (SWIS_SBL_ID) is on 64,326 (over 99%), the owner (PRIMARY_OWNER) on 64,326 (over 99%), the site address (PARCEL_ADDR) on 64,326 (over 99%) and the mailing address (MAIL_ADDR) on 60,458 (94%). A house number (LOC_ST_NBR) is on 57,187 (89%). The other rows have only a street name as their address, or no address at all. The owner reads 'Unknown' or a similar placeholder on 11 rows. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 441 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-schuyler",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Schuyler",
+      "countySlug": "schuyler-county",
+      "countyFips": "36097",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Schuyler)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Schuyler'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Schuyler'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Schuyler)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Schuyler'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Schuyler'"
+        }
+      ],
+      "contact": {
+        "department": "Schuyler County Real Property Tax Service",
+        "url": null,
+        "email": null,
+        "phone": "(607) 535-8118"
+      },
+      "notes": "Schuyler County, New York (FIPS 36097) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Schuyler'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 13,274 rows. On the state server the parcel id (SWIS_SBL_ID) is on 13,264 (over 99%), the owner (PRIMARY_OWNER) on 13,259 (over 99%), the site address (PARCEL_ADDR) on 13,266 (over 99%) and the mailing address (MAIL_ADDR) on 12,101 (91%). A house number (LOC_ST_NBR) is on 9,335 (70%). The other rows have only a street name as their address, or no address at all. The owner reads 'Unknown' or a similar placeholder on 3 rows. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 125 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-tioga",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Tioga",
+      "countySlug": "tioga-county",
+      "countyFips": "36107",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Tioga)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Tioga'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Tioga'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Tioga)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Tioga'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Tioga'"
+        }
+      ],
+      "contact": {
+        "department": "Tioga County Real Property Tax Service",
+        "url": null,
+        "email": null,
+        "phone": "(607) 687-8661"
+      },
+      "notes": "Tioga County, New York (FIPS 36107) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Tioga'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 26,133 rows. On the state server the parcel id (SWIS_SBL_ID) is on every row, the owner (PRIMARY_OWNER) on every row, the site address (PARCEL_ADDR) on 26,132 (over 99%) and the mailing address (MAIL_ADDR) on 25,203 (96%). A house number (LOC_ST_NBR) is on 20,269 (78%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 238 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-tompkins",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Tompkins",
+      "countySlug": "tompkins-county",
+      "countyFips": "36109",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Tompkins)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Tompkins'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Tompkins'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Tompkins)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Tompkins'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Tompkins'"
+        }
+      ],
+      "contact": {
+        "department": "Tompkins County Department of Assessment",
+        "url": "https://www.tompkinscountyny.gov/Government-Resources/Assessment",
+        "email": null,
+        "phone": "(607) 274-5517"
+      },
+      "notes": "Tompkins County, New York (FIPS 36109) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Tompkins'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 35,369 rows. On the state server the parcel id (SWIS_SBL_ID) is on 35,368 (over 99%), the owner (PRIMARY_OWNER) on 35,361 (over 99%), the site address (PARCEL_ADDR) on 35,360 (over 99%) and the mailing address (MAIL_ADDR) on 35,359 (over 99%). A house number (LOC_ST_NBR) is on 29,736 (84%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 223 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-warren",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Warren",
+      "countySlug": "warren-county",
+      "countyFips": "36113",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Warren)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Warren'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Warren'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Warren)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Warren'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Warren'"
+        }
+      ],
+      "contact": {
+        "department": "Warren County Real Property Tax Service",
+        "url": "https://public.warrencountyny.gov/home/",
+        "email": null,
+        "phone": "(518) 761-6464"
+      },
+      "notes": "Warren County, New York (FIPS 36113) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Warren'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 45,869 rows. On the state server the parcel id (SWIS_SBL_ID) is on every row, the owner (PRIMARY_OWNER) on 45,862 (over 99%), the site address (PARCEL_ADDR) on 45,862 (over 99%) and the mailing address (MAIL_ADDR) on 41,229 (90%). A house number (LOC_ST_NBR) is on 36,975 (81%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. The sample owner search, for SMITH, matches 368 rows on the state server. On the ArcGIS Online copy the same search returned an error that day, while its row counts answered, so use the second endpoint to search by owner. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-wayne",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Wayne",
+      "countySlug": "wayne-county",
+      "countyFips": "36117",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Wayne)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Wayne'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Wayne'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Wayne)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Wayne'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Wayne'"
+        }
+      ],
+      "contact": {
+        "department": "Wayne County Real Property Tax Service",
+        "url": null,
+        "email": null,
+        "phone": "(315) 946-5916"
+      },
+      "notes": "Wayne County, New York (FIPS 36117) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Wayne'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 43,900 rows. On the state server the parcel id (SWIS_SBL_ID) is on 43,892 (over 99%), the owner (PRIMARY_OWNER) on 43,892 (over 99%), the site address (PARCEL_ADDR) on 43,890 (over 99%) and the mailing address (MAIL_ADDR) on 41,999 (96%). A house number (LOC_ST_NBR) is on 38,853 (89%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. The sample owner search, for SMITH, matches 435 rows on the state server. On the ArcGIS Online copy the same search returned an error that day, while its row counts answered, so use the second endpoint to search by owner. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-wyoming",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Wyoming",
+      "countySlug": "wyoming-county",
+      "countyFips": "36121",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1",
+          "serviceType": "MapServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Wyoming)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer/1/query?where=COUNTY_NAME%3D'Wyoming'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/MapServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Wyoming'"
+        },
+        {
+          "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "NYS_Tax_Parcels_Public",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (e.g. Wyoming)",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Print Key",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "sampleQuery": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer/1/query?where=COUNTY_NAME%3D'Wyoming'+AND+UPPER(PRIMARY_OWNER)+LIKE+UPPER('%25SMITH%25')&outFields=COUNTY_NAME,PRIMARY_OWNER,PARCEL_ADDR,SWIS_SBL_ID&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/arcgis/rest/services/NYS_Tax_Parcels_Public/FeatureServer",
+          "status": "live",
+          "lastVerified": "2026-12-24",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Wyoming'"
+        }
+      ],
+      "contact": {
+        "department": "Wyoming County Real Property Tax Services",
+        "url": "http://www.wyomingcountyny.gov/150/Real-Property-Tax-Services",
+        "email": null,
+        "phone": "(585) 786-8828"
+      },
+      "notes": "Wyoming County, New York (FIPS 36121) is served by the state's NYS Tax Parcels Public layer, filtered with COUNTY_NAME='Wyoming'. The state says the layer holds only the counties that gave it permission to share their parcel data with the public. The first endpoint is the state's own server (MapServer/1) and the second is the state's copy on ArcGIS Online (FeatureServer/1). On 2026-12-24 the copy was much slower when we searched a whole county by owner name. Read 2026-12-24: both count 23,530 rows. On the state server the parcel id (SWIS_SBL_ID) is on 23,520 (over 99%), the owner (PRIMARY_OWNER) on 23,520 (over 99%), the site address (PARCEL_ADDR) on 23,521 (over 99%) and the mailing address (MAIL_ADDR) on 22,553 (96%). A house number (LOC_ST_NBR) is on 17,321 (74%). The other rows have only a street name as their address, or no address at all. The roll year on every row is 2025, and the layer is updated once a year, so a later sale can be missing. An owner search for SMITH matches 215 rows. Always filter by county or search around a point. Even with the county filter, an owner search can take several seconds. The first endpoint returns at most 2,000 rows a request and the second 1,000. Both servers allow browser requests from any site.",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-rockland",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Rockland",
+      "countySlug": "rockland-county",
+      "countyFips": "36087",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Rockland County Department of Finance",
+        "url": "https://www.rocklandcountyny.gov/departments/finance",
+        "email": null,
+        "phone": "(845) 364-3870"
+      },
+      "notes": "Rockland County, New York (county seat New City; FIPS 36087). The county publishes a parcel layer and decides whether its data can be reused. As of 2026-12-24 we haven't confirmed that with the county, so we haven't registered an endpoint.",
+      "addedAt": "2026-12-24",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Rockland County decides whether its public parcel data can be reused, and we haven't confirmed that with the county yet, so we can't offer a lookup here. Call the Department of Finance at (845) 364-3870, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-24"
+      }
     }
   ]
 }
