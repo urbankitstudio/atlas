@@ -254,8 +254,8 @@ written.
 
 ## Some layers flag an owner's record confidential
 
-An endpoint may carry `confidentialFlag: { field, values, safeValues }` (type
-`ConfidentialFlag`). Texas Tax Code §25.025 lets peace officers, judges,
+An endpoint may carry `confidentialFlag: { field, values, safeValues, nullIsSafe,
+markedRows }` (type `ConfidentialFlag`). Texas Tax Code §25.025 lets peace officers, judges,
 family-violence victims and others have their home address kept confidential in
 appraisal records, and Harris (`confidential_flag`, `"Y"`) and Collin
 (`GIS_DBO_AD_Entity_confidential_`, `"T"`) publish those accounts with the owner
@@ -263,8 +263,9 @@ and a flag column beside it. A row whose flag is set must not be shown or passed
 on. Request the column whenever you request the owner, and keep a row only if its
 raw cell equals one of `safeValues` AND the cell, trimmed and upper-cased, contains
 no listed value (Harris packs one flag per ownership slot into a ten-character
-string: `"YNNNNNNNNN"` is slot 1 confidential). A NULL cell, or a row that lacks
-the column, is flagged. The hosted API and MCP withhold a flagged row with
+string: `"YNNNNNNNNN"` is slot 1 confidential). A row that lacks the column is
+flagged, and so is a NULL cell unless the record says `nullIsSafe` (West Virginia,
+below). The hosted API and MCP withhold a flagged row with
 `withheld: "county-redacted"`. Ector (`conf_flg`, `"1"`) carries a forward guess:
 the column was 0 on every row when measured, so the marker names a value the
 county has not yet published (the record's `notes` say so).
@@ -275,6 +276,14 @@ flagged rows the county publishes "NOT AVAILABLE" in the owner and mailing cells
 and the flag keeps those rows withheld if the county stops doing that. Measured
 live 2026-11-10: 105,909 rows hold 0, 320 hold 1, none is NULL, and the cast
 clause and the IN clause below, alone or ANDed, keep the 105,909.
+
+West Virginia's counties (since 0.9.41) carry `{ field: "Sensitive", values: ["Y"],
+nullIsSafe: true, markedRows: 48 }`. The state's layer holds `Y` on 48 rows and NULL on
+the other 1,389,807 (2026-12-26). `nullIsSafe` means that a NULL cell is not flagged on
+this layer, so add `AND Sensitive IS NULL` to your `where`. `markedRows` is the number of
+flagged rows in the whole state on that day, and every one of the 55 records has the same
+number. If you count far fewer statewide, the state may have reloaded the layer without
+its flags, so stop showing owners from it until you know what happened.
 
 `safeValues` lists the exact raw cells each layer holds for an unflagged owner,
 measured 2026-10-26 with `returnDistinctValues` (complete lists): Harris
@@ -305,9 +314,9 @@ the hosted MCP and the site's free tools keep the same rows, plus unpadded or
 whitespace-wrapped forms of a safe cell, none of which can carry a marker: they
 ignore trailing spaces (U+0020) on both sides of a string safe value, match an
 integer safe value against text that trims (JavaScript `trim`) to its decimal
-form, withhold a cell that holds a listed value anywhere in it, whatever that
-value's length, and withhold every row of a layer whose flag lists no safe
-values. So they withhold those NULL rows too.
+form, withhold a row whose cell holds a listed value anywhere, whatever that
+value's length, and withhold every row of a layer whose flag has neither
+`safeValues` nor `nullIsSafe`. On these three layers they also withhold the rows with a NULL cell.
 
 Then AND `<field> IN (<safeValues>)`, with the column neither cast nor
 upper-cased: strings single-quoted with `'` doubled, integers bare, joined by
@@ -316,8 +325,9 @@ upper-cased: strings single-quoted with `'` doubled, integers bare, joined by
 Collin: `GIS_DBO_AD_Entity_confidential_ IN ('F')`; Ector: `conf_flg IN (0)`.
 Measured live 2026-10-26, the IN clause alone keeps exactly the rows the cast
 clause keeps (Harris 1,541,671; Collin 435,783; Ector 77,042), and so do the two
-ANDed together. Each flagged record's `sampleQuery` requests the column and
-carries both clauses.
+ANDed together. The `sampleQuery` of every record with a
+`confidentialFlag` requests the column and carries both clauses, or
+`<field> IS NULL` where the record has `nullIsSafe` and no `safeValues`.
 
 ```ts
 import { findCountyByFips } from "@urbankitstudio/atlas";
@@ -326,21 +336,25 @@ const endpoint = findCountyByFips("48201")!.endpoints[0];
 const flag = endpoint.confidentialFlag; // { field: "confidential_flag", values: ["Y"], safeValues: [...] }
 const cell = flag ? `CAST(${flag.field} AS VARCHAR(255))` : null;
 const literal = (v: string | number) => (typeof v === "number" ? String(v) : `'${v.replace(/'/g, "''")}'`);
-// A flag without safeValues cannot keep flagged rows out, so its query returns no rows.
-const notFlagged = flag
-  ? flag.safeValues?.length
-    ? [
-        ...flag.values.map((v) => (v.length === 1 ? `${cell} NOT LIKE '%${v}%'` : `${cell} <> '${v}'`)),
-        `${flag.field} IN (${flag.safeValues.map(literal).join(", ")})`,
-      ].join(" AND ")
-    : "1=0"
+const listed = flag?.safeValues?.length
+  ? [
+      ...flag.values.map((v) => (v.length === 1 ? `${cell} NOT LIKE '%${v}%'` : `${cell} <> '${v}'`)),
+      `${flag.field} IN (${flag.safeValues.map(literal).join(", ")})`,
+    ].join(" AND ")
   : null;
+// A NULL cell is clear only with nullIsSafe. A flag with neither nullIsSafe nor
+// safeValues cannot keep flagged rows out, so its query returns no rows.
+const notFlagged = !flag
+  ? null
+  : flag.nullIsSafe
+    ? listed ? `(${flag.field} IS NULL OR (${listed}))` : `${flag.field} IS NULL`
+    : listed ?? "1=0";
 const where = notFlagged ? `(${where0}) AND ${notFlagged}` : where0;
 ```
 
-From 0.6.46 every flagged record carries a non-empty `safeValues`; the registry's
-validator refuses a marker without one, or with a safe value that is itself
-flagged.
+From 0.6.46 every flagged record carries a non-empty `safeValues`, except a record with
+`nullIsSafe`. The registry's validator refuses any other flagged record that has no
+`safeValues`. It also refuses a safe value that is itself flagged.
 
 Since 0.9.37 seven more records outside Texas carry `confidentialFlag`: Posey IN,
 Belmont OH, Coffee, Jefferson and Washington TN, Roanoke VA and Palm Beach FL.

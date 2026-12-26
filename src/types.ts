@@ -278,8 +278,9 @@ export interface OwnerJoinKeyToken {
  * A row whose flag is set must not be shown or passed on.
  *
  * The rule: keep a row only if its raw cell equals one of `safeValues` AND the
- * cell, trimmed and upper-cased, contains no listed value; a NULL or missing
- * cell is flagged. In SQL that is two clauses ANDed to every query against the
+ * cell, trimmed and upper-cased, contains no listed value. A row that lacks the
+ * column is flagged, and so is a NULL cell unless the record says `nullIsSafe`
+ * (below). In SQL that is two clauses ANDed to every query against the
  * layer. First, one per value: for a ONE-character value
  * `AND CAST(<field> AS VARCHAR(255)) NOT LIKE '%<value>%'` (HCAD packs one flag
  * per ownership slot into a ten-character string, so "YNNNNNNNNN" is slot 1
@@ -294,7 +295,8 @@ export interface OwnerJoinKeyToken {
  * the rule on every county backend (non-ASCII upper-casing, an embedded NUL
  * that stops LIKE, the 255-character cast, mixed encodings), so a cell that is
  * not exactly a known-safe value drops out whatever the backend does with
- * text. Each record's `sampleQuery` carries both clauses. Harris's 470,972
+ * text. Each record's `sampleQuery` carries both clauses, or `<field> IS NULL`
+ * where it has `nullIsSafe` and no `safeValues`. Harris's 470,972
  * blank cells hold spaces and both clauses keep them; Harris also has 5,235
  * NULL cells and Collin 15,003 (2026-10-25). A NULL cell fails both clauses
  * and the row drops out; a missing column makes the query fail. That is
@@ -305,7 +307,7 @@ export interface OwnerJoinKeyToken {
  * matches an integer safe value against text that trims (JavaScript `trim`) to
  * its decimal form, withholds a cell that holds a listed value anywhere in it,
  * whatever that value's length, and withholds every row of a layer whose flag
- * lists no safe values. Or apply the rule to each row yourself. Request the
+ * has neither `safeValues` nor `nullIsSafe`. Or apply the rule to each row yourself. Request the
  * column whenever you request the owner. The hosted API and MCP withhold a
  * flagged row with `withheld: "county-redacted"`.
  */
@@ -320,10 +322,25 @@ export interface ConfidentialFlag {
    * `<field> IN ('          ', 'N         ', ...)`: strings single-quoted with
    * `'` doubled, integers bare, in the listed order, the column neither cast
    * nor upper-cased. validate-atlas requires it on every record that carries a
-   * confidentialFlag (since 0.6.46); it is optional in the type so data older
-   * than that still type-checks.
+   * confidentialFlag (since 0.6.46), except one with `nullIsSafe`; it is optional
+   * in the type so data older than that still type-checks.
    */
   safeValues?: Array<string | number>;
+  /**
+   * True on a layer that leaves the column NULL on every row that isn't flagged
+   * (since 0.9.41). A NULL cell is then clear, so the SQL clause is
+   * `<field> IS NULL`, with `OR (<the clauses above>)` when the record also lists
+   * `safeValues`. A row that lacks the column is still flagged. Never `false`.
+   * Carried by the West Virginia counties (`Sensitive`, `"Y"`).
+   */
+  nullIsSafe?: true;
+  /**
+   * With `nullIsSafe` only: how many rows of the whole layer were flagged when
+   * the record was checked, not how many in this county. If you count far fewer
+   * on the whole layer, the publisher may have reloaded it without its flags, and
+   * an empty cell no longer means that the owner isn't protected.
+   */
+  markedRows?: number;
 }
 
 export interface EndpointRecord {

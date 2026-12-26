@@ -1,5 +1,31 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.41 (2026-12-26)
+
+West Virginia's 55 counties move to newer data. They now use the statewide parcel layer of the West Virginia Department
+of Transportation, which is current for Tax Year 2025. Until now they used West Virginia University's copy, which is
+from Tax Year 2023. `totals` stay the same.
+
+- **Same columns at a new address**: the parcel number, owner, property address and mailing address keep their column
+  names. `url`, `layerIndex`, `sampleQuery` and `scopeWhere` are different, because the new layer has the county number
+  in `CountyID` and no `COUNTY` column. If you saved any of these, take the new values from the record.
+- **Protected records**: the state marks 48 of its 1,389,855 parcels with `Y` in the column `Sensitive`, and the column
+  is empty on all the others. If you write your own query for West Virginia, add `AND Sensitive IS NULL` to it, so that
+  the marked parcels are left out. The 55 records now have a `confidentialFlag` for this column.
+- **Two new optional fields on `ConfidentialFlag`**: `nullIsSafe: true` means that a parcel with an empty cell isn't
+  protected. West Virginia's records have it and leave out `safeValues`. On every other flagged layer an empty cell still
+  counts as protected. `markedRows: 48` is the number of marked parcels in the whole state on the day we checked. If you
+  count far fewer statewide, the state may have reloaded the layer without its marks, so stop showing owners from it until
+  you know what happened.
+- **Update your MCP server**: use version 0.5.1 or newer of `@urbankitstudio/mcp-atlas` with this data. Older versions
+  don't know `nullIsSafe` and won't offer an owner query for West Virginia.
+- **How complete the new layer is**: 98.8% of the parcels have an owner name, 94.1% a property address and 95.9% a
+  mailing address. In 17 of the 55 counties the share of parcels with a mailing address is more than one percentage
+  point lower than in the 2023 copy, and in nine of those it is more than five points lower. The largest drop is in
+  Mingo, from 96.5% to 72.6%. In Harrison, the share with a property address fell from 85.2% to 78.1%.
+- **Raleigh County**: in `searchFields`, the label of `CountyID` said that Raleigh is `'40'`, which is Putnam County's
+  number. It now says `'41'`. The queries already used the right number.
+
 ## 0.9.40 (2026-12-26)
 
 Twenty-one more counties have an endpoint, each on a public layer with the owner and the property address that we checked
