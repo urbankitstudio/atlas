@@ -1,5 +1,20 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.38 (2026-12-26)
+
+Hamilton County, Ohio (`oh-hamilton`), which includes Cincinnati, has a new layer URL, and its record now includes the
+property address. Counts, types and functions are unchanged.
+
+- **New URL**: use `COUNTYWIDE/Cadastral/MapServer/0` in place of `HCE/Cadastral/MapServer/0`. The old service started
+  returning errors on 2026-12-25. The new one is on the same server and has the same 99 columns. On 2026-12-26 it had
+  420,154 parcels, and 419,671 of them had an owner name.
+- **Property address**: it's split into `ADDRNO` (house number), `ADDRST` (street name with the direction in front, such
+  as E FIFTH), `ADDRSF` (street type) and `UNIT` (condo unit), so compare all four when you match an address. About 77%
+  of the parcels have a house number. Our paid address lookup needs these columns, so until now it couldn't find any
+  address in this county.
+- **Mailing address**: to write to the owner, use `OWNAD1`, `OWNAD1A` and `OWNAD2`. `MLNM1` and `MLADR1` are for the tax
+  bill, which often goes to someone other than the owner.
+
 ## 0.9.37 (2026-12-24)
 
 53 more counties in 19 states have an endpoint. Each endpoint reads a parcel layer that the county or another public

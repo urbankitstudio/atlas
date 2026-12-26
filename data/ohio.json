@@ -195,7 +195,7 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/HCE/Cadastral/MapServer/0",
+          "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/COUNTYWIDE/Cadastral/MapServer/0",
           "serviceType": "MapServer",
           "layerIndex": 0,
           "layerName": "CAGIS.Ham_Parcel_Poly",
@@ -206,7 +206,11 @@
             { "name": "AUDPCLID", "label": "Auditor Parcel ID", "searchable": true },
             { "name": "OWNNM1", "label": "Owner Name (Primary)", "searchable": true },
             { "name": "OWNNM2", "label": "Owner Name (Secondary)", "searchable": true },
-            { "name": "OWNAD1", "label": "Owner Address Line 1", "searchable": true },
+            { "name": "ADDRNO", "label": "House Number", "searchable": true },
+            { "name": "ADDRST", "label": "Street Name", "searchable": true },
+            { "name": "ADDRSF", "label": "Street Type", "searchable": false },
+            { "name": "UNIT", "label": "Condo Unit", "searchable": false },
+            { "name": "OWNAD1", "label": "Owner Mailing Address Line 1", "searchable": true },
             { "name": "OWNAD1A", "label": "Owner Address Line 1A", "searchable": true },
             { "name": "OWNAD2", "label": "Owner Address Line 2 (City, State ZIP)", "searchable": false },
             { "name": "TAXDST", "label": "Tax District", "searchable": false },
@@ -215,11 +219,11 @@
             { "name": "BOOK", "label": "Deed Book", "searchable": false },
             { "name": "PAGE", "label": "Deed Page", "searchable": false }
           ],
-          "sampleQuery": "https://cagisonline.hamilton-co.org/arcgis/rest/services/HCE/Cadastral/MapServer/0/query?where=UPPER(OWNNM1)+LIKE+UPPER('%25SMITH%25')&outFields=PARCELID,OWNNM1,OWNNM2,OWNAD1,AUDPCLID&returnGeometry=false&f=json&resultRecordCount=10",
+          "sampleQuery": "https://cagisonline.hamilton-co.org/arcgis/rest/services/COUNTYWIDE/Cadastral/MapServer/0/query?where=UPPER(OWNNM1)+LIKE+UPPER('%25SMITH%25')&outFields=PARCELID,OWNNM1,OWNNM2,OWNAD1,AUDPCLID&returnGeometry=false&f=json&resultRecordCount=10",
           "license": "public",
           "licenseUrl": "https://www.hamilton-co.org/auditor/maps",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         }
       ],
@@ -228,7 +232,7 @@
         "url": "https://www.hamilton-co.org/auditor/maps",
         "email": null
       },
-      "notes": "99 fields confirmed. This is the CAGIS (Cincinnati Area Geographic Information System) cadastral parcel polygon layer. Key fields include: PARCELID (12-digit parcel ID), AUDPCLID (auditor parcel ID), OWNNM1/OWNNM2 (owner names), OWNAD1/OWNAD1A/OWNAD2 (owner address), LGLDS1/LGLDS2/LGLDS3 (legal description), PREVOWN1/PREVOWN2 (previous owners), BOOK/PAGE (deed reference), TAXDST (tax district), MLTOWN (municipality), GRPPCLID (group parcel ID), PNTPCLID (point parcel ID), PROPTYID (property ID). Condo layers are separate (layers 5 and 6). Layer 2 (Hamilton County Parcel Attributes) joins assessment data. Layer 0 is the polygon geometry with ownership. Owner query confirmed: UPPER(OWNNM1) LIKE '%SMITH%' returns real parcels. Hamilton County, OH is the Cincinnati metropolitan area (FIPS 39061)."
+      "notes": "PARCELID has the parcel number, and AUDPCLID has the auditor's version of it. If a number doesn't turn up in one, try the other. The property address is split into ADDRNO (house number), ADDRST (street name with the direction in front, such as E FIFTH), ADDRSF (street type) and UNIT (condo unit), and about 77% of the parcels have a house number. The owner's name is in OWNNM1 and OWNNM2, and the owner's mailing address is in OWNAD1, OWNAD1A and OWNAD2. MLNM1 and MLADR1 have the name and address for the tax bill, which often goes to someone other than the owner. CAGIS, the mapping service for Cincinnati and Hamilton County, publishes this data. On December 26, 2026 it covered 420,154 parcels, and 419,671 of them had an owner name. We switched to this copy that day, because the county's HCE/Cadastral service had started to return errors."
     },
     {
       "id": "oh-summit",
