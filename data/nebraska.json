@@ -24,8 +24,8 @@
           "searchFields": [
             { "name": "PIN", "label": "Parcel Identification Number", "searchable": true },
             { "name": "OWNER_NAME", "label": "Owner Name", "searchable": true },
-            { "name": "ADDRESS1", "label": "Owner Address 1", "searchable": true },
-            { "name": "ADDRESS2", "label": "Owner Address 2", "searchable": true },
+            { "name": "ADDRESS2", "label": "Owner Mailing Address", "searchable": true },
+            { "name": "ADDRESS1", "label": "Owner Mailing Address, First Line", "searchable": true, "role": "mailing-fallback" },
             { "name": "OWNER_CITY", "label": "Owner City", "searchable": true },
             { "name": "OWNER_STAT", "label": "Owner State", "searchable": true },
             { "name": "OWNER_ZIP", "label": "Owner ZIP", "searchable": false },
@@ -38,7 +38,7 @@
           "license": "public",
           "licenseUrl": "https://data-dogis.opendata.arcgis.com/",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "automated"
         }
       ],
@@ -47,7 +47,7 @@
         "url": "https://dogis.org/",
         "email": null
       },
-      "notes": "Douglas County NE (Omaha metro, county seat Omaha) is served by DOGIS (Douglas-Omaha Geographic Information System), a joint city-county GIS agency. The Parcels_public FeatureServer/0 exposes 25 fields: PIN, OWNER_NAME, ADDRESS1/2 (owner mailing), OWNER_CITY, OWNER_STAT, OWNER_ZIP, PROPERTY_A (property address), HOUSE, STREET_DIR, STREET_NAM, STREET_TYP, APARTMENT, PROP_CITY, PROP_ZIP, SEC_TWN_RN, ADDITION_N, BLOCK, LOT, LEGAL1/2/3/4, DCAACCTYPE. Query confirmed live: UPPER(OWNER_NAME) LIKE '%SMITH%' returns real results. Note that PROPERTY_A and PROP_CITY may be empty. The address join may be incomplete for some parcels; use HOUSE + STREET_NAM for address search if needed. The main DOGIS portal is at dogis.org and the open data portal at data-dogis.opendata.arcgis.com. The dcgis.org server also hosts engineering/project imagery. The vector/ folder is the correct path for parcel data. Douglas County NE (FIPS 31055) must not be confused with Douglas County CO (08035), Douglas County GA (13097), or other Douglas counties."
+      "notes": "Douglas County NE (Omaha metro, county seat Omaha) is served by DOGIS (Douglas-Omaha Geographic Information System), a joint city-county GIS agency. The Parcels_public FeatureServer/0 exposes 25 fields: PIN, OWNER_NAME, ADDRESS2 (the owner's mailing street; ADDRESS1 is empty on most rows and otherwise holds a second name or a care-of line), OWNER_CITY, OWNER_STAT, OWNER_ZIP, PROPERTY_A (property address), HOUSE, STREET_DIR, STREET_NAM, STREET_TYP, APARTMENT, PROP_CITY, PROP_ZIP, SEC_TWN_RN, ADDITION_N, BLOCK, LOT, LEGAL1/2/3/4, DCAACCTYPE. Query confirmed live: UPPER(OWNER_NAME) LIKE '%SMITH%' returns real results. Note that PROPERTY_A and PROP_CITY may be empty. The address join may be incomplete for some parcels; use HOUSE + STREET_NAM for address search if needed. The main DOGIS portal is at dogis.org and the open data portal at data-dogis.opendata.arcgis.com. The dcgis.org server also hosts engineering/project imagery. The vector/ folder is the correct path for parcel data. Douglas County NE (FIPS 31055) must not be confused with Douglas County CO (08035), Douglas County GA (13097), or other Douglas counties."
     },
     {
       "id": "ne-lancaster",

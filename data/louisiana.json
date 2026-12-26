@@ -39,7 +39,7 @@
             },
             {
               "name": "OWNER_ADDRESS",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -82,7 +82,7 @@
           "license": "public",
           "licenseUrl": "https://web-ebrgis.opendata.arcgis.com/",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         }
       ],

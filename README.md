@@ -453,9 +453,12 @@ A `SearchField` may also carry `role` (type `SearchFieldRole`, since 0.9.7). We
 set it by hand, and it adds to the roles that the name and label suggest. Dooly
 County, Georgia (`ga-dooly`) declares both roles below. Since 0.9.37 Ben Hill
 and Echols GA (`ga-ben-hill`, `ga-echols`) and Anne Arundel MD
-(`md-anne-arundel`) declare the second one:
+(`md-anne-arundel`) declare the second one, and so do Harris TX (`tx-harris`)
+and Johnson IA (`ia-johnson`) since 0.9.39:
 
-- `"mailing-fallback"` (Dooly's `address1`): a second owner-mailing line. Read
+- `"mailing-fallback"` (Dooly's `address1`, and since 0.9.39 a column in Dougherty
+  and Effingham GA, Douglas NE, Malheur OR, and Bexar, Collin, Dallas and Denton
+  TX): a second owner-mailing line. Read
   it only when the primary mailing column (Dooly's `address2`) is blank or a
   placeholder such as "N/A", never when the primary is masked (an asterisk,
   two or more "#" or a mask glyph, and no letter or digit outside a ZIP) or
@@ -560,9 +563,9 @@ in `note`. A ring that reaches into a `notCovered` place is missing those owners
 
 ## Coverage today
 
-The atlas bundles **1078 counties across all 50 US states and DC** (1062 verified endpoints), covering the largest counties in each state, every county in Mississippi and all 100 of North Carolina's. Call `listStates()` to enumerate the full set.
+The atlas bundles **1099 counties across all 50 US states and DC** (1083 verified endpoints), covering the largest counties in each state, every county in Mississippi and all 100 of North Carolina's. Call `listStates()` to enumerate the full set.
 
-Every state has at least one county on record, and 963 of the 1078 carry a verified endpoint. The other 115 have `hasPublicRest: false` and an empty `endpoints` array, with a `coverage` block that gives the reason code and one sentence to show as is, `notes` with the detail, and a `contact` for the county office (its `department`, `url` and, where the county publishes them, `email` and `phone`). The reasons vary. A county sells its owner data, runs no public query service, puts one behind a login or under terms that bar us from serving it, publishes a layer without owner names or with them blank, or runs a service that is down, stale or technically unusable. They ship rather than being omitted, so `findCounty()` still resolves them, and `coverageAnswer()` turns any of them into the answer the hosted MCP server and the REST API give. **Check `hasPublicRest`** rather than assuming every county has an endpoint; `totals.countiesWithEndpoint` gives the queryable count directly.
+Every state has at least one county on record, and 984 of the 1099 carry a verified endpoint. The other 115 have `hasPublicRest: false` and an empty `endpoints` array, with a `coverage` block that gives the reason code and one sentence to show as is, `notes` with the detail, and a `contact` for the county office (its `department`, `url` and, where the county publishes them, `email` and `phone`). The reasons vary. A county sells its owner data, runs no public query service, puts one behind a login or under terms that bar us from serving it, publishes a layer without owner names or with them blank, or runs a service that is down, stale or technically unusable. They ship rather than being omitted, so `findCounty()` still resolves them, and `coverageAnswer()` turns any of them into the answer the hosted MCP server and the REST API give. **Check `hasPublicRest`** rather than assuming every county has an endpoint; `totals.countiesWithEndpoint` gives the queryable count directly.
 
 The city registries cover 30 cities with code-violation or building-permit datasets, 19 with zoning-case datasets. Call `listCities()` for the current set.
 
@@ -624,6 +627,7 @@ The parcel layers the atlas points to belong to their publishers. These publishe
 | `mi-ottawa` (0.9.37) | The county's license on its [parcels item](https://www.arcgis.com/home/item.html?id=507876aecff547d9ad902f3ae611eeed): any use, commercial applications included. You have to give the credit and the date of retrieval, and add a note if you altered, filtered or combined the data with other sources. You must not imply that the county endorses you. Put your own retrieval date in the credit | Data provided by Ottawa County, Michigan (Geospatial Insights & Solutions). Retrieved 2026-12-24. This is a filtered selection of the county's columns, not a live or official County record. |
 | `nv-lincoln` (0.9.37) | The notice on the county's [Tax Parcel Viewer](https://experience.arcgis.com/experience/ccf138160c3841bbab71a6c0020cc15d/): the information is in the public domain and may be copied without permission, and citations are appreciated | Lincoln County, Nevada GIS |
 | `va-charlottesville` (0.9.37) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) on the city's [Parcel Owner Points item](https://www.arcgis.com/home/item.html?id=d11cb8b656164c85bce532cd2f2809ea) | City of Charlottesville, Virginia. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). |
+| `va-winchester` (0.9.40) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) on the city's [Parcels item](https://www.arcgis.com/home/item.html?id=ac5bf0f241864124a4ed112864d94d4b) | City of Winchester, Virginia. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). |
 | `md-montgomery` | Reuse allowed, attribution requested | Montgomery County Planning Department (M-NCPPC) |
 | `md-prince-georges` | Reuse allowed, attribution requested | Prince George's County Planning Department (M-NCPPC) |
 | `nc-wake` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Wake County (Wake County GIS, Wake County Revenue) |

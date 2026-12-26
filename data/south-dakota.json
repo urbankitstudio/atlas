@@ -25,6 +25,7 @@
             { "name": "TAG", "label": "Parcel Tag (Parcel ID)", "searchable": true },
             { "name": "MRTNM1", "label": "Owner Name 1", "searchable": true },
             { "name": "MRTNM2", "label": "Owner Name 2", "searchable": false },
+            { "name": "MRTADR", "label": "Owner Mailing Address", "searchable": true },
             { "name": "MRTCTY", "label": "Owner City", "searchable": false },
             { "name": "MRTSTATE", "label": "Owner State", "searchable": false },
             { "name": "MRTZPC", "label": "Owner ZIP", "searchable": false },
@@ -43,7 +44,7 @@
           "license": "public",
           "licenseUrl": "https://gis.minnehahacounty.gov/",
           "status": "live",
-          "lastVerified": "2026-06-20",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "automated"
         }
       ],
@@ -52,7 +53,25 @@
         "url": "https://www.minnehahacounty.org/dept/eq/eq.php",
         "email": null
       },
-      "notes": "Minnehaha County SD (Sioux Falls metro; county seat Sioux Falls; FIPS 46099; most populous county in SD, pop. 210,000) provides parcel data via gis.minnehahacounty.gov. The Parcels/MapServer/0 layer exposes 20 fields: OBJECTID, FULL_ADDRESS, TAG (parcel ID), MAP_ID, MRRDID, MRTNM1 (owner name 1), MRTNM2 (owner name 2), MRTCTY (owner city), MRTSTATE, MRTZPC (ZIP), MRTZPC2, NWLOCN, NWPRED, NWLOCS (street name), NWSTYP, NWPOSD, LOT, BLOCK, TRACT, SUBDIVISION. Owner search via UPPER(MRTNM1) LIKE on MRTNM1. To get both owners, also query MRTNM2. Verified 2026-06-20: SMITH query returns Sioux Falls addresses. Minnehaha County SD (FIPS 46099) must not be confused with Minnehaha County in any other state."
+      "partialCoverage": {
+        "covers": [
+          "Baltic",
+          "Brandon",
+          "Colton",
+          "Crooks",
+          "Dell Rapids",
+          "Garretson",
+          "Hartford",
+          "Humboldt",
+          "Valley Springs",
+          "Unincorporated Minnehaha County"
+        ],
+        "notCovered": [
+          "Sioux Falls"
+        ],
+        "checked": "2026-12-26"
+      },
+      "notes": "Partial coverage: this record answers for Minnehaha County outside Sioux Falls, which is Baltic, Brandon, Colton, Crooks, Dell Rapids, Garretson, Hartford, Humboldt, Valley Springs and Unincorporated Minnehaha County. Not covered: Sioux Falls. The layer has 23,159 parcels (read 2026-12-26), and points in the middle of Sioux Falls find none. Minnehaha County SD (Sioux Falls metro; county seat Sioux Falls; FIPS 46099; most populous county in SD, pop. 210,000) provides parcel data via gis.minnehahacounty.gov. The Parcels/MapServer/0 layer's columns include OBJECTID, FULL_ADDRESS, TAG (parcel ID), MAP_ID, MRRDID, MRTNM1 (owner name 1), MRTNM2 (owner name 2), MRTADR (the owner's mailing street), MRTCTY (owner city), MRTSTATE, MRTZPC (ZIP), MRTZPC2, NWLOCN, NWPRED, NWLOCS (street name), NWSTYP, NWPOSD, LOT, BLOCK, TRACT, SUBDIVISION. Owner search via UPPER(MRTNM1) LIKE on MRTNM1. To get both owners, also query MRTNM2. Minnehaha County SD (FIPS 46099) must not be confused with Minnehaha County in any other state."
     },
     {
       "id": "sd-codington",

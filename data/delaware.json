@@ -2,7 +2,7 @@
   "stateSlug": "delaware",
   "stateName": "Delaware",
   "stateAbbrev": "DE",
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "de-new-castle",
@@ -100,6 +100,93 @@
       "notes": "Sussex County, Delaware (Georgetown; FIPS 10005). The county's own ArcGIS Server at map.sussexcountyde.gov publishes Geographic_Information_Office/Parcels_PIN, a MapServer it describes as 'Sussex County Delaware Tax Parcel Map with Related Ownership Information Table'. The owners are not on the parcel layer. Layer 0, 'Tax Parcels', holds the polygons (165,012 on 2026-11-11) and is documented here by one column: Name, which is the parcel's PIN (133-11.00-8.00: digits, dashes and dots, not zero-padded). It carries no owner and no site address. The owner rows are in table 1 of the same service, 'OwnershipInformation' (208,124 rows), keyed by PIN; the service itself relates the layer's Name to the table's PIN, one parcel to many rows, and this record names that table as the layer's owner join. The table has no geometry, so it is never asked by location. A parcel or radius lookup asks it by key (PIN IN a list of parcel PINs), and every row it returns must echo a key that was asked; an owner-name search asks it by name (UPPER(FULLNAME) LIKE '%<name>%'), and every row it returns must hold the searched name in FULLNAME, or the whole response is discarded. On the table, FULLNAME is the owner (null or empty on none of its rows) and Second_Owner_Name a second owner; MAILINGADDRESS is the street line of the owner's mailing address (null or empty on 274 rows), and the city, state and ZIP are the separate columns CITY, STATE and ZIPCODE. A paid radius list carries the owner name and the mailing street line; the city, state and ZIP stay in the county table's columns and are not joined onto that line. Several rows per parcel: 43,273 table rows (20.8%) carry an assessment unit, where PINWASSEMENTUNIT is the PIN, a dash and the unit; that column labels the rows of one PIN but is not unique, so a parcel's rows are told apart by the owner and mailing line they carry. One PIN holds 1,093 rows, more than the table returns to one query. Some parcels have no table row at all (51 neighbouring lots of map block 233-11.00 on 2026-11-10); they are served without an owner. No site address is published on the layer or the table, so an address lookup cannot be answered from this record: a search by PIN, a point or radius lookup, and an owner-name search on the table are what it offers. Verified 2026-11-11: Name = '133-11.00-8.00' returned one parcel, the sample query's predicate; five PINs read off the layer were asked of the table and every row it returned echoed an asked key; UPPER(FULLNAME) LIKE '%SMITH%' counted 1,603 table rows. maxRecordCount is 1,000 on the layer and on the table, with pagination; capabilities Map, Query and Data; ArcGIS Server 11.3; native Web Mercator (WKID 102100); the server reflects the caller's Origin for CORS. Terms: the service's copyright text reads 'Sussex County Government' and no license text is published on the service, so the license is recorded as unknown and the copyright text is carried as the credit. The contact URL is the parcel service's own page, which answered HTTP 200 on 2026-11-11; the county's website was not read. Credit: Sussex County Government",
       "credit": "Sussex County Government",
       "addedAt": "2026-11-11"
+    },
+    {
+      "id": "de-kent",
+      "state": "DE",
+      "stateName": "Delaware",
+      "stateSlug": "delaware",
+      "county": "Kent",
+      "countySlug": "kent-county",
+      "countyFips": "10001",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.kentcountyde.gov/server/rest/services/Parcels/Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Name",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OWNERNAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SECONDARYOWNER",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "LOCATION",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "MAILINGADDRESS",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNERCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNERSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "DEEDACREAGE",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "TOTALASSESSMENT",
+              "label": "Total Assessment",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gis.kentcountyde.gov/server/rest/services/Parcels/Parcels/FeatureServer/0/query?where=UPPER(OWNERNAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=Name,OWNERNAME,LOCATION,MAILINGADDRESS&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://gis-kentcountyde.hub.arcgis.com/pages/open-data",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Kent County Levy Court's GIS team",
+        "url": "https://www.kentcountyde.gov/Doing-Business-with-Kent-County/Development-Resources/Kent-County-GIS",
+        "email": null,
+        "phone": "(302) 744-2416"
+      },
+      "notes": "Kent County, Delaware (FIPS 10001). Published by the Kent County Levy Court on gis.kentcountyde.gov, in the layer 'Parcels'. On 2026-12-26 the layer had 84,023 rows, with the owner (column 'OWNERNAME') on 83,690 (over 99%), the owner's mailing address (column 'MAILINGADDRESS') on 83,463 (99%) and a property address (column 'LOCATION') on 83,690 (over 99%). 69,129 of the addresses start with a house number, and the others don't. The parcel number (column 'Name') has the form 9-99-99999-99-9999-99999, where each 9 stands for a digit. The newest survey in the layer is dated 2026-11-12. As a test, an owner search for SMITH matched 623 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county offers the data for download at no cost, and says that the boundary lines aren't survey accurate. We found no other restriction on using the data. Check a result with the Kent County Levy Court's GIS team before you rely on it.",
+      "addedAt": "2026-12-26"
     }
   ]
 }

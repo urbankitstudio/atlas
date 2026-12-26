@@ -105,7 +105,7 @@
             { "name": "PIN", "label": "Parcel Identification Number", "searchable": true },
             { "name": "OWNER_NAME", "label": "Owner Name", "searchable": true },
             { "name": "SECOND_OWNER", "label": "Second Owner", "searchable": false },
-            { "name": "OWNER_ADDRESS", "label": "Owner Address", "searchable": false },
+            { "name": "OWNER_ADDRESS", "label": "Owner Mailing Address", "searchable": false },
             { "name": "CITY", "label": "City", "searchable": false },
             { "name": "STATE", "label": "State", "searchable": false },
             { "name": "ZIP_CODE", "label": "ZIP Code", "searchable": false },
@@ -117,7 +117,7 @@
           "license": "public",
           "licenseUrl": "https://www.desotocountyms.gov/205/GIS-Maps-Data",
           "status": "live",
-          "lastVerified": "2026-12-13",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         }
       ],

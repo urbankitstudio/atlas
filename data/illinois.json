@@ -101,6 +101,8 @@
           "searchFields": [
             { "name": "PIN", "label": "Property Index Number", "searchable": true },
             { "name": "BILLNAME", "label": "Billing Name (Taxpayer)", "searchable": true },
+            { "name": "BILLADDRL1", "label": "Owner Mailing Address (tax bill)", "searchable": true },
+            { "name": "PROPADDRL1", "label": "Site Address", "searchable": true },
             { "name": "PROPSTNAME", "label": "Property Street Name", "searchable": true },
             { "name": "PROPCITY", "label": "Property City", "searchable": true },
             { "name": "MUNICIPALITY", "label": "Municipality", "searchable": false }
@@ -109,7 +111,7 @@
           "license": "open-data",
           "licenseUrl": "https://videos.dupagecounty.gov/gis/Open%20Geo-Spatial%20Data%20License%201.0%20Final%202015.pdf",
           "status": "live",
-          "lastVerified": "2026-11-21",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         }
       ],
@@ -118,7 +120,7 @@
         "url": "https://www.dupagecounty.gov/government/departments/gis/",
         "email": null
       },
-      "notes": "DuPage County migrated their public GIS server from gis.dupagecounty.gov to gis.dupageco.org in 2026. The old hostname now NXDOMAINs. The ParcelsWithRealEstateCC MapServer joins the parcel polygon layer to the weekly real estate file, exposing 60+ fields including PIN, BILLNAME (taxpayer billing name), BILLSTNUM/BILLSTNAME (billing address), PROPSTNUM/PROPSTNAME/PROPCITY (property address), BILLVALUE, TAXAMOUNT, MUNICIPALITY, and taxing district fields. 337k features. The open-data portal at gisdata-dupage.opendata.arcgis.com mirrors the same data. Note on BILLNAME: this is the taxpayer of record for the current tax bill. It can differ from the legal owner when a recent sale has been deeded but the billing file has not yet been updated, or when a trust holds title but the trustee name appears as BILLNAME. For the chain-of-title legal owner, cross-reference the DuPage County Recorder's instrument search at recorder.dupageco.org. DuPage is Illinois's third-most populous county (pop. 930,000, county seat Wheaton). License: the county's Open Data site lists this service as the 'ParcelsRealEstate' dataset (ArcGIS item b47d0bd9cef14b2fbeec45bc0df50935, modified 2026-11-05), whose terms of use are the Open Geo-Spatial Data License - DuPage County 1.0 (2015), linked as licenseUrl. The license allows commercial use and requires every use to carry the county's attribution statement; the county's GIS team pointed us to the Open Data site and that license on 2026-11-16, so the pause on paid lookups held while we asked is lifted. An older ArcGIS item for the map service (f47068d8e8d54a1c8f61eae66c288406, last modified 2024-07-29) still carries a no-repackaging sentence that the 2026 item replaced with the license. CORS: the server reflects the caller's Origin (2026-11-21). Credit: Contains information licensed under the Open Geo-Spatial Data License – DuPage County.",
+      "notes": "DuPage County migrated their public GIS server from gis.dupagecounty.gov to gis.dupageco.org in 2026. The old hostname now NXDOMAINs. The ParcelsWithRealEstateCC MapServer joins the parcel polygon layer to the weekly real estate file, exposing 60+ fields including PIN, BILLNAME (taxpayer billing name), BILLADDRL1/BILLADDRL2 (the address the tax bill goes to), PROPADDRL1 (the property address in one line, filled on 335,319 of 337,346 rows, read 2026-12-26), PROPCITY, BILLVALUE, TAXAMOUNT, MUNICIPALITY, and taxing district fields. 337k features. The open-data portal at gisdata-dupage.opendata.arcgis.com mirrors the same data. Note on BILLNAME: this is the taxpayer of record for the current tax bill. It can differ from the legal owner when a recent sale has been deeded but the billing file has not yet been updated, or when a trust holds title but the trustee name appears as BILLNAME. For the chain-of-title legal owner, cross-reference the DuPage County Recorder's instrument search at recorder.dupageco.org. DuPage is Illinois's third-most populous county (pop. 930,000, county seat Wheaton). License: the county's Open Data site lists this service as the 'ParcelsRealEstate' dataset (ArcGIS item b47d0bd9cef14b2fbeec45bc0df50935, modified 2026-11-05), whose terms of use are the Open Geo-Spatial Data License - DuPage County 1.0 (2015), linked as licenseUrl. The license allows commercial use and requires every use to carry the county's attribution statement; the county's GIS team pointed us to the Open Data site and that license on 2026-11-16, so the pause on paid lookups held while we asked is lifted. An older ArcGIS item for the map service (f47068d8e8d54a1c8f61eae66c288406, last modified 2024-07-29) still carries a no-repackaging sentence that the 2026 item replaced with the license. CORS: the server reflects the caller's Origin (2026-11-21). Credit: Contains information licensed under the Open Geo-Spatial Data License – DuPage County.",
       "credit": "Contains information licensed under the Open Geo-Spatial Data License – DuPage County."
     },
     {
@@ -142,14 +144,14 @@
             { "name": "Parcel_Number", "label": "Parcel Number", "searchable": true },
             { "name": "Owner", "label": "Owner Name", "searchable": true },
             { "name": "SiteAddress", "label": "Site Address", "searchable": true },
-            { "name": "TaxBillMailedTo", "label": "Tax Bill Mailed To", "searchable": true },
-            { "name": "MailingAddress", "label": "Mailing Address", "searchable": true }
+            { "name": "MailingAddress", "label": "Mailing Address", "searchable": true },
+            { "name": "TaxBillMailedTo", "label": "Tax Bill Mailed To", "searchable": true }
           ],
           "sampleQuery": "https://services7.arcgis.com/hEXJrPwm89CLXBYe/arcgis/rest/services/DeKalbIL_Parcels/FeatureServer/0/query?where=UPPER(Owner)%20LIKE%20UPPER('%25SMITH%25')&outFields=Parcel_Number,Owner,SiteAddress&f=json&resultRecordCount=10",
           "license": "public",
           "licenseUrl": null,
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "automated"
         }
       ],
@@ -259,6 +261,7 @@
           "searchFields": [
             { "name": "PIN", "label": "Parcel Identification Number", "searchable": true },
             { "name": "taxpayer_name", "label": "Taxpayer Name", "searchable": true },
+            { "name": "taxpayer_addr_line_1", "label": "Owner Mailing Address", "searchable": true },
             { "name": "situs_addr_line_1", "label": "Situs Address", "searchable": true },
             { "name": "situs_addr_city", "label": "Situs City", "searchable": true }
           ],
@@ -266,7 +269,7 @@
           "license": "public",
           "licenseUrl": null,
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "automated"
         }
       ],
@@ -275,7 +278,7 @@
         "url": "https://www.lakecountyil.gov/636/GISMaps",
         "email": null
       },
-      "notes": "Lake County is the northernmost Illinois collar county, bordering Wisconsin (county seat Waukegan, pop. 710,000). WABParcels/MapServer is a 13-layer service; layer 12 (Tax Parcel Information) is the rich parcel polygon layer with 190+ fields covering PIN, taxpayer_name, situs address, assessment values, building characteristics, flood zone, and political boundaries. Owner-name search works via UPPER() LIKE on the taxpayer_name field. The county also exposes CCAO/TaxParcelViewer/MapServer but its layer 14 has only a Name field. WABParcels/12 is the correct layer for rich queries. Key fields beyond PIN and taxpayer_name include situs_addr_line_1, situs_addr_city, situs_zip, mail_addr_line_1, mail_city, mail_zip, property_class, tax_rate, tot_assessed_val, year_built, liv_area_sqft, zoning_district, flood_zone, and multiple political-boundary fields (congressional_district, state_rep_district, school_district, fire_district). The endpoint is at maps.lakecountyil.gov, not to be confused with Lake County Indiana or Lake County Ohio, which use separate GIS systems. On 24 rows the owner (taxpayer_name) is the county's RESTRICTED marker rather than a name, and the atlas withholds those rows."
+      "notes": "Lake County is the northernmost Illinois collar county, bordering Wisconsin (county seat Waukegan, pop. 710,000). WABParcels/MapServer is a 13-layer service; layer 12 (Tax Parcel Information) is the rich parcel polygon layer with 190+ fields covering PIN, taxpayer_name, situs address, assessment values, building characteristics, flood zone, and political boundaries. Owner-name search works via UPPER() LIKE on the taxpayer_name field. The county also exposes CCAO/TaxParcelViewer/MapServer but its layer 14 has only a Name field. WABParcels/12 is the correct layer for rich queries. Key fields beyond PIN and taxpayer_name include situs_addr_line_1, situs_addr_city, taxpayer_addr_line_1 (the owner's mailing street), taxpayer_addr_city and taxpayer_addr_zip. The endpoint is at maps.lakecountyil.gov, not to be confused with Lake County Indiana or Lake County Ohio, which use separate GIS systems. On 24 rows the owner (taxpayer_name) is the county's RESTRICTED marker rather than a name, and the atlas withholds those rows."
     },
     {
       "id": "il-winnebago",

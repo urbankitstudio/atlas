@@ -26,8 +26,8 @@
             { "name": "Owner", "label": "Owner Name", "searchable": true },
             { "name": "OwnDate", "label": "Ownership Date", "searchable": false },
             { "name": "OwnInstr", "label": "Ownership Instrument", "searchable": false },
-            { "name": "OwnAddr1", "label": "Owner Address 1", "searchable": true },
-            { "name": "OwnAddr2", "label": "Owner Address 2", "searchable": false },
+            { "name": "OwnAddr1", "label": "Owner Mailing Address 1", "searchable": true },
+            { "name": "OwnAddr2", "label": "Owner Mailing Address 2", "searchable": false },
             { "name": "OwnCity", "label": "Owner City", "searchable": false },
             { "name": "OwnState", "label": "Owner State", "searchable": false },
             { "name": "OwnZip", "label": "Owner ZIP", "searchable": false },
@@ -48,7 +48,7 @@
           "license": "public",
           "licenseUrl": "https://maps.nashville.gov/",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         }
       ],

@@ -67,7 +67,7 @@
           "corsEnabled": null,
           "searchFields": [
             { "name": "APN", "label": "Assessor Parcel Number", "searchable": true },
-            { "name": "STREET_NBR", "label": "Street Number", "searchable": true },
+            { "name": "STREET_NBR", "label": "House Number", "searchable": true },
             { "name": "STREET_NAM", "label": "Street Name", "searchable": true },
             { "name": "CITY", "label": "City", "searchable": true },
             { "name": "ZIP", "label": "ZIP Code", "searchable": false },
@@ -82,7 +82,7 @@
           "license": "public",
           "licenseUrl": "https://data-sacramentocounty.opendata.arcgis.com/",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         }
       ],

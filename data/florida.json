@@ -1118,6 +1118,16 @@
               "searchable": false
             },
             {
+              "name": "NAME_ADD4",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "FULLADDRESS",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
               "name": "LOCN",
               "label": "Location (Street Number)",
               "searchable": false
@@ -1157,7 +1167,7 @@
           "license": "public",
           "licenseUrl": "https://data-sarco.opendata.arcgis.com/",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         },
         {
@@ -1284,7 +1294,7 @@
         "url": "https://data-sarco.opendata.arcgis.com/",
         "email": null
       },
-      "notes": "Sarasota County Property Appraiser parcel dataset hosted on ArcGIS Online (Sarasota County Enterprise GIS). Fields include ACCOUNT (parcel account number), NAME1/NAME_ADD2/3/4/5 (owner name lines), LOCN (street number), LOCD/LOCS/LOCT (direction/name/type), CITY, STATE, ZIP, UNIT. Mailing address uses NAME_ADD lines. Verified 2026-05-15: SMITH returns Sarasota-area addresses (LONGBOAT KEY, SUNAPEE NH mailing). Note CITY field contains mailing city not site city. For site address the LOCN+LOCS+LOCT fields must be concatenated. Sarasota County pop. 464,000. The Florida Department of Revenue statewide cadastral layer is also registered for this county, filter with CO_NO=68, as a second endpoint, and it does publish a single PHY_ADDR1 situs column that this county's layer does not. The county layer is still queried first, because the statewide layer refuses a query carrying a small resultRecordCount and so cannot answer a billed lookup until that quirk is recorded for it."
+      "notes": "Sarasota County Property Appraiser parcel dataset hosted on ArcGIS Online (Sarasota County Enterprise GIS). Fields include ACCOUNT (parcel account number), NAME1/NAME_ADD2/3/4/5 (owner name lines), LOCN (street number), LOCD/LOCS/LOCT (direction/name/type), CITY, STATE, ZIP, UNIT. The owner's mailing street is NAME_ADD4. On a few rows that is a care-of line and the street is in NAME_ADD5. Verified 2026-05-15: SMITH returns Sarasota-area addresses (LONGBOAT KEY, SUNAPEE NH mailing). Note CITY field contains mailing city not site city. FULLADDRESS is the site address in one line, and LOCN, LOCD, LOCS and LOCT hold its parts. Sarasota County pop. 464,000. The Florida Department of Revenue statewide cadastral layer is also registered for this county, filter with CO_NO=68, as a second endpoint. The county layer is still queried first, because the statewide layer refuses a query carrying a small resultRecordCount and so cannot answer a billed lookup until that quirk is recorded for it."
     },
     {
       "id": "fl-palm-beach",
@@ -1315,6 +1325,11 @@
               "searchable": true
             },
             {
+              "name": "PADDR1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
               "name": "SITE_ADDR_STR",
               "label": "Site Address",
               "searchable": true
@@ -1335,7 +1350,7 @@
           "license": "public",
           "licenseUrl": "https://opendata2-pbcgov.opendata.arcgis.com/",
           "status": "live",
-          "lastVerified": "2026-05-30",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         }
       ],
@@ -1344,7 +1359,7 @@
         "url": "https://opendata2-pbcgov.opendata.arcgis.com/",
         "email": null
       },
-      "notes": "Palm Beach County, Florida (West Palm Beach / Boca Raton, pop. ~1.49M, 3rd most populous FL county) publishes a Property Appraiser parcels FeatureServer through the PBCGOV open-data portal. Owner search uses OWNER_NAME1 (with OWNER_NAME2 as a second owner slot); the combined site address is SITE_ADDR_STR; the parcel control number is PARID; MUNICIPALITY filters by city. Owner LIKE query confirmed live 2026-05-30. Records flagged CONFIDENTIAL under Florida public-records exemptions (s. 119.071, F.S., for law enforcement, judges, and similar protected persons) have owner/mailing data suppressed; the majority of parcels are public. The county puts a Y in the column CONFID_FLG on the confidential records (4,689 rows on 2026-12-24), so our tools hide the owner, the mailing address and the site address on them. Do the same if you query the layer yourself. Florida's statewide layer covers this county too, but it has no column that marks protected owners, so our tools don't use it here."
+      "notes": "Palm Beach County, Florida (West Palm Beach / Boca Raton, pop. ~1.49M, 3rd most populous FL county) publishes a Property Appraiser parcels FeatureServer through the PBCGOV open-data portal. Owner search uses OWNER_NAME1 (with OWNER_NAME2 as a second owner slot); the combined site address is SITE_ADDR_STR; the owner's mailing street is PADDR1, with the city, state and ZIP in PADDR3; the parcel control number is PARID; MUNICIPALITY filters by city. Owner LIKE query confirmed live 2026-05-30. Records flagged CONFIDENTIAL under Florida public-records exemptions (s. 119.071, F.S., for law enforcement, judges, and similar protected persons) have owner/mailing data suppressed; the majority of parcels are public. The county puts a Y in the column CONFID_FLG on the confidential records (4,689 rows on 2026-12-24), so our tools hide the owner, the mailing address and the site address on them. Do the same if you query the layer yourself. Florida's statewide layer covers this county too, but it has no column that marks protected owners, so our tools don't use it here."
     },
     {
       "id": "fl-pinellas",

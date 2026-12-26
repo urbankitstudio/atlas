@@ -2,7 +2,7 @@
   "stateSlug": "iowa",
   "stateName": "Iowa",
   "stateAbbrev": "IA",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "ia-johnson",
@@ -26,17 +26,22 @@
             { "name": "DeedHolder1", "label": "Deed Holder 1 (Owner)", "searchable": true },
             { "name": "DeedHolder2", "label": "Deed Holder 2", "searchable": true },
             { "name": "DeedHolder3", "label": "Deed Holder 3", "searchable": true },
+            { "name": "MailingAddress2", "label": "Owner Mailing Address", "searchable": true },
             { "name": "MailingName", "label": "Mailing Name", "searchable": true },
-            { "name": "MailingAddress1", "label": "Mailing Address", "searchable": true },
             { "name": "MailingZipCode", "label": "Mailing ZIP Code", "searchable": false },
             { "name": "ContractOwner1", "label": "Contract Owner 1", "searchable": true },
-            { "name": "CityTownship", "label": "City/Township", "searchable": false }
+            { "name": "CityTownship", "label": "City/Township", "searchable": false },
+            { "name": "HouseNumber", "label": "House Number", "searchable": true },
+            { "name": "PreDirection", "label": "Street Direction", "searchable": true, "role": "situs-directional" },
+            { "name": "Street", "label": "Street Name", "searchable": true },
+            { "name": "StreetSuffix", "label": "Street Type", "searchable": true },
+            { "name": "AptUnit", "label": "Unit Number", "searchable": true }
           ],
           "sampleQuery": "https://gis.johnsoncountyiowa.gov/arcgis/rest/services/Parcels_AddressPoints_Roads_IC/FeatureServer/2/query?where=UPPER(DeedHolder1)%20LIKE%20UPPER('%25SMITH%25')&outFields=PPN,DeedHolder1,MailingName,MailingAddress1&returnGeometry=false&f=json&resultRecordCount=10",
           "license": "public",
           "licenseUrl": "https://www.johnsoncountyiowa.gov/department-of-geographic-information-systems",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "automated"
         }
       ],
@@ -45,7 +50,7 @@
         "url": "https://www.johnsoncountyiowa.gov/department-of-geographic-information-systems",
         "email": null
       },
-      "notes": "Johnson County IA (Iowa City metro, University of Iowa, county seat Iowa City) hosts Parcels_AddressPoints_Roads_IC/FeatureServer with 3 layers; layer 2 (Parcels_Auditor_Year) is the polygon parcel layer joined to Auditor data. Fields include PPN, FeaType, Dist, Districtname, AreaSchool, CityTownShipAbbrev, SchoolAbbrev, CityTownship, School, AlternateID, MailingName, MailingAddress1/2/3, MailingZipCode, Section, Township, Range, SubDivision, Block, LegalDescription, DeedHolder1/2/3, ContractOwner1/2/3/4. Query confirmed live: UPPER(DeedHolder1) LIKE '%SMITH%' returns real results (e.g., a revocable trust in DeedHolder1, with MailingName filled). Layer 0 is Site_Addresses (address points), layer 1 is Road Centerlines. Johnson County IA (FIPS 19103) must not be confused with Johnson County KS (20091), Johnson County IN (18081), or Johnson County TX (48251). The Property Information Viewer at gis.johnsoncountyiowa.gov/piv/ provides the public map interface."
+      "notes": "Johnson County IA (Iowa City metro, University of Iowa, county seat Iowa City) hosts Parcels_AddressPoints_Roads_IC/FeatureServer with 3 layers; layer 2 (Parcels_Auditor_Year) is the polygon parcel layer joined to Auditor data. Fields include PPN, FeaType, Dist, Districtname, AreaSchool, CityTownShipAbbrev, SchoolAbbrev, CityTownship, School, AlternateID, MailingName, MailingAddress1/2/3 (the street is MailingAddress2, and MailingAddress1 is empty on almost every row), MailingZipCode, Section, Township, Range, SubDivision, Block, LegalDescription, DeedHolder1/2/3, ContractOwner1/2/3/4. The site address is in five columns: HouseNumber (filled on 61,561 of 74,442 rows, read 2026-12-26), PreDirection, Street, StreetSuffix and AptUnit, so compare all of them when you match an address. Query confirmed live: UPPER(DeedHolder1) LIKE '%SMITH%' returns real results (e.g., a revocable trust in DeedHolder1, with MailingName filled). Layer 0 is Site_Addresses (address points), layer 1 is Road Centerlines. Johnson County IA (FIPS 19103) must not be confused with Johnson County KS (20091), Johnson County IN (18081), or Johnson County TX (48251). The Property Information Viewer at gis.johnsoncountyiowa.gov/piv/ provides the public map interface."
     },
     {
       "id": "ia-pottawattamie",
@@ -287,6 +292,113 @@
         "summary": "We can't offer a lookup here because Page County's parcel search runs on a vendor's website, Beacon, which we can't connect to. Call the Page County Assessor at (712) 542-2516, or request the county and we'll tell you if we add it.",
         "checked": "2026-12-24"
       }
+    },
+    {
+      "id": "ia-woodbury",
+      "state": "IA",
+      "stateName": "Iowa",
+      "stateSlug": "iowa",
+      "county": "Woodbury",
+      "countySlug": "woodbury-county",
+      "countyFips": "19193",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services.arcgis.com/kd1jFI4TM5bZHeP8/arcgis/rest/services/Woodbury_County_IA_Parcel_Data_Feature/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Data",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "parcel",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "deedhldr_name1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "deedhldr_name2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "addr_num",
+              "label": "House Number",
+              "searchable": true
+            },
+            {
+              "name": "addr_stname",
+              "label": "Street Name",
+              "searchable": true
+            },
+            {
+              "name": "addr_unit",
+              "label": "Unit",
+              "searchable": false
+            },
+            {
+              "name": "addr_city",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "deedhldr_addr1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "deedhldr_city",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "deedhldr_state",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "deedhldr_zip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "land_acres",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "sale_price",
+              "label": "Sale Price",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services.arcgis.com/kd1jFI4TM5bZHeP8/arcgis/rest/services/Woodbury_County_IA_Parcel_Data_Feature/FeatureServer/0/query?where=UPPER(deedhldr_name1)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,deedhldr_name1,addr_num,addr_stname,deedhldr_addr1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=e0c2830cf2a74fd39d3875434d756fb4",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Woodbury County GIS office (WCICC-IT)",
+        "url": null,
+        "email": null,
+        "phone": "(712) 279-6483"
+      },
+      "notes": "Woodbury County, Iowa (FIPS 19193). Published by Woodbury County's IT and GIS office (WCICC-IT) on ArcGIS Online, in the layer 'Parcel Data'. On 2026-12-26 the layer had 55,596 rows, with the owner (column 'deedhldr_name1') on 54,962 (99%), the owner's mailing address (column 'deedhldr_addr1') on 54,933 (99%) and a property address on 41,781 (75%). 41,345 of the addresses have a house number, and the others give only the street. The house number and the street name are in separate columns ('addr_num' and 'addr_stname'), so compare both. The parcel number is in the column 'PIN' and has 12 digits. The newest sale in the layer is dated 2026-02-17. As a test, an owner search for SMITH matched 300 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the layer's page says \"Public use allowed\". We found no restriction on using the data. Check a result with the Woodbury County GIS office (WCICC-IT) before you rely on it.",
+      "addedAt": "2026-12-26"
     }
   ]
 }

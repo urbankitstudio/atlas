@@ -2,7 +2,7 @@
   "stateSlug": "colorado",
   "stateName": "Colorado",
   "stateAbbrev": "CO",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "co-denver",
@@ -164,7 +164,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'El Paso'"
         }
@@ -174,7 +174,7 @@
         "url": "https://gis.colorado.gov/",
         "email": null
       },
-      "notes": "El Paso County (Colorado Springs metro, pop. 730,000, county seat Colorado Springs) is the second-most populous Colorado county and home to Fort Carson, Peterson Space Force Base, and Schriever Space Force Base. Like all Colorado counties, it uses the Colorado Governor's OIT statewide composite endpoint, query by countyName='El Paso' or countyFips='041' (the statewide layer uses the 3-digit county FIPS, not the full 5-digit '08041'). Owner query confirmed live with real Colorado Springs results. The composite layer exposes parcel_id, owner/owner2, ownerAdd/ownAddCty/ownAddStt/ownAddZip, situsAdd/sitAddCty/sitAddZip, legalDesc, landSqft/landAcres, zoningCode/zoningDesc, landUseCde/landUseDsc, saleDate, salePrice, apprValTot, asedValTot, and dateReceived (currency indicator for when each county's data was loaded). The El Paso County Assessor at assessor.elpasoco.com handles formal reassessment disputes. Colorado assesses on a biennial cycle, unlike Illinois or California, which use triennial or annual schedules. Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the attribution statement the State's service copyright text names as sufficient).",
+      "notes": "El Paso County (Colorado Springs metro, pop. 730,000, county seat Colorado Springs) is the second-most populous Colorado county and home to Fort Carson, Peterson Space Force Base, and Schriever Space Force Base. Like all Colorado counties, it uses the Colorado Governor's OIT statewide composite endpoint, query by countyName='El Paso' or countyFips='041' (the statewide layer uses the 3-digit county FIPS, not the full 5-digit '08041'). For El Paso County the owner, the owner's address and the site address are empty on all 277,007 rows (read 2026-12-26), so this layer can confirm a parcel number but not an owner. The composite layer exposes parcel_id, owner/owner2, ownerAdd/ownAddCty/ownAddStt/ownAddZip, situsAdd/sitAddCty/sitAddZip, legalDesc, landSqft/landAcres, zoningCode/zoningDesc, landUseCde/landUseDsc, saleDate, salePrice, apprValTot, asedValTot, and dateReceived (currency indicator for when each county's data was loaded). The El Paso County Assessor at assessor.elpasoco.com handles formal reassessment disputes. Colorado assesses on a biennial cycle, unlike Illinois or California, which use triennial or annual schedules. Credit: State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel (the attribution statement the State's service copyright text names as sufficient).",
       "credit": "State of Colorado Public parcels were accessed on 2026-10-17 from https://gis.colorado.gov/public/rest/services/Address_and_Parcel",
       "capabilityOverrides": {
         "owner_name": {
@@ -263,7 +263,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -291,7 +291,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Jefferson'"
         }
@@ -364,7 +364,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -392,7 +392,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-10-10",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Arapahoe'"
         }
@@ -466,7 +466,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -494,7 +494,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-10-10",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Adams'"
         }
@@ -568,7 +568,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -596,7 +596,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-10-10",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Douglas'"
         }
@@ -670,7 +670,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -698,7 +698,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-10-10",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Larimer'"
         }
@@ -772,7 +772,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -800,7 +800,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-10-10",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Boulder'"
         }
@@ -874,7 +874,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -902,7 +902,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-10-10",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Weld'"
         }
@@ -976,7 +976,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -1004,7 +1004,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-10-10",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Mesa'"
         }
@@ -1078,7 +1078,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -1106,7 +1106,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-10-10",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Park'"
         }
@@ -1169,7 +1169,7 @@
             { "name": "sitAddZip", "label": "Situs ZIP", "searchable": false },
             { "name": "owner", "label": "Owner Name", "searchable": true },
             { "name": "owner2", "label": "Owner Name 2", "searchable": true },
-            { "name": "ownerAdd", "label": "Owner Address", "searchable": false },
+            { "name": "ownerAdd", "label": "Owner Mailing Address", "searchable": false },
             { "name": "legalDesc", "label": "Legal Description", "searchable": false },
             { "name": "saleDate", "label": "Sale Date", "searchable": false },
             { "name": "salePrice", "label": "Sale Price", "searchable": false },
@@ -1179,7 +1179,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-13",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Morgan'"
         }
@@ -1261,7 +1261,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -1289,7 +1289,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Archuleta'"
         }
@@ -1359,7 +1359,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -1387,7 +1387,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Broomfield'"
         }
@@ -1457,7 +1457,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -1470,7 +1470,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Clear Creek'"
         }
@@ -1535,7 +1535,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -1553,7 +1553,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Dolores'"
         }
@@ -1628,7 +1628,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -1656,7 +1656,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Garfield'"
         }
@@ -1731,7 +1731,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -1759,7 +1759,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Gilpin'"
         }
@@ -1829,7 +1829,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -1842,7 +1842,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Grand'"
         }
@@ -1912,7 +1912,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -1925,7 +1925,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Gunnison'"
         }
@@ -2000,7 +2000,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -2023,7 +2023,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Lake'"
         }
@@ -2098,7 +2098,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -2126,7 +2126,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'La Plata'"
         }
@@ -2201,7 +2201,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -2219,7 +2219,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Logan'"
         }
@@ -2289,7 +2289,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             }
           ],
@@ -2297,7 +2297,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Ouray'"
         }
@@ -2362,7 +2362,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -2390,7 +2390,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Pitkin'"
         }
@@ -2465,7 +2465,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -2488,7 +2488,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Rio Blanco'"
         }
@@ -2558,7 +2558,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -2586,7 +2586,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Rio Grande'"
         }
@@ -2651,7 +2651,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -2679,7 +2679,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Routt'"
         }
@@ -2754,7 +2754,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -2782,7 +2782,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'San Juan'"
         }
@@ -2852,7 +2852,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -2865,7 +2865,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'San Miguel'"
         }
@@ -3018,7 +3018,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             },
             {
@@ -3036,7 +3036,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Teller'"
         }
@@ -3106,7 +3106,7 @@
             },
             {
               "name": "ownerAdd",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": false
             }
           ],
@@ -3114,7 +3114,7 @@
           "license": "public",
           "licenseUrl": "https://gis.colorado.gov/",
           "status": "live",
-          "lastVerified": "2026-12-24",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "countyName = 'Yuma'"
         }
@@ -3369,6 +3369,98 @@
       },
       "notes": "Montrose County, Colorado (FIPS 08085). Published by the county on mcmap.montrosecounty.net, in the layer 'Parcel Line'. On 2026-12-24 the layer had 29,216 rows, with the owner (column 'name') on 24,750 (85%), the owner's mailing address on 24,656 (84%) and a site address that starts with a house number on 20,018 (69%). Most site addresses have more than one space between the house number and the street, so search for a whole address with a wildcard after the first space, for example LIKE '123 %MAIN%'. The parcel number is in the column 'accountno'. 24,885 rows have a parcel number, but only 23,237 of the numbers are different, so one parcel can be on several rows. The layer gives no date, so we can't tell how old its rows are. As a test, an owner search for SMITH matched 153 rows. The server returns at most 100 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Montrose County Assessor before you rely on it.",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "co-las-animas",
+      "state": "CO",
+      "stateName": "Colorado",
+      "stateSlug": "colorado",
+      "county": "Las Animas",
+      "countySlug": "las-animas-county",
+      "countyFips": "08071",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services7.arcgis.com/NWWOCaXnjdetEWUz/arcgis/rest/services/LasAnimasParcels/FeatureServer/2",
+          "serviceType": "FeatureServer",
+          "layerIndex": 2,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ParcelNo",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "ACCOUNTNO",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "NAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SitusWhole",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "LOCCITY",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "ZIPCODES",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "ADDRESS1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPCODEM",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "ACRES",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services7.arcgis.com/NWWOCaXnjdetEWUz/arcgis/rest/services/LasAnimasParcels/FeatureServer/2/query?where=UPPER(NAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=ParcelNo,NAME,SitusWhole,ADDRESS1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://experience.arcgis.com/experience/cf1940162b1e48898667f5c071e34b71",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Las Animas County Assessor",
+        "url": "https://lasanimascounty.colorado.gov/assessor",
+        "email": null,
+        "phone": "(719) 846-2295"
+      },
+      "notes": "Las Animas County, Colorado (FIPS 08071). Published by the county on ArcGIS Online, in the layer 'Parcels'. On 2026-12-26 the layer had 18,166 rows, with the owner (column 'NAME') on 16,935 (93%), the owner's mailing address (column 'ADDRESS1') on 16,843 (93%) and a property address (column 'SitusWhole') on 9,803 (54%). 9,408 of the addresses start with a house number, and the others don't. The parcel number is in the column 'ParcelNo' and has 8 digits. 17,768 rows have a parcel number, but only 16,075 of the numbers are different, so one parcel can be on several rows. ArcGIS shows that the layer was last edited on 2026-12-08. As a test, an owner search for SMITH matched 121 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county doesn't guarantee that the data is accurate, complete or up to date, and says that you shouldn't rely on it for any reason. We found no other restriction on using the data. Confirm every result with the Las Animas County Assessor.",
+      "addedAt": "2026-12-26"
     }
   ]
 }

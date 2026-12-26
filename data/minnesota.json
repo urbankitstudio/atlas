@@ -2,7 +2,7 @@
   "stateSlug": "minnesota",
   "stateName": "Minnesota",
   "stateAbbrev": "MN",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "mn-ramsey",
@@ -15,10 +15,10 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://maps.co.ramsey.mn.us/arcgis/rest/services/ParcelData/AttributedData/MapServer/0",
+          "url": "https://maps.co.ramsey.mn.us/arcgis/rest/services/OpenData/OpenData/MapServer/12",
           "serviceType": "MapServer",
-          "layerIndex": 0,
-          "layerName": "Parcels MultiUse",
+          "layerIndex": 12,
+          "layerName": "Parcels",
           "supportsQuery": true,
           "corsEnabled": null,
           "searchFields": [
@@ -48,6 +48,11 @@
               "searchable": true
             },
             {
+              "name": "OwnerAddress1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
               "name": "SiteAddress",
               "label": "Site Address",
               "searchable": true
@@ -73,11 +78,11 @@
               "searchable": false
             }
           ],
-          "sampleQuery": "https://maps.co.ramsey.mn.us/arcgis/rest/services/ParcelData/AttributedData/MapServer/0/query?where=UPPER(OwnerName)%20LIKE%20UPPER('%25SMITH%25')&outFields=ParcelID,OwnerName,SiteAddress,SiteCityName&returnGeometry=false&f=json&resultRecordCount=10",
+          "sampleQuery": "https://maps.co.ramsey.mn.us/arcgis/rest/services/OpenData/OpenData/MapServer/12/query?where=UPPER(OwnerName)%20LIKE%20UPPER('%25SMITH%25')&outFields=ParcelID,OwnerName,SiteAddress,SiteCityName&returnGeometry=false&f=json&resultRecordCount=10",
           "license": "public",
-          "licenseUrl": "https://www.ramseycounty.us/residents/property/property-information",
+          "licenseUrl": "https://opendata.ramseycounty.us/",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "automated"
         }
       ],
@@ -86,7 +91,7 @@
         "url": "https://maps.co.ramsey.mn.us/MapRamsey/",
         "email": null
       },
-      "notes": "Ramsey County (St. Paul metro, county seat St. Paul) hosts one of the richest public parcel REST layers in Minnesota. ParcelData/AttributedData/MapServer/0 (Parcels MultiUse) exposes 90+ fields including OwnerName/OwnerName1/OwnerName2/OwnerLastName, OwnerAddress1/2, OwnerCityStateZIP, TaxName1/2, TaxAddress1/2, TaxCityStateZIP, HomesteadName1/2, SiteAddress, SiteCityName, SiteZIP, EMV Land/Building/Total, TotalTax, LandUseCodeDescription, DwellingType, LivingAreaSquareFeet, YearBuilt, GarageYN, LastSaleDate, SalePrice, ParcelAcresDeed, SchoolDistrictName, WatershedDistrictNameTax. maxRecordCount is 1000. Query confirmed live: UPPER(OwnerName) LIKE '%SMITH%' returns real results in Saint Paul. Ramsey County is adjacent to Hennepin to the west and contains the state capital."
+      "notes": "Ramsey County (St. Paul metro, county seat St. Paul, the state capital) publishes one of the richest public parcel layers in Minnesota. We read the numbers here on 2026-12-26. Since then this record uses layer 12 of the county's OpenData service, which holds all 167,853 parcels. The layer we listed before, ParcelData/AttributedData layer 0, now has only 1,208. The column names are the same in both. OwnerName and OwnerAddress1 (the owner's mailing street, with OwnerCityStateZIP) are filled on 167,785 rows, and SiteAddress on 167,783. TaxYear is 2027 and the market values are for 2026. Other columns include TaxName1/2, TaxAddress1/2, SiteCityName, SiteZIP, TotalTax, LandUseCodeDescription, DwellingType, LivingAreaSquareFeet, YearBuilt, LastSaleDate, SalePrice, ParcelAcresDeed and SchoolDistrictName. One query returns at most 1,000 rows. The county gives the data without a warranty. Ramsey County is next to Hennepin County, to its east."
     },
     {
       "id": "mn-hennepin",
@@ -6341,6 +6346,94 @@
       },
       "notes": "Beltrami County, Minnesota (FIPS 27007). Published by the county on arcgis.co.beltrami.mn.us, in the layer 'Tax Parcels'. On 2026-12-24 the layer had 41,632 rows, with the owner (column 'OWNERNAME1') on 36,533 (88%), the owner's mailing address on 31,520 (76%) and a site address that starts with a house number on 19,332 (46%). The parcel number (column 'PIN') is 9 digits long. 41,632 rows have a parcel number, but only 36,570 of the numbers are different, so one parcel can be on several rows. 2,185 rows have a sale from 2026. As a test, an owner search for SMITH matched 189 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Beltrami County Assessor before you rely on it.",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "mn-meeker",
+      "state": "MN",
+      "stateName": "Minnesota",
+      "stateSlug": "minnesota",
+      "county": "Meeker",
+      "countySlug": "meeker-county",
+      "countyFips": "27093",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services2.arcgis.com/pHb2Lre5eSy5plfE/arcgis/rest/services/Parcels_hub/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels_hub",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "NAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "HOUSENUM",
+              "label": "House Number",
+              "searchable": true
+            },
+            {
+              "name": "STREET",
+              "label": "Street Name",
+              "searchable": true
+            },
+            {
+              "name": "DIRECTION",
+              "label": "Street Direction",
+              "searchable": false,
+              "role": "situs-directional"
+            },
+            {
+              "name": "MAILING",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "DEED_AC",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services2.arcgis.com/pHb2Lre5eSy5plfE/arcgis/rest/services/Parcels_hub/FeatureServer/0/query?where=UPPER(NAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=PID,NAME,HOUSENUM,STREET,MAILING&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.meekercountymn.gov/539/GIS",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Meeker County GIS office",
+        "url": "https://www.meekercountymn.gov/539/GIS",
+        "email": null,
+        "phone": "(320) 693-5718"
+      },
+      "notes": "Meeker County, Minnesota (FIPS 27093). Published by the county on ArcGIS Online, in the layer 'Parcels_hub'. On 2026-12-26 the layer had 18,405 rows, with the owner (column 'NAME') on 17,607 (96%), the owner's mailing address (column 'MAILING') on 17,569 (95%) and a property address on 12,454 (68%). 12,266 of the addresses have a house number, and the others give only the street. The house number, the direction and the street name are in separate columns ('HOUSENUM', 'DIRECTION' and 'STREET'), so compare all three. The parcel number (column 'PID') has the form 99-9999999, where each 9 stands for a digit. 18,405 rows have a parcel number, but only 17,616 of the numbers are different, so one parcel can be on several rows. ArcGIS shows that the layer was last edited on 2026-10-20. As a test, an owner search for SMITH matched 139 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is provided as is, without a warranty of any kind. We found no other restriction on using the data. Check a result with the Meeker County GIS office before you rely on it.",
+      "addedAt": "2026-12-26"
     }
   ]
 }

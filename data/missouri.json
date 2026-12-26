@@ -51,7 +51,7 @@
             { "name": "LOCATOR", "label": "Parcel Locator Number", "searchable": true },
             { "name": "PARENT_LOC", "label": "Parent Locator", "searchable": true },
             { "name": "OWNER_NAME", "label": "Owner Name", "searchable": true },
-            { "name": "OWN_ADD", "label": "Owner Address", "searchable": true },
+            { "name": "OWN_ADD", "label": "Owner Mailing Address", "searchable": true },
             { "name": "OWN_CITY", "label": "Owner City", "searchable": true },
             { "name": "OWN_STATE", "label": "Owner State", "searchable": true },
             { "name": "OWN_ZIP", "label": "Owner ZIP", "searchable": false },
@@ -63,7 +63,7 @@
           "license": "public",
           "licenseUrl": "https://gis.stlouiscountymo.gov/datasets/fd4893ca99244279adb2ffa206e09ec7_0",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "automated"
         }
       ],
@@ -72,7 +72,7 @@
         "url": "https://gis.stlouiscountymo.gov/",
         "email": null
       },
-      "notes": "St. Louis County MO (St. Louis metro west/south, county seat Clayton, not the independent City of St. Louis) provides AGS_Parcels/MapServer/0 with 30+ fields: LOCATOR (parcel ID), PARENT_LOC, TAXYR, OWNER_NAME, PROP_ADRNUM, PROP_ADD, PROP_ZIP, OWN_ADD, OWN_CITY, OWN_STATE, OWN_ZIP, SCHSUB (school subdivision), MUNYCODE (municipality code), TAXCODE, ASSTIMPVAL, TOTASSMT, APPLANDVAL, APPIMPVAL, TOTAPVAL, PROPCLASS, LUC, LANDUSE2, LUCODE, TENURE, BLDGNAME, TWPNAME. Query confirmed live: UPPER(OWNER_NAME) LIKE '%SMITH%' returns real results. St. Louis County MO (FIPS 29189) is a separate entity from the City of St. Louis (FIPS 29510, an independent city not part of any county). The GeoData portal at data-stlcogis.opendata.arcgis.com provides open data downloads and GeoServices API links. The maps.stlouisco.com server is the live REST host."
+      "notes": "St. Louis County MO (St. Louis metro west/south, county seat Clayton, not the independent City of St. Louis) provides AGS_Parcels/MapServer/0 with 30+ fields: LOCATOR (parcel ID), PARENT_LOC, TAXYR, OWNER_NAME, PROP_ADRNUM, PROP_ADD, PROP_ZIP, OWN_ADD, OWN_CITY, OWN_STATE, OWN_ZIP, SCHSUB (school subdivision), MUNYCODE (municipality code), TAXCODE, ASSTIMPVAL, TOTASSMT, APPLANDVAL, APPIMPVAL, TOTAPVAL, PROPCLASS, LUC, LANDUSE2, LUCODE, TENURE, BLDGNAME, TWPNAME. Query confirmed live: UPPER(OWNER_NAME) LIKE '%SMITH%' returns real results. St. Louis County MO (FIPS 29189) is a separate entity from the City of St. Louis (FIPS 29510, an independent city not part of any county). The GeoData portal at data-stlcogis.opendata.arcgis.com provides open data downloads and GeoServices API links. The maps.stlouisco.com server is the live REST host. On 5,032 rows OWNER_NAME says ASSESSOR INFORMATION WITHHELD, because the county hides that owner (read 2026-12-26). Our tools hide the addresses on those rows too."
     },
     {
       "id": "mo-st-louis-city",

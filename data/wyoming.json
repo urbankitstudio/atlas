@@ -26,7 +26,7 @@
             { "name": "accountno", "label": "Account Number", "searchable": true },
             { "name": "owner_name1", "label": "Owner Name 1", "searchable": true },
             { "name": "owner_name2", "label": "Owner Name 2", "searchable": false },
-            { "name": "owner_address", "label": "Owner Address", "searchable": false },
+            { "name": "owner_address", "label": "Owner Mailing Address", "searchable": false },
             { "name": "owner_town", "label": "Owner Town", "searchable": false },
             { "name": "owner_state", "label": "Owner State", "searchable": false },
             { "name": "owner_zip", "label": "Owner ZIP", "searchable": false },
@@ -43,7 +43,7 @@
           "license": "public",
           "licenseUrl": "https://maps.laramiecounty.com/",
           "status": "live",
-          "lastVerified": "2026-06-20",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "automated"
         }
       ],
@@ -52,7 +52,19 @@
         "url": "https://www.laramiecounty.com/171/GIS",
         "email": null
       },
-      "notes": "Laramie County WY (Cheyenne; county seat Cheyenne; state capital; FIPS 56021; most populous county in WY, pop. 100,000) provides parcel data via maps.laramiecounty.com. The Planning/SmartGovParcels/MapServer layer at layerIndex=1 (not layer 0) exposes 20 fields: objectid, statepidn (14-digit state parcel ID, e.g., '12600210000200'), accountno, fema_zone, trsec, site_address1/2, site_town, site_state, site_zip, owner_name1, owner_name2, owner_address, owner_town, owner_state, owner_zip, latitude, and shape fields. Critical: use layerIndex=1 (the /1 suffix). Layer 0 is a different geometry layer. Owner search via UPPER(owner_name1) LIKE works well. Verified 2026-06-20: SMITH query returns Cheyenne-area rows (e.g., one in Pine Bluffs). Laramie County WY (FIPS 56021) must not be confused with the City of Laramie (Albany County WY). The county seat is Cheyenne, not Laramie city."
+      "partialCoverage": {
+        "covers": [
+          "Albin",
+          "Unincorporated Laramie County"
+        ],
+        "notCovered": [
+          "Cheyenne",
+          "Pine Bluffs",
+          "Burns"
+        ],
+        "checked": "2026-12-26"
+      },
+      "notes": "Partial coverage: this record answers for Albin and Unincorporated Laramie County only. Not covered: Cheyenne, Pine Bluffs and Burns. This layer has 16,692 parcels, while the county has 45,921 (read 2026-12-26). For a property in one of those three towns, ask the Laramie County Assessor. Laramie County WY (Cheyenne; county seat Cheyenne; state capital; FIPS 56021; most populous county in WY, pop. 100,000) provides parcel data via maps.laramiecounty.com. The Planning/SmartGovParcels/MapServer layer at layerIndex=1 (not layer 0) exposes 20 fields: objectid, statepidn (14-digit state parcel ID, e.g., '12600210000200'), accountno, fema_zone, trsec, site_address1/2, site_town, site_state, site_zip, owner_name1, owner_name2, owner_address, owner_town, owner_state, owner_zip, latitude, and shape fields. Critical: use layerIndex=1 (the /1 suffix). Layer 0 is a different geometry layer. Owner search via UPPER(owner_name1) LIKE works well. Laramie County WY (FIPS 56021) must not be confused with the City of Laramie (Albany County WY). The county seat is Cheyenne, not Laramie city."
     },
     {
       "id": "wy-albany",

@@ -1,5 +1,104 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.40 (2026-12-26)
+
+Twenty-one more counties have an endpoint, each on a public layer with the owner and the property address that we checked
+this month. Six of them (Ketchikan Gateway, Noble, Putnam, Crook, Botetourt and Grayson) had only older layers before,
+which were years out of date or held no owner names. `totals` now show 1099 counties (was 1078), 1083 endpoints (was 1062) and 984 counties with an endpoint (was 963).
+No type, function or existing record changed.
+
+- **The new counties**:
+  - Alaska: Ketchikan Gateway Borough (`ak-ketchikan-gateway`) and Kodiak Island Borough (`ak-kodiak-island`)
+  - Arizona: Coconino (`az-coconino`)
+  - Colorado: Las Animas (`co-las-animas`)
+  - Delaware: Kent (`de-kent`)
+  - Georgia: Jackson (`ga-jackson`)
+  - Iowa: Woodbury (`ia-woodbury`)
+  - Minnesota: Meeker (`mn-meeker`)
+  - Nevada: Pershing (`nv-pershing`)
+  - Ohio: Ashtabula (`oh-ashtabula`), Auglaize (`oh-auglaize`), Jackson (`oh-jackson`), Knox (`oh-knox`), Lawrence
+    (`oh-lawrence`), Noble (`oh-noble`) and Putnam (`oh-putnam`)
+  - Oregon: Crook (`or-crook`)
+  - Virginia: Botetourt (`va-botetourt`), Grayson (`va-grayson`), Warren (`va-warren`) and the city of Winchester
+    (`va-winchester`)
+- **House number and street in separate columns**: in Ketchikan Gateway, Kodiak Island, Jackson GA, Woodbury, Meeker,
+  Auglaize and Grayson, compare both when you match an address. Three of them use a third column too: Kodiak and Meeker
+  for the direction, such as N or SW, and Ketchikan for the street type, such as AVE or ST.
+- **Street first, house number last**: Noble writes the street name first and then the house number with leading zeros,
+  so 123 is `00123`, or `OH00123` on about a quarter of the rows. Our address searches can't read that yet. The paid
+  lookup usually finds nothing there and doesn't charge. On a numbered street such as 5TH AVE it can mistake the 5 for
+  the house number, and then it returns the wrong parcel and charges for it. Check the address in the answer, or search
+  by owner or parcel number.
+- **Town and ZIP code in the address**: Jackson OH writes the whole line in one column, with the town, state and ZIP
+  code. Knox and Lawrence do that on some rows.
+- **Few street addresses**: in Pershing, about 40% of the rows have an address with a house number. Most of the others
+  give a township, range and section.
+- **No mailing address**: the layers of Ashtabula, Auglaize, Lawrence and Noble have no column for it.
+- **Several rows for one parcel**: Kodiak Island, Las Animas, Meeker, Jackson OH, Lawrence, Putnam and Warren can list a
+  parcel number more than once, so expect repeats in a list.
+- **How old the data is**: the Crook layer gives no date. Each of the other twenty has a sale, a transfer, a survey, an
+  edit or an assessment year from 2026. Kodiak's assessed values are from the 2025 roll.
+- **Credit**: Winchester's layer is licensed under CC BY 4.0, so show the record's `credit` with its results.
+- **No direct browser calls**: the servers of Auglaize and Putnam refuse requests from web pages on other sites, so call
+  them from a server.
+
+## 0.9.39 (2026-12-26)
+
+We checked the columns of our live layers again and corrected 77 records. Five counties have a new layer URL, three
+records now say which part of their county they leave out, and many more tell you which column holds the property
+address or the owner's mailing address. The numbers of counties and endpoints in `totals` are the same as in 0.9.38, and
+no type or function changed.
+
+- **Five new URLs.** Replace the old URL if you have saved it. All five new layers are on public servers and need no
+  key. We read the row counts on 2026-12-26.
+  - Tarrant TX (`tx-tarrant`, Fort Worth): the old layer has only 110 parcels left. The new one has 758,632, with the
+    2026 appraisal. The parcel number is now `ACCOUNT`, because several accounts can share one `TAXPIN`. `ZIPCODE`, the
+    property's ZIP, is empty in the new layer, so the record doesn't list it anymore. `OWNER_ZIP` is new and belongs to the
+    owner's mailing address. The other names are the same.
+  - Lucas OH (`oh-lucas`, Toledo): 1,402 parcels before and 202,333 now. The columns are the same, but their names are
+    in capital letters now.
+  - Ramsey MN (`mn-ramsey`, St. Paul): 1,208 parcels before and 167,853 now, with the same column names.
+  - Dallas TX (`tx-dallas`): the owners in the old layer were from 2019. The new one has the certified roll of 2026.
+    Like the old one, it covers only the City of Dallas and about one mile around it. The parcel number is still
+    `ACCT`. `ST_TYPE`, `BUSNAME` and `TAXPANAME2` are gone from the record, and `UNITID` (unit) and `TAXPAADD2` (the
+    owner's mailing street) are new.
+  - Shelby AL (`al-shelby`): tax year 2025 in place of 2022. The parcel number is now `PROPERTY_NUM`. The old column,
+    `Parcel_Num`, holds only the last part of the number, so many parcels share the same value. The other names are the
+    same.
+- **Three layers leave out part of the county.** Besides Dallas TX, these are Minnehaha SD (`sd-minnehaha`), which has
+  no parcels in Sioux Falls, and Laramie WY (`wy-laramie`), which has none in Cheyenne, Pine Bluffs or Burns. All three
+  now carry `partialCoverage`, so check it before you tell someone that a property isn't there.
+- **Property address** (9 records): these records now list the columns that hold it. Sarasota FL, DuPage IL and
+  Williamson TX have it in one column. Sacramento CA, Marion IN, Johnson IA, Dallas and Harris TX, and Prince William
+  VA split it into a house number and a street name, so compare both. In Harris and Johnson the direction has a column
+  of its own with `role: "situs-directional"`. Our paid address lookup needs these columns, so until now it couldn't
+  find any address in these nine counties.
+- **Owner's mailing address** (55 records): these records now list its column with a label that says so. Before, the
+  column was missing or its label didn't say that it was a mailing address. 30 of them are the Colorado counties on the
+  state's layer (`ownerAdd`). The others are Shelby AL; Palm Beach and Sarasota FL; DuPage and Lake IL; East Baton
+  Rouge LA; Ramsey MN; DeSoto MS; St. Louis County MO; Douglas NE; Monroe NY; Cass ND; Franklin OH; Lane, Marion and
+  Multnomah OR; Minnehaha SD; Davidson TN; Collin and Denton TX; Prince William VA; Brown, Milwaukee and Waukesha WI;
+  and Laramie WY.
+- **A name where the address should be**: in Johnson IA, DeKalb IL, and Cuyahoga and Stark OH, the first mailing column
+  in the record held a name, so our tools returned that name as the mailing address. The street now comes first.
+- **Mailing address in the second column**: in Dougherty GA, Douglas NE, Malheur OR, and Bexar, Collin, Dallas and
+  Denton TX, the street is usually in the second address column, and the first is empty or holds a second name or a
+  care-of line. The first column now has `role: "mailing-fallback"`, so read it only when the second one is empty. In
+  Effingham GA it is the other way round, and `address2` has the role.
+- **Parcel number**: the labels in Denton and Fort Bend TX, Waukesha WI and the five boroughs of New York City now say
+  which column is the parcel number.
+- **Empty columns**: Shelby AL's property address column is empty on every row, and `capabilityOverrides` now says so.
+  In El Paso CO the owner and both addresses are empty on all 277,007 rows of the state's layer, so that record can
+  only confirm a parcel number.
+- **Notices in place of an owner**: some counties hide an owner's name and write a notice there. If you query the
+  layers yourself, hide the addresses on those rows too, as our tools do. The notices we found on 2026-12-26 are
+  ASSESSOR INFORMATION WITHHELD (St. Louis County MO), WITHHELD AT REQUEST OF OWNER (Prince William VA), NOT PUBLIC
+  RECORD (Mahoning OH), Private Owner (Hamilton TN), NAMES WITHHELD (Alexandria VA), Non-Disclosed Owner Name
+  (York ME), private owners (Milwaukee WI), PRIVATE NAME AND PRIVATE NAME (Waukesha WI), SEALED OWNER (Montgomery PA) and
+  PROTECTED PER FLORIDA STATUTE 119 (Manatee FL). Stark OH writes its notice twice in one cell, without a space between
+  them: "Name withheld by request.Name withheld by request." In Los Alamos NM, Yakutat AK and Racine WI, an owner cell
+  that says only PRIVATE means the same.
+
 ## 0.9.38 (2026-12-26)
 
 Hamilton County, Ohio (`oh-hamilton`), which includes Cincinnati, has a new layer URL, and its record now includes the

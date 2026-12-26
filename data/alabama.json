@@ -15,18 +15,18 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://maps.shelbyal.com/gisserver/rest/services/LegacyServices/Cadastral_2022/MapServer/91",
+          "url": "https://maps.shelbyal.com/gisserver/rest/services/LegacyServices/Cadastral_2025/MapServer/91",
           "serviceType": "MapServer",
           "layerIndex": 91,
           "layerName": "Parcels",
           "supportsQuery": true,
           "corsEnabled": null,
           "searchFields": [
-            { "name": "Parcel_Num", "label": "Parcel Number", "searchable": true },
+            { "name": "PROPERTY_NUM", "label": "Parcel Number", "searchable": true },
             { "name": "NAM1", "label": "Owner Name 1", "searchable": true },
             { "name": "NAM2", "label": "Owner Name 2", "searchable": false },
-            { "name": "ADR1", "label": "Owner Address Line 1", "searchable": false },
-            { "name": "ADR2", "label": "Owner Address Line 2", "searchable": false },
+            { "name": "ADR1", "label": "Owner Mailing Address Line 1", "searchable": false },
+            { "name": "ADR2", "label": "Owner Mailing Address Line 2", "searchable": false },
             { "name": "CITY", "label": "Owner City", "searchable": false },
             { "name": "STATE", "label": "Owner State", "searchable": false },
             { "name": "ZIP", "label": "Owner ZIP", "searchable": false },
@@ -36,11 +36,11 @@
             { "name": "ACRES", "label": "Acres", "searchable": false },
             { "name": "PROP_CLASS", "label": "Property Class", "searchable": false }
           ],
-          "sampleQuery": "https://maps.shelbyal.com/gisserver/rest/services/LegacyServices/Cadastral_2022/MapServer/91/query?where=UPPER(NAM1)+LIKE+UPPER('%25SMITH%25')&outFields=Parcel_Num,NAM1,NAM2,ADR1,CITY,PROP_ADR,Subd_Name&returnGeometry=false&f=json&resultRecordCount=10",
+          "sampleQuery": "https://maps.shelbyal.com/gisserver/rest/services/LegacyServices/Cadastral_2025/MapServer/91/query?where=UPPER(NAM1)%20LIKE%20UPPER('%25SMITH%25')&outFields=PROPERTY_NUM,NAM1,NAM2,ADR1,CITY,Subd_Name&returnGeometry=false&f=json&resultRecordCount=10",
           "license": "public",
           "licenseUrl": "https://maps.shelbyal.com/",
           "status": "live",
-          "lastVerified": "2026-06-20",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "automated"
         }
       ],
@@ -49,7 +49,17 @@
         "url": "https://maps.shelbyal.com/",
         "email": null
       },
-      "notes": "Shelby County AL (Birmingham south suburbs, Hoover, Alabaster, Helena, Pelham, Calera; county seat Columbiana; FIPS 01117; fastest-growing county in AL) uses MapServer layer 91 (layerIndex=91) in the Cadastral_2022 service at maps.shelbyal.com. The layer has 160+ fields including Parcel_Num, NAM1, NAM2 (owner names), ADR1/ADR2, CITY, STATE, ZIP, ZIP4 (owner mailing address), PROP_ADR (property address), Subd_Name, Zoning, ACRES, SQUARE_FEET, PROP_CLASS, DIST, SCH_DIST, LN_VL1/LN_VL2, CUR_USE_VL, various CIMP/IMP improvement codes and values, tax sale fields, and audit timestamps. Owner search via UPPER(NAM1) LIKE on NAM1 works. Verified 2026-06-20: SMITH returns Shelby County addresses. Note: layerIndex 91 is non-standard. Must specify /91 in the URL. Do not confuse with Shelby County TN (Memphis, FIPS 47157) already in the atlas."
+      "notes": "Shelby County AL (Birmingham south suburbs, Hoover, Alabaster, Helena, Pelham, Calera; county seat Columbiana; FIPS 01117) publishes a parcel layer for each tax year. We read the numbers here on 2026-12-26. Since then this record uses the one for 2025, layer 91 of Cadastral_2025, with 105,582 parcels. Before, it used 2022. The 2026 service has fewer parcels so far (92,632). The owner is in NAM1 and NAM2 (NAM1 is filled on 105,285 rows) and the mailing address in ADR1, ADR2, CITY, STATE and ZIP. PROPERTY_NUM is the full parcel number, in the form 99 9 99 9 999 999.999, where each 9 stands for a digit. Parcel_Num is only its last part, so the same value comes back all over the county. PROP_ADR, the property address, is empty on every row, so an address search finds nothing here and our address lookup can't confirm a parcel. Search by owner or parcel number instead. The layer also has Subd_Name, Zoning, ACRES, SQUARE_FEET, PROP_CLASS and SCH_DIST. The layer number is 91, so the URL has to end in /91. Don't confuse this county with Shelby County TN (Memphis, FIPS 47157).",
+      "capabilityOverrides": {
+        "situs_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The layer has a property address column (PROP_ADR), but it's empty on all 105,582 rows (read 2026-12-26). Owner names and mailing addresses are filled.",
+            "sourceUrl": "https://maps.shelbyal.com/"
+          }
+        }
+      }
     },
     {
       "id": "al-jefferson",

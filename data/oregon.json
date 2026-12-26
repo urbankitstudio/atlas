@@ -2,7 +2,7 @@
   "stateSlug": "oregon",
   "stateName": "Oregon",
   "stateAbbrev": "OR",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "or-multnomah",
@@ -44,7 +44,7 @@
             },
             {
               "name": "ADDR1",
-              "label": "Owner Address",
+              "label": "Owner Mailing Address",
               "searchable": true
             },
             {
@@ -87,7 +87,7 @@
           "license": "public",
           "licenseUrl": "https://gis-multco.opendata.arcgis.com/",
           "status": "live",
-          "lastVerified": "2026-09-02",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         }
       ],
@@ -133,17 +133,17 @@
             },
             {
               "name": "ADDR1",
-              "label": "Owner Address Line 1",
+              "label": "Owner Mailing Address Line 1",
               "searchable": true
             },
             {
               "name": "ADDR2",
-              "label": "Owner Address Line 2",
+              "label": "Owner Mailing Address Line 2",
               "searchable": true
             },
             {
               "name": "ADDR3",
-              "label": "Owner Address Line 3",
+              "label": "Owner Mailing Address Line 3",
               "searchable": true
             },
             {
@@ -166,7 +166,7 @@
           "license": "public",
           "licenseUrl": "https://www.lanecounty.org/business/maps",
           "status": "live",
-          "lastVerified": "2026-09-02",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         }
       ],
@@ -208,6 +208,11 @@
             {
               "name": "OWNERNAME",
               "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "OWNERADDR",
+              "label": "Owner Mailing Address",
               "searchable": true
             },
             {
@@ -260,7 +265,7 @@
           "license": "public",
           "licenseUrl": "https://gis.co.marion.or.us/",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         }
       ],
@@ -647,14 +652,15 @@
               "searchable": true
             },
             {
-              "name": "ADD1",
-              "label": "Owner Mailing Address Line 1",
-              "searchable": true
+              "name": "ADD2",
+              "label": "Owner Mailing Address",
+              "searchable": false
             },
             {
-              "name": "ADD2",
-              "label": "Owner Mailing Address Line 2",
-              "searchable": false
+              "name": "ADD1",
+              "label": "Owner Mailing Address, First Line",
+              "searchable": true,
+              "role": "mailing-fallback"
             },
             {
               "name": "CITYSTATE",
@@ -681,7 +687,7 @@
           "license": "unknown",
           "licenseUrl": "https://www.malheurco.org/gis/",
           "status": "live",
-          "lastVerified": "2026-10-03",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual"
         }
       ],
@@ -690,7 +696,7 @@
         "url": "https://www.malheurco.org/gis/",
         "email": null
       },
-      "notes": "Malheur County, Oregon (county seat Vale) publishes its tax lots as a layer of the County_GIS_Portal_WFL1 FeatureServer, the data source of the county's public Malheur County Tax Lot Map experience (linked from malheurco.org/gis). 20,570 features as of 2026-10-03. The owner is OWNERSNAME, the parcel id MapTaxlot (for example 15S47E28B04702), the site address SITUSADD with CITY, and the owner mailing address ADD1/ADD2/CITYSTATE/ZIP. SITUSADD is sometimes a bare zero and ADD1 is often null. Maintenance quirk: the layer name and index are month-stamped (currently layer 16, 'TL Jun2026'; the siblings are 'NonTL Jun2026' at 17 and Zoning_2026 at 25) and the county republishes monthly, so the name or index can change. When the liveness probe flags this record, re-resolve it: list the FeatureServer's layers, pick the one whose name starts with 'TL ' and which carries an OWNERSNAME field, then update layerIndex, layerName and the url. Do not hard-code 16 forever. Named outFields are accepted. CORS answers Access-Control-Allow-Origin *. The layer states no license; the county GIS page links a Data Licensing Agreement for bulk data. The statewide ODF layer for Malheur has an owner line but query disabled, and Malheur is not in the OWRD layer, so there is no usable fallback. Verified live 2026-10-03: owner SMITH returned rows (first row 15S47E28B04702, Ontario)."
+      "notes": "Malheur County, Oregon (county seat Vale) publishes its tax lots as a layer of the County_GIS_Portal_WFL1 FeatureServer, the data source of the county's public Malheur County Tax Lot Map experience (linked from malheurco.org/gis). 20,570 features as of 2026-10-03. The owner is OWNERSNAME, the parcel id MapTaxlot (for example 15S47E28B04702), the site address SITUSADD with CITY, and the owner mailing address ADD2/CITYSTATE/ZIP. ADD1 is empty on most rows and otherwise holds a second name or a care-of line. SITUSADD is sometimes a bare zero and ADD1 is often null. Maintenance quirk: the layer name and index are month-stamped (currently layer 16, 'TL Jun2026'; the siblings are 'NonTL Jun2026' at 17 and Zoning_2026 at 25) and the county republishes monthly, so the name or index can change. When the liveness probe flags this record, re-resolve it: list the FeatureServer's layers, pick the one whose name starts with 'TL ' and which carries an OWNERSNAME field, then update layerIndex, layerName and the url. Do not hard-code 16 forever. Named outFields are accepted. CORS answers Access-Control-Allow-Origin *. The layer states no license; the county GIS page links a Data Licensing Agreement for bulk data. The statewide ODF layer for Malheur has an owner line but query disabled, and Malheur is not in the OWRD layer, so there is no usable fallback. Verified live 2026-10-03: owner SMITH returned rows (first row 15S47E28B04702, Ontario)."
     },
     {
       "id": "or-polk",
@@ -931,6 +937,93 @@
       },
       "notes": "Josephine County, Oregon (FIPS 41033). Published by the county on gis.co.josephine.or.us, in the layer 'PLN_TL'. On 2026-12-24 the layer had 41,998 rows, with the owner (column 'NAME') on 41,927 (over 99%) and a site address that starts with a house number on 37,100 (88%). The layer has no mailing address. The parcel number is in the column 'MapNum'. The layer gives no date, so we can't tell how old its rows are. As a test, an owner search for SMITH matched 372 rows. The server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for general interest and reference only, without a warranty. The county says not to rely on it for a purchase or an investment. Check a result with the Josephine County Assessor before you rely on it.",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "or-crook",
+      "state": "OR",
+      "stateName": "Oregon",
+      "stateSlug": "oregon",
+      "county": "Crook",
+      "countySlug": "crook-county",
+      "countyFips": "41013",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.crookcountyor.gov/server/rest/services/CC_Taxlots_Helion/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Taxlots",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "MAPTAXLOT",
+              "label": "Parcel Number (map and tax lot)",
+              "searchable": true
+            },
+            {
+              "name": "ACCOUNT",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "OWNER_NAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SITUS_ADDRESS",
+              "label": "Site Address",
+              "searchable": true
+            },
+            {
+              "name": "M_ADDRESS",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "M_CITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "M_STATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "M_ZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "SUM_TOT_ACRES",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "ZONE",
+              "label": "Zone",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://gis.crookcountyor.gov/server/rest/services/CC_Taxlots_Helion/MapServer/0/query?where=UPPER(OWNER_NAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=MAPTAXLOT,OWNER_NAME,SITUS_ADDRESS,M_ADDRESS&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://crookcountyor.gov/1371/GIS-Data",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Crook County Assessor",
+        "url": null,
+        "email": null,
+        "phone": "(541) 447-6555"
+      },
+      "notes": "Crook County, Oregon (FIPS 41013). Published by the county on gis.crookcountyor.gov, in the layer 'Taxlots'. On 2026-12-26 the layer had 17,596 rows, with the owner (column 'OWNER_NAME') on 17,591 (over 99%), the owner's mailing address (column 'M_ADDRESS') on 17,003 (97%) and a property address (column 'SITUS_ADDRESS') on 11,609 (66%), always with a house number in front. The parcel number is in the column 'MAPTAXLOT'. The layer gives no date, so we can't tell how old its rows are. As a test, an owner search for SMITH matched 178 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county invites people to use its services in their web maps, and says the data is for reference only, not for surveying or engineering work. Check a result with the Crook County Assessor before you rely on it.",
+      "addedAt": "2026-12-26"
     }
   ]
 }

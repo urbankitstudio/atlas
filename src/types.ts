@@ -71,8 +71,9 @@ export interface SearchField {
    *   HEIRS, ET AL, ET UX, INT, INTEREST, OWNER(S), PERCENT, PER CENT, PCT,
    *   "%", "1 OF 2", C/O, C\O, C/0, CARE OF, ATTN, ATTENTION) and no word
    *   that says a value is withheld
-   *   (CONFIDENTIAL, REDACTED, WITHHELD, PROTECTED, SUPPRESSED, RESTRICTED,
-   *   NOT DISCLOSED). Read the words after Unicode NFKC, split on anything
+   *   (CONFIDENTIAL, CONFIDENTIALITY, REDACTED, WITHHELD, PROTECTED,
+   *   SUPPRESSED, RESTRICTED, UNDISCLOSED, UNPUBLISHED, or NOT or NON right
+   *   before DISCLOSED, PUBLIC or PUBLISHED). Read the words after Unicode NFKC, split on anything
    *   that is not a letter or digit (a control or zero-width character too),
    *   with a run of single letters as one word ("L.L.C." is LLC). One
    *   exception: a spelled-out entity word (INCORPORATED, CORPORATION,
