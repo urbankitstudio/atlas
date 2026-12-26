@@ -1,5 +1,19 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.42 (2026-12-26)
+
+Echols County, Georgia marks two parcels whose owners shouldn't be shown, and versions 0.9.37 to 0.9.41 didn't tell
+you. If you stored owners from Echols, delete all of the county's rows and load them again with the condition below.
+Updating the rows you have isn't enough, because the two marked parcels would stay in your copy. `totals` stay the
+same, and no type or function changed.
+
+- **Echols GA (`ga-echols`)**: the column `NO_RELEASE` is 1 on 2 of the 2,206 parcels and 0 on the others (read on
+  December 26). The record now has a `confidentialFlag` for this column, and `sampleQuery` leaves the marked parcels
+  out. If you write your own query, add `AND NO_RELEASE IN (0)`.
+- **Dooly GA (`ga-dooly`)**: the layer has the same column, and it's 0 on all 7,362 parcels. The record and its
+  `sampleQuery` now have the same condition, so add it to your own query here too. If the county marks a parcel later,
+  your next full load leaves it out.
+
 ## 0.9.41 (2026-12-26)
 
 West Virginia's 55 counties move to newer data. They now use the statewide parcel layer of the West Virginia Department

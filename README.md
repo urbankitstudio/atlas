@@ -358,6 +358,7 @@ From 0.6.46 every flagged record carries a non-empty `safeValues`, except a reco
 
 Since 0.9.37 seven more records outside Texas carry `confidentialFlag`: Posey IN,
 Belmont OH, Coffee, Jefferson and Washington TN, Roanoke VA and Palm Beach FL.
+Echols and Dooly GA have it since 0.9.42.
 
 If a record has no `confidentialFlag`, we found no column there that marks
 protected owners. An owner in that county can still be protected.
