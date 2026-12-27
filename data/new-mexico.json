@@ -2,7 +2,7 @@
   "stateSlug": "new-mexico",
   "stateName": "New Mexico",
   "stateAbbrev": "NM",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "nm-bernalillo",
@@ -182,7 +182,7 @@
         "email": null,
         "phone": "(505) 662-8030"
       },
-      "notes": "Los Alamos County, New Mexico (FIPS 35028). Published by the county on gis.losalamosnm.us, in the layer 'Parcels'. On 2026-12-24 the layer had 8,620 rows, with the owner (column 'OWNERNAME') on 8,535 (99%), the owner's mailing address on 8,535 (99%) and a site address that starts with a house number on 8,482 (98%). The parcel number (column 'PIN') is 13 digits long. The rows are for tax year 2026. As a test, an owner search for SMITH matched 66 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. The server accepts only full column names, such as 'LAC_GIS.LACGIS.Parcels.PIN' for 'PIN', and its answers use them too. In our data package, each column's full name is in its wireName field. Terms: the county describes the data as a working database for appraisers that casual users can misread, and posts no limit on use. Check a result with the Los Alamos County Assessor before you rely on it.",
+      "notes": "Los Alamos County, New Mexico (FIPS 35028). Published by the county on gis.losalamosnm.us, in the layer 'Parcels'. On 2026-12-24 the layer had 8,620 rows, with the owner (column 'OWNERNAME') on 8,535 (99%), the owner's mailing address on 8,535 (99%) and a site address that starts with a house number on 8,482 (98%). The parcel number (column 'PIN') is 13 digits long. The rows are for tax year 2026. As a test, an owner search for SMITH matched 66 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. The server accepts only full column names, such as 'LAC_GIS.LACGIS.Parcels.PIN' for 'PIN', and its answers use them too. In our data package, each column's full name is in its wireName field. Terms: the county describes the data as a working database for appraisers that casual users can misread, and posts no limit on use. Check a result with the Los Alamos County Assessor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -269,8 +269,163 @@
         "email": null,
         "phone": "(575) 437-5310"
       },
-      "notes": "Otero County, New Mexico (FIPS 35035). Published by the county on ArcGIS Online, in the layer 'Parcel_OteroNM_polygons'. On 2026-12-24 the layer had 50,729 rows, with the owner (column 'GIS_Owner1') on 49,696 (98%), the owner's mailing address on 49,696 (98%) and a site address that starts with a house number on 32,530 (64%). The parcel number is in the column 'GIS_Parcel_Number'. 50,728 rows have a parcel number, but only 49,305 of the numbers are different, so one parcel can be on several rows. ArcGIS shows that the layer was last edited on 2026-03-06. As a test, an owner search for SMITH matched 323 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Otero County Assessor before you rely on it.",
+      "notes": "Otero County, New Mexico (FIPS 35035). Published by the county on ArcGIS Online, in the layer 'Parcel_OteroNM_polygons'. On 2026-12-24 the layer had 50,729 rows, with the owner (column 'GIS_Owner1') on 49,696 (98%), the owner's mailing address on 49,696 (98%) and a site address that starts with a house number on 32,530 (64%). The parcel number is in the column 'GIS_Parcel_Number'. 50,728 rows have a parcel number, but only 49,305 of the numbers are different, so one parcel can be on several rows. ArcGIS shows that the layer was last edited on 2026-03-06. As a test, an owner search for SMITH matched 323 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Otero County Assessor before you rely on it.",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "nm-luna",
+      "state": "NM",
+      "stateName": "New Mexico",
+      "stateSlug": "new-mexico",
+      "county": "Luna",
+      "countySlug": "luna-county",
+      "countyFips": "35029",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services2.arcgis.com/K9P1N7Y1EilGjehZ/arcgis/rest/services/LandParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "LandParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "upc",
+              "label": "Parcel Number (UPC)",
+              "searchable": true
+            },
+            {
+              "name": "GONAM",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Address",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "GOAD2",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "GOCIT",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "GOST",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "GOZP5",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "GTFULL",
+              "label": "Full Value",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://services2.arcgis.com/K9P1N7Y1EilGjehZ/arcgis/rest/services/LandParcels/FeatureServer/0/query?where=UPPER(GONAM)%20LIKE%20UPPER('%25SMITH%25')&outFields=upc,GONAM,Address,GOAD2&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://lunacountynm.maps.arcgis.com/apps/instant/sidebar/index.html?appid=a8b7f09ee46649ed8d2ff88b5b91504d",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Luna County Assessor",
+        "url": "https://www.lunacounty.gov/departments/assessor/index.php",
+        "email": null,
+        "phone": "(575) 546-0404"
+      },
+      "notes": "Luna County, New Mexico (FIPS 35029). Published by the county on ArcGIS Online, in the layer 'LandParcels'. On 2026-12-26 the layer had 115,370 rows, with the owner (column 'GONAM') on 115,306 (over 99%), the owner's mailing address (column 'GOAD2') on 114,879 (over 99%) and a property address (column 'Address') on 6,167 (5%). 6,162 of the addresses start with a house number, and the others don't. The parcel number is in the column 'upc'. Most of the parcels are lots without a property address, so search for those by owner or parcel number. The newest recorded deed in the layer is dated 2026-05-12. As a test, an owner search for SMITH matched 738 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county says its GIS information is in the public domain and may be copied without permission, and it appreciates a citation. Check a result with the Luna County Assessor before you rely on it. Credit: Luna County, New Mexico, GIS department.",
+      "addedAt": "2026-12-26",
+      "credit": "Luna County, New Mexico, GIS department."
+    },
+    {
+      "id": "nm-cibola",
+      "state": "NM",
+      "stateName": "New Mexico",
+      "stateSlug": "new-mexico",
+      "county": "Cibola",
+      "countySlug": "cibola-county",
+      "countyFips": "35006",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services.arcgis.com/4YineAQdtmx0tv46/arcgis/rest/services/ParcelPoly_CibolaNM/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "ParcelPoly_CibolaNM_polygons",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCELID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "LOWPARCELI",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "NAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SiteAddress",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "STATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services.arcgis.com/4YineAQdtmx0tv46/arcgis/rest/services/ParcelPoly_CibolaNM/FeatureServer/0/query?where=UPPER(NAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=PARCELID,NAME,SiteAddress,ADDRESS1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://cibolacountynm.com/departments/planning_and_rural_addressing/maps.php",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Cibola County Assessor",
+        "url": "https://cibolacountynm.com/departments/assessor/index.php",
+        "email": null
+      },
+      "notes": "Cibola County, New Mexico (FIPS 35006). Published by the company that runs the county's map viewer on ArcGIS Online, in the layer 'ParcelPoly_CibolaNM_polygons'. On 2026-12-26 the layer had 22,826 rows, with the owner (column 'NAME') on 22,532 (99%), the owner's mailing address (column 'ADDRESS1') on 21,936 (96%) and a property address (column 'SiteAddress') on 11,821 (52%). On another 2,270 rows the address column only says 0. 9,449 of the addresses start with a house number, and the others don't. Many addresses have no street type, such as RD or ST, so search for the street without it. The parcel number is in the column 'PARCELID'. 22,759 rows have a parcel number, but only 21,261 of the numbers are different, so one parcel can be on several rows. The rows are for tax year 2026. ArcGIS shows that the layer was last edited on 2026-11-24. As a test, an owner search for SMITH matched 77 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county says its GIS data is in the public domain and may be copied without permission. It would like to be named as the source, and it isn't responsible for errors. Check a result with the Cibola County Assessor before you rely on it. Credit: Cibola County, New Mexico.",
+      "addedAt": "2026-12-26",
+      "credit": "Cibola County, New Mexico."
     }
   ]
 }

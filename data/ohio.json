@@ -755,7 +755,8 @@
       "contact": {
         "department": "Washington County Auditor, 205 Putnam Street, Marietta, OH 45750; (740) 373-6623, ext. 2101",
         "url": "https://auditorwashingtoncountyohio.gov/",
-        "email": null
+        "email": null,
+        "phone": "(740) 373-6623"
       },
       "notes": "Washington County, Ohio (FIPS 39167; county seat Marietta) has no public parcel layer with owner names, as of 2026-12-13. The county's GIS data hub (washington-county-ohio-gis-washcoengineer.hub.arcgis.com, the Engineer's office) lists one parcel layer, Parcels FeatureServer layer 0 on the hub's ArcGIS Online organisation (owner aspaziani): 62,617 parcels with a PIN, volume and page references (VOL, Official_r, PG), a DQNT column and a historic flag, and no owner name, mailing address or site address. The statewide Ohio Statewide Parcels Public View published by the Ohio Geographically Referenced Information Program (OGRIP) holds 62,009 Washington County rows, with a mailing address and a site address on 60,810 of them and no owner-name column, and states no terms we could read; it is not registered. The Auditor's website answered an automated request with a Cloudflare challenge page (HTTP 403) and was not read, and the statewide layer's CAMADataSite column points at that site's parcel page. Searched 2026-12-13: the hub, ArcGIS Online by county name for Washington County, Ohio parcels, and the statewide layer. Control: the same statewide layer returns 76,213 rows for Greene County, so the Washington figure is a county count and not a layer limit. For parcel and owner records, use the Auditor's website or contact the Washington County Auditor.",
       "addedAt": "2026-12-13",
@@ -808,9 +809,10 @@
         }
       ],
       "contact": {
-        "department": "Wood County Auditor (Vision CAMA) and Wood County GIS, One Courthouse Square, Bowling Green, OH 43402; (419) 354-9150",
+        "department": "Wood County Auditor (Vision CAMA) and Wood County GIS, One Courthouse Square, Bowling Green, OH 43402",
         "url": "https://auditor.co.wood.oh.us/",
-        "email": null
+        "email": null,
+        "phone": "(419) 354-9150"
       },
       "notes": "Wood County, Ohio (county seat Bowling Green; FIPS 39173). Served by the county's own ArcGIS Enterprise on wcohiogis.woodcountyohio.gov: Services_for_Web_Apps/Vision_Parcels MapServer layer 0, whose portal item describes it as 'Wood County parcels with Vision CAMA system data joined to them' (ArcGIS Server 12.1). Verified 2026-12-13: 73,839 parcels; Owner_Name on 72,476 (Deeded_Name carries the same value); the owner mailing address is Mail_Address_Line_1/2 with Mail_City, Mail_State and Mail_Zip (72,462 rows; 3,791 read a state other than OH, so it is the owner's address, not the situs); the parcel id is Identification__ (district-prefixed, for example A01-311-170000009000; an exact query returns 1 row) and Name is the same number without the district; the situs is Street_Number plus Street_Name (72,476 rows); City is filled on only 729 rows, so a site city is not reliable. UPPER(Owner_Name) LIKE '%SMITH%' returns 705. A point query with inSR=4326 in downtown Bowling Green returned one parcel (native Web Mercator). maxRecordCount 2000 with pagination; CORS echoes the request Origin. The sibling Parcels layer is geometry only and the ParcelFabric folder needs a token; Ohio's statewide parcel layer carries no owner name. Currency: the CAMA join is a snapshot. The newest Sale_Date is 2025-07-25 and the parcel fabric's newest ModifyDate is 2025-08-13, the day the item was created, so owners who changed after mid-2025 are not shown. Terms: no licence is published on the layer or its item; the county's Geolibrary hub says its public geospatial data 'is freely available to the public, adhering to open data principles' and names developers and businesses among its users, and its terms link is an unedited template. Withheld owners: Ohio Revised Code 319.28(C) lets designated public service workers and their spouses have the auditor replace their name with initials, and 319.28(D) keeps Safe at Home real-property confidentiality notices confidential; no CONFIDENTIAL placeholder appears in Owner_Name, so an initials-only owner is a deliberate county redaction, not a data error. Informational only and not a legal record: verify with the Wood County Auditor.",
       "addedAt": "2026-12-14",
@@ -905,7 +907,7 @@
         "email": null,
         "phone": "(740) 699-2130"
       },
-      "notes": "Belmont County, Ohio (FIPS 39013). Published by the county on gis.belcogis.com, in the layer 'Belmont County Parcels'. On 2026-12-24 the layer had 65,904 rows, with the owner (column 'name') on 64,353 (98%), the owner's mailing address on 64,353 (98%) and a site address that starts with a house number on 34,842 (53%). The parcel number (column 'parcel_no') has the form 99-99999.999, where each 9 stands for a digit. 64,488 rows have a parcel number, but only 59,200 of the numbers are different, so one parcel can be on several rows. The county marks 25 rows for redaction (column 'redact'), so our tools hide the owner, the mailing address and the site address on them. Do the same if you query the layer yourself. 4,162 rows have a transfer from 2026. As a test, an owner search for SMITH matched 489 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Belmont County Auditor before you rely on it.",
+      "notes": "Belmont County, Ohio (FIPS 39013). Published by the county on gis.belcogis.com, in the layer 'Belmont County Parcels'. On 2026-12-24 the layer had 65,904 rows, with the owner (column 'name') on 64,353 (98%), the owner's mailing address on 64,353 (98%) and a site address that starts with a house number on 34,842 (53%). The parcel number (column 'parcel_no') has the form 99-99999.999, where each 9 stands for a digit. 64,488 rows have a parcel number, but only 59,200 of the numbers are different, so one parcel can be on several rows. The county marks 25 rows for redaction (column 'redact'), so our tools hide the owner, the mailing address and the site address on them. Do the same if you query the layer yourself. 4,162 rows have a transfer from 2026. As a test, an owner search for SMITH matched 489 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Belmont County Auditor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -977,7 +979,7 @@
         "email": null,
         "phone": "(513) 887-3154"
       },
-      "notes": "Butler County, Ohio (FIPS 39017). Published by the Butler County Engineer's Office on gismaps.bceo.org, in the layer 'Parcels'. On 2026-12-24 the layer had 167,909 rows, with the owner (column 'OWNER') on 167,837 (over 99%), the owner's mailing address on 162,846 (97%) and a site address that starts with a house number on 141,807 (84%). The parcel number is in the column 'PIN'. 11,855 rows have a sale from 2026. As a test, an owner search for SMITH matched 1,494 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for information only and not a survey, and no other limit on use is posted. Check a result with the Butler County Auditor before you rely on it.",
+      "notes": "Butler County, Ohio (FIPS 39017). Published by the Butler County Engineer's Office on gismaps.bceo.org, in the layer 'Parcels'. On 2026-12-24 the layer had 167,909 rows, with the owner (column 'OWNER') on 167,837 (over 99%), the owner's mailing address on 162,846 (97%) and a site address that starts with a house number on 141,807 (84%). The parcel number is in the column 'PIN'. 11,855 rows have a sale from 2026. As a test, an owner search for SMITH matched 1,494 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for information only and not a survey, and no other limit on use is posted. Check a result with the Butler County Auditor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -1079,7 +1081,7 @@
         "email": null,
         "phone": "(419) 627-6653"
       },
-      "notes": "Erie County, Ohio (FIPS 39043). Published by the county on arcgis.eriecounty.oh.gov, in the layer 'Parcels'. On 2026-12-24 the layer had 46,813 rows, with the owner (column 'Deeded_Name') on 46,325 (99%), the owner's mailing address on 46,325 (99%) and a site address that starts with a house number on 34,853 (74%). The parcel number (column 'Parcel_Number') has the form 99-99999.999, where each 9 stands for a digit. The newest sale in the layer is dated 2026-12-15. As a test, an owner search for SMITH matched 426 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county's hub presents the data as open data to explore, download and build applications with. Check a result with the Erie County Auditor before you rely on it.",
+      "notes": "Erie County, Ohio (FIPS 39043). Published by the county on arcgis.eriecounty.oh.gov, in the layer 'Parcels'. On 2026-12-24 the layer had 46,813 rows, with the owner (column 'Deeded_Name') on 46,325 (99%), the owner's mailing address on 46,325 (99%) and a site address that starts with a house number on 34,853 (74%). The parcel number (column 'Parcel_Number') has the form 99-99999.999, where each 9 stands for a digit. The newest sale in the layer is dated 2026-12-15. As a test, an owner search for SMITH matched 426 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county's hub presents the data as open data to explore, download and build applications with. Check a result with the Erie County Auditor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -1181,7 +1183,7 @@
         "email": null,
         "phone": "(740) 335-6461"
       },
-      "notes": "Fayette County, Ohio (FIPS 39047). Published by the county auditor on ArcGIS Online, in the layer 'FayetteParcels'. On 2026-12-24 the layer had 18,702 rows, with the owner (column 'Listed_Nam') on 17,951 (96%), the owner's mailing address on 17,951 (96%) and a site address that starts with a house number on 12,986 (69%). The parcel number is in the column 'Parcel_N_1'. The newest sale in the layer is from 2026. As a test, an owner search for SMITH matched 210 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Fayette County Auditor before you rely on it.",
+      "notes": "Fayette County, Ohio (FIPS 39047). Published by the county auditor on ArcGIS Online, in the layer 'FayetteParcels'. On 2026-12-24 the layer had 18,702 rows, with the owner (column 'Listed_Nam') on 17,951 (96%), the owner's mailing address on 17,951 (96%) and a site address that starts with a house number on 12,986 (69%). The parcel number is in the column 'Parcel_N_1'. The newest sale in the layer is from 2026. As a test, an owner search for SMITH matched 210 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Fayette County Auditor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -1278,7 +1280,7 @@
         "email": null,
         "phone": "(330) 674-1896"
       },
-      "notes": "Holmes County, Ohio (FIPS 39075). Published by the county on ArcGIS Online, in the layer 'parcels_cama'. On 2026-12-24 the layer had 28,904 rows, with the owner (column 'Owner_Name') on 28,814 (over 99%), the owner's mailing address on 28,798 (over 99%) and a site address that starts with a house number on 15,082 (52%). Most site addresses have more than one space between the house number and the street, so search for a whole address with a wildcard after the first space, for example LIKE '123 %MAIN%'. The parcel number (column 'Parcel_Number') has the form 99-99999-999, where each 9 stands for a digit. The newest sale in the layer is dated 2026-12-22. As a test, an owner search for SMITH matched 126 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Holmes County Auditor before you rely on it.",
+      "notes": "Holmes County, Ohio (FIPS 39075). Published by the county on ArcGIS Online, in the layer 'parcels_cama'. On 2026-12-24 the layer had 28,904 rows, with the owner (column 'Owner_Name') on 28,814 (over 99%), the owner's mailing address on 28,798 (over 99%) and a site address that starts with a house number on 15,082 (52%). Most site addresses have more than one space between the house number and the street, so search for a whole address with a wildcard after the first space, for example LIKE '123 %MAIN%'. The parcel number (column 'Parcel_Number') has the form 99-99999-999, where each 9 stands for a digit. The newest sale in the layer is dated 2026-12-22. As a test, an owner search for SMITH matched 126 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Holmes County Auditor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -1360,7 +1362,7 @@
         "email": null,
         "phone": "(440) 350-2532"
       },
-      "notes": "Lake County, Ohio (FIPS 39085). Published by the county on gis.lakecountyohio.gov, in the layer 'Parcels'. On 2026-12-24 the layer had 114,620 rows, with the owner (column 'A_OWNER_NAME') on 112,847 (98%), the owner's mailing address on 110,877 (97%) and a site address that starts with a house number on 98,072 (86%). The parcel number is in the column 'PIN'. The newest sale in the layer is dated 2026-12-23. As a test, an owner search for SMITH matched 669 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Lake County Auditor before you rely on it.",
+      "notes": "Lake County, Ohio (FIPS 39085). Published by the county on gis.lakecountyohio.gov, in the layer 'Parcels'. On 2026-12-24 the layer had 114,620 rows, with the owner (column 'A_OWNER_NAME') on 112,847 (98%), the owner's mailing address on 110,877 (97%) and a site address that starts with a house number on 98,072 (86%). The parcel number is in the column 'PIN'. The newest sale in the layer is dated 2026-12-23. As a test, an owner search for SMITH matched 669 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Lake County Auditor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -1432,7 +1434,7 @@
         "email": null,
         "phone": "(740) 962-4475"
       },
-      "notes": "Morgan County, Ohio (FIPS 39115). Published by the Morgan County Engineer's Office on ArcGIS Online, in the layer 'Morgan Parcels'. On 2026-12-24 the layer had 19,133 rows, with the owner (column 'ListedName') on 19,026 (99%) and a site address that starts with a house number on 8,324 (44%). The layer has no mailing address. The parcel number (column 'ParcelNumb') has the form 999-999-999-9, where each 9 stands for a digit. The newest sale in the layer is dated 2026-12-11. As a test, an owner search for SMITH matched 249 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for general information only, not for legal, engineering or surveying work, and no other limit on use is posted. Check a result with the Morgan County Auditor before you rely on it.",
+      "notes": "Morgan County, Ohio (FIPS 39115). Published by the Morgan County Engineer's Office on ArcGIS Online, in the layer 'Morgan Parcels'. On 2026-12-24 the layer had 19,133 rows, with the owner (column 'ListedName') on 19,026 (99%) and a site address that starts with a house number on 8,324 (44%). The layer has no mailing address. The parcel number (column 'ParcelNumb') has the form 999-999-999-9, where each 9 stands for a digit. The newest sale in the layer is dated 2026-12-11. As a test, an owner search for SMITH matched 249 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for general information only, not for legal, engineering or surveying work, and no other limit on use is posted. Check a result with the Morgan County Auditor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -1529,7 +1531,7 @@
         "email": null,
         "phone": "(740) 455-7109"
       },
-      "notes": "Muskingum County, Ohio (FIPS 39119). Published by the county on ArcGIS Online, in the layer 'TAXPARCEL18'. On 2026-12-24 the layer had 57,710 rows, with the owner (column 'ListedName') on 57,363 (99%), the owner's mailing address on 57,271 (99%) and a site address that starts with a house number on 41,195 (71%). The parcel number (column 'ParcelNumb') has the form 99-99-99-99-999, where each 9 stands for a digit. The newest sale in the layer is from 2026. As a test, an owner search for SMITH matched 756 rows. The server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Muskingum County Auditor before you rely on it.",
+      "notes": "Muskingum County, Ohio (FIPS 39119). Published by the county on ArcGIS Online, in the layer 'TAXPARCEL18'. On 2026-12-24 the layer had 57,710 rows, with the owner (column 'ListedName') on 57,363 (99%), the owner's mailing address on 57,271 (99%) and a site address that starts with a house number on 41,195 (71%). The parcel number (column 'ParcelNumb') has the form 99-99-99-99-999, where each 9 stands for a digit. The newest sale in the layer is from 2026. As a test, an owner search for SMITH matched 756 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Muskingum County Auditor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -1601,7 +1603,7 @@
         "email": null,
         "phone": "(740) 474-4765"
       },
-      "notes": "Pickaway County, Ohio (FIPS 39129). Published by the county's GIS department on ArcGIS Online, in the layer 'Parcels'. On 2026-12-24 the layer had 32,203 rows, with the owner (column 'OWNER') on 31,457 (98%), the owner's mailing address on 20,354 (63%) and a site address that starts with a house number on 23,041 (72%). The parcel number is in the column 'PARCELID'. 31,943 rows have a parcel number, but only 30,743 of the numbers are different, so one parcel can be on several rows. ArcGIS shows that the layer was last edited on 2026-11-25. As a test, an owner search for SMITH matched 280 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Pickaway County Auditor before you rely on it.",
+      "notes": "Pickaway County, Ohio (FIPS 39129). Published by the county's GIS department on ArcGIS Online, in the layer 'Parcels'. On 2026-12-24 the layer had 32,203 rows, with the owner (column 'OWNER') on 31,457 (98%), the owner's mailing address on 20,354 (63%) and a site address that starts with a house number on 23,041 (72%). The parcel number is in the column 'PARCELID'. 31,943 rows have a parcel number, but only 30,743 of the numbers are different, so one parcel can be on several rows. ArcGIS shows that the layer was last edited on 2026-11-25. As a test, an owner search for SMITH matched 280 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the Pickaway County Auditor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -1693,7 +1695,7 @@
         "email": null,
         "phone": "(330) 365-3220"
       },
-      "notes": "Tuscarawas County, Ohio (FIPS 39157). Published by the county on ArcGIS Online, in the layer 'Tuscarawas County Parcels'. On 2026-12-24 the layer had 60,765 rows, with the owner (column 'Listed_Nam') on 60,055 (99%), the owner's mailing address on 59,278 (98%) and a site address that starts with a house number on 39,951 (66%). The parcel number (column 'Parcel_Num') has the form 99-99999-999, where each 9 stands for a digit. The newest sale in the layer is from 2026. As a test, an owner search for SMITH matched 413 rows. The server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Tuscarawas County Auditor before you rely on it.",
+      "notes": "Tuscarawas County, Ohio (FIPS 39157). Published by the county on ArcGIS Online, in the layer 'Tuscarawas County Parcels'. On 2026-12-24 the layer had 60,765 rows, with the owner (column 'Listed_Nam') on 60,055 (99%), the owner's mailing address on 59,278 (98%) and a site address that starts with a house number on 39,951 (66%). The parcel number (column 'Parcel_Num') has the form 99-99999-999, where each 9 stands for a digit. The newest sale in the layer is from 2026. As a test, an owner search for SMITH matched 413 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Tuscarawas County Auditor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -1770,7 +1772,7 @@
         "email": null,
         "phone": "(330) 287-5430"
       },
-      "notes": "Wayne County, Ohio (FIPS 39169). Published by the county auditor's GIS department on ArcGIS Online, in the layer 'parcel_joined_ExportFeatures'. On 2026-12-24 the layer had 57,808 rows, with the owner (column 'PPOwner') on 57,417 (99%), the owner's mailing address on 57,417 (99%) and a site address that starts with a house number on 42,942 (74%). The parcel number (column 'Parcel') has the form 99-99999.999, where each 9 stands for a digit. The newest sale in the layer is dated 2026-10-23. As a test, an owner search for SMITH matched 523 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the auditor's open data site says anyone can use the data at no cost, new applications included. Check a result with the Wayne County Auditor before you rely on it.",
+      "notes": "Wayne County, Ohio (FIPS 39169). Published by the county auditor's GIS department on ArcGIS Online, in the layer 'parcel_joined_ExportFeatures'. On 2026-12-24 the layer had 57,808 rows, with the owner (column 'PPOwner') on 57,417 (99%), the owner's mailing address on 57,417 (99%) and a site address that starts with a house number on 42,942 (74%). The parcel number (column 'Parcel') has the form 99-99999.999, where each 9 stands for a digit. The newest sale in the layer is dated 2026-10-23. As a test, an owner search for SMITH matched 523 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the auditor's open data site says anyone can use the data at no cost, new applications included. Check a result with the Wayne County Auditor before you rely on it.",
       "addedAt": "2026-12-24"
     },
     {
@@ -1832,7 +1834,7 @@
         "email": null,
         "phone": "(440) 576-1434"
       },
-      "notes": "Ashtabula County, Ohio (FIPS 39007). Published by the county auditor on parcelmap.ashtabulacounty.us, in the layer 'parcels_online'. On 2026-12-26 the layer had 74,545 rows, with the owner (column 'Owner_Name') on 73,938 (99%) and a property address (column 'Location_Address') on 73,165 (98%). It has no mailing address. 48,659 of the addresses start with a house number, and the others don't. The parcel number (column 'PIN') has the form 99-999-99-999-99, where each 9 stands for a digit. The layer's newest row was changed on 2026-12-22. As a test, an owner search for SMITH matched 469 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: on its open data site the county invites the public to browse, download and analyze its data. We found no restriction on using the data. Check a result with the Ashtabula County Auditor before you rely on it.",
+      "notes": "Ashtabula County, Ohio (FIPS 39007). Published by the county auditor on parcelmap.ashtabulacounty.us, in the layer 'parcels_online'. On 2026-12-26 the layer had 74,545 rows, with the owner (column 'Owner_Name') on 73,938 (99%) and a property address (column 'Location_Address') on 73,165 (98%). It has no mailing address. 48,659 of the addresses start with a house number, and the others don't. The parcel number (column 'PIN') has the form 99-999-99-999-99, where each 9 stands for a digit. The layer's newest row was changed on 2026-12-22. As a test, an owner search for SMITH matched 469 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: on its open data site the county invites the public to browse, download and analyze its data. We found no restriction on using the data. Check a result with the Ashtabula County Auditor before you rely on it.",
       "addedAt": "2026-12-26"
     },
     {
@@ -1976,7 +1978,7 @@
         "email": null,
         "phone": "(740) 286-4231"
       },
-      "notes": "Jackson County, Ohio (FIPS 39079). Published by the county on ArcGIS Online, in the layer 'parcel_joinedJAC'. On 2026-12-26 the layer had 32,635 rows, with the owner (column 'PPOwner') on 30,569 (94%), the owner's mailing address (column 'PPOwnerAddress1') on 30,504 (93%) and a property address (column 'PPAddress') on 30,569 (94%). 16,433 of the addresses start with a house number, and the others have a 0 in its place. The address column holds the whole line, with the town, state and ZIP code. The parcel number is in the column 'Parcel'. 30,569 rows have a parcel number, but only 28,015 of the numbers are different, so one parcel can be on several rows. The newest sale in the layer is dated 2026-12-23. As a test, an owner search for SMITH matched 267 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is provided as is and for reference only. By using it you agree to indemnify the county, which means that you carry the cost if your use leads to a claim against it. We found no other restriction on using the data. Check a result with the Jackson County Auditor before you rely on it.",
+      "notes": "Jackson County, Ohio (FIPS 39079). Published by the county on ArcGIS Online, in the layer 'parcel_joinedJAC'. On 2026-12-26 the layer had 32,635 rows, with the owner (column 'PPOwner') on 30,569 (94%), the owner's mailing address (column 'PPOwnerAddress1') on 30,504 (93%) and a property address (column 'PPAddress') on 30,569 (94%). 16,433 of the addresses start with a house number, and the others have a 0 in its place. The address column holds the whole line, with the town, state and ZIP code. The parcel number is in the column 'Parcel'. 30,569 rows have a parcel number, but only 28,015 of the numbers are different, so one parcel can be on several rows. The newest sale in the layer is dated 2026-12-23. As a test, an owner search for SMITH matched 267 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is provided as is and for reference only. By using it you agree to indemnify the county, which means that you carry the cost if your use leads to a claim against it. We found no other restriction on using the data. Check a result with the Jackson County Auditor before you rely on it.",
       "addedAt": "2026-12-26"
     },
     {
@@ -2053,7 +2055,7 @@
         "email": null,
         "phone": "(740) 393-6750"
       },
-      "notes": "Knox County, Ohio (FIPS 39083). Published by the county on ArcGIS Online, in the layer 'parcel_joinedKnoxOH'. On 2026-12-26 the layer had 42,302 rows, with the owner (column 'PPOwner') on 42,175 (over 99%), the owner's mailing address (column 'PPOwnerAddress') on 42,175 (over 99%) and a property address (column 'PPAddress') on 42,175 (over 99%). 26,523 of the addresses start with a house number, and the others don't. On 7,329 rows the address also has the town, state and ZIP code. The parcel number (column 'Parcel') has the form 99-99999.999, where each 9 stands for a digit. The newest sale in the layer is dated 2026-12-23. As a test, an owner search for SMITH matched 472 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: none are posted on the layer, on its ArcGIS page or on the map pages that show it. Check a result with the Knox County Auditor before you rely on it.",
+      "notes": "Knox County, Ohio (FIPS 39083). Published by the county on ArcGIS Online, in the layer 'parcel_joinedKnoxOH'. On 2026-12-26 the layer had 42,302 rows, with the owner (column 'PPOwner') on 42,175 (over 99%), the owner's mailing address (column 'PPOwnerAddress') on 42,175 (over 99%) and a property address (column 'PPAddress') on 42,175 (over 99%). 26,523 of the addresses start with a house number, and the others don't. On 7,329 rows the address also has the town, state and ZIP code. The parcel number (column 'Parcel') has the form 99-99999.999, where each 9 stands for a digit. The newest sale in the layer is dated 2026-12-23. As a test, an owner search for SMITH matched 472 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: none are posted on the layer, on its ArcGIS page or on the map pages that show it. Check a result with the Knox County Auditor before you rely on it.",
       "addedAt": "2026-12-26"
     },
     {
@@ -2125,7 +2127,7 @@
         "email": null,
         "phone": "(740) 533-4310"
       },
-      "notes": "Lawrence County, Ohio (FIPS 39087). Published by the county on ArcGIS Online, in the layer 'parcel_joined'. On 2026-12-26 the layer had 55,944 rows, with the owner (column 'PPOwner') on 53,634 (96%) and a property address (column 'PPAddress') on 53,457 (96%). It has no mailing address. 26,728 of the addresses start with a house number, and nearly all the others have a 0 in its place. On 3,606 rows the address also has the town, state and ZIP code. The parcel number (column 'Parcel') has the form 99-999-9999.999, where each 9 stands for a digit. 53,634 rows have a parcel number, but only 52,188 of the numbers are different, so one parcel can be on several rows. The newest sale in the layer is dated 2026-12-23. As a test, an owner search for SMITH matched 535 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is provided as is and for reference only. By using it you agree to indemnify the county, which means that you carry the cost if your use leads to a claim against it. We found no other restriction on using the data. Check a result with the Lawrence County Auditor before you rely on it.",
+      "notes": "Lawrence County, Ohio (FIPS 39087). Published by the county on ArcGIS Online, in the layer 'parcel_joined'. On 2026-12-26 the layer had 55,944 rows, with the owner (column 'PPOwner') on 53,634 (96%) and a property address (column 'PPAddress') on 53,457 (96%). It has no mailing address. 26,728 of the addresses start with a house number, and nearly all the others have a 0 in its place. On 3,606 rows the address also has the town, state and ZIP code. The parcel number (column 'Parcel') has the form 99-999-9999.999, where each 9 stands for a digit. 53,634 rows have a parcel number, but only 52,188 of the numbers are different, so one parcel can be on several rows. The newest sale in the layer is dated 2026-12-23. As a test, an owner search for SMITH matched 535 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is provided as is and for reference only. By using it you agree to indemnify the county, which means that you carry the cost if your use leads to a claim against it. We found no other restriction on using the data. Check a result with the Lawrence County Auditor before you rely on it.",
       "addedAt": "2026-12-26"
     },
     {
@@ -2182,7 +2184,7 @@
         "email": null,
         "phone": "(740) 732-4044"
       },
-      "notes": "Noble County, Ohio (FIPS 39121). Published by the county's Map Office on ArcGIS Online, in the layer 'ParcelsJoinedTaxData'. On 2026-12-26 the layer had 16,614 rows, with the owner (column 'OWNERA') on 16,318 (98%) and a property address on 16,318 (98%). It has no mailing address. The property address (column 'PROPLO') puts the street name first and the house number last. The number always has five digits, so house number 123 is written 00123. On 4,462 rows the letters OH stand right before it, as in OH00123. 6,766 addresses have a house number, and the others end in 00000. Our address searches can't read this format yet. In the free parcel lookup, type only the street name and look for the number in the results. The paid address lookup usually finds no parcel and doesn't charge. On a numbered street such as 5TH AVE it can mistake the 5 for the house number, and then it returns the wrong parcel and charges for it. Always check that the address in the answer is the one you asked for. You can also search by owner or by parcel number, which is in the column 'Name' and has 12 digits. The layer's newest row was updated on 2026-12-09. As a test, an owner search for SMITH matched 129 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference only and not a legal document. By using it you waive claims against the county over errors in it. We found no other restriction on using the data. Check a result with the Noble County Auditor before you rely on it.",
+      "notes": "Noble County, Ohio (FIPS 39121). Published by the county's Map Office on ArcGIS Online, in the layer 'ParcelsJoinedTaxData'. On 2026-12-26 the layer had 16,614 rows, with the owner (column 'OWNERA') on 16,318 (98%) and a property address on 16,318 (98%). It has no mailing address. The property address (column 'PROPLO') puts the street name first and the house number last. The number always has five digits, so house number 123 is written 00123. On 4,462 rows the letters OH stand right before it, as in OH00123. 6,766 addresses have a house number, and the others end in 00000. Our address searches can't read this format yet. In the free parcel lookup, type only the street name and look for the number in the results. The paid address lookup usually finds no parcel and doesn't charge. On a numbered street such as 5TH AVE it can mistake the 5 for the house number, and then it returns the wrong parcel and charges for it. Always check that the address in the answer is the one you asked for. You can also search by owner or by parcel number, which is in the column 'Name' and has 12 digits. The layer's newest row was updated on 2026-12-09. As a test, an owner search for SMITH matched 129 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference only and not a legal document. By using it you waive claims against the county over errors in it. We found no other restriction on using the data. Check a result with the Noble County Auditor before you rely on it.",
       "addedAt": "2026-12-26"
     },
     {
@@ -2265,6 +2267,413 @@
         "phone": "(419) 523-6686"
       },
       "notes": "Putnam County, Ohio (FIPS 39137). Published by the county on putnamcountygis.com, in the layer 'Parcels'. On 2026-12-26 the layer had 30,579 rows, with the owner (column 'PPOwner') on 30,467 (over 99%), the owner's mailing address (column 'MailAddr') on 30,456 (over 99%) and a property address (column 'PPAddress') on 30,467 (over 99%). 16,367 of the addresses start with a house number, and the others don't. The parcel number (column 'Parcel') has the form 99-999999.9999, where each 9 stands for a digit. 30,467 rows have a parcel number, but only 29,485 of the numbers are different, so one parcel can be on several rows. The newest sale in the layer is dated 2026-12-18. As a test, an owner search for SMITH matched 169 rows. The server returns at most 1,000 rows a request and supports pagination. It refuses requests from web pages on other sites, so a browser can't call it directly. Terms: the data is provided as is and for reference only. By using it you agree to indemnify the county, which means that you carry the cost if your use leads to a claim against it. We found no other restriction on using the data. Check a result with the Putnam County Auditor before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "oh-coshocton",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Coshocton",
+      "countySlug": "coshocton-county",
+      "countyFips": "39031",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services5.arcgis.com/zhyAQE7C1EXFJ6bG/arcgis/rest/services/Parcels_View/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "ONAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "ONAME2",
+              "label": "Owner Name 2",
+              "searchable": true
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services5.arcgis.com/zhyAQE7C1EXFJ6bG/arcgis/rest/services/Parcels_View/FeatureServer/0/query?where=UPPER(ONAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,ONAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://experience.arcgis.com/experience/dcc7010b7b4f47a983273a642fa8164d",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Coshocton County Auditor",
+        "url": "https://www.coshcoauditor.org/",
+        "email": null,
+        "phone": "(740) 622-1243"
+      },
+      "notes": "Coshocton County, Ohio (FIPS 39031). Published by the county's GIS office on ArcGIS Online, in the layer 'Parcels'. On 2026-12-26 the layer had 27,989 rows, with the owner (column 'ONAME') on 27,972 (over 99%). The layer has no property address and no mailing address. An address search finds nothing here and our address lookup can't confirm a parcel, so search by owner or parcel number. The parcel number is in the column 'PIN'. 27,961 rows have a parcel number, but only 27,364 of the numbers are different, so one parcel can be on several rows. When there are two owners, the second is in the column 'ONAME2'. ArcGIS shows that the layer was last edited on 2026-12-24. It has no sale dates, so we can't tell how old its owner names are. As a test, an owner search for SMITH matched 169 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher doesn't guarantee that the data is right and accepts no liability for errors. We found no other restriction on using the data. Check a result with the Coshocton County Auditor before you rely on it.",
+      "addedAt": "2026-12-26",
+      "capabilityOverrides": {
+        "situs_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The county's parcel layer has no property address column, so a parcel can't be found by its street address here. Search by owner name or parcel number.",
+            "sourceUrl": "https://services5.arcgis.com/zhyAQE7C1EXFJ6bG/arcgis/rest/services/Parcels_View/FeatureServer/0"
+          }
+        }
+      }
+    },
+    {
+      "id": "oh-seneca",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Seneca",
+      "countySlug": "seneca-county",
+      "countyFips": "39147",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services.arcgis.com/b8eHPJ5KRnX3dHNa/arcgis/rest/services/Seneca_County_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Seneca_County_Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "GRANTEES",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "DATE_TRANS",
+              "label": "Date of the Last Transfer",
+              "searchable": false
+            },
+            {
+              "name": "DEED_ACRES",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services.arcgis.com/b8eHPJ5KRnX3dHNa/arcgis/rest/services/Seneca_County_Parcels/FeatureServer/0/query?where=UPPER(GRANTEES)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,GRANTEES&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=82a9b902100c43698a92914a57cc1775",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Seneca County Auditor",
+        "url": null,
+        "email": null,
+        "phone": "(419) 447-0692"
+      },
+      "notes": "Seneca County, Ohio (FIPS 39147). Published by the county auditor on ArcGIS Online, in the layer 'Seneca_County_Parcels'. On 2026-12-26 the layer had 46,082 rows, with the owner (column 'GRANTEES') on 46,073 (over 99%). The layer has no property address and no mailing address. An address search finds nothing here and our address lookup can't confirm a parcel, so search by owner or parcel number. The parcel number is in the column 'PIN'. 46,073 rows have a parcel number, but only 34,732 of the numbers are different, so one parcel can be on several rows. The owners in 'GRANTEES' are the people named as buyers in the last transfer. The newest transfer in the layer is dated 2026-12-17. As a test, an owner search for SMITH matched 652 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the auditor provides the layer for general information, mapping and reference, without a guarantee of accuracy. We found no other restriction on using the data. Check a result with the Seneca County Auditor before you rely on it.",
+      "addedAt": "2026-12-26",
+      "capabilityOverrides": {
+        "situs_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The county's parcel layer has no property address column, so a parcel can't be found by its street address here. Search by owner name or parcel number.",
+            "sourceUrl": "https://services.arcgis.com/b8eHPJ5KRnX3dHNa/arcgis/rest/services/Seneca_County_Parcels/FeatureServer/0"
+          }
+        }
+      }
+    },
+    {
+      "id": "oh-clinton",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Clinton",
+      "countySlug": "clinton-county",
+      "countyFips": "39027",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/tAhcHWpOD9ygNPbJ/arcgis/rest/services/cntyparcelsRealPropData_gdb/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "cntyparcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCELID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "Parcel_Number",
+              "label": "Parcel Number (with dashes)",
+              "searchable": true
+            },
+            {
+              "name": "Listed_Name",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Location_Address",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Contact_Address",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Contact_City",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Contact_State",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Contact_ZipCode",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/tAhcHWpOD9ygNPbJ/arcgis/rest/services/cntyparcelsRealPropData_gdb/FeatureServer/0/query?where=UPPER(Listed_Name)%20LIKE%20UPPER('%25SMITH%25')&outFields=PARCELID,Listed_Name,Location_Address,Owner_Contact_Address&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://clintoncountygis.maps.arcgis.com/apps/webappviewer/index.html?id=27c2559c95e34c3792d4ec9270a696f1",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Clinton County Auditor",
+        "url": "https://clintoncountyauditor.org/",
+        "email": null,
+        "phone": "(937) 382-2250"
+      },
+      "notes": "Clinton County, Ohio (FIPS 39027). Published by the county on ArcGIS Online, in the layer 'cntyparcels'. On 2026-12-26 the layer had 27,197 rows, with the owner (column 'Listed_Name') on 26,699 (98%), the owner's mailing address (column 'Owner_Contact_Address') on 26,699 (98%) and a property address (column 'Location_Address') on 26,699 (98%). 17,913 of the addresses start with a house number, and the others don't. The parcel number is in the column 'PARCELID'. 27,196 rows have a parcel number, but only 26,416 of the numbers are different, so one parcel can be on several rows. The newest sales in the layer are from December 2026. As a test, an owner search for SMITH matched 355 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county gives the data for reference only and doesn't guarantee that it's right. We found no other restriction on using the data. Check a result with the Clinton County Auditor before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "oh-fairfield",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Fairfield",
+      "countySlug": "fairfield-county",
+      "countyFips": "39045",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://gis.co.fairfield.oh.us/arcgis/rest/services/OpenData/ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OWN1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "OWN2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "PADDR1",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "MADDR1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MCITYNAME",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "MSTATECODE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "MZIP1",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://gis.co.fairfield.oh.us/arcgis/rest/services/OpenData/ParcelBoundaries/MapServer/0/query?where=UPPER(OWN1)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,OWN1,PADDR1,MADDR1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.co.fairfield.oh.us/gis/",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Fairfield County Auditor",
+        "url": "https://www.co.fairfield.oh.us/auditor/about-auditor.html",
+        "email": null,
+        "phone": "(740) 652-7030"
+      },
+      "notes": "Fairfield County, Ohio (FIPS 39045). Published by the county on gis.co.fairfield.oh.us, in the layer 'Parcel Boundaries'. On 2026-12-26 the layer had 75,142 rows, with the owner (column 'OWN1') on 74,944 (over 99%), the owner's mailing address (column 'MADDR1') on 74,685 (99%) and a property address (column 'PADDR1') on 74,907 (over 99%). 62,227 of the addresses start with a house number, and the others don't. The direction, such as N or SW, often comes last. The parcel number is in the column 'PIN'. When the mailing address starts with '%', the first line names a contact and the street isn't in this column. The newest transfer in the layer is dated 2026-12-18. As a test, an owner search for SMITH matched 756 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county doesn't guarantee that the data is right. By using it you agree to indemnify the county, which means that you carry the cost if your use leads to a claim against it. We found no other restriction on using the data. Check a result with the Fairfield County Auditor before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "oh-perry",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Perry",
+      "countySlug": "perry-county",
+      "countyFips": "39127",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services7.arcgis.com/xdw4bqNcVlUgWjU8/ArcGIS/rest/services/PCEOParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "PCEOParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Name",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "Deeded_Nam",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Address",
+              "label": "Property Address",
+              "searchable": true
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services7.arcgis.com/xdw4bqNcVlUgWjU8/ArcGIS/rest/services/PCEOParcels/FeatureServer/0/query?where=UPPER(Deeded_Nam)%20LIKE%20UPPER('%25SMITH%25')&outFields=Name,Deeded_Nam,Address&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.perrycountyengineer.com/gis/",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Perry County Engineer",
+        "url": "https://www.perrycountyengineer.com/gis/",
+        "email": null,
+        "phone": "(740) 342-2191"
+      },
+      "notes": "Perry County, Ohio (FIPS 39127). Published by the County Engineer on ArcGIS Online, in the layer 'PCEOParcels'. On 2026-12-26 the layer had 30,500 rows, with the owner (column 'Deeded_Nam') on 29,118 (95%) and a property address (column 'Address') on 26,753 (88%). 9,936 of the addresses start with a house number, and the others don't. The layer has no mailing address. The parcel number is in the column 'Name'. 30,487 rows have a parcel number, but only 26,683 of the numbers are different, so one parcel can be on several rows. Many addresses start with blanks, so put a wildcard in front when you query the layer yourself. The layer has no sale dates. ArcGIS shows that it was last edited on 2026-12-18, and the owners can be older than that. As a test, an owner search for SMITH matched 336 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county keeps this data for tax purposes, its boundaries are approximate, and it doesn't guarantee that the data is right. By using it you agree to indemnify the county, which means that you carry the cost if your use leads to a claim against it. We found no other restriction on using the data. Check a result with the Perry County Engineer before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "oh-williams",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Williams",
+      "countySlug": "williams-county",
+      "countyFips": "39171",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services8.arcgis.com/KG1citvUsI75VegT/arcgis/rest/services/parcel_joined/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "parcel_joined",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "Text",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "PPOwner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PPAddress",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "OwnerAddr",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OwnerCity",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OwnerState",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OwnerZip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services8.arcgis.com/KG1citvUsI75VegT/arcgis/rest/services/parcel_joined/FeatureServer/0/query?where=UPPER(PPOwner)%20LIKE%20UPPER('%25SMITH%25')&outFields=Text,PPOwner,PPAddress,OwnerAddr&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://williams-county-data-wmscoeng.hub.arcgis.com/",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Williams County Auditor",
+        "url": "https://www.williamscountyoh.gov/",
+        "email": null,
+        "phone": "(419) 636-5639"
+      },
+      "notes": "Williams County, Ohio (FIPS 39171). Published by the county on ArcGIS Online, in the layer 'parcel_joined'. On 2026-12-26 the layer had 26,232 rows, with the owner (column 'PPOwner') on 26,007 (99%), the owner's mailing address (column 'OwnerAddr') on 25,963 (99%) and a property address (column 'PPAddress') on 25,826 (98%). 13,964 of the addresses start with a house number, and the others don't. The parcel number is in the column 'Text'. The newest sale in the layer is dated 2026-12-23. As a test, an owner search for SMITH matched 201 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county doesn't guarantee that the data is right. By using it you agree to indemnify the county, which means that you carry the cost if your use leads to a claim against it. We found no other restriction on using the data. Check a result with the Williams County Auditor before you rely on it.",
       "addedAt": "2026-12-26"
     }
   ]

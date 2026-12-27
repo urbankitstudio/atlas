@@ -668,9 +668,10 @@
         }
       ],
       "contact": {
-        "department": "Gaston County Tax Office, Tax GIS Mapping Division (704-810-5827)",
+        "department": "Gaston County Tax Office, Tax GIS Mapping Division",
         "url": "https://gis.gastoncountync.gov/publicgis/rest/services/PublicGIS/Parcels/MapServer",
-        "email": null
+        "email": null,
+        "phone": "(704) 810-5827"
       },
       "notes": "Gaston County, North Carolina (Gastonia; FIPS 37071). The county publishes its parcels with CAMA (appraisal) attributes on its own ArcGIS Server as PublicGIS/Parcels MapServer layer 11 ('Parcels'; the service has only this layer, and its id is 11, not 0): 118,132 parcels on 2026-10-10, 118,090 of them with a current owner. Three owner vintages are published side by side: CURR_NAME1/CURR_NAME2 with CURR_ADDR1, CURR_ADDR2, CURR_CITY, CURR_STATE and CURR_ZIPCODE are the current owner and mailing address; JAN1_NAME1/JAN1_NAME2 are the owner of record on January 1 (the tax-listing date); PRVYRNAME1/PRVYRNAME2 are the prior year's owner. This record uses only the CURR_ columns. The JAN1_ and PRVYR_ columns are deliberately not listed, because the field classifier takes the first owner-like column it sees, and on 2026-10-10 CURR_NAME1 differed from JAN1_NAME1 on 28,965 rows (about 25%, which includes formatting differences as well as sales). The situs is WHOLE_ADDRESS (also PHYSSTRADD), with POSTAL (postal city), STATE and ZIP (a number); WHOLE_ADDRESS is blank on 16,130 rows (about 14%). CURR_ZIPCODE is five or nine digits with no hyphen. The parcel id is PIN, the NC map PIN (dddd-dd-dddd), with the CAMA account number in PID and AKPAR. The layer also carries the last sale date and amount, fair market values, deed book and page, plat book and page, legal description, building characteristics and a flood-area figure. Currency: last_edited_date and SALEDATE both peak at 2026-10-08, and parcel_year is 2027 on every row. CORS: no Access-Control-Allow-Origin header is sent, with or without an Origin header and on the preflight, so a browser on another site cannot read it and corsEnabled is false; query it from a server, the metered API or the MCP. maxRecordCount is 10,000 with pagination. The service description says only that it displays parcel boundaries with the DevNet CAMA table; no license or terms text is published on the service. A separate City of Gastonia parcel service (cogserver.gastonianc.gov) is city-run and is not used. Verified 2026-10-10: a count, resultRecordCount=1, an owner LIKE query on CURR_NAME1 (1,192 rows for %SMITH%), a situs LIKE query on MAIN ST (922 rows) and a point query at the county's internal point (one parcel, with an owner).",
       "addedAt": "2026-10-10"
@@ -3717,46 +3718,42 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/MapServer/1",
-          "serviceType": "MapServer",
-          "layerIndex": 1,
-          "layerName": "Parcels (polys)",
+          "url": "https://services3.arcgis.com/nJbIFHiSnaX0z0hS/arcgis/rest/services/NorthamptonService/FeatureServer/8",
+          "serviceType": "FeatureServer",
+          "layerIndex": 8,
+          "layerName": "NorthamptonNC_DBO_Parcels_Polygon",
           "supportsQuery": true,
           "corsEnabled": true,
           "searchFields": [
-            { "name": "parno", "label": "Parcel Number", "searchable": true },
-            { "name": "ownname", "label": "Owner Name", "searchable": true },
-            { "name": "siteadd", "label": "Site Address", "searchable": true },
-            { "name": "parval", "label": "Assessed Value", "searchable": false },
-            { "name": "gisacres", "label": "Acres", "searchable": false },
-            { "name": "cntyfips", "label": "County FIPS", "searchable": false }
+            { "name": "PIN", "label": "Parcel Number", "searchable": true },
+            { "name": "Parcel_Number", "label": "County Parcel Number", "searchable": true },
+            { "name": "Owner", "label": "Owner Name", "searchable": true },
+            { "name": "Parcel_Address", "label": "Site Address", "searchable": true },
+            { "name": "Billing_Address", "label": "Owner Mailing Address", "searchable": true },
+            { "name": "Billing_City_ST", "label": "Owner Mailing City and State", "searchable": false },
+            { "name": "Billing_Zip", "label": "Owner Mailing ZIP", "searchable": false },
+            { "name": "Acreage", "label": "Acres", "searchable": false },
+            { "name": "Tax_Value", "label": "Assessed Value", "searchable": false },
+            { "name": "Sale_Price", "label": "Sale Price", "searchable": false },
+            { "name": "Date_Recorded", "label": "Date Recorded", "searchable": false }
           ],
-          "sampleQuery": "https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/MapServer/1/query?where=cntyname+%3D+%27Northampton%27+AND+parno+%3D+%273081-88-6642%27&outFields=parno,ownname,siteadd,parval,gisacres,cntyfips&returnGeometry=false&f=json",
-          "license": "public",
-          "licenseUrl": "https://www.nconemap.gov/",
+          "sampleQuery": "https://services3.arcgis.com/nJbIFHiSnaX0z0hS/arcgis/rest/services/NorthamptonService/FeatureServer/8/query?where=UPPER(Owner)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,Owner,Parcel_Address,Billing_Address&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://webapp.agdmaps.com/nc/northampton/",
           "status": "live",
-          "lastVerified": "2026-10-17",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
-          "scopeWhere": "cntyname = 'Northampton'"
+          "maxRecordCount": 1000
         }
       ],
       "contact": {
-        "department": "NC OneMap, NC Center for Geographic Information and Analysis (NC Department of Information Technology)",
-        "url": "https://www.nconemap.gov/",
-        "email": null
+        "department": "Northampton County GIS office",
+        "url": "https://www.northamptonnc.com/",
+        "email": null,
+        "phone": "(252) 534-5941"
       },
-      "notes": "Northampton County, North Carolina (FIPS 37131). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Northampton County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Northampton' (20,504 rows read 2026-10-17; cntyfips = '131' selects the same rows). Informational only and not a legal record: verify with the Northampton County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 98.9%, ownname 98.9%, siteadd 52.5%, parval above zero 98.8%, gisacres above zero 98.2%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 1.1% of rows (218), so those parcels cannot be found by owner name. Mailing columns not mapped; the owner mailing address capability record says why. No field in the layer dates the county's roll; the state transformed this county's data in June 2025 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
-      "addedAt": "2026-10-17",
-      "capabilityOverrides": {
-        "owner_mailing_address": {
-          "status": "not_published",
-          "basis": {
-            "type": "endpoint_schema",
-            "note": "mailadd is filled on 100.0% of Northampton County's rows, but only 21 of 25 sampled values on 2026-10-17 were street-like (a house number or a PO Box). The atlas requires 90%, so no mailing field is listed. Owner names and site addresses are unaffected.",
-            "sourceUrl": "https://www.nconemap.gov/"
-          }
-        }
-      }
+      "notes": "Northampton County, North Carolina (FIPS 37131). Published for the county by its mapping contractor on ArcGIS Online, in the layer 'NorthamptonNC_DBO_Parcels_Polygon'. It's the layer behind the parcel viewer that the county's website links to. On 2026-12-26 the layer had 20,579 rows, with the owner (column 'Owner') on 20,389 (99%), the owner's mailing address (column 'Billing_Address') on 19,758 (96%) and a property address (column 'Parcel_Address') on 10,815 (53%), nearly always with a house number in front. The parcel number (column 'PIN') has the form 9999-99-9999, where each 9 stands for a digit. The newest deed in the layer was recorded on 2026-11-30. As a test, an owner search for SMITH matched 291 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county's viewer says that the data is for informational purposes only, comes without a warranty and is used at your own risk. We found no other restriction on using the data. Check a result with the Northampton County tax office before you rely on it.",
+      "addedAt": "2026-10-17"
     },
     {
       "id": "nc-orange",

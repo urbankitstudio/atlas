@@ -138,9 +138,10 @@
         }
       ],
       "contact": {
-        "department": "Fairbanks North Star Borough Community Planning (GIS), (907) 459-1260",
+        "department": "Fairbanks North Star Borough Community Planning (GIS)",
         "url": "https://www.fnsb.gov/433/Geographic-Information-Services-GIS",
-        "email": null
+        "email": null,
+        "phone": "(907) 459-1260"
       },
       "notes": "Fairbanks North Star Borough, Alaska (borough seat Fairbanks; FIPS 02090). Served by the borough's own ArcGIS Online layer Tax_Parcels (item 1237ad10e0434e498dbec7843c065c05, 'Parcels with Taxroll Information', account internet_gis_FNSB), which the borough's REST-services page lists among its 'freely available GIS data layers' and describes as the parcel data joined with a download of the borough taxroll. Read 2026-11-10: 63,949 parcels; Owner1 non-blank on 57,861 and Mailing_Address on 57,853, all on the 2026 tax year (the remaining rows are roadways, waterways and untaxed lots with no roll record); UPPER(Owner1) LIKE '%SMITH%' returns 310, the sample query's predicate. PAN (parcel account number) is an integer. CityStateZip carries the mailing city, state and ZIP+4 in one value ('WASILLA AK 99654 4323'). No site address: the layer has no situs column (PARCEL_POLY_NAME is a parcel name on a few thousand rows, not an address), so a lookup by street address has nothing to match against; the borough publishes situs addresses only as a CSV download. maxRecordCount 2000 with pagination, capabilities Query and Extract, native WKID 102633 (Alaska zone 3, feet), CORS open (Access-Control-Allow-Origin *). Status and use columns, not listed: Tax_Status carries exemption and delinquency labels ('PAST DUE TAXES: MUNI', 'Veteran Organization,Exmpt'), and Assessing_Primary_Use and Business are left out with it. Terms: the item license is an accuracy disclaimer ('should be used for informational purposes only, and none of it constitutes legal documentation'); the borough's older gisportal Parcels service says 'Per Fairbanks North Star Borough Use Policies', and no page of that name was found. The paid GIS data package ($150 to the general public) is a separate product.",
       "addedAt": "2026-11-10"
@@ -370,20 +371,63 @@
       "county": "Lake and Peninsula Borough",
       "countySlug": "lake-and-peninsula-borough",
       "countyFips": "02164",
-      "hasPublicRest": false,
-      "endpoints": [],
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services5.arcgis.com/WksF4eh55tBXkYCI/arcgis/rest/services/LakeandPenCadastralOnline/FeatureServer/5",
+          "serviceType": "FeatureServer",
+          "layerIndex": 5,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ParcelID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "FirstOwner",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "SecondOwner",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "GeneralOwner",
+              "label": "Owner Group",
+              "searchable": true
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services5.arcgis.com/WksF4eh55tBXkYCI/arcgis/rest/services/LakeandPenCadastralOnline/FeatureServer/5/query?where=UPPER(FirstOwner)%20LIKE%20UPPER('%25SMITH%25')&outFields=ParcelID,FirstOwner&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9ddfc1810ebe41bc9567973e1dd902d2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
       "contact": {
         "department": "Lake and Peninsula Borough",
         "url": "https://www.lakeandpen.com/contact",
         "email": null,
         "phone": "(907) 246-3421"
       },
-      "notes": "Lake and Peninsula Borough, Alaska (FIPS 02164). The borough publishes a public domain cadastral service on ArcGIS Online with 4,186 parcels. Read 2026-12-24: the parcel id is on 3,795 and an owner name (FirstOwner) on 4,050, but the physical address, mailing address, city, state and ZIP columns are empty on every row. An address lookup would find nothing, so we haven't registered an endpoint. Contact the borough about access to addresses.",
-      "addedAt": "2026-12-24",
-      "coverage": {
-        "reason": "attributes-missing",
-        "summary": "Lake and Peninsula Borough's public parcel data has owner names but no addresses at all, so we can't offer a lookup here. Call the borough at (907) 246-3421, or request the borough and we'll tell you if that changes.",
-        "checked": "2026-12-24"
+      "notes": "Lake and Peninsula Borough, Alaska (FIPS 02164). Published by the borough on ArcGIS Online, in the layer 'Parcels'. On 2026-12-26 the layer had 4,186 rows, with the owner (column 'FirstOwner') on 4,050 (97%). The layer has no property address and no mailing address. An address search finds nothing here and our address lookup can't confirm a parcel, so search by owner or parcel number. The parcel number is in the column 'ParcelID'. 3,795 rows have a parcel number, but only 3,563 of the numbers are different, so one parcel can be on several rows. The newest deed in the layer is dated 2025-12-17. As a test, an owner search for SMITH matched 8 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the borough gives the layer as public domain. Check a result with Lake and Peninsula Borough before you rely on it.",
+      "addedAt": "2026-12-26",
+      "capabilityOverrides": {
+        "situs_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The borough's parcel layer has no property address column, so a parcel can't be found by its street address here. Search by owner name or parcel number.",
+            "sourceUrl": "https://services5.arcgis.com/WksF4eh55tBXkYCI/arcgis/rest/services/LakeandPenCadastralOnline/FeatureServer/5"
+          }
+        }
       }
     },
     {
@@ -494,7 +538,7 @@
         "url": "https://kgbak.us/m/faq?cat=16",
         "email": null
       },
-      "notes": "Ketchikan Gateway Borough, Alaska (FIPS 02130). Published by the borough on ArcGIS Online, in the layer 'Parcel_Sept25'. On 2026-12-26 the layer had 8,448 rows, with the owner (column 'Owner_Name') on 8,340 (99%), the owner's mailing address (column 'Address') on 8,292 (98%) and a property address on 8,184 (97%). 6,012 of the addresses have a house number, and the others give only the street. The house number and the street name are in separate columns ('LOC_STNO' and 'LOC_STNAME'), so compare both. The street type, such as AVE or ST, is in a third column ('LOC_SUFFIX'). The parcel number is in the column 'Parcel_Num'. The layer's name says Sept25, but its rows are for assessment year 2026. As a test, an owner search for SMITH matched 49 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the borough offers the layers on its GIS viewer as web map services \"for those that wish to utilize them\". We found no restriction on using the data. Check a result with the Ketchikan Gateway Borough Assessment Department before you rely on it.",
+      "notes": "Ketchikan Gateway Borough, Alaska (FIPS 02130). Published by the borough on ArcGIS Online, in the layer 'Parcel_Sept25'. On 2026-12-26 the layer had 8,448 rows, with the owner (column 'Owner_Name') on 8,340 (99%), the owner's mailing address (column 'Address') on 8,292 (98%) and a property address on 8,184 (97%). 6,012 of the addresses have a house number, and the others give only the street. The house number and the street name are in separate columns ('LOC_STNO' and 'LOC_STNAME'), so compare both. The street type, such as AVE or ST, is in a third column ('LOC_SUFFIX'). The parcel number is in the column 'Parcel_Num'. The layer's name says Sept25, but its rows are for assessment year 2026. As a test, an owner search for SMITH matched 49 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the borough offers the layers on its GIS viewer as web map services \"for those that wish to utilize them\". We found no restriction on using the data. Check a result with the Ketchikan Gateway Borough Assessment Department before you rely on it.",
       "addedAt": "2026-12-26"
     },
     {
@@ -592,7 +636,79 @@
         "email": null,
         "phone": "(907) 486-9353"
       },
-      "notes": "Kodiak Island Borough, Alaska (FIPS 02150). Published by the borough on ArcGIS Online, in the layer 'KIB_Parcels'. On 2026-12-26 the layer had 8,739 rows, with the owner (column 'PACS_Data_file_as_name') on 8,530 (98%), the owner's mailing address (column 'PACS_Data_Mail_Line_1') on 8,529 (98%) and a property address on 8,495 (97%). 4,876 of the addresses have a house number, and the others give only the street. The house number, the direction and the street name are in separate columns ('PACS_Data_Street_Num', 'PACS_Data_Street_Direction' and 'PACS_Data_Street_Name'), so compare all three. The parcel number is in the column 'PACS_Data_geo_id'. 8,530 rows have a parcel number, but only 6,843 of the numbers are different, so one parcel can be on several rows. The values are from the 2025 roll, and ArcGIS shows that the layer was last edited on 2026-06-18. As a test, an owner search for SMITH matched 38 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the borough doesn't guarantee that the data is accurate and isn't liable for damages from using it. We found no other restriction on using the data. Check a result with the Kodiak Island Borough GIS office before you rely on it.",
+      "notes": "Kodiak Island Borough, Alaska (FIPS 02150). Published by the borough on ArcGIS Online, in the layer 'KIB_Parcels'. On 2026-12-26 the layer had 8,739 rows, with the owner (column 'PACS_Data_file_as_name') on 8,530 (98%), the owner's mailing address (column 'PACS_Data_Mail_Line_1') on 8,529 (98%) and a property address on 8,495 (97%). 4,876 of the addresses have a house number, and the others give only the street. The house number, the direction and the street name are in separate columns ('PACS_Data_Street_Num', 'PACS_Data_Street_Direction' and 'PACS_Data_Street_Name'), so compare all three. The parcel number is in the column 'PACS_Data_geo_id'. 8,530 rows have a parcel number, but only 6,843 of the numbers are different, so one parcel can be on several rows. The values are from the 2025 roll, and ArcGIS shows that the layer was last edited on 2026-06-18. As a test, an owner search for SMITH matched 38 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the borough doesn't guarantee that the data is accurate and isn't liable for damages from using it. We found no other restriction on using the data. Check a result with the Kodiak Island Borough GIS office before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ak-kenai-peninsula",
+      "state": "AK",
+      "stateName": "Alaska",
+      "stateSlug": "alaska",
+      "county": "Kenai Peninsula Borough",
+      "countySlug": "kenai-peninsula-borough",
+      "countyFips": "02122",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services.arcgis.com/ba4DH9pIcqkXJVfl/arcgis/rest/services/Redacted_Parcels_view/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Redacted_Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OWNER",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PHYSICAL_ADDRESSES",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "MAILING_ADDRESS",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAILING_CITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "MAILING_STATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "MAILING_ZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services.arcgis.com/ba4DH9pIcqkXJVfl/arcgis/rest/services/Redacted_Parcels_view/FeatureServer/0/query?where=UPPER(OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PARCEL_ID,OWNER,PHYSICAL_ADDRESSES,MAILING_ADDRESS&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=c9617081ff4f4b45939af5bb359f79b6",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Kenai Peninsula Borough Assessing Department",
+        "url": "https://www.kpb.us/departments/assessing-department/real-property-assessments",
+        "email": null,
+        "phone": "(907) 262-4441"
+      },
+      "notes": "Kenai Peninsula Borough, Alaska (FIPS 02122). Published by the borough on ArcGIS Online, in the layer 'Redacted_Parcels'. On 2026-12-26 the layer had 66,557 rows, with the owner (column 'OWNER') on every row, the owner's mailing address (column 'MAILING_ADDRESS') on 66,556 (over 99%) and a property address (column 'PHYSICAL_ADDRESSES') on 44,843 (67%). On another 21,714 rows the address column only says 'NONE'. All of these addresses start with a house number. The parcel number is in the column 'PARCEL_ID'. The borough says it has removed some owners' details at their request. The layer has no sale dates. ArcGIS shows that it was last edited on 2026-12-11, and the owners can be older than that. As a test, an owner search for SMITH matched 512 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the borough doesn't guarantee that the data is right. By using it you agree to indemnify the borough, which means that you carry the cost if your use leads to a claim against it. We found no other restriction on using the data. Check a result with the Kenai Peninsula Borough Assessing Department before you rely on it.",
       "addedAt": "2026-12-26"
     }
   ]

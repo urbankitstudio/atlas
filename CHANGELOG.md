@@ -1,5 +1,128 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.43 (2026-12-27)
+
+You can now look up parcels in 1181 counties, 197 more than before. In 67 of the new counties the data includes owner
+names. We also changed 13 counties that were already in the package. In most of them the data was old, wrong or mixed with
+other counties. `totals` now show 1282 counties (was 1099), 1281 endpoints (was 1083) and 1181 counties with
+an endpoint (was 984). Of those 1181, 890 have an owner search (was 823). No type or function changed.
+
+### If you already use the package
+
+Thirteen counties have a new endpoint or a new filter. If you stored rows from one of them, delete those rows first. Then
+take `url`, `sampleQuery`, `scopeWhere` and `searchFields` from the new record and load the county again.
+
+- **Wrong property address in El Paso TX and Erie NY**: the column that we listed as the property address held the
+  owner's mailing address.
+  - In Erie, `ADDRESS` is the property address, and `STREET` is now listed as the mailing address.
+  - In El Paso, the house number is in `SITUS_NUM`, the street name in `SITUS_STRE` and the street type in `SITUS_DIR`,
+    so compare all three columns. The name `SITUS_DIR` suggests a direction, but the column does hold the street
+    type.
+- **Other counties' parcels in Dallas TX and Chittenden VT**: both layers cover more than the county, and our records
+  didn't say so. Both now have a `scopeWhere`, so load them with that filter. In Dallas, only 419,249 of the 500,156
+  rows belong to the county.
+- **Newer data in seven counties**: the dates below are the layer's last edit or its newest sale.
+
+  | County | Now | Before |
+  |---|---|---|
+  | Wayne MI, with Detroit (`mi-wayne`) | December 2026 | August 2018 |
+  | Santa Clara CA (`ca-santa-clara`) | December 2026 | June 2020 |
+  | Coos OR (`or-coos`) | December 2026 | May 2024 |
+  | Washington TN (`tn-washington`) | December 2026 | January 2025 |
+  | Pulaski VA (`va-pulaski`) | December 2026 | April 2025 |
+  | Northampton NC (`nc-northampton`) | November 2026 | June 2025 |
+  | Franklin KY (`ky-franklin`) | October 2025 | January 2019 |
+
+  Most owner names in Wayne are older than the last edit. They are from about the end of 2025.
+- **Parcel shapes in Howard and St. Mary's MD**: both used the state's point layer and now use its layer of parcel
+  shapes. Howard keeps the points as its second endpoint, because they have about 11,000 more addresses.
+- **Mailing addresses in Wayne and Northampton**: both now have the owner's mailing address, which they didn't have
+  before.
+- **Washington TN**: use `PARID` as the parcel number. `PARCELID` ends in the tax year, so it changes every year. On the
+  new layer the county marks 39 rows as unlisted in `UNLISTOWN`, and the record's `confidentialFlag` still covers them.
+  If you write your own query, hide the owner, the mailing address and the property address on those rows.
+- **Addresses in Wayne and Santa Clara**: most addresses in Wayne leave out the street type, so look for `123 MAIN` and
+  not `123 MAIN ST`. In Santa Clara the whole address is in `AGOL_Situs_Search`, with the city at the end.
+
+### The new counties
+
+153 of them are on a layer that their state puts together from the counties' data. One layer holds many counties, so
+always add the record's `scopeWhere` to your query.
+
+| State | Counties | Owner name | Mailing address | Property address |
+|---|---|---|---|---|
+| Indiana | 69 | no | no | yes |
+| Washington | 25 | no | no | yes |
+| Utah | 22 | no | no | yes |
+| New York | 17 | yes | yes | yes |
+| Maryland | 14 | no | yes | yes |
+| Colorado | 6 | yes | yes | only in Hinsdale |
+
+The other 44 are on a layer that the county publishes itself, or that a city or a regional office publishes for it. All
+44 have owner names:
+
+- **Alabama**: Bullock, Greene and Hale
+- **Alaska**: Kenai Peninsula, and Lake and Peninsula
+- **Georgia**: Candler
+- **Illinois**: Bond, Brown, Douglas, Fayette, Hamilton, Henry, Iroquois, Lawrence, Macoupin, Schuyler, Shelby and
+  Woodford
+- **Minnesota**: Todd
+- **Missouri**: Newton
+- **Nevada**: Humboldt
+- **New Mexico**: Cibola and Luna
+- **New York**: Clinton
+- **Ohio**: Clinton, Coshocton, Fairfield, Perry, Seneca and Williams
+- **Oklahoma**: Cleveland
+- **Oregon**: Clatsop, Gilliam and Wheeler
+- **Pennsylvania**: Crawford, Fulton and Northumberland
+- **Tennessee**: Cannon
+- **Virginia**: Lunenburg and Westmoreland, and the cities of Hopewell, Lexington, Poquoson and Richmond
+
+What to know before you use them:
+
+- **Owners you shouldn't show**: Candler GA, Newton MO and Crawford PA mark some parcels (35, 90 and 183 rows), and we
+  read that mark as a request to keep the owner off the internet. These records have a `confidentialFlag` with the
+  column and its mark. The package only gives you the flag and doesn't hide anything itself. Our website and API hide the owner, the mailing
+  address and the property address on those rows, so please do the same.
+- **Text in place of an owner**: some counties write a few words where the name would be, and those records have no
+  `confidentialFlag`. Pueblo CO writes `NOT PUBLISHED` on 630 rows, and all of them still have a mailing address.
+  Hinsdale and Saguache CO write `CONFIDENTIAL OWNER` on 25 and 32 rows, and Poquoson VA writes `Not Available` on 22.
+  Don't show the text as an owner, and hide the mailing address and the property address on those rows too.
+- **A town that's missing**: the layer for Westmoreland VA has almost no parcels in the town of Colonial Beach. The
+  record says so in `partialCoverage`.
+- **No property address in 14 counties**: Greene and Hale AL, Lake and Peninsula AK, Custer, Huerfano, Moffat, Pueblo and
+  Saguache CO, Humboldt NV, Coshocton and Seneca OH, Wheeler OR, and Poquoson and Richmond VA. You can search there by
+  owner or parcel number, but not by address.
+- **Few property addresses in seven more**: less than a third of the rows have one in Luna NM (5%), Hinsdale CO (9%),
+  Bullock AL (24%), Juab UT (26%), Garfield WA (28%), Millard UT (29%) and Duchesne UT (30%). The notes give the share
+  for the other counties.
+- **No mailing address in 11 of the counties with owner names**: Lake and Peninsula AK, Iroquois IL, Todd MN, Humboldt
+  NV, Clinton NY, Coshocton, Perry and Seneca OH, Cleveland OK, Fulton PA and Cannon TN.
+- **Points in New York**: the state's layer has one point for each parcel. On a large lot the point can be far from the
+  street address, so a search close to the address can miss it.
+- **House number last**: Cannon TN writes an address as `MAIN ST 123`.
+- **Several rows for one parcel**: many of these layers repeat a parcel number, so expect repeats in a list. The notes
+  give the count for each county.
+- **How old the data is**: the notes of each record give the date we found. Custer CO and Todd MN give no date at all.
+  Humboldt NV, Coshocton OH and Richmond VA were edited in November or December 2026, but they have no sale dates, so
+  their owner names can be older. Cannon TN was last edited in July 2025.
+- **No direct browser calls**: Todd MN refuses requests from web pages on other sites, so call it from a server.
+- **Credit**: 113 of the new records have a `credit` line. Show it with the results. The README's Attribution table gives
+  each publisher's terms.
+
+### Other changes
+
+- **House number last in Kentucky and Tennessee**: Franklin and Shelby KY write an address as `MAIN ST 123`, and the
+  label of the column now says so. Humphreys and Marshall TN do the same. Their notes used to say that our paid address
+  lookup can't read this order. It can since December 26, 2026, and the notes now say that.
+- **License of five older records**: `tx-el-paso` and `va-salem` are now `restricted`. The City of El Paso says that its
+  information may not be sold, or copied for a commercial purpose, without written permission. The City of Salem doesn't
+  allow anyone to distribute its data without permission. `ca-santa-clara` is now `open-data`. `mi-wayne` and
+  `nc-northampton` are now `unknown`, because their new layers don't name a license.
+- **Phone numbers**: 50 older records now have the office's number in `contact.phone`. 49 of the 101 counties without an
+  endpoint now have one, so you can tell people whom to call. Stevens MN and Lewis NY are new in the package for that
+  reason, and they have no endpoint.
+
 ## 0.9.42 (2026-12-26)
 
 Echols County, Georgia marks two parcels whose owners shouldn't be shown, and versions 0.9.37 to 0.9.41 didn't tell

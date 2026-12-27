@@ -2,7 +2,7 @@
   "stateSlug": "new-york",
   "stateName": "New York",
   "stateAbbrev": "NY",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "ny-bronx",
@@ -239,12 +239,12 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://services1.arcgis.com/CgOSc11uky3egK6O/arcgis/rest/services/Erie_County_Parcels/FeatureServer/0",
-          "serviceType": "FeatureServer",
+          "url": "https://gis.erie.gov/server/rest/services/OGIS/Parcels/MapServer/0",
+          "serviceType": "MapServer",
           "layerIndex": 0,
-          "layerName": "Erie_County_Parcels",
+          "layerName": "Parcels",
           "supportsQuery": true,
-          "corsEnabled": null,
+          "corsEnabled": true,
           "searchFields": [
             {
               "name": "PIN",
@@ -267,33 +267,38 @@
               "searchable": true
             },
             {
-              "name": "MAILAD1",
-              "label": "Mailing Address Line 1",
+              "name": "ADDRESS",
+              "label": "Site Address",
               "searchable": true
             },
             {
-              "name": "MAILAD2",
-              "label": "Mailing Address Line 2",
+              "name": "CITYTOWN",
+              "label": "Site City or Town",
               "searchable": true
+            },
+            {
+              "name": "LOCALZIP",
+              "label": "Site ZIP",
+              "searchable": false
             },
             {
               "name": "STREET",
-              "label": "Property Street Address",
+              "label": "Owner Mailing Address",
               "searchable": true
             },
             {
               "name": "CITY",
-              "label": "Property City",
+              "label": "Owner Mailing City and State",
               "searchable": false
             },
             {
               "name": "ZIP",
-              "label": "ZIP Code",
+              "label": "Owner Mailing ZIP",
               "searchable": false
             },
             {
               "name": "ZIP4",
-              "label": "ZIP+4",
+              "label": "Owner Mailing ZIP+4",
               "searchable": false
             },
             {
@@ -312,30 +317,27 @@
               "searchable": false
             },
             {
-              "name": "SCHOOL",
-              "label": "School District Name",
-              "searchable": false
-            },
-            {
               "name": "SCHL_DIST",
-              "label": "School District Code",
+              "label": "School District",
               "searchable": false
             }
           ],
-          "sampleQuery": "https://services1.arcgis.com/CgOSc11uky3egK6O/arcgis/rest/services/Erie_County_Parcels/FeatureServer/0/query?where=UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=PIN,SBL,OWNER1,OWNER2,STREET,CITY,ZIP&returnGeometry=false&f=json&resultRecordCount=10",
+          "sampleQuery": "https://gis.erie.gov/server/rest/services/OGIS/Parcels/MapServer/0/query?where=UPPER(OWNER1)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,SBL,OWNER1,ADDRESS,CITYTOWN,LOCALZIP,STREET&returnGeometry=false&f=json&resultRecordCount=10",
           "license": "public",
-          "licenseUrl": "https://www.erie.gov/environment/gis",
+          "licenseUrl": "https://www3.erie.gov/gis/form/parcel-data",
           "status": "live",
-          "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "maxRecordCount": 1000
         }
       ],
       "contact": {
-        "department": "Erie County Department of Environment and Planning, GIS Division",
-        "url": "https://www.erie.gov/environment/gis",
-        "email": null
+        "department": "Erie County Office of Geographic Information Services",
+        "url": "https://www3.erie.gov/gis/",
+        "email": null,
+        "phone": "(716) 858-8390"
       },
-      "notes": "54 fields confirmed. Includes PIN (21-char unique parcel ID), SBL (section-block-lot key), OWNER1, OWNER2, mailing address (MAILAD1/MAILAD2), property address (STREET, CITY, ZIP, ZIP4), property class (CLASS), property type/description, school district (SCHOOL, SCHL_DIST), SWIS code, lot dimensions (FRONT, DEPTH), acreage (ASSESSACRE, CALCACRES). Owner query tested and confirmed: UPPER(OWNER1) LIKE UPPER('%SMITH%') returns real residential parcels. This is the 2023 vintage Erie County parcel dataset. Erie County, NY is the Buffalo metropolitan area (FIPS 36029)."
+      "notes": "Erie County, New York (Buffalo; FIPS 36029). Published by the county's Office of GIS on gis.erie.gov, in the layer 'Parcels'. On 2026-12-26 the layer had 360,526 rows, with the owner (column 'OWNER1') on 353,624 (98%), the owner's mailing address (column 'STREET', with 'CITY', 'ZIP' and 'ZIP4') on 353,384 (98%) and a property address (column 'ADDRESS', with 'CITYTOWN' and 'LOCALZIP') on 353,624 (98%). 334,709 of the property addresses start with a house number. The parcel number is in the column 'PIN' and has 22 digits. 'SBL' is the section, block and lot number that towns use, and it can repeat from one town to another. The layer doesn't say when it was last updated. Where it names another owner than the county's layer from October 2023, New York's 2025 tax roll agrees with it in most cases, but not in all. As a test, an owner search for SMITH matched 2,196 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county gives its parcel data away for free, and we found no restriction on using it. Correction: until December 2026 this record gave the owner's mailing address ('STREET') as the property address by mistake. Check a result with the Erie County Office of GIS before you rely on it."
     },
     {
       "id": "ny-kings",
@@ -1989,20 +1991,90 @@
       "county": "Dutchess",
       "countySlug": "dutchess-county",
       "countyFips": "36027",
-      "hasPublicRest": false,
-      "endpoints": [],
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Dutchess')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Dutchess'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Dutchess'"
+        }
+      ],
       "contact": {
-        "department": "Dutchess County Real Property Tax Service Agency, (845) 486-2140",
+        "department": "Dutchess County Real Property Tax Service Agency",
         "url": "https://www.dutchessny.gov/County-Government/GIS-Data.htm",
-        "email": "taxmapping@dutchessny.gov"
+        "email": "taxmapping@dutchessny.gov",
+        "phone": "(845) 486-2140"
       },
-      "notes": "Dutchess County, New York (county seat Poughkeepsie; FIPS 36027) has no public parcel polygon layer with owner names as of 2026-11-10. The county's own ParcelAccess_Public MapServer layer 3 (gis.dutchessny.gov) holds geometry and ids only (Parcelgrid, Swis, Section, Subsection, Lot, Suffix, PrintKey, ParcelType), with no owner, situs or mailing column, and New York State's statewide tax parcel polygon service (NYS_Tax_Parcels_Public) holds no Dutchess rows. The State's separate NYS Tax Parcel Centroid Points service (nysgeohub.ny.gov, Parcels/NYS_Tax_Parcel_Centroid_Points FeatureServer layer 0) does carry Dutchess: 110,364 points, one per parcel, with owner names on 110,124 (read 2026-11-10), and its service text says it is available to the public. It is not served here yet; it is a point layer, so a radius search on it would match parcel centroids rather than parcel shapes. The county's GIS Data page says tax parcel data is ordered from the Real Property Tax Service Agency rather than published as open data, and the county's Parcel Access viewer shows owner names one parcel at a time. Decoys that are not owner data: the addressinfofinder OWNERSHIP field is a road centerline's jurisdiction, and the Zoning/ReferralIdentifier 'Owner' sublayers are annotation whose text is a section number. Re-checked 2026-12-14: the county's REST root moved from gis.dutchessny.gov/arcgis/ to gis.dutchessny.gov/server/ (the old path returns 404), and ParcelAccess_Public layer 3 is unchanged. An unofficial Vassar student layer, 'Parcels Dutchess County approx', is not used.",
-      "addedAt": "2026-10-08",
-      "coverage": {
-        "reason": "attributes-missing",
-        "summary": "Dutchess County's public parcel layer has parcel ids but no owner names, and New York's statewide parcel polygons have no Dutchess rows. The State's parcel centroid points carry Dutchess owners, which we don't serve yet. Request it and we'll tell you if that changes.",
-        "checked": "2026-12-14"
-      }
+      "notes": "Dutchess County, New York (FIPS 36027). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Dutchess'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 110,364 rows, with the owner (column 'PRIMARY_OWNER') on 110,124 (over 99%), the owner's mailing address on 104,193 (94%) and a property address that starts with a house number on 98,616 (89%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 579 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Dutchess County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-10-08"
     },
     {
       "id": "ny-cayuga",
@@ -5216,8 +5288,1561 @@
         "email": null,
         "phone": "(518) 885-2219"
       },
-      "notes": "Saratoga County, New York (FIPS 36091). Published by the county on ArcGIS Online, in the layer 'Parcels'. On 2026-12-24 the layer had 102,623 rows, with the owner (column 'OWNER') on 102,051 (99%), the owner's mailing address on 101,950 (99%) and a site address that starts with a house number on 90,622 (88%). The parcel number is in the column 'PRINT_KEY'. The rows are from the 2026 assessment roll. As a test, an owner search for SMITH matched 659 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Saratoga County Real Property Tax Service Agency before you rely on it.",
+      "notes": "Saratoga County, New York (FIPS 36091). Published by the county on ArcGIS Online, in the layer 'Parcels'. On 2026-12-24 the layer had 102,623 rows, with the owner (column 'OWNER') on 102,051 (99%), the owner's mailing address on 101,950 (99%) and a site address that starts with a house number on 90,622 (88%). The parcel number is in the column 'PRINT_KEY'. The rows are from the 2026 assessment roll. As a test, an owner search for SMITH matched 659 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher disclaims accuracy and liability, and posts no limit on use. Check a result with the Saratoga County Real Property Tax Service Agency before you rely on it.",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ny-allegany",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Allegany",
+      "countySlug": "allegany-county",
+      "countyFips": "36003",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Allegany')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Allegany'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Allegany'"
+        }
+      ],
+      "contact": {
+        "department": "Allegany County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Allegany County, New York (FIPS 36003). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Allegany'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 33,683 rows, with the owner (column 'PRIMARY_OWNER') on 33,611 (over 99%), the owner's mailing address on 30,756 (91%) and a property address that starts with a house number on 23,183 (69%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 313 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Allegany County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-cattaraugus",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Cattaraugus",
+      "countySlug": "cattaraugus-county",
+      "countyFips": "36009",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Cattaraugus')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Cattaraugus'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Cattaraugus'"
+        }
+      ],
+      "contact": {
+        "department": "Cattaraugus County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Cattaraugus County, New York (FIPS 36009). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Cattaraugus'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 50,459 rows, with the owner (column 'PRIMARY_OWNER') on 50,369 (over 99%), the owner's mailing address on 46,790 (93%) and a property address that starts with a house number on 38,759 (77%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 485 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Cattaraugus County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-chemung",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Chemung",
+      "countySlug": "chemung-county",
+      "countyFips": "36015",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Chemung')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Chemung'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Chemung'"
+        }
+      ],
+      "contact": {
+        "department": "Chemung County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Chemung County, New York (FIPS 36015). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Chemung'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 39,390 rows, with the owner (column 'PRIMARY_OWNER') on 39,382 (over 99%), the owner's mailing address on 38,170 (97%) and a property address that starts with a house number on 34,571 (88%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 384 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Chemung County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-chenango",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Chenango",
+      "countySlug": "chenango-county",
+      "countyFips": "36017",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Chenango')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Chenango'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Chenango'"
+        }
+      ],
+      "contact": {
+        "department": "Chenango County Real Property Tax Service",
+        "url": "http://www.co.chenango.ny.us/real-property-tax/",
+        "email": null
+      },
+      "notes": "Chenango County, New York (FIPS 36017). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Chenango'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 32,232 rows, with the owner (column 'PRIMARY_OWNER') on 32,189 (over 99%), the owner's mailing address on 29,140 (90%) and a property address that starts with a house number on 22,562 (70%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 341 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Chenango County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-columbia",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Columbia",
+      "countySlug": "columbia-county",
+      "countyFips": "36021",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Columbia')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Columbia'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Columbia'"
+        }
+      ],
+      "contact": {
+        "department": "Columbia County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Columbia County, New York (FIPS 36021). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Columbia'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 35,973 rows, with the owner (column 'PRIMARY_OWNER') on 35,796 (over 99%), the owner's mailing address on 30,658 (85%) and a property address that starts with a house number on 27,697 (77%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 193 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Columbia County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-delaware",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Delaware",
+      "countySlug": "delaware-county",
+      "countyFips": "36025",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Delaware')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Delaware'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Delaware'"
+        }
+      ],
+      "contact": {
+        "department": "Delaware County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Delaware County, New York (FIPS 36025). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Delaware'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 43,000 rows, with the owner (column 'PRIMARY_OWNER') on 42,924 (over 99%), the owner's mailing address on 36,997 (86%) and a property address that starts with a house number on 27,352 (64%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 213 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Delaware County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-essex",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Essex",
+      "countySlug": "essex-county",
+      "countyFips": "36031",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Essex')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Essex'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Essex'"
+        }
+      ],
+      "contact": {
+        "department": "Essex County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Essex County, New York (FIPS 36031). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Essex'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 37,213 rows, with the owner (column 'PRIMARY_OWNER') on 37,211 (over 99%), the owner's mailing address on 31,411 (84%) and a property address that starts with a house number on 26,164 (70%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 303 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Essex County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-fulton",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Fulton",
+      "countySlug": "fulton-county",
+      "countyFips": "36035",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Fulton')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Fulton'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Fulton'"
+        }
+      ],
+      "contact": {
+        "department": "Fulton County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Fulton County, New York (FIPS 36035). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Fulton'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 33,209 rows, with the owner (column 'PRIMARY_OWNER') on 33,181 (over 99%), the owner's mailing address on 29,939 (90%) and a property address that starts with a house number on 25,520 (77%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 289 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Fulton County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-herkimer",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Herkimer",
+      "countySlug": "herkimer-county",
+      "countyFips": "36043",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Herkimer')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Herkimer'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Herkimer'"
+        }
+      ],
+      "contact": {
+        "department": "Herkimer County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Herkimer County, New York (FIPS 36043). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Herkimer'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 41,442 rows, with the owner (column 'PRIMARY_OWNER') on 41,268 (over 99%), the owner's mailing address on 37,265 (90%) and a property address that starts with a house number on 28,138 (68%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 424 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Herkimer County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-jefferson",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Jefferson",
+      "countySlug": "jefferson-county",
+      "countyFips": "36045",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Jefferson')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Jefferson'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Jefferson'"
+        }
+      ],
+      "contact": {
+        "department": "Jefferson County Real Property Tax Service",
+        "url": "https://www.jeffersoncountyny.gov/departments/staff_directory/realproperty/",
+        "email": null
+      },
+      "notes": "Jefferson County, New York (FIPS 36045). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Jefferson'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 58,979 rows, with the owner (column 'PRIMARY_OWNER') on 58,977 (over 99%), the owner's mailing address on 52,147 (88%) and a property address that starts with a house number on 46,781 (79%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 439 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Jefferson County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-madison",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Madison",
+      "countySlug": "madison-county",
+      "countyFips": "36053",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Madison')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Madison'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Madison'"
+        }
+      ],
+      "contact": {
+        "department": "Madison County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Madison County, New York (FIPS 36053). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Madison'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 37,627 rows, with the owner (column 'PRIMARY_OWNER') on 37,613 (over 99%), the owner's mailing address on 34,727 (92%) and a property address that starts with a house number on 28,169 (75%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 385 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Madison County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-nassau",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Nassau",
+      "countySlug": "nassau-county",
+      "countyFips": "36059",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Nassau')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Nassau'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Nassau'"
+        }
+      ],
+      "contact": {
+        "department": "Nassau County Department of Assessment",
+        "url": null,
+        "email": null
+      },
+      "notes": "Nassau County, New York (FIPS 36059). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Nassau'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 423,430 rows, with the owner (column 'PRIMARY_OWNER') on 422,177 (over 99%), the owner's mailing address on 422,070 (over 99%) and a property address that starts with a house number on 406,062 (96%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 1,516 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Nassau County Department of Assessment before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-orleans",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Orleans",
+      "countySlug": "orleans-county",
+      "countyFips": "36073",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Orleans')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Orleans'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Orleans'"
+        }
+      ],
+      "contact": {
+        "department": "Orleans County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Orleans County, New York (FIPS 36073). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Orleans'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 20,538 rows, with the owner (column 'PRIMARY_OWNER') on 20,530 (over 99%), the owner's mailing address on 19,829 (97%) and a property address that starts with a house number on 16,040 (78%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 234 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Orleans County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-seneca",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Seneca",
+      "countySlug": "seneca-county",
+      "countyFips": "36099",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Seneca')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Seneca'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Seneca'"
+        }
+      ],
+      "contact": {
+        "department": "Seneca County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Seneca County, New York (FIPS 36099). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Seneca'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 17,737 rows, with the owner (column 'PRIMARY_OWNER') on 17,733 (over 99%), the owner's mailing address on 16,754 (94%) and a property address that starts with a house number on 14,087 (79%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 168 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Seneca County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-washington",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Washington",
+      "countySlug": "washington-county",
+      "countyFips": "36115",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Washington')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Washington'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Washington'"
+        }
+      ],
+      "contact": {
+        "department": "Washington County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Washington County, New York (FIPS 36115). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Washington'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 35,431 rows, with the owner (column 'PRIMARY_OWNER') on 35,406 (over 99%), the owner's mailing address on 32,924 (93%) and a property address that starts with a house number on 27,771 (78%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 291 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Washington County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-yates",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Yates",
+      "countySlug": "yates-county",
+      "countyFips": "36123",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "NYS Tax Parcel Centroid Points",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "COUNTY_NAME",
+              "label": "County Name (filter: 'Yates')",
+              "searchable": true
+            },
+            {
+              "name": "PRIMARY_OWNER",
+              "label": "Primary Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel ID (print key, the tax map number)",
+              "searchable": true
+            },
+            {
+              "name": "SWIS_SBL_ID",
+              "label": "SWIS-SBL Parcel Identifier",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADDR",
+              "label": "Parcel Address",
+              "searchable": true
+            },
+            {
+              "name": "CITYTOWN_NAME",
+              "label": "City or Town",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_ADDR",
+              "label": "Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAIL_CITY",
+              "label": "Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "TOTAL_AV",
+              "label": "Total Assessed Value",
+              "searchable": false
+            },
+            {
+              "name": "PROP_CLASS",
+              "label": "Property Class Code",
+              "searchable": false
+            },
+            {
+              "name": "YR_BLT",
+              "label": "Year Built",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcel_Centroid_Points/FeatureServer/0/query?where=COUNTY_NAME='Yates'%20AND%20UPPER(PRIMARY_OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,PRIMARY_OWNER,PARCEL_ADDR,CITYTOWN_NAME&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "public",
+          "licenseUrl": "https://gis.ny.gov/parcels",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "COUNTY_NAME='Yates'"
+        }
+      ],
+      "contact": {
+        "department": "Yates County Real Property Tax Service",
+        "url": null,
+        "email": null
+      },
+      "notes": "Yates County, New York (FIPS 36123). This is the county's part of a layer that New York State puts together for all 62 counties, so always filter it with COUNTY_NAME='Yates'. The layer has one point for each parcel, not the parcel's shape. On 2026-12-26 the county had 15,902 rows, with the owner (column 'PRIMARY_OWNER') on 15,901 (over 99%), the owner's mailing address on 14,957 (94%) and a property address that starts with a house number on 13,354 (84%). The parcel number is the tax map number in the column 'PRINT_KEY'. Two towns can use the same number, so compare the column 'CITYTOWN_NAME' too. The rows are from the 2025 assessment roll, so a later sale can be missing. As a test, an owner search for SMITH matched 136 rows. Our paid address lookup searches within 30 meters of the address. On a large lot the point can be farther away than that, and then the lookup finds nothing. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state makes the layer available to the public as is and posts no limit on its use. Check a result with the Yates County Real Property Tax Service before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-clinton",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Clinton",
+      "countySlug": "clinton-county",
+      "countyFips": "36019",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services3.arcgis.com/33FPYaVQYNa7sFJ5/arcgis/rest/services/Parcels_ClintonWeb1_view/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels_07_22_2026web",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PRINT_KEY",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "TaxID",
+              "label": "Tax ID",
+              "searchable": true
+            },
+            {
+              "name": "OWNER",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PROP_ADDR",
+              "label": "Property Address",
+              "searchable": true
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services3.arcgis.com/33FPYaVQYNa7sFJ5/arcgis/rest/services/Parcels_ClintonWeb1_view/FeatureServer/0/query?where=UPPER(OWNER)%20LIKE%20UPPER('%25SMITH%25')&outFields=PRINT_KEY,OWNER,PROP_ADDR&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://clintoncountyny.gov/node/463",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Clinton County Real Property Office",
+        "url": "https://clintoncountyny.gov/realproperty",
+        "email": null,
+        "phone": "(518) 565-4760"
+      },
+      "notes": "Clinton County, New York (FIPS 36019). Published by the county on ArcGIS Online, in the layer 'Parcels_07_22_2026web'. On 2026-12-26 the layer had 38,414 rows, with the owner (column 'OWNER') on every row and a property address (column 'PROP_ADDR') on 38,413 (over 99%). 31,207 of the addresses start with a house number, and the others don't. The layer has no mailing address. The parcel number is in the column 'PRINT_KEY'. The layer has no sale dates. Its name says that it's from July 22, 2026. As a test, an owner search for SMITH matched 240 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county doesn't guarantee that the data is right and accepts no liability for errors. We found no other restriction on using the data. Check a result with the Clinton County Real Property Office before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ny-lewis",
+      "state": "NY",
+      "stateName": "New York",
+      "stateSlug": "new-york",
+      "county": "Lewis",
+      "countySlug": "lewis-county",
+      "countyFips": "36049",
+      "hasPublicRest": false,
+      "endpoints": [],
+      "contact": {
+        "department": "Lewis County Real Property Tax Service",
+        "url": "https://lewiscounty.org/",
+        "email": null,
+        "phone": "(315) 376-5336"
+      },
+      "notes": "Lewis County, New York (county seat Lowville; FIPS 36049). The county publishes a parcel layer and decides whether its data can be reused. As of 2026-12-26 we haven't confirmed that with the county, so we haven't registered an endpoint.",
+      "addedAt": "2026-12-26",
+      "coverage": {
+        "reason": "licence-restricted",
+        "summary": "Lewis County decides whether its public parcel data can be reused, and we haven't confirmed that with the county yet, so we can't offer a lookup here. Call the Real Property Tax Service at (315) 376-5336, or request the county and we'll tell you if that changes.",
+        "checked": "2026-12-26"
+      }
     }
   ]
 }

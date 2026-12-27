@@ -2,7 +2,7 @@
   "stateSlug": "maryland",
   "stateName": "Maryland",
   "stateAbbrev": "MD",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "md-montgomery",
@@ -405,10 +405,10 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
           "serviceType": "MapServer",
           "layerIndex": 0,
-          "layerName": "Parcel Points",
+          "layerName": "Parcel Boundaries",
           "supportsQuery": true,
           "corsEnabled": true,
           "searchFields": [
@@ -476,34 +476,40 @@
               "name": "YEARBLT",
               "label": "Year Built",
               "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
             }
           ],
-          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=(JURSCODE+%3D+'STMA')+AND+UPPER(ADDRESS)+LIKE+UPPER('%25POINT+LOOKOUT%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1,OWNCITY,OWNSTATE,OWNERZIP,NFMTTLVL&returnGeometry=false&f=json&resultRecordCount=10",
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'STMA'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
           "license": "open-data",
-          "licenseUrl": "https://catalog.data.gov/dataset/md-imap-maryland-property-data-parcel-points",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
           "status": "live",
-          "lastVerified": "2026-11-14",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "JURSCODE = 'STMA'"
         }
       ],
-      "contact": {
-        "department": "Maryland Department of Planning (MdProperty View) with SDAT, published through MD iMAP",
-        "url": "https://planning.maryland.gov/Pages/OurProducts/DownloadFiles.aspx",
-        "email": null
-      },
-      "notes": "St. Mary's County, Maryland (county seat Leonardtown). Served from Maryland's statewide Parcel Points layer (MD iMAP, PlanningCadastre/MD_PropertyData MapServer layer 0), which the Maryland Department of Planning builds from State Department of Assessments and Taxation (SDAT) records, scoped to the county with JURSCODE = 'STMA'. Read 2026-11-14 on mdgeodata.md.gov: 50,650 St. Mary's points, one per SDAT tax account; JURSCODE splits the statewide layer into its 24 jurisdictions, so the scope is selective. No owner name: the statewide layer publishes no owner-name column at all. It does publish the owner's mailing address (OWNADD1, OWNADD2, OWNCITY, OWNSTATE, OWNERZIP, filled on every row of a 500-row sample), the site address (ADDRESS, built from STRTNUM, STRTDIR, STRTNAM and STRTTYP, filled on about 91 percent; PREMSNUM, PREMSNAM, PREMSTYP and PREMCITY carry SDAT's premise address on about 99 percent), the 10-digit SDAT account (ACCTID), tax map, grid and parcel, land use, year built and the appraised values (NFMLNDVL, NFMIMPVL, NFMTTLVL). Points are account locations, not parcel polygons; MD_ParcelBoundaries on the same server carries the polygons. Capabilities Map, Query and Data, maxRecordCount 2000 with pagination, CORS reflects the caller's Origin, and resultRecordCount=1 answers. Host: geodata.md.gov is the usual MD iMAP host and answered HTTP 503 'Site Maintenance' on 2026-11-14; mdgeodata.md.gov serves the same service path and is the host St. Mary's County's own ArcGIS Online items use for state layers. The county's own layer, not used: gis.stmaryscountymd.gov/server/rest/services/Public/Primary/MapServer/0 ('Property Parcels and Assessment Records', 54,020 parcel polygons) joins the county's parcels to an SDAT table and does publish owner names, site address and mailing address, but it answers only with table-qualified column names (SDE.IT_SDAT.Owners_Name), and a request for the bare names returns HTTP 400, so the atlas cannot read it until the atlas supports joined-layer field names. The county website's copyright policy (https://www.stmaryscountymd.gov/IT/Legal/) also limits its contents to personal, non-commercial use and requires the county's written permission to redistribute, so that layer would need the county's permission as well. Terms of the state layer: its data.gov record carries MD iMAP's additional license terms, 'The Data can be freely distributed as long as the metadata entry is not modified or deleted. Any data derived from the Data must acknowledge the State of Maryland in the metadata', with an as-is, no-warranty disclaimer. For an owner name, use SDAT's Real Property search (sdat.dat.maryland.gov/RealProperty) with the account number. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Points, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
-      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Points, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
       "capabilityOverrides": {
         "owner_name": {
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "MD iMAP's statewide Parcel Points layer (MD_PropertyData MapServer layer 0), the endpoint this record uses, has no owner-name column in its live fields array (read 2026-11-14 on mdgeodata.md.gov). It does carry the owner's mailing address (OWNADD1, OWNADD2, OWNCITY, OWNSTATE, OWNERZIP), so a mailing address comes back with no owner name. The county's own joined parcel layer does carry owner names but is not used (see notes).",
-            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0"
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
           }
         }
       },
+      "contact": {
+        "department": "SDAT St. Mary's County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "St. Mary's County, Maryland (FIPS 24037). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'STMA'. On 2026-12-26 the county had 52,222 rows. The parcel number (column 'ACCTID') is on 52,221 (over 99%). Only 50,664 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 43,841 (84%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 50,502 (97%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT St. Mary's County Assessment Office. The parcel shapes are from June 2023 and the tax data is from August 2026. The newest sales in it are from June 2026, so a later one can be missing. As a test, a search for MAIN in the property address matched 24 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT St. Mary's County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
       "addedAt": "2026-11-14"
     },
     {
@@ -516,6 +522,94 @@
       "countyFips": "24027",
       "hasPublicRest": true,
       "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'HOWA'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'HOWA'"
+        },
         {
           "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0",
           "serviceType": "MapServer",
@@ -594,28 +688,28 @@
           "license": "open-data",
           "licenseUrl": "https://catalog.data.gov/dataset/md-imap-maryland-property-data-parcel-points",
           "status": "live",
-          "lastVerified": "2026-11-28",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
           "scopeWhere": "JURSCODE = 'HOWA'"
         }
       ],
-      "contact": {
-        "department": "Maryland Department of Planning (MdProperty View) with SDAT, published through MD iMAP",
-        "url": "https://planning.maryland.gov/Pages/OurProducts/DownloadFiles.aspx",
-        "email": null
-      },
-      "notes": "Howard County, Maryland (county seat Ellicott City; includes Columbia). Served from Maryland's statewide Parcel Points layer (MD iMAP, PlanningCadastre/MD_PropertyData MapServer layer 0), which the Maryland Department of Planning builds from State Department of Assessments and Taxation (SDAT) records, scoped to the county with JURSCODE = 'HOWA'. Read 2026-11-28 on mdgeodata.md.gov: 111,791 Howard points, one per SDAT tax account; the assessment linkage is current (max SDATDATE 2026AUG, latest transfer date 2026-06-25). No owner name: the statewide layer publishes no owner-name column at all (its sibling MD_ParcelBoundaries layer, 102,585 Howard polygons, has none either). It does publish the owner's mailing address (OWNADD1, OWNADD2, OWNCITY, OWNSTATE, OWNERZIP; OWNADD1 filled on 111,755 rows, 100.0 percent), the site address (ADDRESS, built from STRTNUM, STRTDIR, STRTNAM and STRTTYP, filled on 104,104, 93 percent; PREMSNAM carries SDAT's premise street on 111,662), the 10-digit SDAT account (ACCTID), tax map, grid and parcel, land use, year built and the appraised values (NFMLNDVL, NFMIMPVL, NFMTTLVL). Checks 2026-11-28: ADDRESS LIKE %MAIN% returns 195 and %LITTLE PATUXENT% 206; ACCTID '1401158821' returns exactly 1; a point query near Columbia (39.2673, -76.8614, 150 m) returns HOWA accounts. Points are account locations, not parcel polygons. Capabilities Map, Query and Data, maxRecordCount 2000 with pagination, and CORS reflects the caller's Origin. The county's own layer, not used: bou.howardcountymd.gov/server/rest/services/AccelaGIS/MapServer/1 ('Property', 108,603 polygons, public, CORS reflected) does carry owner names (OWNNAME1, OWNNAME2) on 98.2 percent of rows, but its data stopped in 2019 (latest transfer date 2019-08-27; 2010 census tract fields), so its owners are about seven years old. Howard's open-data portal (data.howardcountymd.gov) is licensed CC BY 4.0, but that service is not on the portal, and the county's older property metadata (data.howardcountymd.gov/DataDownload/METADATA/Property.html) describes a paid licence with a no-redistribution tier. Terms of the state layer: its data.gov record carries MD iMAP's additional license terms, 'The Data can be freely distributed as long as the metadata entry is not modified or deleted. Any data derived from the Data must acknowledge the State of Maryland in the metadata', with an as-is, no-warranty disclaimer. For an owner name, use SDAT's Real Property search (sdat.dat.maryland.gov/RealProperty) with the account number. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Points, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
-      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Points, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
       "capabilityOverrides": {
         "owner_name": {
           "status": "not_published",
           "basis": {
             "type": "endpoint_schema",
-            "note": "MD iMAP's statewide Parcel Points layer (MD_PropertyData MapServer layer 0), the endpoint this record uses, has no owner-name column in its live fields array (read 2026-11-28 on mdgeodata.md.gov). It does carry the owner's mailing address (OWNADD1, OWNADD2, OWNCITY, OWNSTATE, OWNERZIP), so a mailing address comes back with no owner name. The county's own AccelaGIS Property layer carries owner names but stopped updating in 2019 and is not used (see notes).",
-            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0"
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
           }
         }
       },
+      "contact": {
+        "department": "SDAT Howard County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Howard County, Maryland (FIPS 24027). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'HOWA'. On 2026-12-26 the county had 102,585 rows. The parcel number (column 'ACCTID') is on 101,880 (99%). Only 100,060 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 92,709 (90%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 100,000 (97%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Howard County Assessment Office. The second endpoint is the state's point layer, with one point for each tax account. It has 104,104 property addresses, about 11,000 more than the shapes, but it has no shapes. The parcel shapes are from March 2026 and the tax data is from August 2026. The newest sale in it is from 2026-06-25, so a later one can be missing. As a test, a search for MAIN in the property address matched 194 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Howard County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
       "addedAt": "2026-11-28"
     },
     {
@@ -723,7 +817,7 @@
         "email": null,
         "phone": "(410) 974-5709"
       },
-      "notes": "Anne Arundel County, Maryland (FIPS 24003). Published by the county's Office of Planning and Zoning on gis.aacounty.org, in the layer 'Parcels'. On 2026-12-24 the layer had 267,615 rows, with the owner (column 'ASST_FIRST_OWNER') on every row, the owner's mailing address on 267,566 (over 99%) and a site address with a house number on 245,552 (92%). The house number and the street name are in separate columns ('ASST_HOUSE_NO' and 'ASST_STREET_NAME'), and the direction, such as N or SW, is in a third ('ASST_STREET_DIR'), so compare all three. The parcel number (column 'ASST_ACCOUNT_NO') is 12 digits long. 267,615 rows have a parcel number, but only 209,717 of the numbers are different, so one parcel can be on several rows. The newest sale in the layer is dated 2026-11-30. As a test, an owner search for SMITH matched 2,360 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Partial coverage: the layer holds Highland Beach and unincorporated Anne Arundel County. It has no parcels in the City of Annapolis. Terms: the county says the material is in the public domain and may be copied without permission, and it asks for a citation. Check a result with the SDAT Anne Arundel County Assessment Office before you rely on it. Credit: Anne Arundel County, Maryland, Office of Planning and Zoning",
+      "notes": "Anne Arundel County, Maryland (FIPS 24003). Published by the county's Office of Planning and Zoning on gis.aacounty.org, in the layer 'Parcels'. On 2026-12-24 the layer had 267,615 rows, with the owner (column 'ASST_FIRST_OWNER') on every row, the owner's mailing address on 267,566 (over 99%) and a site address with a house number on 245,552 (92%). The house number and the street name are in separate columns ('ASST_HOUSE_NO' and 'ASST_STREET_NAME'), and the direction, such as N or SW, is in a third ('ASST_STREET_DIR'), so compare all three. The parcel number (column 'ASST_ACCOUNT_NO') is 12 digits long. 267,615 rows have a parcel number, but only 209,717 of the numbers are different, so one parcel can be on several rows. The newest sale in the layer is dated 2026-11-30. As a test, an owner search for SMITH matched 2,360 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Partial coverage: the layer holds Highland Beach and unincorporated Anne Arundel County. It has no parcels in the City of Annapolis. Terms: the county says the material is in the public domain and may be copied without permission, and it asks for a citation. Check a result with the SDAT Anne Arundel County Assessment Office before you rely on it. Credit: Anne Arundel County, Maryland, Office of Planning and Zoning",
       "credit": "Anne Arundel County, Maryland, Office of Planning and Zoning",
       "addedAt": "2026-12-24",
       "partialCoverage": {
@@ -831,8 +925,1660 @@
         "email": null,
         "phone": "(410) 228-3380"
       },
-      "notes": "Dorchester County, Maryland (FIPS 24019). Published by the county's Department of Planning and Zoning on ArcGIS Online, in the layer 'DORCPOLY25'. On 2026-12-24 the layer had 23,581 rows, with the owner (column 'OWNNAME1') on 23,193 (98%), the owner's mailing address on 23,151 (98%) and a site address that starts with a house number on 16,335 (69%). The parcel number (column 'ACCTID') is 8 digits long. ArcGIS shows that the layer was last edited on 2026-09-23. As a test, an owner search for SMITH matched 286 rows. The server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the SDAT Dorchester County Assessment Office before you rely on it.",
+      "notes": "Dorchester County, Maryland (FIPS 24019). Published by the county's Department of Planning and Zoning on ArcGIS Online, in the layer 'DORCPOLY25'. On 2026-12-24 the layer had 23,581 rows, with the owner (column 'OWNNAME1') on 23,193 (98%), the owner's mailing address on 23,151 (98%) and a site address that starts with a house number on 16,335 (69%). The parcel number (column 'ACCTID') is 8 digits long. ArcGIS shows that the layer was last edited on 2026-09-23. As a test, an owner search for SMITH matched 286 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for reference and general information only, without a guarantee of accuracy, and no other limit on use is posted. Check a result with the SDAT Dorchester County Assessment Office before you rely on it.",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "md-calvert",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Calvert",
+      "countySlug": "calvert-county",
+      "countyFips": "24009",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'CALV'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'CALV'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Calvert County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Calvert County, Maryland (FIPS 24009). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'CALV'. On 2026-12-26 the county had 44,461 rows. The parcel number (column 'ACCTID') is on 44,460 (over 99%). Only 43,189 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 42,707 (96%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 43,146 (97%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Calvert County Assessment Office. The parcel shapes are from November 2025 and the tax data is from August 2026. The newest sale in it is from 2026-07-21, so a later one can be missing. As a test, a search for MAIN in the property address matched 116 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Calvert County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-allegany",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Allegany",
+      "countySlug": "allegany-county",
+      "countyFips": "24001",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'ALLE'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'ALLE'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Allegany County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Allegany County, Maryland (FIPS 24001). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'ALLE'. On 2026-12-26 the county had 41,400 rows. The parcel number (column 'ACCTID') is on 41,397 (over 99%). Only 39,084 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 32,597 (79%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 38,837 (94%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Allegany County Assessment Office. The parcel shapes are from July 2025 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 510 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Allegany County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-caroline",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Caroline",
+      "countySlug": "caroline-county",
+      "countyFips": "24011",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'CARO'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'CARO'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Caroline County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Caroline County, Maryland (FIPS 24011). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'CARO'. On 2026-12-26 the county had 16,961 rows. The parcel number (column 'ACCTID') is on 16,921 (over 99%). Only 16,698 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 14,258 (84%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 16,596 (98%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Caroline County Assessment Office. The parcel shapes are from February 2026 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 432 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Caroline County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-carroll",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Carroll",
+      "countySlug": "carroll-county",
+      "countyFips": "24013",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'CARR'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'CARR'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Carroll County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Carroll County, Maryland (FIPS 24013). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'CARR'. On 2026-12-26 the county had 76,249 rows. The parcel number (column 'ACCTID') is on every row. Only 69,102 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 62,237 (82%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 69,023 (91%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Carroll County Assessment Office. The parcel shapes are from July 2025 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 1,166 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Carroll County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-cecil",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Cecil",
+      "countySlug": "cecil-county",
+      "countyFips": "24015",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'CECI'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'CECI'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Cecil County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Cecil County, Maryland (FIPS 24015). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'CECI'. On 2026-12-26 the county had 49,644 rows. The parcel number (column 'ACCTID') is on every row. Only 48,291 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 40,477 (82%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 48,223 (97%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Cecil County Assessment Office. The parcel shapes are from November 2025 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 846 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Cecil County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-charles",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Charles",
+      "countySlug": "charles-county",
+      "countyFips": "24017",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'CHAR'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'CHAR'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Charles County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Charles County, Maryland (FIPS 24017). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'CHAR'. On 2026-12-26 the county had 72,975 rows. The parcel number (column 'ACCTID') is on 72,972 (over 99%). Only 72,035 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 64,683 (89%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 71,788 (98%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Charles County Assessment Office. The parcel shapes are from September 2024 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 30 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Charles County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-frederick",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Frederick",
+      "countySlug": "frederick-county",
+      "countyFips": "24021",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'FRED'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'FRED'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Frederick County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Frederick County, Maryland (FIPS 24021). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'FRED'. On 2026-12-26 the county had 124,459 rows. The parcel number (column 'ACCTID') is on 119,519 (96%). Only 105,846 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 100,075 (80%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 105,505 (85%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Frederick County Assessment Office. The parcel shapes are from November 2024 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 1,170 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Frederick County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-garrett",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Garrett",
+      "countySlug": "garrett-county",
+      "countyFips": "24023",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'GARR'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'GARR'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Garrett County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Garrett County, Maryland (FIPS 24023). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'GARR'. On 2026-12-26 the county had 31,642 rows. The parcel number (column 'ACCTID') is on 30,892 (98%). Only 30,421 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 22,479 (71%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 30,370 (96%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Garrett County Assessment Office. The parcel shapes are from July 2025 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 290 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Garrett County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-harford",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Harford",
+      "countySlug": "harford-county",
+      "countyFips": "24025",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'HARF'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'HARF'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Harford County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Harford County, Maryland (FIPS 24025). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'HARF'. On 2026-12-26 the county had 106,132 rows. The parcel number (column 'ACCTID') is on every row. Only 103,327 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 97,707 (92%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 102,441 (97%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Harford County Assessment Office. The parcel shapes are from January 2025 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 329 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Harford County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-kent",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Kent",
+      "countySlug": "kent-county",
+      "countyFips": "24029",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'KENT'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'KENT'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Kent County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Kent County, Maryland (FIPS 24029). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'KENT'. On 2026-12-26 the county had 13,781 rows. The parcel number (column 'ACCTID') is on 13,463 (98%). A property address that starts with a house number (column 'ADDRESS') is on 10,840 (79%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 13,373 (97%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Kent County Assessment Office. The parcel shapes are from January 2026 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 243 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Kent County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-queen-annes",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Queen Anne's",
+      "countySlug": "queen-annes-county",
+      "countyFips": "24035",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'QUEE'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'QUEE'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Queen Anne's County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Queen Anne's County, Maryland (FIPS 24035). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'QUEE'. On 2026-12-26 the county had 27,795 rows. The parcel number (column 'ACCTID') is on 27,791 (over 99%). Only 27,552 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 24,754 (89%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 27,518 (99%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Queen Anne's County Assessment Office. The parcel shapes are from May 2026 and the tax data is from August 2026. The newest sale in it is from 2026-06-26, so a later one can be missing. As a test, a search for MAIN in the property address matched 676 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Queen Anne's County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-talbot",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Talbot",
+      "countySlug": "talbot-county",
+      "countyFips": "24041",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'TALB'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'TALB'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Talbot County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Talbot County, Maryland (FIPS 24041). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'TALB'. On 2026-12-26 the county had 22,800 rows. The parcel number (column 'ACCTID') is on 22,512 (99%). Only 22,112 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 19,945 (87%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 22,075 (97%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Talbot County Assessment Office. The parcel shapes are from November 2025 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 139 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Talbot County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-wicomico",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Wicomico",
+      "countySlug": "wicomico-county",
+      "countyFips": "24045",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'WICO'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'WICO'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Wicomico County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Wicomico County, Maryland (FIPS 24045). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'WICO'. On 2026-12-26 the county had 48,656 rows. The parcel number (column 'ACCTID') is on 48,648 (over 99%). Only 47,165 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 40,085 (82%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 47,025 (97%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Wicomico County Assessment Office. The parcel shapes are from May 2024 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 785 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Wicomico County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "md-worcester",
+      "state": "MD",
+      "stateName": "Maryland",
+      "stateSlug": "maryland",
+      "county": "Worcester",
+      "countySlug": "worcester-county",
+      "countyFips": "24047",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "serviceType": "MapServer",
+          "layerIndex": 0,
+          "layerName": "Parcel Boundaries",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "ACCTID",
+              "label": "Account ID (SDAT tax account number)",
+              "searchable": true
+            },
+            {
+              "name": "ADDRESS",
+              "label": "Situs Address",
+              "searchable": true
+            },
+            {
+              "name": "CITY",
+              "label": "Situs City",
+              "searchable": true
+            },
+            {
+              "name": "ZIPCODE",
+              "label": "Situs ZIP",
+              "searchable": false
+            },
+            {
+              "name": "OWNADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNADD2",
+              "label": "Owner Mailing Address 2",
+              "searchable": false
+            },
+            {
+              "name": "OWNCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "OWNSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "OWNERZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "NFMTTLVL",
+              "label": "Appraised Full Value",
+              "searchable": false
+            },
+            {
+              "name": "MAP",
+              "label": "Tax Map",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL",
+              "label": "Tax Map Parcel",
+              "searchable": true
+            },
+            {
+              "name": "YEARBLT",
+              "label": "Year Built",
+              "searchable": false
+            },
+            {
+              "name": "SDATWEBADR",
+              "label": "State Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0/query?where=JURSCODE%20=%20'WORC'%20AND%20UPPER(ADDRESS)%20LIKE%20UPPER('%25MAIN%25')&outFields=ACCTID,ADDRESS,CITY,OWNADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=b33e5f03d50844b8819a4046ecfe0d97",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "JURSCODE = 'WORC'"
+        }
+      ],
+      "capabilityOverrides": {
+        "owner_name": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The state's parcel layer has the owner's mailing address and no column for the owner's name.",
+            "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0"
+          }
+        }
+      },
+      "contact": {
+        "department": "SDAT Worcester County Assessment Office",
+        "url": "https://dat.maryland.gov/",
+        "email": null
+      },
+      "notes": "Worcester County, Maryland (FIPS 24047). This is the county's part of a parcel layer that the State of Maryland puts together for its 23 counties and Baltimore City, so always filter it with JURSCODE = 'WORC'. On 2026-12-26 the county had 57,550 rows. The parcel number (column 'ACCTID') is on 57,268 (over 99%). Only 55,997 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'ADDRESS') is on 51,283 (89%), so an address lookup can't find the other parcels. The owner's mailing address (column 'OWNADD1') is on 55,742 (97%), but the layer has no owner names. For a name, open the link in the column 'SDATWEBADR' or ask the SDAT Worcester County Assessment Office. The parcel shapes are from December 2024 and the tax data is from August 2026. The newest sale in it is from 2026-06-30, so a later one can be missing. As a test, a search for MAIN in the property address matched 186 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, allows anyone to pass it on, and asks for the State of Maryland to be named in anything made from it. Credit: State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation. Check a result with the SDAT Worcester County Assessment Office before you rely on it.",
+      "credit": "State of Maryland: MD iMAP Maryland Property Data, Parcel Boundaries, from the Maryland Department of Planning and the State Department of Assessments and Taxation.",
+      "addedAt": "2026-12-26"
     }
   ]
 }

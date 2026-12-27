@@ -2,7 +2,7 @@
   "stateSlug": "pennsylvania",
   "stateName": "Pennsylvania",
   "stateAbbrev": "PA",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "pa-allegheny",
@@ -343,9 +343,10 @@
         }
       ],
       "contact": {
-        "department": "Bradford County Community Planning & Mapping Services (GIS Coordinator), 29 VanKuren Drive Suite 1, Towanda, PA 18848, (570) 268-4103",
+        "department": "Bradford County Community Planning & Mapping Services (GIS Coordinator), 29 VanKuren Drive Suite 1, Towanda, PA 18848",
         "url": "https://bradfordcountypa.org/department/community-planning-and-mapping-services",
-        "email": null
+        "email": null,
+        "phone": "(570) 268-4103"
       },
       "notes": "Bradford County, Pennsylvania (Towanda; FIPS 42015). The county's parcels are published through PASDA (Pennsylvania Spatial Data Access, the state clearinghouse run by Penn State) as BradfordCounty MapServer layer 5, 'Bradford County - Parcels 202511': 34,935 parcels, 34,918 of them with an owner, on 2026-10-08. The data is county-supplied; the host is PASDA, not the county, and the county's own GIS page was not confirmed to link this layer. The layer name carries a vintage stamp (202511, November 2025) and PASDA republishes under new names, so the layer index or name may change: list the service's layers and pick the one whose name starts 'Bradford County - Parcels'. The owner is NAME, a varchar(25), so long owner names are truncated at the source and an exact-name search on a long LLC name will miss; a prefix LIKE works. ADDRESS, CITY, STATE and ZIPCODE are the owner mailing address (one LLC row mails to Piscataway, NJ), not the situs, and ZIPCODE is stored as a number so leading zeros are lost. There is no situs on this layer: situs lives on a separate point layer, MapServer layer 0 'Bradford County - Addresses 202511' (39,510 points; FullAddr, COMMUNITY, ZIP), joined by PARCEL = ParcelJoin. That layer carries no owner and its PARCEL key is numeric where ParcelJoin is text, so it is not registered as a second endpoint; an address search therefore cannot be served from this record, and owner, parcel id and a point lookup are what it offers. The parcel id is ParcelJoin, 16 digits (5107300161000000). maxRecordCount is 1000 with pagination. CORS: the server echoes the request Origin. No license text is published on the service. Verified 2026-10-08: owner SMITH returned rows (first row 0212400143000000, Albany Township); a point query at -76.5,41.78 returned 5107300161000000, North Towanda Township, 74.2 acres. Unofficial third-party Bradford parcel items on ArcGIS Online (a Pitt Bradford item, a Michael Baker shapefile) are not used.",
       "addedAt": "2026-10-08"
@@ -737,7 +738,8 @@
       "contact": {
         "department": "Indiana County Tax Assessment Office (supplies the data; Courthouse, 825 Philadelphia St., Indiana, PA 15701; 724-465-3812); PASDA, Penn State (hosts the layer)",
         "url": "https://www.indianacountypa.gov/departments/tax-assessment/",
-        "email": null
+        "email": null,
+        "phone": "(724) 465-3812"
       },
       "notes": "Indiana County, Pennsylvania (FIPS 42063; county seat Indiana). The county's parcels are published through PASDA (Pennsylvania Spatial Data Access, the state clearinghouse run by Penn State) as IndianaCounty MapServer layer 5, 'Indiana County - Parcels 202311' (PASDA dataset 1943; metadata originator Indiana County, Pennsylvania). The host is PASDA, not the county. The owner data is older than the name says: the layer is labelled 202311 (November 2023), but its EXPORT_DAT field is at most 2021-05-05 and sale dates run through 2021 only (579 rows dated 2021, none in 2022 or 2023), so owners can lag the assessment office by about five years. Verified 2026-11-21: 43,993 rows; owner (LAST_NAME, which holds the full owner name, with FIRST_NAME, NAME_EXT, SHORT_NAME and CARE_OF) on 43,545 (99.0%); owner mailing address (ADDRESS_1, ADDRESS_2, CITY, STATE, ZIP) on 43,207; situs address in COMBINED_S on 39,686 (90%; some rows hold a road description such as 'RTE 954 HWY N'); SITUS_2 and A911_Addre are nearly empty (24 and 7 rows) and are not used. The parcel id is PARCEL_ID in the form 39-001-130.00..-000 (GIS_PIN and PARCEL_NUM repeat it); CONTROL_NU is the assessment control number. Owner LIKE %SMITH% returns 393 rows; COMBINED_S LIKE %MAIN% 586; an exact PARCEL_ID query returns 1; a point query at 40.6215, -79.1525 (Indiana borough) returns one parcel. The layer carries market values (NEW_MV_LAN, NEW_MV_BLD, NEW_MV_TOT), deeded acres, land use, neighborhood, sale date and price and many CAMA building fields. maxRecordCount 1000 with pagination; the service is in NAD83 geographic (GCS_North_American_1983), so a point query passes inSR=4326. CORS: the server echoes the request Origin. PASDA republishes under a new name, so the layer index may change: list the service's layers and pick the one named 'Indiana County - Parcels'. License: PASDA's metadata for the dataset says Access_Constraints None and Use_Constraints None, with a standard indemnity and no-warranty Distribution_Liability; the service and item carry no license text. The county sells online property records through a CourthouseOnline subscription; that is a separate product. Informational only and not a survey: verify with the Indiana County Tax Assessment Office. Credit Indiana County, Pennsylvania (via PASDA).",
       "addedAt": "2026-11-21"
@@ -753,9 +755,10 @@
       "hasPublicRest": false,
       "endpoints": [],
       "contact": {
-        "department": "Lawrence County Assessment Office, Lawrence County Government Center, 430 Court Street, New Castle, PA 16101, (724) 656-1938",
+        "department": "Lawrence County Assessment Office, Lawrence County Government Center, 430 Court Street, New Castle, PA 16101",
         "url": "https://lawrencecountypa.gov/departments/assessment/about-us",
-        "email": null
+        "email": null,
+        "phone": "(724) 656-1938"
       },
       "notes": "Lawrence County, Pennsylvania (New Castle; FIPS 42073) has no endpoint in this atlas as of 2026-11-29. The county publishes parcels with owner names on its own ArcGIS Server at gis.leoc.net: LAWRENCEGIS/TaxParcelCAMA_LawrenceGIS MapServer layer 1 ('Tax Parcel CAMA', ArcGIS Server 10.91), published as the item 'Tax Parcels CAMA' in the county's ArcGIS Online organisation, 'Lawrence County, Pennsylvania'. Read 2026-11-29: 58,723 parcels, with the owner name (PRIMARY_OWNER) present on 58,033, the site address (SITUS) on 58,023 and the owner mailing address (ADDRESS1) on 58,013; maxRecordCount 1000 with pagination; the server reflects the caller's Origin for CORS. Why no endpoint yet: the layer answers only on port 6443 (https://gis.leoc.net:6443/arcgis/rest/services/LAWRENCEGIS/TaxParcelCAMA_LawrenceGIS/MapServer/1). On the default port 443 the same host presents a certificate that does not verify and answers the layer's address with HTTP 401. No endpoint in this atlas uses a port other than 443, and the paid lookups run on hosted servers where a request to a non-standard port may be ignored, so the layer is not registered until a test from those servers confirms the port is kept or the county offers the layer on port 443. The layer's ZIP column holds values longer than five characters (ZIP+4) on 33,249 rows, so a registration leaves that column out. Searched 2026-11-29: the county's server and ArcGIS Online organisation, the county's online-services page, ArcGIS Online by title, and the PASDA county services folder, which has no Lawrence service. Control: the same PASDA folder lists Butler County and Mercer County, so the absence there is meaningful. An ArcGIS Online title search for Lawrence parcels mostly returns other places named Lawrence (St. Lawrence County, New York among them) and third-party copies; the county's own item is titled 'Tax Parcels CAMA'. Terms: the county's ArcGIS Online organisation publishes its GIS data under five conditions (no warranty, a release of claims against the county, parcel boundaries are not a survey, no liability for damages, data may change without notice) that state no limit on commercial use or redistribution and no fee; the service item carries no license text. For parcel and owner records now, use the county's GIS data search for assessments or contact the Lawrence County Assessment Office.",
       "addedAt": "2026-11-29",
@@ -909,6 +912,216 @@
         "summary": "Clarion County allows only personal or internal use of its parcel data, so we can't offer a lookup unless it agrees. We asked on December 24, 2026. Call the Mapping and GIS Department at (814) 226-4000, or request the county and we'll tell you if that changes.",
         "checked": "2026-12-24"
       }
+    },
+    {
+      "id": "pa-crawford",
+      "state": "PA",
+      "stateName": "Pennsylvania",
+      "stateSlug": "pennsylvania",
+      "county": "Crawford",
+      "countySlug": "crawford-county",
+      "countyFips": "42039",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/CcJI8wbz22fo71LO/arcgis/rest/services/CivQuest_Core/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "Tax Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "CAMA_PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OWN_NAME1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "OWN_NAME2",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "REM_PRCL_LOCN",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "REM_PRCL_LOCN_CITY",
+              "label": "Property City",
+              "searchable": false
+            },
+            {
+              "name": "REM_PRCL_LOCN_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "MAD_MAIL_ADDR1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MAD_MAIL_CITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "MAD_MAIL_STATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "MAD_MAIL_ZIP",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/CcJI8wbz22fo71LO/arcgis/rest/services/CivQuest_Core/FeatureServer/1/query?where=UPPER(OWN_NAME1)%20LIKE%20UPPER('%25SMITH%25')%20AND%20CAST(REM_INET_SUPPRESS%20AS%20VARCHAR(255))%20NOT%20LIKE%20'%251%25'%20AND%20REM_INET_SUPPRESS%20IN%20(0)&outFields=CAMA_PIN,OWN_NAME1,REM_PRCL_LOCN,MAD_MAIL_ADDR1,REM_INET_SUPPRESS&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=0398c7a2992b414985cc432559f12a56",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "confidentialFlag": {
+            "field": "REM_INET_SUPPRESS",
+            "values": [
+              "1"
+            ],
+            "safeValues": [
+              0
+            ]
+          }
+        }
+      ],
+      "contact": {
+        "department": "Crawford County Assessment Office",
+        "url": "https://crawfordcountypa.net/government/assessment/",
+        "email": null,
+        "phone": "(814) 333-7302"
+      },
+      "notes": "Crawford County, Pennsylvania (FIPS 42039). Published by the county on ArcGIS Online, in the layer 'Tax Parcels'. On 2026-12-26 the layer had 59,842 rows, with the owner (column 'OWN_NAME1') on 59,385 (99%), the owner's mailing address (column 'MAD_MAIL_ADDR1') on 59,368 (99%) and a property address (column 'REM_PRCL_LOCN') on 57,825 (97%). On another 649 rows the address column only says '.'. 37,792 of the addresses start with a house number, and the others don't. The parcel number is in the column 'CAMA_PIN'. The county marks 183 rows to be kept off the internet (column 'REM_INET_SUPPRESS' is 1). On these rows our tools hide the owner, the mailing address and the property address. Do the same if you query the layer yourself. The newest sale in the layer is dated 2026-12-15. As a test, an owner search for SMITH matched 577 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county says that its parcel layer is unrestricted, that the data may not suit decisions about a single site, and that it accepts no liability for how the data is used. Check a result with the Crawford County Assessment Office before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "pa-fulton",
+      "state": "PA",
+      "stateName": "Pennsylvania",
+      "stateSlug": "pennsylvania",
+      "county": "Fulton",
+      "countySlug": "fulton-county",
+      "countyFips": "42057",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services6.arcgis.com/pcp4UiBBXQK2kACC/arcgis/rest/services/Fulton_Parcels/FeatureServer/6",
+          "serviceType": "FeatureServer",
+          "layerIndex": 6,
+          "layerName": "Fulton_Parcel101220206",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "Deeded_Nam",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Location",
+              "label": "Property Address",
+              "searchable": true
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services6.arcgis.com/pcp4UiBBXQK2kACC/arcgis/rest/services/Fulton_Parcels/FeatureServer/6/query?where=UPPER(Deeded_Nam)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,Deeded_Nam,Location&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.co.fulton.pa.us/map.php",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Fulton County Assessment Office",
+        "url": "https://www.co.fulton.pa.us/",
+        "email": null,
+        "phone": "(717) 485-3208"
+      },
+      "notes": "Fulton County, Pennsylvania (FIPS 42057). Published by the County Planning Commission on ArcGIS Online, in the layer 'Fulton_Parcel101220206'. On 2026-12-26 the layer had 10,735 rows, with the owner (column 'Deeded_Nam') on 10,590 (99%) and a property address (column 'Location') on 7,773 (72%). On another 2,800 rows the address column only says 'UNASSIGNED'. 7,757 of the addresses start with a house number, and the others don't. Street types are written out, such as ROAD and LANE, so search for the street without its type. The layer has no mailing address. The parcel number is in the column 'PIN'. 10,735 rows have a parcel number, but only 9,140 of the numbers are different, so one parcel can be on several rows. The layer has no sale dates. ArcGIS shows that it was last edited on 2026-12-11, and the owners can be older than that. As a test, an owner search for SMITH matched 117 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county doesn't guarantee that the data is right and accepts no liability for errors. We found no other restriction on using the data. Check a result with the Fulton County Assessment Office before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "pa-northumberland",
+      "state": "PA",
+      "stateName": "Pennsylvania",
+      "stateSlug": "pennsylvania",
+      "county": "Northumberland",
+      "countySlug": "northumberland-county",
+      "countyFips": "42097",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services5.arcgis.com/UJc8Z3gzSlWf0msD/arcgis/rest/services/NC_Parcels_2027/FeatureServer/2",
+          "serviceType": "FeatureServer",
+          "layerIndex": 2,
+          "layerName": "NC_Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OWNER_NAME",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "LOCATION",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNER_ADDR1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "OWNER_ADDR2",
+              "label": "Owner Mailing City, State and ZIP",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services5.arcgis.com/UJc8Z3gzSlWf0msD/arcgis/rest/services/NC_Parcels_2027/FeatureServer/2/query?where=UPPER(OWNER_NAME)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,OWNER_NAME,LOCATION,OWNER_ADDR1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://northumberlandcountypa.gov/gis-disclaimer/",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual"
+        }
+      ],
+      "contact": {
+        "department": "Northumberland County Assessment Office",
+        "url": "https://northumberlandcountypa.gov/",
+        "email": null,
+        "phone": "(570) 988-4112"
+      },
+      "notes": "Northumberland County, Pennsylvania (FIPS 42097). Published by the county on ArcGIS Online, in the layer 'NC_Parcels'. On 2026-12-26 the layer had 52,611 rows, with the owner (column 'OWNER_NAME') on 51,996 (99%), the owner's mailing address (column 'OWNER_ADDR1') on 51,994 (99%) and a property address (column 'LOCATION') on 50,311 (96%). 42,708 of the addresses start with a house number, and the others don't. The parcel number is in the column 'PIN'. 51,996 rows have a parcel number, but only 48,573 of the numbers are different, so one parcel can be on several rows. When an owner's mailing address takes two lines, the column with the city holds the second line. The newest sale in the layer is dated 2026-11-23. As a test, an owner search for SMITH matched 283 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county gives the data for information only and doesn't guarantee that it's right or current. You can't use it to show that a property is exempt from tax. We found no other restriction on using the data. Check a result with the Northumberland County Assessment Office before you rely on it.",
+      "addedAt": "2026-12-26"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "stateSlug": "missouri",
   "stateName": "Missouri",
   "stateAbbrev": "MO",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "mo-jackson",
@@ -259,9 +259,10 @@
       "hasPublicRest": false,
       "endpoints": [],
       "contact": {
-        "department": "Warren County Assessor's Office, 101 Mockingbird Lane, Warrenton, MO 63383; (636) 456-8885",
+        "department": "Warren County Assessor's Office, 101 Mockingbird Lane, Warrenton, MO 63383",
         "url": "https://warrencoassessor.com/contact/",
-        "email": null
+        "email": null,
+        "phone": "(636) 456-8885"
       },
       "notes": "No public REST parcel layer was found for Warren County, Missouri (FIPS 29219; county seat Warrenton) as of 2026-11-21. The Assessor's parcel map is an Integrity GIS (SAM) Geocortex site (warrengis.integritygis.com, viewer warren_basic), and the Assessor's 'Web GIS Site' page says 'To use this resource, you must have a subscription.' Its parcel service, services8.integritygis.com MO/Warren_Assessor_Data MapServer, answered 'Token Required' (code 499) to an anonymous request on 2026-11-21, the same gate measured on every Integrity GIS county on 2026-11-15. ArcGIS Online searches for Warren County, Missouri parcels found only a third-party web map whose layers belong to the City of Troy (Lincoln County); the same search shape finds St. Charles County and Wentzville parcel services next door, so the absence is meaningful. The Assessor's office takes questions by phone and a web form; the Missouri State Tax Commission's assessor directory lists an office email. We asked the Assessor on 2026-11-21 for an open service or a parcel export and will update this record when it answers.",
       "addedAt": "2026-11-21",
@@ -284,7 +285,8 @@
       "contact": {
         "department": "Bates County Assessor's Office, Administration Building, 103 W Dakota St, Rm 4, Butler, MO 64730; (660) 386-7776, option 4",
         "url": "https://batescounty.net/bates-county-assessors-office/",
-        "email": null
+        "email": null,
+        "phone": "(660) 386-7776"
       },
       "notes": "No public REST parcel layer was found for Bates County, Missouri (FIPS 29013; county seat Butler) as of 2026-11-21. The county's Maps page sends visitors to the Bates County GIS site, an Integrity GIS (SAM) Geocortex viewer (batesgis.integritygis.com, viewer bates). Its parcel service, services8.integritygis.com MO/Bates_Assessor_Data MapServer, answered 'Token Required' (code 499) to an anonymous request on 2026-11-15 and again on 2026-11-21, the same gate measured on every Integrity GIS county on 2026-11-15. No ArcGIS Online organisation, Hub item or MSDIS layer was found for the county on 2026-11-15. The Assessor's page gives the office's address and phone number and offers no data service or download; plat books are sold at the office. We asked the Assessor on 2026-11-15 for an open service or a parcel export and will update this record when it answers.",
       "addedAt": "2026-11-21",
@@ -336,9 +338,10 @@
         }
       ],
       "contact": {
-        "department": "Clay County Maps & GIS Division, 234 W Shrader St, Ste D, Liberty, MO 64068; 816-407-3370",
+        "department": "Clay County Maps & GIS Division, 234 W Shrader St, Ste D, Liberty, MO 64068",
         "url": "https://www.claycountymo.gov/428/Maps-GIS",
-        "email": "gis@claycountymo.gov"
+        "email": "gis@claycountymo.gov",
+        "phone": "(816) 407-3370"
       },
       "notes": "Clay County, Missouri (FIPS 29047; county seat Liberty; north Kansas City). NOT Clay County, Minnesota (map.claycountymn.gov), which search results mix in. Served by the county GIS server's Clay_County_Parcel_Service map service, layer 0 'Parcels' (portal item 89e16fa0340c41d9a0416fdca5c8769d, owner gisadmin, public; 'Show Clay County, MO GIS Parcels Data with Parcel ID, Owner, Situs, Mailing Address, and Taxing District information'), the service behind the county's Experience Builder map. Not an Integrity GIS county: Integrity's Geocortex sites index has no Clay entry, and this service answers without a token. Verified 2026-11-28: 99,130 parcels; current_owner non-blank on 99,037 (99.9%) and null on 93; co_owner on 29,653; owner_addr_1 non-blank on 98,917, with owner_city, owner_state and owner_zip; situs_display non-blank on 99,036. situs_display is a two-line string, street then CR LF then a second line that is usually only 'MO' (it ends in 'MO' and a space on 93,082 of the 99,036 parcels that have one, 94%, with no city and no zip; only 95 hold ', MO' after a city), and a lookup returns it as the county publishes it, line break included; the separate situs_city field is filled on only 90 rows. UPPER(current_owner) LIKE '%SMITH%' returns 906, the sample query's predicate; UPPER(situs_display) LIKE '%MAIN%' 879; an exact parcel_id query (05617000701100) returns 1; a point inside that parcel (39.38686, -94.57824) returns it. parcel_id is a 14-digit string. 5 owner values contain UNKNOWN. Also carries legal description, township, section and range, and the 24-digit tax code with its school, city, fire, road, hospital, water, ambulance, college, library, drainage, transportation and community district codes. No assessed values in this layer. maxRecordCount 2000 with pagination; native spatial reference Missouri State Plane West feet (wkid 102698), so a point query passes inSR=4326. CORS: the server returned Access-Control-Allow-Origin https://urbankitstudio.com to that Origin. Terms: the county's GIS disclaimer says all GIS maps and data are provided as is, without warranties, as a public service, and are not an official record; it states no restriction on use or redistribution. A written agreement and a fee apply only to GIS data file requests, which this service does not use. Informational only, not a survey: verify with the Clay County Assessor. Credit: Clay County, Missouri GIS.",
       "credit": "Clay County, Missouri GIS",
@@ -355,9 +358,10 @@
       "hasPublicRest": false,
       "endpoints": [],
       "contact": {
-        "department": "Montgomery County Assessor, Montgomery City, MO; (573) 564-2445",
+        "department": "Montgomery County Assessor, Montgomery City, MO",
         "url": "https://montgomery.missouriassessors.com/",
-        "email": null
+        "email": null,
+        "phone": "(573) 564-2445"
       },
       "notes": "No public REST parcel layer was found for Montgomery County, Missouri (FIPS 29139; county seat Montgomery City) as of 2026-12-13. The county website's Departments page lists the Assessor at (573) 564-2445 and links the Assessor's portal (montgomery.missouriassessors.com), which answered an automated request with a Cloudflare challenge page (HTTP 403) and was not read. The county's 'Parcel Mapping' page offers one downloadable file (PARCEL-MAPPING-1.zip, 7.9 MB, posted August 2025) and no map service or query. Integrity GIS (the vendor behind Bates and Warren counties' token-gated services) was checked because the host pattern fits, and it does not establish a service for this county: services8.integritygis.com answered 'Token Required' (code 499) to an anonymous request for MO/Montgomery_Assessor_Data, and gave the same answer for MO/Nonexistent_Zzqx_Data, a name that cannot exist, so the answer says nothing about Montgomery. montgomerygis.integritygis.com resolves and answers 404 at its root, as batesgis.integritygis.com does, but no county page links this host and we found no page that ties it to Montgomery County, Missouri and not to another Montgomery County. Searched 2026-12-13: ArcGIS Online by county name for Montgomery County, Missouri parcels (no result), and the web for a statewide Missouri parcel layer (only data vendors, no state layer). Control: the same ArcGIS Online search shape for St. Charles County, Missouri returns Wentzville's parcel service, so the absence is meaningful. Not Montgomery County in Alabama, Kansas, Maryland, Tennessee, Texas or Virginia. For parcel and owner records, call the Assessor.",
       "addedAt": "2026-12-13",
@@ -378,9 +382,10 @@
       "hasPublicRest": false,
       "endpoints": [],
       "contact": {
-        "department": "Franklin County Planning and Zoning (GIS), 400 E Locust St, Room 006B, Union, MO 63084; (636) 583-6369",
+        "department": "Franklin County Planning and Zoning (GIS), 400 E Locust St, Room 006B, Union, MO 63084",
         "url": "https://www.franklinmo.gov/201/Planning-Zoning-Department",
-        "email": null
+        "email": null,
+        "phone": "(636) 583-6369"
       },
       "notes": "Franklin County, Missouri (FIPS 29071; county seat Union). Why no endpoint: on 2026-12-02 the county's Planning and Zoning GIS office answered our request with its paid digital-data process. Its page (https://www.franklinmo.gov/201/Planning-Zoning-Department) says: 'Contact the Planning and Zoning Department with the details of your request. We will forward the request to the County Commission. If approved, a cooperative agreement will be sent that will need to be signed. Once the agreement is signed and returned, a Commission Order will be executed allowing us to send the data. Once the Commission Order is approved, payment will need to be made to the Planning and Zoning Department, and then the data will be sent.' The county's GIS price list (https://www.franklinmo.gov/DocumentCenter/View/480, 2026) prices the parcel shapefile, which carries the parcel and tax id, ownership, mailing address, situs, document number, legal description, taxing and zoning districts and acreage, at $0.10 an item (about 72,400 items, $2,000 for all of them) and a full geodatabase at $5,000. We have signed no agreement and hold no Commission Order. A public map layer exists and we do not use it: the county's 'County GIS Maps' public web experience (item f5a41946e42c4f6a9a8ea2f3568b6678, owner account Guest_FCMO) reads the ArcGIS Online feature service Franklin_County_Data (services7.arcgis.com/HM4C7tGF5KT34U6h), whose layer 37 'Parcels' held 72,434 parcels on 2026-12-13 with Owner1 on 72,425, the owner mailing lines (OwAdd1) on 72,408 and Situs on 72,423, answering anonymous queries with CORS open. The service and its items carry no licence, terms or credit text, and the county's own page sells the same data under an agreement, so we read its open map layer as the county's viewer, not as permission to serve the data ourselves. Not added until the county says so.",
       "addedAt": "2026-12-13",
@@ -490,6 +495,92 @@
       },
       "notes": "Taney County, Missouri (FIPS 29213). Served by 'Taney_County_NG911_Tax_Parcels' on ArcGIS Online, which the Missouri Spatial Data Information Service (MSDIS) hosts for the county's GIS office for public mapping, data access and download. Last edited 2026-12-03. Read 2026-12-24: 49,862 rows, with the parcel id and OwnerName on 49,857 and MAddress1 on 48,900 (98%). SitusAddress is filled on 41,140 (83%), but it starts with a house number on only 29,873 (60%); the others hold a road name alone, so an address lookup cannot match them. PropertyNumber is the same id as uniformparcel_key with spaces after it, so search on uniformparcel_key. An owner search for SMITH matches 423 rows. The server returns at most 2,000 rows a request, supports pagination and allows browser requests from any site. Terms: a no-warranty disclaimer that says the data is for general reference and is not a legal survey or proof of ownership. It sets no limit on use.",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "mo-newton",
+      "state": "MO",
+      "stateName": "Missouri",
+      "stateSlug": "missouri",
+      "county": "Newton",
+      "countySlug": "newton-county",
+      "countyFips": "29145",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://www.joplingis.org/hosting/rest/services/Hosted/Newton09212026_view/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "parcel_no",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "pid",
+              "label": "Parcel ID (digits only)",
+              "searchable": true
+            },
+            {
+              "name": "name",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "sit_stnm",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "address1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "city",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "state",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "zip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 1000,
+          "sampleQuery": "https://www.joplingis.org/hosting/rest/services/Hosted/Newton09212026_view/FeatureServer/0/query?where=UPPER(name)%20LIKE%20UPPER('%25SMITH%25')%20AND%20CAST(noweb%20AS%20VARCHAR(255))%20NOT%20LIKE%20'%251%25'%20AND%20noweb%20IN%20(0)&outFields=parcel_no,name,sit_stnm,address1,noweb&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.joplingis.org/portal/home/item.html?id=6963ff630dc74f209a3d956e68a4b236",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "confidentialFlag": {
+            "field": "noweb",
+            "values": [
+              "1"
+            ],
+            "safeValues": [
+              0
+            ]
+          }
+        }
+      ],
+      "contact": {
+        "department": "City of Joplin",
+        "url": "https://www.joplinmo.gov/map-room",
+        "email": null,
+        "phone": "(417) 624-0820"
+      },
+      "notes": "Newton County, Missouri (FIPS 29145). Published by the City of Joplin, which lies partly in the county, on www.joplingis.org, in the layer 'Parcels'. On 2026-12-26 the layer had 32,452 rows, with the owner (column 'name') on 32,408 (over 99%), the owner's mailing address (column 'address1') on 31,988 (99%) and a property address (column 'sit_stnm') on 18,694 (58%). 18,594 of the addresses start with a house number, and the others don't. Some street types are written out, some are shortened and some are missing, so search for the street without its type. The parcel number is in the column 'parcel_no'. On 90 rows the column 'noweb' is 1. We read that as a mark for owners who shouldn't be shown online. On these rows our tools hide the owner, the mailing address and the property address. Do the same if you query the layer yourself. The newest sales in the layer are from August 2026. As a test, an owner search for SMITH matched 267 rows. If you write code against the layer, its server returns at most 1,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the city gives the data for reference only and says it isn't a legal survey or proof of ownership. We found no other restriction on using the data. Check a result with the Newton County Assessor before you rely on it.",
+      "addedAt": "2026-12-26"
     }
   ]
 }

@@ -296,39 +296,36 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://services8.arcgis.com/fpjs8A5Vtkshblnd/arcgis/rest/services/Santa_Clara_County_Parcels/FeatureServer/0",
+          "url": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Parcels_Public_View/FeatureServer/0",
           "serviceType": "FeatureServer",
           "layerIndex": 0,
-          "layerName": "Santa_Clara_County_Parcels",
+          "layerName": "Parcels",
           "supportsQuery": true,
-          "corsEnabled": null,
+          "corsEnabled": true,
           "searchFields": [
-            { "name": "apn", "label": "Assessor Parcel Number", "searchable": true },
-            { "name": "situs_hous", "label": "Situs House Number", "searchable": false },
-            { "name": "situs_ho_1", "label": "Situs House Number Suffix", "searchable": false },
-            { "name": "situs_stre", "label": "Situs Pre-direction", "searchable": false },
-            { "name": "situs_st_1", "label": "Situs Street Name", "searchable": true },
-            { "name": "situs_st_2", "label": "Situs Street Suffix", "searchable": false },
-            { "name": "situs_unit", "label": "Situs Unit", "searchable": false },
-            { "name": "situs_city", "label": "Situs City", "searchable": true },
-            { "name": "situs_zip_", "label": "Situs ZIP", "searchable": false },
-            { "name": "tax_rate_a", "label": "Tax Rate Area", "searchable": false },
-            { "name": "ap_lp", "label": "Air/Land Parcel Type", "searchable": false }
+            { "name": "APN", "label": "Assessor Parcel Number", "searchable": true },
+            { "name": "APNdashed", "label": "Assessor Parcel Number with dashes", "searchable": true },
+            { "name": "AGOL_Situs_Search", "label": "Site Address (with the city)", "searchable": true },
+            { "name": "Situs_Address_Full", "label": "Site Address in full (with the city, state and ZIP)", "searchable": true },
+            { "name": "TRA", "label": "Tax Rate Area", "searchable": false },
+            { "name": "Acres_Rec", "label": "Acres", "searchable": false },
+            { "name": "Year_Built", "label": "Year Built", "searchable": false }
           ],
-          "sampleQuery": "https://services8.arcgis.com/fpjs8A5Vtkshblnd/arcgis/rest/services/Santa_Clara_County_Parcels/FeatureServer/0/query?where=situs_city%3D'SAN+JOSE'&outFields=apn,situs_city,situs_stre,situs_hous,situs_zip_&returnGeometry=false&f=json&resultRecordCount=10",
-          "license": "public",
-          "licenseUrl": "https://prod-sccgov.opendata.arcgis.com/",
+          "sampleQuery": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Parcels_Public_View/FeatureServer/0/query?where=AGOL_Situs_Search%20LIKE%20'%25SAN%20JOSE%25'&outFields=APN,AGOL_Situs_Search&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=beb8b2e587d1450792e66cf07d831616",
           "status": "live",
-          "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "maxRecordCount": 2000
         }
       ],
       "contact": {
-        "department": "County of Santa Clara, Geographic Information Services",
+        "department": "County of Santa Clara, Department of Planning and Development",
         "url": "https://gis.santaclaracounty.gov/",
         "email": null
       },
-      "notes": "19 fields confirmed: FID, ap_lp, apn, number_of_, objectid, shape_area, shape_leng, situs_city, situs_hous, situs_ho_1, situs_stat, situs_stre, situs_st_1, situs_st_2, situs_unit, situs_zip_, tax_rate_a, Shape__Area, Shape__Length. Live query confirmed: situs_city='SAN JOSE' returns real parcel data. Note: Owner name is not exposed on this public layer; for ownership, use the county Assessor. (Why California counties differ on this is explained on the California state page.) No value/assessment fields available. APN format is numeric without dashes. ArcGIS item ID: 5d3c68c25b3e443893577fb6ecf54ba7. Hosted on ArcGIS Online (services8.arcgis.com/fpjs8A5Vtkshblnd). Parcel data updated annually around August. Capabilities: Query only. maxRecordCount=2000."
+      "notes": "Santa Clara County, California (San Jose; FIPS 06085). Published by the county's Department of Planning and Development on ArcGIS Online, in the layer 'Parcels', which it updates every week. On 2026-12-26 the layer had 505,060 rows, with a parcel number (column 'APN', 8 digits) on 496,633 (98%) and a property address (column 'AGOL_Situs_Search') on 488,813 (97%). 481,245 of the addresses start with a house number. That column holds the address and the city, and 'Situs_Address_Full' also has the state and the ZIP code. The layer has no owner names, because the county doesn't publish them on its public layers. For the owner, ask the county assessor. ArcGIS shows that the layer was last edited on 2026-12-24. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county says that there are no use constraints and that it doesn't guarantee the data. Check a result with the Santa Clara County Assessor before you rely on it."
     },
     {
       "id": "ca-alameda",
@@ -1836,9 +1833,10 @@
         }
       ],
       "contact": {
-        "department": "Siskiyou County GIS, 1312 Fairlane Road, Suite 1, Yreka, CA 96097; (530) 842-8855. Parcel details: Siskiyou County Assessor's Office, (530) 842-8036",
+        "department": "Siskiyou County GIS, 1312 Fairlane Road, Suite 1, Yreka, CA 96097; (530) 842-8855. Parcel details: Siskiyou County Assessor's Office",
         "url": "https://www.siskiyoucounty.gov/201/County-GIS",
-        "email": "gis@co.siskiyou.ca.us"
+        "email": "gis@co.siskiyou.ca.us",
+        "phone": "(530) 842-8855"
       },
       "notes": "Siskiyou County, California (FIPS 06093; county seat Yreka) publishes its parcels on the county GIS ArcGIS Online organisation (owner SiskiyouGIS, the county's Open Data Site at open-data-siskiyou.hub.arcgis.com) as the item 'Siskiyou Parcels Public' (9a9d6df6fc6d4c929a3bced1dc234831, a hosted view), FeatureServer layer 0, which the layer's own metadata still names 'Siskiyou Parcels Internal'. Verified 2026-12-13: 53,720 parcels. The layer is a public view with no owner, no mailing address and no site address, like Tulare's: APN non-blank on all 53,720 rows in the form 032-350-060; Asmt, the same number without dashes (032350060000); LandUse1 and TRA on 53,287; Acres above zero on 40,442; Zoning1 on only 3 rows and not listed; and section, township and range, timber and agricultural preserve flags. RollYear is empty on the rows read. An exact APN query returns 1 row and APN LIKE '032-%' returns 380. maxRecordCount 2000 with pagination; the layer is in California State Plane zone 1 feet (wkid 102641), so a point query passes inSR=4326. CORS answers '*'. Terms: the item says 'Siskiyou County Tax Parcels. This parcel layer is for public distribution and does not contain ownership information.' and its license text says the features 'are compiled from many different sources and may not be, necessarily, current or reliable', that 'The County of Siskiyou assumes no liability for the use of the data', and that it makes no warranty as to its content. It states no restriction on use or redistribution and no fee, so the license is recorded as public. The county's GIS page sends questions about a parcel to the Assessor's Office. Informational only and not a survey: verify with the Siskiyou County Assessor.",
       "addedAt": "2026-12-13"

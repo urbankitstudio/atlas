@@ -23,7 +23,7 @@
           "corsEnabled": null,
           "searchFields": [
             { "name": "SPAN", "label": "School Property Account Number (SPAN), VT parcel key", "searchable": true },
-            { "name": "TOWN", "label": "Town Numeric ID", "searchable": true },
+            { "name": "TOWN", "label": "Municipality Name (filter)", "searchable": true },
             { "name": "TNAME", "label": "Town Name", "searchable": true },
             { "name": "OWNER1", "label": "Owner Name (line 1)", "searchable": true },
             { "name": "OWNER2", "label": "Owner Name (line 2)", "searchable": true },
@@ -40,13 +40,14 @@
             { "name": "CITYGL", "label": "Mailing City", "searchable": false },
             { "name": "ZIPGL", "label": "Mailing ZIP", "searchable": false }
           ],
-          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_VTPARCELS_WM_NOCACHE_v2/FeatureServer/1/query?where=TNAME%3D'BURLINGTON'+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,TNAME,REAL_FLV,ACRESGL&returnGeometry=false&f=json&resultRecordCount=10",
+          "sampleQuery": "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/arcgis/rest/services/FS_VCGI_VTPARCELS_WM_NOCACHE_v2/FeatureServer/1/query?where=(TOWN+IN+('BOLTON','BUELS+GORE','BURLINGTON','CHARLOTTE','COLCHESTER','ESSEX','ESSEX+JUNCTION','HINESBURG','HUNTINGTON','JERICHO','MILTON','RICHMOND','SAINT+GEORGE','SHELBURNE','SOUTH+BURLINGTON','UNDERHILL','WESTFORD','WILLISTON','WINOOSKI'))+AND+UPPER(OWNER1)+LIKE+UPPER('%25SMITH%25')&outFields=SPAN,OWNER1,E911ADDR,TOWN,REAL_FLV,ACRESGL&returnGeometry=false&f=json&resultRecordCount=10",
           "license": "public",
           "licenseUrl": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
           "status": "live",
-          "lastVerified": "2026-05-15",
+          "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
-          "sharedService": true
+          "sharedService": true,
+          "scopeWhere": "TOWN IN ('BOLTON','BUELS GORE','BURLINGTON','CHARLOTTE','COLCHESTER','ESSEX','ESSEX JUNCTION','HINESBURG','HUNTINGTON','JERICHO','MILTON','RICHMOND','SAINT GEORGE','SHELBURNE','SOUTH BURLINGTON','UNDERHILL','WESTFORD','WILLISTON','WINOOSKI')"
         }
       ],
       "contact": {
@@ -54,7 +55,7 @@
         "url": "https://vcgi.vermont.gov/data-and-programs/parcel-program",
         "email": null
       },
-      "notes": "VCGI statewide VT parcel service, layer 1 is active parcels (layer 0 = inactive/historical). This single endpoint covers all 14 Vermont counties; filter Chittenden County municipalities by TNAME: BURLINGTON, SOUTH BURLINGTON, WILLISTON, ESSEX, COLCHESTER, WINOOSKI, SHELBURNE, etc. SPAN is the Vermont-standard parcel key joining to the Tax Department grand list. OWNER1/OWNER2 and E911ADDR are public. Data is joined from the annual grand list and updated by VCGI in coordination with municipalities. The Parcel Viewer v4 (released 2024-04-24) uses this service."
+      "notes": "VCGI statewide VT parcel service, layer 1 is active parcels (layer 0 = inactive/historical). This single endpoint covers all 14 Vermont counties, so always filter it with the record's scopeWhere, which names the county's 19 municipalities in the column TOWN. 61,347 of the layer's 344,226 rows matched it on 2026-12-26. SPAN is the Vermont-standard parcel key joining to the Tax Department grand list. OWNER1/OWNER2 and E911ADDR are public. Data is joined from the annual grand list and updated by VCGI in coordination with municipalities. The Parcel Viewer v4 (released 2024-04-24) uses this service."
     },
     {
       "id": "vt-addison",

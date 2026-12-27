@@ -2,7 +2,7 @@
   "stateSlug": "utah",
   "stateName": "Utah",
   "stateAbbrev": "UT",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "ut-salt-lake",
@@ -278,8 +278,1395 @@
         "email": null,
         "phone": "(435) 893-0431"
       },
-      "notes": "Sevier County, Utah (FIPS 49041). Published by the county on maps.sevier.utah.gov, in the layer 'ParcelsTaxData'. On 2026-12-24 the layer had 19,760 rows, with the owner (column 'Owner_Name') on 19,561 (99%), the owner's mailing address on 19,560 (99%) and a site address that starts with a house number on 10,320 (52%). The parcel number is in the column 'Parcel_Number'. The rows are for tax year 2026. As a test, an owner search for SMITH matched 115 rows. The server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for general information only, not for legal, engineering or surveying work, and no other limit on use is posted. Check a result with the Sevier County Assessor before you rely on it.",
+      "notes": "Sevier County, Utah (FIPS 49041). Published by the county on maps.sevier.utah.gov, in the layer 'ParcelsTaxData'. On 2026-12-24 the layer had 19,760 rows, with the owner (column 'Owner_Name') on 19,561 (99%), the owner's mailing address on 19,560 (99%) and a site address that starts with a house number on 10,320 (52%). The parcel number is in the column 'Parcel_Number'. The rows are for tax year 2026. As a test, an owner search for SMITH matched 115 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is for general information only, not for legal, engineering or surveying work, and no other limit on use is posted. Check a result with the Sevier County Assessor before you rely on it.",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ut-beaver",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Beaver",
+      "countySlug": "beaver-county",
+      "countyFips": "49001",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Beaver'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Beaver'"
+        }
+      ],
+      "contact": {
+        "department": "Beaver County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Beaver County, Utah (FIPS 49001). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Beaver'. On 2026-12-26 the county had 9,103 rows. The parcel number (column 'PARCEL_ID') is on 9,022 (99%). Only 8,759 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 3,206 (35%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Beaver County Recorder. The county's data in the layer is from 2026-06-04, so a later change can be missing. As a test, a search for MAIN in the property address matched 261 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Beaver County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-box-elder",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Box Elder",
+      "countySlug": "box-elder-county",
+      "countyFips": "49003",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='BoxElder'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='BoxElder'"
+        }
+      ],
+      "contact": {
+        "department": "Box Elder County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Box Elder County, Utah (FIPS 49003). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='BoxElder'. On 2026-12-26 the county had 53,461 rows. The parcel number (column 'PARCEL_ID') is on 53,455 (over 99%). Only 50,293 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 24,955 (47%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Box Elder County Recorder. The county's data in the layer is from 2026-09-23, so a later change can be missing. As a test, a search for MAIN in the property address matched 1,428 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Box Elder County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-cache",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Cache",
+      "countySlug": "cache-county",
+      "countyFips": "49005",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Cache'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Cache'"
+        }
+      ],
+      "contact": {
+        "department": "Cache County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Cache County, Utah (FIPS 49005). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Cache'. On 2026-12-26 the county had 60,651 rows. The parcel number (column 'PARCEL_ID') is on every row. Only 59,992 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 45,830 (76%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Cache County Recorder. The county's data in the layer is from 2026-11-24, so a later change can be missing. As a test, a search for MAIN in the property address matched 1,443 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Cache County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-carbon",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Carbon",
+      "countySlug": "carbon-county",
+      "countyFips": "49007",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Carbon'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Carbon'"
+        }
+      ],
+      "contact": {
+        "department": "Carbon County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Carbon County, Utah (FIPS 49007). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Carbon'. On 2026-12-26 the county had 23,810 rows. The parcel number (column 'PARCEL_ID') is on 23,708 (over 99%). Only 16,054 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 12,646 (53%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Carbon County Recorder. The county's data in the layer is from 2026-10-19, so a later change can be missing. As a test, a search for MAIN in the property address matched 572 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Carbon County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-daggett",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Daggett",
+      "countySlug": "daggett-county",
+      "countyFips": "49009",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Daggett'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Daggett'"
+        }
+      ],
+      "contact": {
+        "department": "Daggett County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Daggett County, Utah (FIPS 49009). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Daggett'. On 2026-12-26 the county had 3,324 rows. The parcel number (column 'PARCEL_ID') is on 3,323 (over 99%). Only 3,270 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 2,288 (69%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Daggett County Recorder. The county's data in the layer is from 2025-07-17, so a later change can be missing. As a test, a search for MAIN in the property address matched 43 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Daggett County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-duchesne",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Duchesne",
+      "countySlug": "duchesne-county",
+      "countyFips": "49013",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Duchesne'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Duchesne'"
+        }
+      ],
+      "contact": {
+        "department": "Duchesne County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Duchesne County, Utah (FIPS 49013). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Duchesne'. On 2026-12-26 the county had 32,354 rows. The parcel number (column 'PARCEL_ID') is on 32,321 (over 99%). A property address that starts with a house number (column 'PARCEL_ADD') is on 9,777 (30%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Duchesne County Recorder. The county's data in the layer is from 2026-09-21, so a later change can be missing. As a test, a search for MAIN in the property address matched 111 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Duchesne County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-emery",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Emery",
+      "countySlug": "emery-county",
+      "countyFips": "49015",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Emery'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Emery'"
+        }
+      ],
+      "contact": {
+        "department": "Emery County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Emery County, Utah (FIPS 49015). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Emery'. On 2026-12-26 the county had 14,110 rows. The parcel number (column 'PARCEL_ID') is on every row. Only 10,973 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 5,090 (36%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Emery County Recorder. The county's data in the layer is from 2026-06-11, so a later change can be missing. As a test, a search for MAIN in the property address matched 525 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Emery County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-garfield",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Garfield",
+      "countySlug": "garfield-county",
+      "countyFips": "49017",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Garfield'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Garfield'"
+        }
+      ],
+      "contact": {
+        "department": "Garfield County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Garfield County, Utah (FIPS 49017). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Garfield'. On 2026-12-26 the county had 17,185 rows. The parcel number (column 'PARCEL_ID') is on 10,551 (61%). A property address that starts with a house number (column 'PARCEL_ADD') is on 8,485 (49%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Garfield County Recorder. The county's data in the layer is from 2026-09-16, so a later change can be missing. As a test, a search for MAIN in the property address matched 366 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Garfield County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-iron",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Iron",
+      "countySlug": "iron-county",
+      "countyFips": "49021",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Iron'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Iron'"
+        }
+      ],
+      "contact": {
+        "department": "Iron County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Iron County, Utah (FIPS 49021). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Iron'. On 2026-12-26 the county had 58,976 rows. The parcel number (column 'PARCEL_ID') is on 57,895 (98%). Only 51,511 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 29,007 (49%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Iron County Recorder. The county's data in the layer is from 2026-08-31, so a later change can be missing. As a test, a search for MAIN in the property address matched 494 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Iron County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-juab",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Juab",
+      "countySlug": "juab-county",
+      "countyFips": "49023",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Juab'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Juab'"
+        }
+      ],
+      "contact": {
+        "department": "Juab County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Juab County, Utah (FIPS 49023). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Juab'. On 2026-12-26 the county had 16,208 rows. The parcel number (column 'PARCEL_ID') is on 12,543 (77%). Only 11,768 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 4,217 (26%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Juab County Recorder. The county's data in the layer is from 2026-08-04, so a later change can be missing. As a test, a search for MAIN in the property address matched 314 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Juab County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-kane",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Kane",
+      "countySlug": "kane-county",
+      "countyFips": "49025",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Kane'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Kane'"
+        }
+      ],
+      "contact": {
+        "department": "Kane County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Kane County, Utah (FIPS 49025). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Kane'. On 2026-12-26 the county had 21,773 rows. The parcel number (column 'PARCEL_ID') is on 21,677 (over 99%). Only 16,969 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 9,878 (45%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Kane County Recorder. The county's data in the layer is from 2026-09-21, so a later change can be missing. As a test, a search for MAIN in the property address matched 100 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Kane County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-millard",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Millard",
+      "countySlug": "millard-county",
+      "countyFips": "49027",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Millard'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Millard'"
+        }
+      ],
+      "contact": {
+        "department": "Millard County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Millard County, Utah (FIPS 49027). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Millard'. On 2026-12-26 the county had 17,670 rows. The parcel number (column 'PARCEL_ID') is on 17,668 (over 99%). A property address that starts with a house number (column 'PARCEL_ADD') is on 5,124 (29%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Millard County Recorder. The county's data in the layer is from 2025-12-17, so a later change can be missing. As a test, a search for MAIN in the property address matched 492 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Millard County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-morgan",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Morgan",
+      "countySlug": "morgan-county",
+      "countyFips": "49029",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Morgan'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25STATE%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Morgan'"
+        }
+      ],
+      "contact": {
+        "department": "Morgan County Recorder",
+        "url": "https://www.morgancountyutah.gov/recorder",
+        "email": null
+      },
+      "notes": "Morgan County, Utah (FIPS 49029). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Morgan'. On 2026-12-26 the county had 8,694 rows. The parcel number (column 'PARCEL_ID') is on every row. A property address that starts with a house number (column 'PARCEL_ADD') is on 5,485 (63%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Morgan County Recorder. The county's data in the layer is from 2026-11-19, so a later change can be missing. As a test, a search for STATE in the property address matched 91 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Morgan County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-piute",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Piute",
+      "countySlug": "piute-county",
+      "countyFips": "49031",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Piute'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Piute'"
+        }
+      ],
+      "contact": {
+        "department": "Piute County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Piute County, Utah (FIPS 49031). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Piute'. On 2026-12-26 the county had 2,939 rows. The parcel number (column 'PARCEL_ID') is on 2,891 (98%). A property address that starts with a house number (column 'PARCEL_ADD') is on 1,152 (39%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Piute County Recorder. The county's data in the layer is from 2026-10-16, so a later change can be missing. As a test, a search for MAIN in the property address matched 147 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Piute County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-rich",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Rich",
+      "countySlug": "rich-county",
+      "countyFips": "49033",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Rich'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Rich'"
+        }
+      ],
+      "contact": {
+        "department": "Rich County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Rich County, Utah (FIPS 49033). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Rich'. On 2026-12-26 the county had 11,809 rows. The parcel number (column 'PARCEL_ID') is on 11,704 (99%). Only 10,189 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 5,691 (48%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Rich County Recorder. The county's data in the layer is from 2026-09-23, so a later change can be missing. As a test, a search for MAIN in the property address matched 110 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Rich County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-san-juan",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "San Juan",
+      "countySlug": "san-juan-county",
+      "countyFips": "49037",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='SanJuan'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='SanJuan'"
+        }
+      ],
+      "contact": {
+        "department": "San Juan County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "San Juan County, Utah (FIPS 49037). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='SanJuan'. On 2026-12-26 the county had 8,711 rows. The parcel number (column 'PARCEL_ID') is on every row. Only 8,078 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 3,193 (37%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the San Juan County Recorder. The county's data in the layer is from 2025-07-28, so a later change can be missing. As a test, a search for MAIN in the property address matched 167 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the San Juan County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-tooele",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Tooele",
+      "countySlug": "tooele-county",
+      "countyFips": "49045",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Tooele'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Tooele'"
+        }
+      ],
+      "contact": {
+        "department": "Tooele County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Tooele County, Utah (FIPS 49045). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Tooele'. On 2026-12-26 the county had 37,019 rows. The parcel number (column 'PARCEL_ID') is on 36,952 (over 99%). Only 35,116 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 28,780 (78%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Tooele County Recorder. The county's data in the layer is from 2026-12-09, so a later change can be missing. As a test, a search for MAIN in the property address matched 634 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Tooele County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-uintah",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Uintah",
+      "countySlug": "uintah-county",
+      "countyFips": "49047",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Uintah'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Uintah'"
+        }
+      ],
+      "contact": {
+        "department": "Uintah County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Uintah County, Utah (FIPS 49047). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Uintah'. On 2026-12-26 the county had 24,030 rows. The parcel number (column 'PARCEL_ID') is on 23,552 (98%). Only 21,730 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 22,985 (96%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Uintah County Recorder. The county's data in the layer is from 2026-12-09, so a later change can be missing. As a test, a search for MAIN in the property address matched 285 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Uintah County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-wasatch",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Wasatch",
+      "countySlug": "wasatch-county",
+      "countyFips": "49051",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Wasatch'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Wasatch'"
+        }
+      ],
+      "contact": {
+        "department": "Wasatch County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Wasatch County, Utah (FIPS 49051). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Wasatch'. On 2026-12-26 the county had 35,210 rows. The parcel number (column 'PARCEL_ID') is on 35,209 (over 99%). Only 33,374 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 27,170 (77%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Wasatch County Recorder. The county's data in the layer is from 2026-12-17, so a later change can be missing. As a test, a search for MAIN in the property address matched 413 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Wasatch County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-washington",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Washington",
+      "countySlug": "washington-county",
+      "countyFips": "49053",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Washington'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Washington'"
+        }
+      ],
+      "contact": {
+        "department": "Washington County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Washington County, Utah (FIPS 49053). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Washington'. On 2026-12-26 the county had 131,295 rows. The parcel number (column 'PARCEL_ID') is on 120,686 (92%). Only 113,628 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 100,883 (77%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Washington County Recorder. The county's data in the layer is from 2026-12-01, so a later change can be missing. As a test, a search for MAIN in the property address matched 1,093 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Washington County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-wayne",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Wayne",
+      "countySlug": "wayne-county",
+      "countyFips": "49055",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Wayne'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Wayne'"
+        }
+      ],
+      "contact": {
+        "department": "Wayne County Recorder",
+        "url": null,
+        "email": null
+      },
+      "notes": "Wayne County, Utah (FIPS 49055). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Wayne'. On 2026-12-26 the county had 3,711 rows. The parcel number (column 'PARCEL_ID') is on 3,617 (97%). Only 3,521 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 1,907 (51%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Wayne County Recorder. The county's data in the layer is from 2026-10-20, so a later change can be missing. As a test, a search for MAIN in the property address matched 212 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Wayne County Recorder before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ut-grand",
+      "state": "UT",
+      "stateName": "Utah",
+      "stateSlug": "utah",
+      "county": "Grand",
+      "countySlug": "grand-county",
+      "countyFips": "49019",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "StateWideParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PARCEL_ID",
+              "label": "Parcel ID",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ADD",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_CITY",
+              "label": "Property City",
+              "searchable": true
+            },
+            {
+              "name": "PARCEL_ZIP",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "CoParcel_URL",
+              "label": "County Record Link",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahStatewideParcels/FeatureServer/0/query?where=County='Grand'%20AND%20UPPER(PARCEL_ADD)%20LIKE%20UPPER('%25MAIN%25')&outFields=PARCEL_ID,PARCEL_ADD,PARCEL_CITY&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "open-data",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "scopeWhere": "County='Grand'"
+        }
+      ],
+      "contact": {
+        "department": "Grand County Assessor",
+        "url": "https://www.grandcountyutah.net/",
+        "email": null,
+        "phone": "(435) 259-1327"
+      },
+      "notes": "Grand County, Utah (FIPS 49019). This is the county's part of a parcel layer that the State of Utah puts together from the data of all 29 counties, so always filter it with County='Grand'. On 2026-12-26 the county had 7,890 rows. The parcel number (column 'PARCEL_ID') is on 7,873 (over 99%). Only 7,831 of the numbers are different, so one parcel can be on several rows. A property address that starts with a house number (column 'PARCEL_ADD') is on 6,083 (77%), so an address lookup can't find the other parcels. The state leaves owner names out of this layer. For an owner, open the link in the column 'CoParcel_URL' or ask the Grand County Assessor. The county's data in the layer is from 2026-12-09, so a later change can be missing. The county has a layer of its own with owner names, at https://gis.grandcountyutah.net:6443/arcgis/rest/services/Maps/Parcel_Mapping/MapServer/10. Our lookups can't use that layer yet, so they don't return an owner here. As a test, a search for MAIN in the property address matched 328 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: Creative Commons Attribution 4.0, so you have to name the source. The state gives the data as is and for information only. By using it you agree to hold the State of Utah harmless for any claim or cost from your use, and to accept that your only remedy is to stop using the data. Credit: Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Check a result with the Grand County Assessor before you rely on it.",
+      "credit": "Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).",
+      "addedAt": "2026-12-26"
     }
   ]
 }
