@@ -108,7 +108,8 @@
           "licenseUrl": "https://www.countyofdane.com/dcis/gis",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -237,7 +238,8 @@
           "licenseUrl": "https://county.milwaukee.gov/EN/Land-Records",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -316,7 +318,8 @@
           "licenseUrl": "https://data-waukeshacounty.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -386,7 +389,8 @@
           "licenseUrl": "https://www.browncountywi.gov/departments/planning-and-land-services/land-information-office/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-17", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -431,7 +435,8 @@
           "licenseUrl": "https://www.racinecounty.gov",
           "status": "live",
           "lastVerified": "2026-10-12",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-18", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -538,7 +543,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-19",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -646,7 +652,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -754,7 +761,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -862,7 +870,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -970,7 +979,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1078,7 +1088,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1186,7 +1197,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1294,7 +1306,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1402,7 +1415,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1510,7 +1524,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1618,7 +1633,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1726,7 +1742,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1834,7 +1851,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1942,7 +1960,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2050,7 +2069,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2158,7 +2178,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2266,7 +2287,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2374,7 +2396,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2482,7 +2505,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2590,7 +2614,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2698,7 +2723,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2806,7 +2832,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2914,7 +2941,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -3022,7 +3050,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -3130,7 +3159,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -3238,7 +3268,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -3346,7 +3377,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -3454,7 +3486,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -3585,7 +3618,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -3693,7 +3727,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -3801,7 +3836,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -3909,7 +3945,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -4017,7 +4054,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -4125,7 +4163,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -4233,7 +4272,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -4341,7 +4381,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -4449,7 +4490,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -4557,7 +4599,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -4665,7 +4708,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -4773,7 +4817,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -4881,7 +4926,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -4989,7 +5035,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -5097,7 +5144,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -5205,7 +5253,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -5313,7 +5362,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -5421,7 +5471,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -5529,7 +5580,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -5637,7 +5689,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -5745,7 +5798,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -5853,7 +5907,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -5961,7 +6016,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -6069,7 +6125,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -6177,7 +6234,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -6285,7 +6343,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -6393,7 +6452,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -6501,7 +6561,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -6609,7 +6670,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -6717,7 +6779,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -6825,7 +6888,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -6933,7 +6997,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -7041,7 +7106,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -7149,7 +7215,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -7257,7 +7324,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -7365,7 +7433,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -7473,7 +7542,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -7581,7 +7651,8 @@
           "licenseUrl": "https://www.sco.wisc.edu/parcels/data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {

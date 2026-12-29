@@ -41,7 +41,8 @@
           "licenseUrl": "https://maps.shelbyal.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -99,7 +100,8 @@
           "licenseUrl": "https://www.jccal.org/Default.asp?ID=1220&pg=Enterprise+GIS",
           "status": "live",
           "lastVerified": "2026-06-27",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -141,7 +143,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=07c93ca64bbf4fb8a8d49b7ea80ef067",
           "status": "live",
           "lastVerified": "2026-12-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-03", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -193,7 +196,8 @@
           "licenseUrl": "https://gis.limestonecounty-al.gov/arcgis/rest/services/Limestone_Public_ISV_ReMap/MapServer/info/iteminfo?f=pjson",
           "status": "live",
           "lastVerified": "2026-11-21",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-30", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -304,7 +308,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/c4dc2ec2622a42f88610d370f32ea0f8/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-09", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -401,7 +406,8 @@
           "licenseUrl": "https://hcal.maps.arcgis.com/apps/webappviewer/index.html?id=096bf46a286340ffa7f5e5b78fb2800c",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-09", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -493,7 +499,8 @@
           "licenseUrl": "https://bullock.capturecama.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-10-08", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {

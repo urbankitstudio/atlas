@@ -43,7 +43,8 @@
           "licenseUrl": "https://geo-harriscounty.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-24", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -80,7 +81,8 @@
           "licenseUrl": "https://tnr-traviscountytx.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-06-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -129,7 +131,8 @@
           "licenseUrl": "https://data-tarrantcounty.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -178,6 +181,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY = 'DALLAS COUNTY'"
         }
       ],
@@ -238,7 +242,8 @@
           "licenseUrl": "https://www.bexar.org/2720/GIS-Data",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -246,7 +251,7 @@
         "url": "https://www.bexar.org/2720/GIS-Data",
         "email": null
       },
-      "notes": "39 fields confirmed including PropID (numeric parcel ID), AcctNumb (BCAD formatted account number, e.g. '04126-236-0090'), Owner, Situs (situs address), AddrLn1/2/3 (the owner's mailing street is AddrLn2; AddrLn1 is empty on most rows and otherwise holds a second name or a care-of line), AddrCity, AddrSt, Country, Zip, Zip4, DBA, LglDesc, LandVal, ImprVal, TotVal, Nbhd (neighborhood code), GBA, TOT_GBA, YrBlt, Stories, NumRooms, Houses, Detached, State_cd, LglAcres, Acres, TaxUnits, Exempts, IS_UDI, UDIPARNT, Roll, SWP, PropUse. Owner LIKE search (including UPPER()) returns real results. The service description notes the data was sourced from BCAD FTP as of October 2022 and was last updated October 2021. This is a periodic export, not a live feed. The current version is ArcGIS Server 11.3. The supportsQuery field shows null in layer-level metadata (common with this ArcGIS version); the service capabilities string 'Map,Query,Data' confirms query support. maps.bexar.org is the authoritative Bexar County GIS host; gis.bexar.org NXDOMAINs. BCAD's own server (bcad.org) does not expose a public REST parcel endpoint. maxRecordCount=1000. Texas Tax Code §25.025 (address-confidentiality program for protected persons) may suppress certain owner names."
+      "notes": "39 fields confirmed including PropID (numeric parcel ID), AcctNumb (BCAD formatted account number, e.g. '04126-236-0090'), Owner, Situs (situs address), AddrLn1/2/3 (the owner's mailing street is AddrLn2; AddrLn1 is empty on most rows and otherwise holds a second name or a care-of line), AddrCity, AddrSt, Country, Zip, Zip4, DBA, LglDesc, LandVal, ImprVal, TotVal, Nbhd (neighborhood code), GBA, TOT_GBA, YrBlt, Stories, NumRooms, Houses, Detached, State_cd, LglAcres, Acres, TaxUnits, Exempts, IS_UDI, UDIPARNT, Roll, SWP, PropUse. Owner LIKE search (including UPPER()) returns real results. The service description says the data came from the appraisal district's FTP site as of October 2022, but the rows are newer: on 2026-12-26, 12,132 of them gave 2025 as the year built and 23 gave 2026. The layer has no date for its owners. This is a periodic export, not a live feed. The current version is ArcGIS Server 11.3. The supportsQuery field shows null in layer-level metadata (common with this ArcGIS version); the service capabilities string 'Map,Query,Data' confirms query support. maps.bexar.org is the authoritative Bexar County GIS host; gis.bexar.org NXDOMAINs. BCAD's own server (bcad.org) does not expose a public REST parcel endpoint. maxRecordCount=1000. Texas Tax Code §25.025 (address-confidentiality program for protected persons) may suppress certain owner names."
     },
     {
       "id": "tx-collin",
@@ -279,7 +284,8 @@
           "licenseUrl": "https://www.collincad.org/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-10", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -319,7 +325,8 @@
           "licenseUrl": "https://gis.dentoncounty.gov/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -367,6 +374,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "maxRecordCount": 10000
         }
       ],
@@ -408,7 +416,8 @@
           "licenseUrl": "https://fbcad-open-data-hub-fortbend.hub.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -448,7 +457,8 @@
           "licenseUrl": "https://www.wcad.org/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-14", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -500,7 +510,8 @@
           "licenseUrl": "https://hillcad.org/",
           "status": "live",
           "lastVerified": "2026-10-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -553,7 +564,8 @@
           "licenseUrl": "https://nuecescad.net/",
           "status": "live",
           "lastVerified": "2026-10-14",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -596,7 +608,8 @@
           "licenseUrl": "https://www.rgv911.org/",
           "status": "live",
           "lastVerified": "2026-10-14",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -644,7 +657,8 @@
           "licenseUrl": "https://www.brazoscad.org/",
           "status": "live",
           "lastVerified": "2026-10-14",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-06", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -652,7 +666,7 @@
         "url": "https://www.brazoscad.org/",
         "email": null
       },
-      "notes": "Brazos County, Texas (county seat Bryan; FIPS 48041) was asked for through the free tools. The parcels are Brazos County Appraisal District (BCAD) 2025 certified-roll data, published by the City of Bryan GIS as layer 0 ('BCAD CERTIFIED PARCELS (2025)') of the BRAZOS_COUNTY_CERTIFIED_PARCELS MapServer, and the layer covers the whole county, not only Bryan: 75,652 parcels on 2026-10-14, 75,522 of them with an owner. The owner is OwnerName (file_as_na holds the same value, display field OwnerName); the parcel id is Prop_ID (a string; prop_id_1 is the integer copy) with geo_id. The site address is SitusAddr, the full address in one string on 75,522 rows, with the house number and street first; 74,319 of the values end in a literal ' NULL' (the empty unit field was concatenated in), so LIKE on a street word or a leading '123 MAIN' works and an exact equality on the full address does not. Literal 'NULL' strings: empty source fields were written as the text NULL rather than a database null, so the usual IS NOT NULL test overstates coverage in situs_stre (69,598 rows read NULL), addr_line1 (55,547 NULL) and addr_line2 (117 NULL); owner and situs are not affected (0 rows read NULL). The owner mailing street line is addr_line2 (about 75,400 real values), with addr_line1 (a care-of line, mostly NULL), addr_line3, addr_city, addr_state and addr_zip. Confidential owners: 471 rows contain the word CONFIDENTIAL in OwnerName (none read it exactly); Texas Tax Code 25.025 lets protected persons have their information withheld from appraisal records, and that word is a placeholder, not an owner name. CORS answers Access-Control-Allow-Origin with the calling origin (checked with Origin https://urbankitstudio.com). maxRecordCount is 2000 with pagination; the layer is Texas Central state plane (wkid 102739/2277) and a point query with inSR 4326 on the courthouse blocks of downtown Bryan returned one parcel. Currency: the layer is the 2025 certified roll (the newest year-built value is 2025), not the 2026 preliminary roll; the layer document carries no editing date and Sale_Date holds only the text NULL. License and durability: no license text, and the host is the City of Bryan, not the district, so the service path can move if Bryan reorganises its Streets_and_Properties folder or republishes next year's roll under a new service name (this one is labelled 2025); re-resolve from Bryan GIS or BCAD if the liveness probe flags it. A stale 2020 Brazos parcel item on a third-party ArcGIS Online account (65,528 parcels, last edited 2020-03) exists and is not used. The contact is BCAD. Verified 2026-10-14: a count, resultRecordCount=10 and an owner LIKE query (590 rows for %SMITH%) and point queries.",
+      "notes": "Brazos County, Texas (county seat Bryan; FIPS 48041) was asked for through the free tools. The parcels are Brazos County Appraisal District (BCAD) 2025 certified-roll data, published by the City of Bryan GIS as layer 0 ('BCAD CERTIFIED PARCELS (2025)') of the BRAZOS_COUNTY_CERTIFIED_PARCELS MapServer, and the layer covers the whole county, not only Bryan: 75,652 parcels on 2026-10-14, 75,522 of them with an owner. The owner is OwnerName (file_as_na holds the same value, display field OwnerName); the parcel id is Prop_ID (a string; prop_id_1 is the integer copy) with geo_id. The site address is SitusAddr, the full address in one string on 75,522 rows, with the house number and street first; 74,319 of the values end in a literal ' NULL' (the empty unit field was concatenated in), so LIKE on a street word or a leading '123 MAIN' works and an exact equality on the full address does not. Literal 'NULL' strings: empty source fields were written as the text NULL rather than a database null, so the usual IS NOT NULL test overstates coverage in situs_stre (69,598 rows read NULL), addr_line1 (55,547 NULL) and addr_line2 (117 NULL); owner and situs are not affected (0 rows read NULL). The owner mailing street line is addr_line2 (about 75,400 real values), with addr_line1 (a care-of line, mostly NULL), addr_line3, addr_city, addr_state and addr_zip. Confidential owners: 471 rows contain the word CONFIDENTIAL in OwnerName (none read it exactly); Texas Tax Code 25.025 lets protected persons have their information withheld from appraisal records, and that word is a placeholder, not an owner name. CORS answers Access-Control-Allow-Origin with the calling origin (checked with Origin https://urbankitstudio.com). maxRecordCount is 2000 with pagination; the layer is Texas Central state plane (wkid 102739/2277) and a point query with inSR 4326 on the courthouse blocks of downtown Bryan returned one parcel. Currency: the layer is the 2025 certified roll (the newest year-built value is 2025), not the 2026 preliminary roll; the layer document carries no editing date. Sale_Date is a text column. On 2026-12-26 it held a date on 33,173 of the 75,652 rows, with the newest sales in June 2025, and the text NULL on 42,349. License and durability: no license text, and the host is the City of Bryan, not the district, so the service path can move if Bryan reorganises its Streets_and_Properties folder or republishes next year's roll under a new service name (this one is labelled 2025); re-resolve from Bryan GIS or BCAD if the liveness probe flags it. A stale 2020 Brazos parcel item on a third-party ArcGIS Online account (65,528 parcels, last edited 2020-03) exists and is not used. The contact is BCAD. Verified 2026-10-14: a count, resultRecordCount=10 and an owner LIKE query (590 rows for %SMITH%) and point queries.",
       "addedAt": "2026-10-14"
     },
     {
@@ -686,7 +700,8 @@
           "licenseUrl": "https://www.ectorcad.org/",
           "status": "live",
           "lastVerified": "2026-10-25",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -762,7 +777,8 @@
           "licenseUrl": "https://hays-county-haysgis.hub.arcgis.com",
           "status": "live",
           "lastVerified": "2026-11-21",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-02", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -853,7 +869,8 @@
           "licenseUrl": "https://brazoriacad.org/public-gis-and-property-data-downloads/",
           "status": "live",
           "lastVerified": "2026-12-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -945,7 +962,8 @@
           "licenseUrl": "https://gis.bisclient.com/lubbockcad",
           "status": "live",
           "lastVerified": "2026-12-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -991,7 +1009,8 @@
           "licenseUrl": "https://esearch.johnsoncad.com/TermsOfUse",
           "status": "live",
           "lastVerified": "2026-12-14",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1143,7 +1162,8 @@
           "licenseUrl": "https://www.smithcountymapsite.org/",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-23", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {

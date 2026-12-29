@@ -43,7 +43,8 @@
           "licenseUrl": "https://maps.mcassessor.maricopa.gov/",
           "status": "live",
           "lastVerified": "2026-05-11",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-21", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -90,7 +91,8 @@
           "licenseUrl": "https://mapdata.tucsonaz.gov/public/rest/services/PublicMaps/PropertyHousing/MapServer",
           "status": "live",
           "lastVerified": "2026-05-14",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12-24", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -141,7 +143,8 @@
           "licenseUrl": "https://www.pinal.gov/630/GIS",
           "status": "live",
           "lastVerified": "2026-11-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -254,7 +257,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=eea9c80f2ca24d67a1280f9a9e48ffea",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-15", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -341,7 +345,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=ea335b255e6946b7ab0e17a9c3135e59",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-26", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {

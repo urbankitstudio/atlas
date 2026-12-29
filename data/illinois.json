@@ -33,7 +33,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-10-03", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -70,7 +71,8 @@
           "licenseUrl": "https://www.cookcountyil.gov/terms-use",
           "status": "live",
           "lastVerified": "2026-12-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-01", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -112,7 +114,8 @@
           "licenseUrl": "https://videos.dupagecounty.gov/gis/Open%20Geo-Spatial%20Data%20License%201.0%20Final%202015.pdf",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -152,7 +155,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12-25", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -187,7 +191,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-06-27",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2020-10-06", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -231,7 +236,8 @@
           "licenseUrl": "https://data-mchenrycountygis.opendata.arcgis.com/datasets/Mchenrycountygis::mchenry-county-taxparcels",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12-18", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -270,7 +276,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-11-09", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -332,7 +339,8 @@
           "licenseUrl": "https://www.co.st-clair.il.us/departments/gis",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -373,7 +381,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=9cae8a64ab0e4cea99758f741ca43b3c",
           "status": "live",
           "lastVerified": "2026-10-18",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-04", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -435,7 +444,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=0d193150393f40e18290468136f2e3f3",
           "status": "live",
           "lastVerified": "2026-11-01",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-25", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -479,7 +489,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/9d36fcf27f8148b2a33750dee96db3cd",
           "status": "live",
           "lastVerified": "2026-11-02",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-01", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -530,7 +541,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=1bd63878b0194f85862cf55d69759db6",
           "status": "live",
           "lastVerified": "2026-11-21",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-03", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -583,7 +595,8 @@
           "licenseUrl": "https://gis.lasallecounty.org/maps/",
           "status": "live",
           "lastVerified": "2026-12-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-06", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -740,7 +753,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=d2ad725fdbdc4536a2921bfb80ae9bfa",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-28", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -796,7 +810,8 @@
           "licenseUrl": "https://portico.sidwellco.com/portal/apps/experiencebuilder/experience/?id=f052d2bd79ed4ec09fe01a2f14429093",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-09-05", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -887,7 +902,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/e3e5fe3bf87b4ac8b101030ecfd76fb3",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-27", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -958,7 +974,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=a4b77333978b44359dc1065a1e72c8c0",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-04", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1054,7 +1071,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=8f6f46f00ed541fd80d4c16f651fd19d",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-14", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1125,7 +1143,8 @@
           "licenseUrl": "https://www.arcgis.com/apps/webappviewer/index.html?id=d1464fe3630b464a93351e9441e99697",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-18", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1202,7 +1221,8 @@
           "licenseUrl": "https://www.arcgis.com/apps/webappviewer/index.html?id=2677632b48564b6fb148dc33b627d8af",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-15", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1278,7 +1298,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=7a1ca00ff4774a618fbda3d1c4476291",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-28", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1365,7 +1386,8 @@
           "licenseUrl": "https://portico.sidwellco.com/portal/apps/experiencebuilder/experience/?id=4c808bfefe114d8c8ae738a1aabac004",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1457,7 +1479,8 @@
           "licenseUrl": "https://portico.sidwellco.com/portal/apps/experiencebuilder/experience/?id=c94b2f914ead42e2949422189a6eecd3",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1534,7 +1557,8 @@
           "licenseUrl": "https://portico.sidwellco.com/portal/apps/experiencebuilder/experience/?id=9235b954271c4442898013ba5ae09be1",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1586,7 +1610,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/8030eb0a901b4cbb93f966e7c5a6e234",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-27", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1648,7 +1673,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=322ffae3efc847c4974de97a5d146e36",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-30", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1724,7 +1750,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/bbf374acee0e409482632ed6670e6daa",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-14", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1801,7 +1828,8 @@
           "licenseUrl": "https://portico.sidwellco.com/portal/apps/experiencebuilder/experience/?id=84b4ea1f84604c8fa506ade5c0c95959",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1858,7 +1886,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/b1590059e2874d8d83a2db78a55f3ba9",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-01", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1945,7 +1974,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/e8db0c0fec364740a7686840031a5339",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-27", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {

@@ -2,7 +2,7 @@
   "stateSlug": "michigan",
   "stateName": "Michigan",
   "stateAbbrev": "MI",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "counties": [
     {
       "id": "mi-kent",
@@ -97,7 +97,8 @@
           "licenseUrl": "https://accessoakland.oakgov.com/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12-18", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -192,6 +193,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "maxRecordCount": 2000
         }
       ],
@@ -256,7 +258,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-08-25",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-28", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -335,7 +338,8 @@
           "licenseUrl": "https://www.lenawee.mi.us/214/Mapping-GIS",
           "status": "live",
           "lastVerified": "2026-09-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-03", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -512,7 +516,8 @@
           "licenseUrl": "https://gis.muskegoncountygis.com/open_data/documents/MCGIS_Data_Download_Use_Agreement_v2026.pdf",
           "status": "live",
           "lastVerified": "2026-11-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -727,7 +732,8 @@
           "licenseUrl": "https://geohub-midlandcounty.hub.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-01-20", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -844,7 +850,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=507876aecff547d9ad902f3ae611eeed",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -856,6 +863,94 @@
       "notes": "Ottawa County, Michigan (FIPS 26139). Published by the county on gis.miottawa.org, in the layer 'Ottawa County Parcels (Public)'. On 2026-12-24 the layer had 115,429 rows, with the owner (column 'OwnerName') on 115,274 (over 99%), the owner's mailing address on 115,112 (over 99%) and a site address that starts with a house number on 106,542 (92%). The parcel number (column 'FinalPIN') has the form 99-99-99-999-999, where each 9 stands for a digit. The layer gives no date, so we can't tell how old its rows are. As a test, an owner search for SMITH matched 719 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county's open data license allows any use, commercial applications included. It requires a credit, the date of retrieval and a note when the data was altered, filtered or combined with other sources. Users must not imply that the county endorses them. The credit below has the date of our copy, so replace it with yours. Check a result with Ottawa County Geospatial Insights & Solutions before you rely on it. Credit: Data provided by Ottawa County, Michigan (Geospatial Insights & Solutions). Retrieved 2026-12-24. This is a filtered selection of the county's columns, not a live or official County record.",
       "credit": "Data provided by Ottawa County, Michigan (Geospatial Insights & Solutions). Retrieved 2026-12-24. This is a filtered selection of the county's columns, not a live or official County record.",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "mi-roscommon",
+      "state": "MI",
+      "stateName": "Michigan",
+      "stateSlug": "michigan",
+      "county": "Roscommon",
+      "countySlug": "roscommon-county",
+      "countyFips": "26143",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services3.arcgis.com/rAGekBpQuVeYptc1/arcgis/rest/services/Parcels_2025_layer_TAX_ADDED_shp/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Parcels_2025_layer_TAX_ADDED_shp",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OwnerName",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Property_A",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "Property_C",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "Property_Z",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Addr",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "Owner_City",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Stat",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Zip",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "F2024_SEV",
+              "label": "State Equalized Value (2024)",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services3.arcgis.com/rAGekBpQuVeYptc1/arcgis/rest/services/Parcels_2025_layer_TAX_ADDED_shp/FeatureServer/0/query?where=UPPER(OwnerName)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,OwnerName,Property_A,Owner_Addr&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://experience.arcgis.com/experience/9a8c601f0516457da73622122cece389",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-03-21", "basis": "layer-edited", "checked": "2026-12-26" }
+        }
+      ],
+      "contact": {
+        "department": "Roscommon County Equalization Department",
+        "url": null,
+        "email": null,
+        "phone": "(989) 275-8121"
+      },
+      "notes": "Roscommon County, Michigan (FIPS 26143). Published by the county on ArcGIS Online, in the layer 'Parcels_2025_layer_TAX_ADDED_shp'. On 2026-12-26 the layer had 34,433 rows, with the owner (column 'OwnerName') on 34,414 (over 99%), the owner's mailing address (column 'Owner_Addr') on 34,334 (over 99%) and a property address (column 'Property_A') on 33,991 (99%). 24,548 of the addresses start with a house number, and the others don't. Some of them write out the street type, some shorten it and about a third leave it out, so search for the street without its type. The parcel number is in the column 'PIN'. The county's newer layers have no owner names, so this record uses the one from 2025. The layer has no date column. ArcGIS shows that it was last edited on 2025-03-21. That's more than 18 months ago, so treat the data as outdated. As a test, an owner search for SMITH matched 307 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the map is a general guide to property and land information, not a survey, and not for conveying property, guaranteeing title or making official determinations. We found no other restriction on using the data. Check a result with the Roscommon County Equalization Department before you rely on it.",
+      "addedAt": "2026-12-26"
     }
   ]
 }

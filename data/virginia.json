@@ -32,7 +32,8 @@
           "licenseUrl": "https://www.fairfaxcounty.gov/maps/disclaimer",
           "status": "live",
           "lastVerified": "2026-05-11",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -76,7 +77,8 @@
           "licenseUrl": "https://www.pwcva.gov/department/geographic-information-systems-gis",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-16", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -175,7 +177,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=cadb8e716a3348eda94352f863338c8f",
           "status": "live",
           "lastVerified": "2026-10-08",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-26", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -271,7 +274,8 @@
           "licenseUrl": "https://hub.arcgis.com/datasets/3c6fea310b1d4abe908ade9c4bf02d2b",
           "status": "live",
           "lastVerified": "2026-10-08",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -377,7 +381,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=a0dfa59d3c4a442c9ebe3719762a407d",
           "status": "live",
           "lastVerified": "2026-10-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -425,7 +430,8 @@
           "licenseUrl": "https://salemva.gov/205/Geographic-Information-Systems-GIS",
           "status": "live",
           "lastVerified": "2026-10-14",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-18", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -510,7 +516,8 @@
           "licenseUrl": "https://staffordcountyva.gov/government/gis_(maps)/index.php",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024-10-17", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -602,7 +609,8 @@
           "licenseUrl": "https://www.co.isle-of-wight.va.us/departments/information_technology/gis_services_and_price_list.php",
           "status": "live",
           "lastVerified": "2026-12-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-30", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -681,7 +689,8 @@
           "licenseUrl": "https://www.webgis.net/va/madison/",
           "status": "live",
           "lastVerified": "2026-12-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-31", "basis": "newest-sale", "checked": "2026-12-13" }
         }
       ],
       "contact": {
@@ -731,7 +740,8 @@
           "licenseUrl": "https://augustacountyva.maps.arcgis.com/apps/webappviewer/index.html?id=3e10ba78e6be4ce2936a3be2955b1a45",
           "status": "live",
           "lastVerified": "2026-11-29",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-21", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -839,7 +849,8 @@
           "licenseUrl": "https://www.lynchburgva.gov/399/GIS-Data-Sharing-Distribution-Policy",
           "status": "live",
           "lastVerified": "2026-12-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -947,7 +958,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=ab8f3a147ddc47deb6d82c5afda65708",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-06", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1130,7 +1142,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=4becd764cf9f4471a2ee35e1152a8558",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-17", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1202,7 +1215,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/4b560958e7004f898bf38888e1c279a7/page/Disclaimer",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-06", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1294,7 +1308,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=576914faba1542c186f25e25fabc5039",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1371,7 +1386,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/fec71d0cfd1841ee9a2be41ebb5ba525/page/Disclaimer",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-13", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1468,7 +1484,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=29a5989e9d3a4c1786614657444498c9",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-16", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1570,7 +1587,8 @@
           "licenseUrl": "https://pulaskicounty.maps.arcgis.com/apps/webappviewer/index.html?id=577c945792274a479ec67b0e95c8c08e",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-18", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1691,7 +1709,8 @@
           "licenseUrl": "https://data-roanoke-virginia.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-16", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1773,7 +1792,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=d11cb8b656164c85bce532cd2f2809ea",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1866,7 +1886,8 @@
           "licenseUrl": "https://www.colonialheightsva.gov/646/Mapping-GIS",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-06-20", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1948,7 +1969,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=7344f73eb568438e9171f777f552a670",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2050,7 +2072,8 @@
           "licenseUrl": "https://botetourt-county-open-data-botetourt.hub.arcgis.com/pages/disclaimer",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-24", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2162,7 +2185,8 @@
           "licenseUrl": "https://www.webgis.net/va/grayson/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-10", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2264,7 +2288,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/46b042f8cf2b4185a193ebc44ee4e4dc",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-20", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2361,7 +2386,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=ac5bf0f241864124a4ed112864d94d4b",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-30", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2454,7 +2480,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=5a04ab15fb7f4d10ad94701a5a66041c",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-30", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2546,7 +2573,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=fbfce2aab2a44c05bc0abc2d6ea7e54a",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-19", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2633,7 +2661,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/7a24edde563a43d4abcff38ab064c56f",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-11", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2729,7 +2758,8 @@
           "licenseUrl": "https://land-use.maps.arcgis.com/apps/instant/sidebar/index.html?appid=14e4eee092354d92a046772d38b68bf0",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-04", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2821,7 +2851,8 @@
           "licenseUrl": "https://hopewellva.gov/181/Geographic-Information-Systems-GIS",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2893,7 +2924,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/96113d28ba8e4a3e95758c8d9d6c8f10",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2903,6 +2935,218 @@
         "phone": "(540) 462-3701"
       },
       "notes": "Lexington city, Virginia (FIPS 51678). Published by the city on ArcGIS Online, in the layer 'Parcels Vision'. On 2026-12-26 the layer had 3,130 rows, with the owner (column 'OwnerName1') on every row, the owner's mailing address (column 'OwnerAddress1') on every row and a property address (column 'ParcelAddress1') on every row. 2,671 of the addresses start with a house number, and the others don't. The parcel number is in the column 'MapNo'. Where the city has no house number, the address starts with 0. The newest sales in the layer are from August 2026. As a test, an owner search for SMITH matched 35 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the city says that these real estate records are public information under Virginia law. It gives no warranty and accepts no liability. We found no other restriction on using the data. Check a result with the Lexington Commissioner of Revenue before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "va-charles-city",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Charles City County",
+      "countySlug": "charles-city-county",
+      "countyFips": "51036",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services5.arcgis.com/7ELQsoO4nWXrJNri/arcgis/rest/services/Parcels_with_Sales_Valuation_and_Reports/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Tax_Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "MAP_PIN",
+              "label": "Parcel Number (map number)",
+              "searchable": true
+            },
+            {
+              "name": "Acct_Num",
+              "label": "Account Number",
+              "searchable": true
+            },
+            {
+              "name": "Owner_Line1",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "Prop_Address",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "Prop_City",
+              "label": "Site City",
+              "searchable": false
+            },
+            {
+              "name": "Prop_Zip",
+              "label": "Site ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Owner_City",
+              "label": "Owner City",
+              "searchable": false
+            },
+            {
+              "name": "Owner_State",
+              "label": "Owner State",
+              "searchable": false
+            },
+            {
+              "name": "Owner_Zip",
+              "label": "Owner ZIP",
+              "searchable": false
+            },
+            {
+              "name": "Acreage",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "Total_Value",
+              "label": "Total Value",
+              "searchable": false
+            },
+            {
+              "name": "Sale_Date",
+              "label": "Sale Date",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services5.arcgis.com/7ELQsoO4nWXrJNri/arcgis/rest/services/Parcels_with_Sales_Valuation_and_Reports/FeatureServer/0/query?where=UPPER(Owner_Line1)%20LIKE%20UPPER('%25SMITH%25')&outFields=MAP_PIN,Owner_Line1,Prop_Address&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://dataportal-charlescityvagis.hub.arcgis.com/",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024-10-24", "basis": "newest-sale", "checked": "2026-12-26" }
+        }
+      ],
+      "contact": {
+        "department": "Charles City County Commissioner of the Revenue",
+        "url": null,
+        "email": null,
+        "phone": "(804) 652-2161"
+      },
+      "notes": "Charles City County, Virginia (FIPS 51036). Published by the county on ArcGIS Online, in the layer 'Tax_Parcels'. On 2026-12-26 the layer had 6,514 rows, with the owner (column 'Owner_Line1') on 6,264 (96%) and a property address (column 'Prop_Address') on 4,102 (63%). 3,967 of the addresses start with a house number, and the others don't. Most street types are written out, such as ROAD and LANE, so search for the street without its type. The parcel number is in the column 'MAP_PIN'. 6,511 rows have a parcel number, but only 6,103 of the numbers are different, so one parcel can be on several rows. For most owners the layer gives only the town, state and ZIP of the mailing address. A street is filled in on some rows, but its column also holds names, so this record leaves it out. Apart from one row, the newest sale in the layer is dated 2024-10-24. That's more than 18 months ago, so treat the data as outdated. As a test, an owner search for SMITH matched 96 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county offers its maps and data as a public information service, for information only and without a guarantee of accuracy. We found no other restriction on using the data. Check a result with the Charles City County Commissioner of the Revenue before you rely on it.",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "va-shenandoah",
+      "state": "VA",
+      "stateName": "Virginia",
+      "stateSlug": "virginia",
+      "county": "Shenandoah",
+      "countySlug": "shenandoah-county",
+      "countyFips": "51171",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services3.arcgis.com/Xc1WHX1cdzveRoFl/arcgis/rest/services/Parcels/FeatureServer/1",
+          "serviceType": "FeatureServer",
+          "layerIndex": 1,
+          "layerName": "Shenandoah_County_Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "MAPNUM",
+              "label": "Map Number",
+              "searchable": true
+            },
+            {
+              "name": "MLNAM",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "MFNAM",
+              "label": "Owner Name 2",
+              "searchable": true
+            },
+            {
+              "name": "MHSE",
+              "label": "House Number",
+              "searchable": true
+            },
+            {
+              "name": "MSTRT",
+              "label": "Street Name",
+              "searchable": true
+            },
+            {
+              "name": "MDIRCT",
+              "label": "Street Direction",
+              "searchable": false,
+              "role": "situs-directional"
+            },
+            {
+              "name": "MSTTYP",
+              "label": "Street Type",
+              "searchable": false
+            },
+            {
+              "name": "MADD1",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "MCITY",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "MSTATE",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "MZIP5",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            },
+            {
+              "name": "MACRE",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "MTOTPR",
+              "label": "Total Value",
+              "searchable": false
+            },
+            {
+              "name": "MYRSLD",
+              "label": "Year Sold",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services3.arcgis.com/Xc1WHX1cdzveRoFl/arcgis/rest/services/Parcels/FeatureServer/1/query?where=UPPER(MLNAM)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,MLNAM,MHSE,MSTRT,MADD1&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://shenandoahcountyva.gov/252/Geographic-Information-Systems-GIS",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2016", "basis": "newest-sale", "checked": "2026-12-26" }
+        }
+      ],
+      "contact": {
+        "department": "Shenandoah County Commissioner of the Revenue",
+        "url": "https://www.shenandoahcountyva.gov/224/Commissioner-of-Revenue",
+        "email": null,
+        "phone": "(540) 459-6170"
+      },
+      "notes": "Shenandoah County, Virginia (FIPS 51171). Published by the Northern Shenandoah Valley Regional Commission on ArcGIS Online, in the layer 'Shenandoah_County_Parcels'. On 2026-12-26 the layer had 34,795 rows, with the owner (column 'MLNAM') on 34,417 (99%), the owner's mailing address (column 'MADD1') on 34,113 (98%) and a property address with a house number on 20,490 (59%). The house number and the street name are in separate columns ('MHSE' and 'MSTRT'), so compare both. Where a street has a direction, such as N or SW, it's in the column 'MDIRCT'. The parcel number is in the column 'PIN'. The layer gives only the year of a sale, and the newest is 2016. It is about ten years old, so expect many owners to have changed since. As a test, an owner search for SMITH matched 288 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the county doesn't guarantee that its GIS data is right and accepts no liability for errors. We found no other restriction on using the data. Check a result with the Shenandoah County Commissioner of the Revenue before you rely on it.",
       "addedAt": "2026-12-26"
     }
   ]

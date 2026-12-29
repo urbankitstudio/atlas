@@ -68,7 +68,8 @@
           "licenseUrl": "https://gis-mdc.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-05-11",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2027", "basis": "tax-year", "checked": "2026-12-26" }
         },
         {
           "url": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0",
@@ -185,6 +186,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=23",
           "attributeSearch": "unsupported"
         }
@@ -323,6 +325,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=58",
           "attributeSearch": "unsupported"
         }
@@ -398,7 +401,8 @@
           "licenseUrl": "https://www.hcpafl.org/",
           "status": "live",
           "lastVerified": "2026-06-27",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         },
         {
           "url": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0",
@@ -515,6 +519,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=39",
           "attributeSearch": "unsupported"
         }
@@ -555,7 +560,8 @@
           "licenseUrl": "https://www.bcpa.net/",
           "status": "live",
           "lastVerified": "2026-06-06",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-01", "basis": "release", "checked": "2026-12-26" }
         },
         {
           "url": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0",
@@ -672,6 +678,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=16",
           "attributeSearch": "unsupported"
         }
@@ -752,7 +759,8 @@
           "licenseUrl": "https://www.coj.net/departments/finance/information-technologies/geographic-information-systems-(gis)",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "newest-sale", "checked": "2026-12-26" }
         },
         {
           "url": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0",
@@ -869,6 +877,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=26",
           "attributeSearch": "unsupported"
         }
@@ -954,7 +963,8 @@
           "licenseUrl": "https://www.manateepao.com/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10", "basis": "newest-sale", "checked": "2026-12-26" }
         },
         {
           "url": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0",
@@ -1071,6 +1081,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=51",
           "attributeSearch": "unsupported"
         }
@@ -1168,7 +1179,8 @@
           "licenseUrl": "https://data-sarco.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-16", "basis": "newest-sale", "checked": "2026-12-26" }
         },
         {
           "url": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0",
@@ -1285,6 +1297,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=68",
           "attributeSearch": "unsupported"
         }
@@ -1351,7 +1364,8 @@
           "licenseUrl": "https://opendata2-pbcgov.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-15", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1446,7 +1460,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=2721a99902ad4677ad094c155332a878",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-06", "basis": "layer-edited", "checked": "2026-12-26" }
         },
         {
           "url": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0",
@@ -1563,6 +1578,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=62",
           "attributeSearch": "unsupported"
         }
@@ -1628,7 +1644,8 @@
           "licenseUrl": "https://hub.arcgis.com/datasets/LeeGIS::lee-county-parcels/explore",
           "status": "live",
           "lastVerified": "2026-05-30",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-16", "basis": "newest-sale", "checked": "2026-12-26" }
         },
         {
           "url": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0",
@@ -1745,6 +1762,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=46",
           "attributeSearch": "unsupported"
         }
@@ -1810,7 +1828,8 @@
           "licenseUrl": "https://maps.pascopa.com/",
           "status": "live",
           "lastVerified": "2026-05-30",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "newest-sale", "checked": "2026-12-26" }
         },
         {
           "url": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0",
@@ -1927,6 +1946,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=61",
           "attributeSearch": "unsupported"
         }
@@ -2063,6 +2083,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=11",
           "attributeSearch": "unsupported"
         }
@@ -2199,6 +2220,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=12",
           "attributeSearch": "unsupported"
         }
@@ -2335,6 +2357,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=13",
           "attributeSearch": "unsupported"
         }
@@ -2471,6 +2494,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=14",
           "attributeSearch": "unsupported"
         }
@@ -2607,6 +2631,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=15",
           "attributeSearch": "unsupported"
         }
@@ -2743,6 +2768,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=17",
           "attributeSearch": "unsupported"
         }
@@ -2879,6 +2905,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=18",
           "attributeSearch": "unsupported"
         }
@@ -3015,6 +3042,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=19",
           "attributeSearch": "unsupported"
         }
@@ -3151,6 +3179,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=20",
           "attributeSearch": "unsupported"
         }
@@ -3287,6 +3316,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=21",
           "attributeSearch": "unsupported"
         }
@@ -3423,6 +3453,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=22",
           "attributeSearch": "unsupported"
         }
@@ -3559,6 +3590,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=24",
           "attributeSearch": "unsupported"
         }
@@ -3695,6 +3727,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=25",
           "attributeSearch": "unsupported"
         }
@@ -3831,6 +3864,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=27",
           "attributeSearch": "unsupported"
         }
@@ -3967,6 +4001,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=28",
           "attributeSearch": "unsupported"
         }
@@ -4103,6 +4138,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=29",
           "attributeSearch": "unsupported"
         }
@@ -4239,6 +4275,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=30",
           "attributeSearch": "unsupported"
         }
@@ -4375,6 +4412,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=31",
           "attributeSearch": "unsupported"
         }
@@ -4511,6 +4549,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=32",
           "attributeSearch": "unsupported"
         }
@@ -4647,6 +4686,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=33",
           "attributeSearch": "unsupported"
         }
@@ -4783,6 +4823,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=34",
           "attributeSearch": "unsupported"
         }
@@ -4919,6 +4960,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=35",
           "attributeSearch": "unsupported"
         }
@@ -5055,6 +5097,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=36",
           "attributeSearch": "unsupported"
         }
@@ -5191,6 +5234,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=37",
           "attributeSearch": "unsupported"
         }
@@ -5327,6 +5371,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=38",
           "attributeSearch": "unsupported"
         }
@@ -5463,6 +5508,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=40",
           "attributeSearch": "unsupported"
         }
@@ -5599,6 +5645,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=41",
           "attributeSearch": "unsupported"
         }
@@ -5735,6 +5782,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=42",
           "attributeSearch": "unsupported"
         }
@@ -5871,6 +5919,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=43",
           "attributeSearch": "unsupported"
         }
@@ -6007,6 +6056,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=44",
           "attributeSearch": "unsupported"
         }
@@ -6143,6 +6193,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=45",
           "attributeSearch": "unsupported"
         }
@@ -6279,6 +6330,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=47",
           "attributeSearch": "unsupported"
         }
@@ -6415,6 +6467,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=48",
           "attributeSearch": "unsupported"
         }
@@ -6551,6 +6604,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=49",
           "attributeSearch": "unsupported"
         }
@@ -6687,6 +6741,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=50",
           "attributeSearch": "unsupported"
         }
@@ -6823,6 +6878,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=52",
           "attributeSearch": "unsupported"
         }
@@ -6959,6 +7015,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=53",
           "attributeSearch": "unsupported"
         }
@@ -7095,6 +7152,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=54",
           "attributeSearch": "unsupported"
         }
@@ -7231,6 +7289,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=55",
           "attributeSearch": "unsupported"
         }
@@ -7367,6 +7426,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=56",
           "attributeSearch": "unsupported"
         }
@@ -7503,6 +7563,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=57",
           "attributeSearch": "unsupported"
         }
@@ -7639,6 +7700,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=59",
           "attributeSearch": "unsupported"
         }
@@ -7775,6 +7837,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=63",
           "attributeSearch": "unsupported"
         }
@@ -7911,6 +7974,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=64",
           "attributeSearch": "unsupported"
         }
@@ -8047,6 +8111,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=67",
           "attributeSearch": "unsupported"
         }
@@ -8183,6 +8248,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=69",
           "attributeSearch": "unsupported"
         }
@@ -8319,6 +8385,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=65",
           "attributeSearch": "unsupported"
         }
@@ -8455,6 +8522,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=66",
           "attributeSearch": "unsupported"
         }
@@ -8591,6 +8659,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=70",
           "attributeSearch": "unsupported"
         }
@@ -8727,6 +8796,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=71",
           "attributeSearch": "unsupported"
         }
@@ -8863,6 +8933,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=72",
           "attributeSearch": "unsupported"
         }
@@ -8999,6 +9070,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=73",
           "attributeSearch": "unsupported"
         }
@@ -9135,6 +9207,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=74",
           "attributeSearch": "unsupported"
         }
@@ -9271,6 +9344,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=75",
           "attributeSearch": "unsupported"
         }
@@ -9407,6 +9481,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=76",
           "attributeSearch": "unsupported"
         }
@@ -9543,6 +9618,7 @@
           "status": "live",
           "lastVerified": "2026-09-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CO_NO=77",
           "attributeSearch": "unsupported"
         }

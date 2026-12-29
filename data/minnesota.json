@@ -83,7 +83,8 @@
           "licenseUrl": "https://opendata.ramseycounty.us/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-11-23", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -163,7 +164,8 @@
           "licenseUrl": "https://gis-hennepin.hub.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-06-06",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -207,7 +209,8 @@
           "licenseUrl": "https://www.millelacs.mn.gov/",
           "status": "live",
           "lastVerified": "2026-10-03",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -316,7 +319,8 @@
           "licenseUrl": "https://maps-hubbardcounty.opendata.arcgis.com/datasets/HubbardCounty::hubbard-county-tax-parcels",
           "status": "live",
           "lastVerified": "2026-11-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-17", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -371,7 +375,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=136b28bd0d874076b702ca55b9aafffc",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -492,7 +497,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=136b28bd0d874076b702ca55b9aafffc",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-23", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -624,6 +630,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2027", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Aitkin'"
         }
       ],
@@ -732,6 +739,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Becker'"
         }
       ],
@@ -840,6 +848,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Benton'"
         }
       ],
@@ -933,6 +942,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-30", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Big Stone'"
         }
       ],
@@ -1046,6 +1056,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Carlton'"
         }
       ],
@@ -1139,6 +1150,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-24", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Carver'"
         }
       ],
@@ -1272,6 +1284,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Cass'"
         }
       ],
@@ -1400,6 +1413,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-18", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Chippewa'"
         }
       ],
@@ -1518,6 +1532,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Chisago'"
         }
       ],
@@ -1616,6 +1631,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Clay'"
         }
       ],
@@ -1714,6 +1730,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2027", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Clearwater'"
         }
       ],
@@ -1847,6 +1864,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-28", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Cook'"
         }
       ],
@@ -1985,6 +2003,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Crow Wing'"
         }
       ],
@@ -2103,6 +2122,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-29", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Dakota'"
         }
       ],
@@ -2211,6 +2231,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-22", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Dodge'"
         }
       ],
@@ -2344,6 +2365,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Douglas'"
         }
       ],
@@ -2452,6 +2474,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Grant'"
         }
       ],
@@ -2550,6 +2573,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Houston'"
         }
       ],
@@ -2673,6 +2697,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-26", "basis": "newest-change", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Isanti'"
         }
       ],
@@ -2781,6 +2806,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Itasca'"
         }
       ],
@@ -2884,6 +2910,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-09", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Jackson'"
         }
       ],
@@ -3012,6 +3039,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Koochiching'"
         }
       ],
@@ -3135,6 +3163,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-12-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Lac qui Parle'"
         }
       ],
@@ -3263,6 +3292,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-07", "basis": "newest-change", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Lake'"
         }
       ],
@@ -3361,6 +3391,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-12", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Lake of the Woods'"
         }
       ],
@@ -3454,6 +3485,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='McLeod'"
         }
       ],
@@ -3557,6 +3589,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Marshall'"
         }
       ],
@@ -3685,6 +3718,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-02", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Morrison'"
         }
       ],
@@ -3798,6 +3832,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Mower'"
         }
       ],
@@ -3906,6 +3941,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-25", "basis": "newest-change", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Murray'"
         }
       ],
@@ -4034,6 +4070,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Otter Tail'"
         }
       ],
@@ -4167,6 +4204,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-13", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Pennington'"
         }
       ],
@@ -4280,6 +4318,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-06", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Pipestone'"
         }
       ],
@@ -4408,6 +4447,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2027", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Polk'"
         }
       ],
@@ -4516,6 +4556,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Pope'"
         }
       ],
@@ -4604,6 +4645,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-10-22", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Red Lake'"
         }
       ],
@@ -4697,6 +4739,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-02", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Renville'"
         }
       ],
@@ -4805,6 +4848,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Rice'"
         }
       ],
@@ -4928,6 +4972,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-30", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "co_name='St. Louis'"
         }
       ],
@@ -5031,6 +5076,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-18", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Scott'"
         }
       ],
@@ -5149,6 +5195,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-08", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Sherburne'"
         }
       ],
@@ -5252,6 +5299,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Stearns'"
         }
       ],
@@ -5385,6 +5433,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-02", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Steele'"
         }
       ],
@@ -5493,6 +5542,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Traverse'"
         }
       ],
@@ -5626,6 +5676,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-01", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Wabasha'"
         }
       ],
@@ -5724,6 +5775,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Waseca'"
         }
       ],
@@ -5822,6 +5874,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Wilkin'"
         }
       ],
@@ -5925,6 +5978,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-11", "basis": "newest-change", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Winona'"
         }
       ],
@@ -6058,6 +6112,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2027", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Wright'"
         }
       ],
@@ -6161,6 +6216,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "co_name='Yellow Medicine'"
         }
       ],
@@ -6335,7 +6391,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=0a8f80d07f3044bab1395c59674dc4ad",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -6423,7 +6480,8 @@
           "licenseUrl": "https://www.meekercountymn.gov/539/GIS",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-20", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -6475,7 +6533,8 @@
           "licenseUrl": "https://www.toddcountymn.gov/government/departments/interactive_gis_mapping.php",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {

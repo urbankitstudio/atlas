@@ -95,7 +95,8 @@
           "licenseUrl": "https://www.adacounty.id.gov/assessor/gis/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-21", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {

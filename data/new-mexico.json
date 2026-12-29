@@ -35,7 +35,8 @@
           "licenseUrl": "https://www.bernco.gov/assessor/assessors-gis-maps/",
           "status": "live",
           "lastVerified": "2026-06-05",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -77,7 +78,8 @@
           "licenseUrl": "https://maps.currycounty.org/portal/apps/experiencebuilder/experience/?id=947044a512844d0390afb5642eeef420",
           "status": "live",
           "lastVerified": "2026-11-21",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -173,7 +175,8 @@
           "licenseUrl": "https://eagleweb.losalamosnm.us/assessor/web/",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -260,7 +263,8 @@
           "licenseUrl": "https://co.otero.nm.us/213/Assessor",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -337,7 +341,8 @@
           "licenseUrl": "https://lunacountynm.maps.arcgis.com/apps/instant/sidebar/index.html?appid=a8b7f09ee46649ed8d2ff88b5b91504d",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -415,7 +420,8 @@
           "licenseUrl": "https://cibolacountynm.com/departments/planning_and_rural_addressing/maps.php",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {

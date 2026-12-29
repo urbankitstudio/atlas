@@ -35,7 +35,8 @@
           "licenseUrl": "https://data-sncoks-gis.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-06-27",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -83,7 +84,8 @@
           "licenseUrl": "https://www.sedgwickcounty.org/gis/",
           "status": "live",
           "lastVerified": "2026-11-21",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {

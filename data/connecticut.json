@@ -129,6 +129,7 @@
           "status": "live",
           "lastVerified": "2026-08-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024", "basis": "release", "checked": "2026-12-26" },
           "scopeWhere": "Town_Name IN ('Andover', 'Avon', 'Berlin', 'Bloomfield', 'Bolton', 'Canton', 'Columbia', 'Coventry', 'East Granby', 'East Hartford', 'East Windsor', 'Ellington', 'Enfield', 'Farmington', 'Glastonbury', 'Granby', 'Hartford', 'Hebron', 'Manchester', 'Mansfield', 'Marlborough', 'New Britain', 'Newington', 'Plainville', 'Rocky Hill', 'Simsbury', 'Somers', 'South Windsor', 'Southington', 'Stafford', 'Suffield', 'Tolland', 'Vernon', 'West Hartford', 'Wethersfield', 'Willington', 'Windsor', 'Windsor Locks')"
         }
       ],
@@ -264,6 +265,7 @@
           "status": "live",
           "lastVerified": "2026-08-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024", "basis": "release", "checked": "2026-12-26" },
           "scopeWhere": "Town_Name IN ('Bridgeport', 'Easton', 'Fairfield', 'Monroe', 'Stratford', 'Trumbull')"
         }
       ],
@@ -399,6 +401,7 @@
           "status": "live",
           "lastVerified": "2026-08-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024", "basis": "release", "checked": "2026-12-26" },
           "scopeWhere": "Town_Name IN ('Chester', 'Clinton', 'Cromwell', 'Deep River', 'Durham', 'East Haddam', 'East Hampton', 'Essex', 'Haddam', 'Killingworth', 'Lyme', 'Middlefield', 'Middletown', 'Old Lyme', 'Old Saybrook', 'Portland', 'Westbrook')"
         }
       ],
@@ -534,6 +537,7 @@
           "status": "live",
           "lastVerified": "2026-08-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024", "basis": "release", "checked": "2026-12-26" },
           "scopeWhere": "Town_Name IN ('Ansonia', 'Beacon Falls', 'Bethlehem', 'Bristol', 'Cheshire', 'Derby', 'Middlebury', 'Naugatuck', 'Oxford', 'Plymouth', 'Prospect', 'Seymour', 'Shelton', 'Southbury', 'Thomaston', 'Waterbury', 'Watertown', 'Wolcott', 'Woodbury')"
         }
       ],
@@ -669,6 +673,7 @@
           "status": "live",
           "lastVerified": "2026-08-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024", "basis": "release", "checked": "2026-12-26" },
           "scopeWhere": "Town_Name IN ('Ashford', 'Brooklyn', 'Canterbury', 'Chaplin', 'Eastford', 'Hampton', 'Killingly', 'Plainfield', 'Pomfret', 'Putnam', 'Scotland', 'Sterling', 'Thompson', 'Union', 'Voluntown', 'Woodstock')"
         }
       ],
@@ -804,6 +809,7 @@
           "status": "live",
           "lastVerified": "2026-08-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024", "basis": "release", "checked": "2026-12-26" },
           "scopeWhere": "Town_Name IN ('Barkhamsted', 'Burlington', 'Canaan', 'Colebrook', 'Cornwall', 'Goshen', 'Hartland', 'Harwinton', 'Kent', 'Litchfield', 'Morris', 'New Hartford', 'Norfolk', 'North Canaan', 'Roxbury', 'Salisbury', 'Sharon', 'Torrington', 'Warren', 'Washington', 'Winchester')"
         }
       ],
@@ -939,6 +945,7 @@
           "status": "live",
           "lastVerified": "2026-08-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024", "basis": "release", "checked": "2026-12-26" },
           "scopeWhere": "Town_Name IN ('Bethany', 'Branford', 'East Haven', 'Guilford', 'Hamden', 'Madison', 'Meriden', 'Milford', 'New Haven', 'North Branford', 'North Haven', 'Orange', 'Wallingford', 'West Haven', 'Woodbridge')"
         }
       ],
@@ -1074,6 +1081,7 @@
           "status": "live",
           "lastVerified": "2026-08-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024", "basis": "release", "checked": "2026-12-26" },
           "scopeWhere": "Town_Name IN ('Bozrah', 'Colchester', 'East Lyme', 'Franklin', 'Griswold', 'Groton', 'Lebanon', 'Ledyard', 'Lisbon', 'Montville', 'New London', 'North Stonington', 'Norwich', 'Preston', 'Salem', 'Sprague', 'Stonington', 'Waterford', 'Windham')"
         }
       ],
@@ -1209,6 +1217,7 @@
           "status": "live",
           "lastVerified": "2026-08-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024", "basis": "release", "checked": "2026-12-26" },
           "scopeWhere": "Town_Name IN ('Bethel', 'Bridgewater', 'Brookfield', 'Danbury', 'Darien', 'Greenwich', 'New Canaan', 'New Fairfield', 'New Milford', 'Newtown', 'Norwalk', 'Redding', 'Ridgefield', 'Sherman', 'Stamford', 'Weston', 'Westport', 'Wilton')"
         }
       ],

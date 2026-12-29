@@ -34,7 +34,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=e4a525d8772741468205e82fc173db22",
           "status": "live",
           "lastVerified": "2026-10-17",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-12", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -158,7 +159,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-25", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -283,7 +285,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-15", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -378,7 +381,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -488,7 +492,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-26", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -593,7 +598,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -688,7 +694,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-17", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -803,7 +810,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -899,6 +907,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-10-15", "basis": "layer-edited", "checked": "2026-12-26" },
           "maxRecordCount": 2000
         }
       ],
@@ -1009,7 +1018,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-25", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1119,7 +1129,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-02", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1278,7 +1289,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-11", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1348,7 +1360,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1413,7 +1426,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1468,7 +1482,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-30", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1538,7 +1553,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-09",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-03-21", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {

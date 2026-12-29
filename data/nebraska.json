@@ -39,7 +39,8 @@
           "licenseUrl": "https://data-dogis.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -81,7 +82,8 @@
           "licenseUrl": "https://www.lancaster.ne.gov/821/Maps-GIS-Services",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12-24", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -123,7 +125,8 @@
           "licenseUrl": "https://gis.sarpy.gov/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12-25", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -233,7 +236,8 @@
           "licenseUrl": "https://www.nebraskamap.gov/",
           "status": "live",
           "lastVerified": "2026-10-03",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-11-14", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -368,7 +372,8 @@
           "licenseUrl": "https://www.nebraskamap.gov/",
           "status": "live",
           "lastVerified": "2026-12-19",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-10-31", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -479,7 +484,8 @@
           "licenseUrl": "https://www.nebraskamap.gov/",
           "status": "live",
           "lastVerified": "2026-12-19",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-12-04", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -590,7 +596,8 @@
           "licenseUrl": "https://www.nebraskamap.gov/",
           "status": "live",
           "lastVerified": "2026-12-19",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-11", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -701,7 +708,8 @@
           "licenseUrl": "https://www.nebraskamap.gov/",
           "status": "live",
           "lastVerified": "2026-12-19",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-12-17", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -812,7 +820,8 @@
           "licenseUrl": "https://www.nebraskamap.gov/",
           "status": "live",
           "lastVerified": "2026-12-19",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-24", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -948,7 +957,8 @@
           "licenseUrl": "https://www.nebraskamap.gov/",
           "status": "live",
           "lastVerified": "2026-12-19",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-11-17", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1079,7 +1089,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=a1ddbaeeaa7548fc8a1b5df222fc922e",
           "status": "live",
           "lastVerified": "2026-12-19",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-18", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1160,7 +1171,8 @@
           "licenseUrl": "https://gis.adamscounty.org/map/landuse/",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {

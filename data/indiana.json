@@ -67,7 +67,8 @@
           "licenseUrl": "https://geohub.hamiltoncounty.in.gov/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -105,7 +106,8 @@
           "licenseUrl": "https://www.acimap.us/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-03-26", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -216,7 +218,8 @@
           "licenseUrl": "https://maps.indy.gov/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-10", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -289,7 +292,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-11-02",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-23", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -351,6 +355,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18033'"
         }
       ],
@@ -414,6 +419,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18181'"
         }
       ],
@@ -517,6 +523,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18153'"
         }
       ],
@@ -590,7 +597,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=18b6b08c8c7e403cbd9451360c8f5a61",
           "status": "live",
           "lastVerified": "2026-11-23",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-25", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -643,6 +651,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18169'"
         }
       ],
@@ -707,6 +716,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18041'"
         }
       ],
@@ -771,6 +781,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18145'"
         }
       ],
@@ -835,6 +846,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18093'"
         }
       ],
@@ -898,6 +910,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18157'"
         }
       ],
@@ -995,7 +1008,8 @@
           "licenseUrl": "https://poseyin.wthgis.com/",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1057,6 +1071,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18007'"
         }
       ],
@@ -1120,6 +1135,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18009'"
         }
       ],
@@ -1183,6 +1199,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18013'"
         }
       ],
@@ -1246,6 +1263,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18015'"
         }
       ],
@@ -1309,6 +1327,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18017'"
         }
       ],
@@ -1372,6 +1391,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18019'"
         }
       ],
@@ -1435,6 +1455,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18021'"
         }
       ],
@@ -1498,6 +1519,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18025'"
         }
       ],
@@ -1561,6 +1583,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18027'"
         }
       ],
@@ -1624,6 +1647,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18031'"
         }
       ],
@@ -1687,6 +1711,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18037'"
         }
       ],
@@ -1740,6 +1765,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18039'"
         }
       ],
@@ -1803,6 +1829,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18043'"
         }
       ],
@@ -1866,6 +1893,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18047'"
         }
       ],
@@ -1929,6 +1957,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18049'"
         }
       ],
@@ -1992,6 +2021,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18051'"
         }
       ],
@@ -2055,6 +2085,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18053'"
         }
       ],
@@ -2118,6 +2149,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18055'"
         }
       ],
@@ -2181,6 +2213,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18059'"
         }
       ],
@@ -2244,6 +2277,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18061'"
         }
       ],
@@ -2307,6 +2341,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18065'"
         }
       ],
@@ -2370,6 +2405,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18067'"
         }
       ],
@@ -2433,6 +2469,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18071'"
         }
       ],
@@ -2496,6 +2533,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18073'"
         }
       ],
@@ -2559,6 +2597,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18075'"
         }
       ],
@@ -2622,6 +2661,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18077'"
         }
       ],
@@ -2685,6 +2725,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18079'"
         }
       ],
@@ -2748,6 +2789,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18081'"
         }
       ],
@@ -2811,6 +2853,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18085'"
         }
       ],
@@ -2874,6 +2917,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18087'"
         }
       ],
@@ -2937,6 +2981,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18091'"
         }
       ],
@@ -3000,6 +3045,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18095'"
         }
       ],
@@ -3063,6 +3109,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18101'"
         }
       ],
@@ -3126,6 +3173,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18103'"
         }
       ],
@@ -3189,6 +3237,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18105'"
         }
       ],
@@ -3252,6 +3301,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18107'"
         }
       ],
@@ -3315,6 +3365,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18109'"
         }
       ],
@@ -3378,6 +3429,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18111'"
         }
       ],
@@ -3441,6 +3493,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18115'"
         }
       ],
@@ -3504,6 +3557,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18117'"
         }
       ],
@@ -3567,6 +3621,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18119'"
         }
       ],
@@ -3630,6 +3685,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18121'"
         }
       ],
@@ -3693,6 +3749,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18123'"
         }
       ],
@@ -3756,6 +3813,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18125'"
         }
       ],
@@ -3819,6 +3877,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18131'"
         }
       ],
@@ -3882,6 +3941,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18133'"
         }
       ],
@@ -3945,6 +4005,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18139'"
         }
       ],
@@ -4008,6 +4069,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18143'"
         }
       ],
@@ -4071,6 +4133,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18147'"
         }
       ],
@@ -4134,6 +4197,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18149'"
         }
       ],
@@ -4197,6 +4261,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18151'"
         }
       ],
@@ -4260,6 +4325,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18155'"
         }
       ],
@@ -4323,6 +4389,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18161'"
         }
       ],
@@ -4386,6 +4453,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18163'"
         }
       ],
@@ -4449,6 +4517,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18165'"
         }
       ],
@@ -4512,6 +4581,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18171'"
         }
       ],
@@ -4575,6 +4645,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18173'"
         }
       ],
@@ -4638,6 +4709,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18175'"
         }
       ],
@@ -4701,6 +4773,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18177'"
         }
       ],
@@ -4764,6 +4837,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18179'"
         }
       ],
@@ -4827,6 +4901,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "county_fips='18183'"
         }
       ],

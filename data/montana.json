@@ -94,6 +94,7 @@
           "status": "live",
           "lastVerified": "2026-06-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" },
           "scopeWhere": "CountyName = 'Yellowstone'"
         }
       ],
@@ -195,6 +196,7 @@
           "status": "live",
           "lastVerified": "2026-06-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" },
           "scopeWhere": "CountyName = 'Missoula'"
         }
       ],
@@ -296,6 +298,7 @@
           "status": "live",
           "lastVerified": "2026-06-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" },
           "scopeWhere": "CountyName = 'Cascade'"
         }
       ],
@@ -397,6 +400,7 @@
           "status": "live",
           "lastVerified": "2026-06-20",
           "verifiedBy": "automated",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" },
           "scopeWhere": "CountyName = 'Flathead'"
         }
       ],
@@ -498,6 +502,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" },
           "scopeWhere": "CountyName = 'Gallatin'"
         }
       ],

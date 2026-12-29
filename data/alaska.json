@@ -44,7 +44,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/62736e6a03fd4747bd6bfd53c5e27fcc",
           "status": "live",
           "lastVerified": "2026-11-12",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-17", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -134,7 +135,8 @@
           "licenseUrl": "https://www.fnsb.gov/1108/FNSB-GIS-Layer-REST-Services",
           "status": "live",
           "lastVerified": "2026-11-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-01", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -244,7 +246,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=b7b555577c49447490210a92aaf50704",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-03", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -351,7 +354,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=00e38183c1c24830a170cc80916f66f6",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-29", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -408,7 +412,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=9ddfc1810ebe41bc9567973e1dd902d2",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-12-17", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -530,7 +535,8 @@
           "licenseUrl": "https://www.kgbak.us/196/GIS-Maps",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-26", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -627,7 +633,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=c032e29955d845659772b8d06765cca6",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -699,7 +706,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=c9617081ff4f4b45939af5bb359f79b6",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-11", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {

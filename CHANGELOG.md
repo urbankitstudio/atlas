@@ -1,5 +1,64 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.44 (2026-12-29)
+
+You can now see how old each county's data is, and eighteen more counties have an endpoint. Seventeen of them have data
+from more than 18 months ago, and the last one gives no date. Until now we kept such counties out. The new dates also
+show that 116 endpoints you already have are outdated.
+
+**How old the data is**
+
+- Every endpoint has a new field `dataAsOf`, with the date we read from the layer (`date`), what the date stands for
+  (`basis`, such as `newest-sale` or `tax-year`) and the day we looked (`checked`). `date` is null when the layer gives
+  none or when we couldn't read it.
+- The new function `dataAge(endpoint)` turns that into an answer you can show. `outdated` is true when the data is more
+  than 18 months old and null when there is no date, and `note` says the same in plain sentences. If the data was
+  less than six months old when we looked, we assume that the county still updates it, so `outdated` stays false until
+  we check the layer again. Please show the `note` beside owners and addresses.
+- With the new counties, 133 of the 1299 endpoints are outdated today. Of those, 81 read Mississippi's two statewide
+  layers, nine read Connecticut's and nine read New Jersey's. Another 37 give no date, and 21 couldn't be read when
+  we checked.
+- The hosted API and the MCP server at urbankitstudio.com give the same answer in a field called `data_age`. When an
+  owner list includes parcels from a neighboring county and that county's data is outdated, you'll find its age in
+  `neighbor_data_ages`. A neighbor isn't in that field when we don't know how old its data is.
+- New exports are `dataAge`, `DATA_AGE_BASES` and `OUTDATED_AFTER_MONTHS`, with the types `DataAge`, `DataAgeBasis` and
+  `DataAsOf`. Nothing was removed or renamed.
+
+**Eighteen counties**
+
+`totals` now show 1300 counties (was 1282), 1299 endpoints (was 1281) and 1199 counties with an endpoint (was 1181).
+All eighteen new ones give the owner's name. Here they are, with the date of their data:
+
+- Georgia: Cook (`ga-cook`, 2023) and Tift (`ga-tift`, no date)
+- Maryland: Somerset (`md-somerset`, 2018)
+- Michigan: Roscommon (`mi-roscommon`, March 2025)
+- Nevada: Lander (`nv-lander`, 2023)
+- Ohio: Columbiana (`oh-columbiana`, December 2024) and Highland (`oh-highland`, January 2025)
+- Tennessee: Bledsoe (`tn-bledsoe`), Marion (`tn-marion`), McMinn (`tn-mcminn`), Meigs (`tn-meigs`) and Rhea
+  (`tn-rhea`), all February 2025, Sequatchie (`tn-sequatchie`, November 2024), Smith (`tn-smith`, September 2024), Polk
+  (`tn-polk`, March 2024) and Overton (`tn-overton`, 2018)
+- Virginia: Charles City (`va-charles-city`, October 2024) and Shenandoah (`va-shenandoah`, 2016)
+
+A few of them need care:
+
+- **House number last**: every Tennessee county here except Overton writes the street name first, as in `MAIN ST 123`.
+  McMinn puts a hyphen before the number, as in `MAIN ST-123`. Our paid lookup and API find the parcel when you type
+  the address the usual way, but the address search on our free pages can't read that spelling yet.
+- **No property address**: Lander has a house number on only 221 of its 7,777 rows, so its record lists the property
+  address as `not_published`. Search there by owner or parcel number.
+- **No mailing address**: Tift, Columbiana, Smith and Charles City don't give the owner's mailing address. Charles City
+  gives the town, state and ZIP.
+- **Hidden owners**: Tift writes `[Confidential]` as the owner and the address on 57 rows. Don't show that as a name.
+  Cook has a column called `no_release`, which we read as a mark for owners the county wants hidden. It was 0 on all
+  10,432 rows when we looked. If a row isn't 0, our website and API hide the owner, the mailing address and the
+  property address, so please do the same when you read the layer yourself.
+- **Several rows for one parcel**: Somerset, Meigs, Rhea, Sequatchie and Charles City repeat some parcel numbers, so
+  expect repeats in a list.
+- **Terms**: Columbiana and Highland ask you to indemnify the county, which means that you carry the cost if your use of
+  the data leads to a claim against it.
+- **Browsers**: Cook and Tift have `corsEnabled: false`, because the server they are on refuses requests from web pages.
+  Read those two layers from your own backend.
+
 ## 0.9.43 (2026-12-27)
 
 You can now look up parcels in 1181 counties, 197 more than before. In 67 of the new counties the data includes owner

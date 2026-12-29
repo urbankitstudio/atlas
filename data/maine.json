@@ -289,6 +289,7 @@
           "status": "live",
           "lastVerified": "2026-05-15",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY = 'Cumberland'"
         },
         {
@@ -371,6 +372,7 @@
           "status": "live",
           "lastVerified": "2026-08-29",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "GEOCODE IN ('05010','05020','05030','05040','05050','05060','05070','05080','05090','05100','05110','05120','05125','05130','05140','05150','05170','05180','05190','05200','05210','05220','05230','05240','05250','05260')"
         }
       ],
@@ -649,6 +651,7 @@
           "status": "live",
           "lastVerified": "2026-05-15",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY = 'York'"
         },
         {
@@ -716,6 +719,7 @@
           "status": "live",
           "lastVerified": "2026-11-23",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "GEOCODE IN ('31010','31020','31030','31040','31050','31060','31080','31090','31100','31110','31120','31130','31140','31150','31160','31170','31190','31197','31200','31220','31230','31240','31250','31270','31280')"
         }
       ],
@@ -926,6 +930,7 @@
           "status": "live",
           "lastVerified": "2026-11-21",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY = 'Kennebec'"
         },
         {
@@ -1008,6 +1013,7 @@
           "status": "live",
           "lastVerified": "2026-11-21",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "GEOCODE IN ('11020','11050','11060','11070','11090','11100','11110','11120','11130','11140','11150','11160','11180','11190','11210','11220','11240','11250','11280','11290')"
         }
       ],

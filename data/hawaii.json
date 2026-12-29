@@ -32,6 +32,7 @@
           "status": "live",
           "lastVerified": "2026-06-20",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" },
           "sharedService": true
         }
       ],
@@ -69,7 +70,8 @@
           "licenseUrl": "https://www.mauicounty.gov/1933/GIS-Maps",
           "status": "live",
           "lastVerified": "2026-06-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024-06-22", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -114,7 +116,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=3216a20b21fd438495716a78c4642737",
           "status": "live",
           "lastVerified": "2026-11-28",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-18", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {

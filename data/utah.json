@@ -40,7 +40,8 @@
           "licenseUrl": "https://gis.utah.gov/data/cadastre/parcels/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-29", "basis": "state-copy", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -87,7 +88,8 @@
           "licenseUrl": "https://gis.utah.gov/data/cadastre/parcels/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-11-26", "basis": "state-copy", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -133,7 +135,8 @@
           "licenseUrl": "https://gis.utah.gov/data/cadastre/parcels/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "state-copy", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -179,7 +182,8 @@
           "licenseUrl": "https://gis.utah.gov/data/cadastre/parcels/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-29", "basis": "state-copy", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -269,7 +273,8 @@
           "licenseUrl": "https://www.sevier.utah.gov/departments/geographic_information_systems/index.php",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -332,6 +337,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-04", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Beaver'"
         }
       ],
@@ -395,6 +401,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='BoxElder'"
         }
       ],
@@ -458,6 +465,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-24", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Cache'"
         }
       ],
@@ -521,6 +529,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-19", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Carbon'"
         }
       ],
@@ -584,6 +593,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-07-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Daggett'"
         }
       ],
@@ -647,6 +657,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-21", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Duchesne'"
         }
       ],
@@ -710,6 +721,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Emery'"
         }
       ],
@@ -773,6 +785,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-16", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Garfield'"
         }
       ],
@@ -836,6 +849,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Iron'"
         }
       ],
@@ -899,6 +913,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-04", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Juab'"
         }
       ],
@@ -962,6 +977,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-21", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Kane'"
         }
       ],
@@ -1025,6 +1041,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-12-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Millard'"
         }
       ],
@@ -1088,6 +1105,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-19", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Morgan'"
         }
       ],
@@ -1151,6 +1169,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-16", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Piute'"
         }
       ],
@@ -1214,6 +1233,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Rich'"
         }
       ],
@@ -1277,6 +1297,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-07-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='SanJuan'"
         }
       ],
@@ -1340,6 +1361,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Tooele'"
         }
       ],
@@ -1403,6 +1425,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Uintah'"
         }
       ],
@@ -1466,6 +1489,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Wasatch'"
         }
       ],
@@ -1529,6 +1553,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-01", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Washington'"
         }
       ],
@@ -1592,6 +1617,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-20", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Wayne'"
         }
       ],
@@ -1655,6 +1681,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "County='Grand'"
         }
       ],

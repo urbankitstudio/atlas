@@ -64,6 +64,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '20'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -142,6 +143,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '31'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -220,6 +222,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '41'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -298,6 +301,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '06'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -376,6 +380,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '02'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -455,6 +460,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '54'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -534,6 +540,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '01'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -613,6 +620,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '03'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -692,6 +700,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '04'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -771,6 +780,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '05'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -850,6 +860,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '07'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -929,6 +940,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '08'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1008,6 +1020,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '09'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1087,6 +1100,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '10'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1166,6 +1180,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '11'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1245,6 +1260,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '12'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1324,6 +1340,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '13'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1403,6 +1420,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '14'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1482,6 +1500,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '15'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1561,6 +1580,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '16'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1640,6 +1660,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '17'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1719,6 +1740,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '18'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1798,6 +1820,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '19'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1877,6 +1900,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '21'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -1956,6 +1980,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '22'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2035,6 +2060,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '23'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2114,6 +2140,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '27'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2193,6 +2220,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '24'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2272,6 +2300,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '25'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2351,6 +2380,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '26'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2430,6 +2460,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '28'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2509,6 +2540,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '29'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2588,6 +2620,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '30'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2667,6 +2700,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '32'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2746,6 +2780,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '33'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2825,6 +2860,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '34'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2904,6 +2940,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '35'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -2983,6 +3020,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '36'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3062,6 +3100,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '37'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3141,6 +3180,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '38'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3220,6 +3260,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '39'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3299,6 +3340,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '40'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3378,6 +3420,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '42'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3457,6 +3500,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '43'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3536,6 +3580,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '44'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3615,6 +3660,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '45'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3694,6 +3740,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '46'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3773,6 +3820,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '47'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3852,6 +3900,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '48'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -3931,6 +3980,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '49'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -4010,6 +4060,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '50'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -4089,6 +4140,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '51'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -4168,6 +4220,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '52'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -4247,6 +4300,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '53'",
           "confidentialFlag": {
             "field": "Sensitive",
@@ -4326,6 +4380,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "CountyID = '55'",
           "confidentialFlag": {
             "field": "Sensitive",

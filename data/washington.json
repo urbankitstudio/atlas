@@ -31,7 +31,8 @@
           "licenseUrl": "https://kingcounty.gov/services/gis/GISData.aspx",
           "status": "live",
           "lastVerified": "2026-06-06",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -76,7 +77,8 @@
           "licenseUrl": "https://gisdatacatalog-spokanecounty.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-25", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -122,7 +124,8 @@
           "licenseUrl": "https://snohomish-county-open-data-portal-snoco-gis.hub.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-06-27",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12-25", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -191,7 +194,8 @@
           "licenseUrl": "https://maps.islandcountywa.gov",
           "status": "live",
           "lastVerified": "2026-10-03",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -233,7 +237,8 @@
           "licenseUrl": "https://gis.clark.wa.gov/gishome/",
           "status": "live",
           "lastVerified": "2026-10-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-24", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -334,7 +339,8 @@
           "licenseUrl": "https://matterhorn.piercecountywa.gov/Disclaimer/PierceCountyGISDataTermsofUse.pdf",
           "status": "live",
           "lastVerified": "2026-11-01",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-25", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -423,7 +429,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "status": "live",
           "lastVerified": "2026-11-28",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -545,7 +552,8 @@
           "licenseUrl": "https://maps.yakimacounty.us/portal/home/item.html?id=53dcc06ff47544488ba847b472b32366",
           "status": "live",
           "lastVerified": "2026-12-19",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2027", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -700,7 +708,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=2aaad0d4adec4fb9ba18c38304b6ce69",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -788,6 +797,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='47'"
         }
       ],
@@ -876,6 +886,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='65'"
         }
       ],
@@ -964,6 +975,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='1'"
         }
       ],
@@ -1051,6 +1063,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='3'"
         }
       ],
@@ -1138,6 +1151,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='7'"
         }
       ],
@@ -1225,6 +1239,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='9'"
         }
       ],
@@ -1312,6 +1327,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='13'"
         }
       ],
@@ -1399,6 +1415,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='17'"
         }
       ],
@@ -1486,6 +1503,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='19'"
         }
       ],
@@ -1573,6 +1591,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='21'"
         }
       ],
@@ -1655,6 +1674,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='23'"
         }
       ],
@@ -1742,6 +1762,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='25'"
         }
       ],
@@ -1824,6 +1845,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='GraysHarbor'"
         }
       ],
@@ -1911,6 +1933,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='35'"
         }
       ],
@@ -1998,6 +2021,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='37'"
         }
       ],
@@ -2085,6 +2109,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='39'"
         }
       ],
@@ -2172,6 +2197,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='41'"
         }
       ],
@@ -2259,6 +2285,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='43'"
         }
       ],
@@ -2346,6 +2373,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='45'"
         }
       ],
@@ -2428,6 +2456,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='49'"
         }
       ],
@@ -2515,6 +2544,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='PendOreille'"
         }
       ],
@@ -2602,6 +2632,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='SanJuan'"
         }
       ],
@@ -2689,6 +2720,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='57'"
         }
       ],
@@ -2771,6 +2803,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='59'"
         }
       ],
@@ -2858,6 +2891,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='69'"
         }
       ],
@@ -2945,6 +2979,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='73'"
         }
       ],
@@ -3032,6 +3067,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-08", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NM='75'"
         }
       ],

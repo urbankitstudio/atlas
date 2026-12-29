@@ -117,6 +117,7 @@
           "status": "live",
           "lastVerified": "2026-10-04",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024-11", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY='BERGEN'"
         }
       ],
@@ -246,7 +247,8 @@
           "licenseUrl": "https://gis-monmouthnj.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-10-03",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -360,6 +362,7 @@
           "status": "live",
           "lastVerified": "2026-10-04",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024-12", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY = 'OCEAN'"
         }
       ],
@@ -477,6 +480,7 @@
           "status": "live",
           "lastVerified": "2026-10-04",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024-11", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY = 'CAMDEN'"
         }
       ],
@@ -594,6 +598,7 @@
           "status": "live",
           "lastVerified": "2026-10-04",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024-12", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY = 'MORRIS'"
         }
       ],
@@ -732,6 +737,7 @@
           "status": "live",
           "lastVerified": "2026-10-04",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024-12", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY='ESSEX'"
         }
       ],
@@ -839,6 +845,7 @@
           "status": "live",
           "lastVerified": "2026-11-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024-12", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY = 'PASSAIC'"
         }
       ],
@@ -966,6 +973,7 @@
           "status": "live",
           "lastVerified": "2026-11-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-01", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY = 'SUSSEX'"
         }
       ],
@@ -1104,6 +1112,7 @@
           "status": "live",
           "lastVerified": "2026-11-21",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024-12", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY='UNION'"
         }
       ],
@@ -1223,6 +1232,7 @@
           "status": "live",
           "lastVerified": "2026-11-21",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2024-12", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY='MIDDLESEX'"
         }
       ],

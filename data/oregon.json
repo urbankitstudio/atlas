@@ -88,7 +88,8 @@
           "licenseUrl": "https://gis-multco.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-10", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -167,7 +168,8 @@
           "licenseUrl": "https://www.lanecounty.org/business/maps",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -266,7 +268,8 @@
           "licenseUrl": "https://gis.co.marion.or.us/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-26", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -385,7 +388,8 @@
           "licenseUrl": "https://www.umatillacounty.gov/departments/at/gis",
           "status": "live",
           "lastVerified": "2026-09-02",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-26", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -490,6 +494,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-15", "basis": "layer-edited", "checked": "2026-12-26" },
           "maxRecordCount": 2000
         }
       ],
@@ -599,7 +604,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=ba94373905a54b82b05946e164e38ec9",
           "status": "live",
           "lastVerified": "2026-10-03",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -689,7 +695,8 @@
           "licenseUrl": "https://www.malheurco.org/gis/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-14", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -799,7 +806,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=0ed9d751cfab4078bd0d18d51d05f05f",
           "status": "live",
           "lastVerified": "2026-11-28",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -859,7 +867,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=901cdd4a5ca24cc3b72cc8e3e0f11f02",
           "status": "live",
           "lastVerified": "2026-12-14",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-25", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -930,7 +939,8 @@
           "licenseUrl": "https://jcpa.josephinecounty.gov/Home",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1016,7 +1026,8 @@
           "licenseUrl": "https://crookcountyor.gov/1371/GIS-Data",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1108,7 +1119,8 @@
           "licenseUrl": "https://clatsopcounty.maps.arcgis.com/apps/instant/sidebar/index.html?appid=deb84648591449cabf93abe0e0361cf3",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-14", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1185,7 +1197,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/927ada5d6b2a403aaa0ebe09d9c1d5fd",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-19", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1256,7 +1269,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/9fc4de1327dc41889962a52c10fa6bd2",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {

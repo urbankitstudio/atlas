@@ -33,7 +33,8 @@
           "licenseUrl": "https://clarkcountygis-ccgismo.hub.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-05-11",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -84,7 +85,8 @@
           "licenseUrl": "https://explore-washoe.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2027", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -128,7 +130,8 @@
           "licenseUrl": "https://gis.lyon-county.org/",
           "status": "live",
           "lastVerified": "2026-10-08",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -223,7 +226,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/ccf138160c3841bbab71a6c0020cc15d/",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-26", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -301,7 +305,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=de2540509b9f4a52abb9c0b89e36ec9f",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -353,7 +358,8 @@
           "licenseUrl": "https://humboldtnv.maps.arcgis.com/apps/webappviewer/index.html?id=0240524ede3e4fd1a5fb46862dc5af68",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-03", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -371,6 +377,74 @@
             "type": "endpoint_schema",
             "note": "The county's parcel layer has columns for the property address, but they're empty on all 18,012 rows (read 2026-12-26). Search by owner name or parcel number.",
             "sourceUrl": "https://services7.arcgis.com/cbx6hozJyAREK9DB/arcgis/rest/services/SidwellParcels/FeatureServer/0"
+          }
+        }
+      }
+    },
+    {
+      "id": "nv-lander",
+      "state": "NV",
+      "stateName": "Nevada",
+      "stateSlug": "nevada",
+      "county": "Lander",
+      "countySlug": "lander-county",
+      "countyFips": "32015",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services9.arcgis.com/pO52tJVU1A7DeQKH/arcgis/rest/services/Lander_County_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "LanderCountyParcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "APN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "owner_name",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "owner_addr",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "ACRES",
+              "label": "Acres",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services9.arcgis.com/pO52tJVU1A7DeQKH/arcgis/rest/services/Lander_County_Parcels/FeatureServer/0/query?where=UPPER(owner_name)%20LIKE%20UPPER('%25SMITH%25')&outFields=APN,owner_name,owner_addr&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://portico.sidwellco.com/portal/apps/experiencebuilder/experience/?id=285690b3d8054f2bb1f18ed598d15d06",
+          "status": "live",
+          "lastVerified": "2026-12-26",
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2023-05-16", "basis": "layer-edited", "checked": "2026-12-26" }
+        }
+      ],
+      "contact": {
+        "department": "Lander County Assessor",
+        "url": "https://landercountynv.org/government/assessor/index.php",
+        "email": null,
+        "phone": "(775) 635-2610"
+      },
+      "notes": "Lander County, Nevada (FIPS 32015). Published by the county on ArcGIS Online, in the layer 'LanderCountyParcels'. On 2026-12-26 the layer had 7,777 rows, with the owner (column 'owner_name') on every row and the owner's mailing address (column 'owner_addr') on 7,252 (93%). Only 221 rows have a house number, so this record leaves out the property address. An address search finds nothing here and our address lookup can't confirm a parcel, so search by owner or parcel number. The parcel number is in the column 'APN'. The layer has no sale dates. ArcGIS shows that it was last edited on 2023-05-16. That's more than three years ago, so treat the data as outdated. As a test, an owner search for SMITH matched 48 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the publisher doesn't guarantee that the data is right and accepts no liability for errors. We found no other restriction on using the data. Check a result with the Lander County Assessor before you rely on it.",
+      "addedAt": "2026-12-26",
+      "capabilityOverrides": {
+        "situs_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The county's parcel layer has a house number on only 221 of 7,777 rows (read 2026-12-26), so a parcel can't be found by its street address here. Search by owner name or parcel number.",
+            "sourceUrl": "https://services9.arcgis.com/pO52tJVU1A7DeQKH/arcgis/rest/services/Lander_County_Parcels/FeatureServer/0"
           }
         }
       }

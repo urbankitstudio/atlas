@@ -38,7 +38,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "status": "live",
           "lastVerified": "2026-09-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-16", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {

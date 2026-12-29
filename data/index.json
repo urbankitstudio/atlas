@@ -3,9 +3,9 @@
   "lastUpdated": "2026-12-26",
   "totals": {
     "states": 51,
-    "counties": 1282,
-    "endpoints": 1281,
-    "countiesWithEndpoint": 1181,
+    "counties": 1300,
+    "endpoints": 1299,
+    "countiesWithEndpoint": 1199,
     "countiesUnprobeable": 1
   },
   "states": [
@@ -93,8 +93,8 @@
       "slug": "georgia",
       "name": "Georgia",
       "abbrev": "GA",
-      "countyCount": 20,
-      "endpointCount": 13,
+      "countyCount": 22,
+      "endpointCount": 15,
       "populated": true
     },
     {
@@ -173,8 +173,8 @@
       "slug": "maryland",
       "name": "Maryland",
       "abbrev": "MD",
-      "countyCount": 22,
-      "endpointCount": 23,
+      "countyCount": 23,
+      "endpointCount": 24,
       "populated": true
     },
     {
@@ -189,8 +189,8 @@
       "slug": "michigan",
       "name": "Michigan",
       "abbrev": "MI",
-      "countyCount": 16,
-      "endpointCount": 7,
+      "countyCount": 17,
+      "endpointCount": 8,
       "populated": true
     },
     {
@@ -237,8 +237,8 @@
       "slug": "nevada",
       "name": "Nevada",
       "abbrev": "NV",
-      "countyCount": 7,
-      "endpointCount": 6,
+      "countyCount": 8,
+      "endpointCount": 7,
       "populated": true
     },
     {
@@ -293,8 +293,8 @@
       "slug": "ohio",
       "name": "Ohio",
       "abbrev": "OH",
-      "countyCount": 38,
-      "endpointCount": 37,
+      "countyCount": 40,
+      "endpointCount": 39,
       "populated": true
     },
     {
@@ -349,8 +349,8 @@
       "slug": "tennessee",
       "name": "Tennessee",
       "abbrev": "TN",
-      "countyCount": 16,
-      "endpointCount": 11,
+      "countyCount": 25,
+      "endpointCount": 20,
       "populated": true
     },
     {
@@ -381,8 +381,8 @@
       "slug": "virginia",
       "name": "Virginia",
       "abbrev": "VA",
-      "countyCount": 38,
-      "endpointCount": 32,
+      "countyCount": 40,
+      "endpointCount": 34,
       "populated": true
     },
     {

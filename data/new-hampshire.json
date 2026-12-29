@@ -48,7 +48,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=bcb82806d92b4030b6098395ffc7cf63",
           "status": "live",
           "lastVerified": "2026-12-14",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-23", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {

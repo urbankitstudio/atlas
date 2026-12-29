@@ -3,6 +3,7 @@
 // urbankitstudio repo.
 
 import type { CountyCoverage } from "./coverage.js";
+import type { DataAsOf } from "./data-age.js";
 
 export type ServiceType = "FeatureServer" | "MapServer";
 export type LicenseType = "public" | "open-data" | "restricted" | "unknown";
@@ -357,6 +358,14 @@ export interface EndpointRecord {
    *  parcels. Spatial lookups do not need it: the buffer already sits on the
    *  address, which is why the paid enrichment path is unaffected. */
   scopeWhere?: string;
+  /**
+   * How old this layer's data is: the date we read from the layer, what the date is
+   * (the newest sale, the tax year, the layer's last edit) and the day we read it.
+   * Read it through `dataAge()`, which adds whether the data is outdated (more than
+   * 18 months old) and the sentence to show beside it. Per endpoint, because a
+   * county's second layer can be older than its first. Since 0.9.44.
+   */
+  dataAsOf?: DataAsOf;
   /**
    * Declares that the SERVICE this layer sits on is not this county's alone: a
    * statewide service one county registers (Vermont's VCGI by Chittenden,

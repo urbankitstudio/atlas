@@ -59,6 +59,7 @@
           "status": "live",
           "lastVerified": "2026-08-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "newest-sale", "checked": "2026-12-26" },
           "sharedService": true
         }
       ],
@@ -166,6 +167,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-24", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'El Paso'"
         }
       ],
@@ -293,6 +295,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-21", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Jefferson'"
         }
       ],
@@ -394,6 +397,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Arapahoe'"
         }
       ],
@@ -496,6 +500,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Adams'"
         }
       ],
@@ -598,6 +603,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-21", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Douglas'"
         }
       ],
@@ -700,6 +706,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Larimer'"
         }
       ],
@@ -802,6 +809,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Boulder'"
         }
       ],
@@ -904,6 +912,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Weld'"
         }
       ],
@@ -1006,6 +1015,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Mesa'"
         }
       ],
@@ -1108,6 +1118,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-19", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Park'"
         }
       ],
@@ -1185,6 +1196,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-24", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName='Pueblo'"
         }
       ],
@@ -1245,6 +1257,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Morgan'"
         }
       ],
@@ -1322,6 +1335,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-05", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName='Saguache'"
         }
       ],
@@ -1419,6 +1433,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Archuleta'"
         }
       ],
@@ -1517,6 +1532,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-21", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Broomfield'"
         }
       ],
@@ -1600,6 +1616,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Clear Creek'"
         }
       ],
@@ -1683,6 +1700,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Dolores'"
         }
       ],
@@ -1786,6 +1804,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Garfield'"
         }
       ],
@@ -1889,6 +1908,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-18", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Gilpin'"
         }
       ],
@@ -1972,6 +1992,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Grand'"
         }
       ],
@@ -2055,6 +2076,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-01", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Gunnison'"
         }
       ],
@@ -2153,6 +2175,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Lake'"
         }
       ],
@@ -2256,6 +2279,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'La Plata'"
         }
       ],
@@ -2349,6 +2373,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Logan'"
         }
       ],
@@ -2427,6 +2452,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-01", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Ouray'"
         }
       ],
@@ -2520,6 +2546,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Pitkin'"
         }
       ],
@@ -2618,6 +2645,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Rio Blanco'"
         }
       ],
@@ -2716,6 +2744,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-06", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Rio Grande'"
         }
       ],
@@ -2809,6 +2838,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Routt'"
         }
       ],
@@ -2912,6 +2942,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-01", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'San Juan'"
         }
       ],
@@ -2995,6 +3026,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-01", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'San Miguel'"
         }
       ],
@@ -3083,6 +3115,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Sedgwick'"
         }
       ],
@@ -3166,6 +3199,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Teller'"
         }
       ],
@@ -3244,6 +3278,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-08", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName = 'Yuma'"
         }
       ],
@@ -3322,6 +3357,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" },
           "scopeWhere": "countyName='Custer'"
         }
       ],
@@ -3439,6 +3475,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName='Hinsdale'"
         }
       ],
@@ -3517,6 +3554,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-05", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName='Huerfano'"
         }
       ],
@@ -3605,6 +3643,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyName='Moffat'"
         }
       ],
@@ -3737,7 +3776,8 @@
           "licenseUrl": "https://mcmap.montrosecounty.net/parcel/",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -3829,7 +3869,8 @@
           "licenseUrl": "https://experience.arcgis.com/experience/cf1940162b1e48898667f5c071e34b71",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-08", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {

@@ -101,6 +101,12 @@ export type {
   CountyPausedAnswer,
 } from "./access.js";
 
+// How old an endpoint's data is, and whether it is outdated: the date the record
+// carries (`dataAsOf`) with the sentence the hosted MCP, the REST API and the
+// `uks` CLI show beside it.
+export { DATA_AGE_BASES, OUTDATED_AFTER_MONTHS, dataAge } from "./data-age.js";
+export type { DataAge, DataAgeBasis, DataAsOf } from "./data-age.js";
+
 export { findCounty } from "./findCounty.js";
 export { findCountyByFips } from "./findCountyByFips.js";
 export { findState } from "./findState.js";

@@ -358,8 +358,8 @@ From 0.6.46 every flagged record carries a non-empty `safeValues`, except a reco
 
 Since 0.9.37 seven more records outside Texas carry `confidentialFlag`: Posey IN,
 Belmont OH, Coffee, Jefferson and Washington TN, Roanoke VA and Palm Beach FL.
-Echols and Dooly GA have it since 0.9.42, and Candler GA, Newton MO and Crawford PA
-since 0.9.43.
+Echols and Dooly GA have it since 0.9.42, Candler GA, Newton MO and Crawford PA
+since 0.9.43, and Cook GA since 0.9.44.
 
 If a record has no `confidentialFlag`, we found no column there that marks
 protected owners. An owner in that county can still be protected.
@@ -581,11 +581,51 @@ Since 0.9.12 the hosted radius owner list (`POST /api/atlas/radius` and the MCP
 county, as `partial_coverage: { covers, not_covered, checked }`, with a sentence
 in `note`. A ring that reaches into a `notCovered` place is missing those owners.
 
+## `dataAsOf`: how old a county's data is
+
+Some counties update their public parcel layer every night, and some haven't touched it in years. We list the old ones
+too, because an old record can still help you, but the people who use it have to know. So every endpoint has a
+`dataAsOf` with the date we found, if there was one, and `dataAge()` turns that into something you can show:
+
+```ts
+import { dataAge, findCountyByFips } from "@urbankitstudio/atlas";
+
+const age = dataAge(findCountyByFips("36093")?.endpoints[0]);
+
+age?.date;     // "2023-09-28"
+age?.basis;    // "layer-edited"
+age?.outdated; // true
+age?.note;
+// "When we looked on December 26, 2026, this data had last been edited on September 28, 2023. That's more than
+//  18 months ago, so treat this data as outdated. Check with the county before you rely on an owner or an address."
+```
+
+Please show `note` beside owners and addresses. `outdated` is true when the data is more than 18 months old, and null
+when the layer gives no date or we couldn't read one. If the data was less than six months old when we looked, we
+assume that the county still updates it, so `outdated` stays false until we check the layer again.
+
+`basis` says what the date stands for:
+
+- `newest-sale`: the newest sale in the data. Later dates that only a few rows have don't count, because they are
+  usually typing errors.
+- `newest-change`: the newest date on which a row was changed
+- `layer-edited`: the day the server says the data was last edited
+- `state-copy`: the day a state made its copy of the county's data
+- `tax-year`: the tax year that the rows are for
+- `release`: the date of the version that the publisher names
+- `no-date`: the layer gives no date
+- `not-checked`: we have no date, because the layer didn't answer or its server doesn't allow scripts
+
+We read these dates on the day in `checked`, so update the package from time to time. The hosted API and MCP server
+return the same object as `data_age` with each layer, each looked-up address and each owner list. An owner list can also
+include parcels from a neighboring county, and if that county's data is outdated, `neighbor_data_ages` says how old it is.
+A neighbor isn't in that field when we don't know how old its data is.
+
 ## Coverage today
 
-The atlas bundles **1282 counties across all 50 US states and DC** (1281 verified endpoints), covering the largest counties in each state, every county in Mississippi and all 100 of North Carolina's. Call `listStates()` to enumerate the full set.
+The atlas bundles **1300 counties across all 50 US states and DC** (1299 verified endpoints), covering the largest counties in each state, every county in Mississippi and all 100 of North Carolina's. Call `listStates()` to enumerate the full set.
 
-Every state has at least one county on record, and 1181 of the 1282 carry a verified endpoint. The other 101 have `hasPublicRest: false` and an empty `endpoints` array, with a `coverage` block that gives the reason code and one sentence to show as is, `notes` with the detail, and a `contact` for the county office (its `department`, `url` and, where the county publishes them, `email` and `phone`). The reasons vary. A county sells its owner data, runs no public query service, puts one behind a login or under terms that bar us from serving it, publishes a layer without owner names or with them blank, or runs a service that is down, stale or technically unusable. They ship rather than being omitted, so `findCounty()` still resolves them, and `coverageAnswer()` turns any of them into the answer the hosted MCP server and the REST API give. **Check `hasPublicRest`** rather than assuming every county has an endpoint; `totals.countiesWithEndpoint` gives the queryable count directly.
+Every state has at least one county on record, and 1199 of the 1300 carry a verified endpoint. The other 101 have `hasPublicRest: false` and an empty `endpoints` array, with a `coverage` block that gives the reason code and one sentence to show as is, `notes` with the detail, and a `contact` for the county office (its `department`, `url` and, where the county publishes them, `email` and `phone`). The reasons vary. A county sells its owner data, runs no public query service, puts one behind a login or under terms that bar us from serving it, publishes a layer without owner names or with them blank, or runs a service that is down, stale or technically unusable. They ship rather than being omitted, so `findCounty()` still resolves them, and `coverageAnswer()` turns any of them into the answer the hosted MCP server and the REST API give. **Check `hasPublicRest`** rather than assuming every county has an endpoint; `totals.countiesWithEndpoint` gives the queryable count directly.
 
 The city registries cover 30 cities with code-violation or building-permit datasets, 19 with zoning-case datasets. Call `listCities()` for the current set.
 

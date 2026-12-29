@@ -46,6 +46,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "sharedService": true,
           "scopeWhere": "TOWN IN ('BOLTON','BUELS GORE','BURLINGTON','CHARLOTTE','COLCHESTER','ESSEX','ESSEX JUNCTION','HINESBURG','HUNTINGTON','JERICHO','MILTON','RICHMOND','SAINT GEORGE','SHELBURNE','SOUTH BURLINGTON','UNDERHILL','WESTFORD','WILLISTON','WINOOSKI')"
         }
@@ -168,7 +169,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -290,7 +292,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -412,7 +415,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -534,7 +538,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -656,7 +661,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -778,7 +784,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -900,7 +907,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1022,7 +1030,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1144,7 +1153,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1266,7 +1276,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1388,7 +1399,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1510,7 +1522,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1632,7 +1645,8 @@
           "licenseUrl": "https://files.vcgi.vermont.gov/other/policies/vermont-open-geodata-policy.html",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {

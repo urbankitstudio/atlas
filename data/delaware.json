@@ -32,7 +32,8 @@
           "licenseUrl": "https://gis.nccde.org/",
           "status": "live",
           "lastVerified": "2026-06-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -89,7 +90,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-11-11",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -176,7 +178,8 @@
           "licenseUrl": "https://gis-kentcountyde.hub.arcgis.com/pages/open-data",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-12", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {

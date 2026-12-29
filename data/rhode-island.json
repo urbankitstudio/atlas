@@ -93,7 +93,8 @@
           "licenseUrl": "https://www.providenceri.gov/wp-content/uploads/2023/10/City-of-Providence-GIS-Data-Request.pdf",
           "status": "live",
           "lastVerified": "2026-11-22",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -159,7 +160,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=1307d87ba0954b5da41f406db1bee077",
           "status": "live",
           "lastVerified": "2026-12-14",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-20", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -209,7 +211,8 @@
           "licenseUrl": "https://www.southkingstownri.gov/290/Geographical-Information-Systems-GIS",
           "status": "live",
           "lastVerified": "2026-12-14",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-20", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {

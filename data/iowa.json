@@ -42,7 +42,8 @@
           "licenseUrl": "https://www.johnsoncountyiowa.gov/department-of-geographic-information-systems",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -87,7 +88,8 @@
           "licenseUrl": "https://www.pottcounty-ia.gov/gis/download_data/",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -214,7 +216,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=7c99f1a69ce14bdbaed102439cadc70e",
           "status": "live",
           "lastVerified": "2026-12-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-25", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -391,7 +394,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=e0c2830cf2a74fd39d3875434d756fb4",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-25", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {

@@ -44,7 +44,8 @@
           "licenseUrl": "https://maps.laramiecounty.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12-23", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -162,7 +163,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -269,7 +271,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -376,7 +379,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -483,7 +487,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -590,7 +595,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -697,7 +703,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -804,7 +811,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -911,7 +919,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1018,7 +1027,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1125,7 +1135,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1232,7 +1243,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1339,7 +1351,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1446,7 +1459,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1553,7 +1567,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1660,7 +1675,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1767,7 +1783,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1874,7 +1891,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1981,7 +1999,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2088,7 +2107,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2195,7 +2215,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2302,7 +2323,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -2409,7 +2431,8 @@
           "licenseUrl": "https://lands.wyo.gov/resources/land-and-lease-map-viewer",
           "status": "live",
           "lastVerified": "2026-12-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {

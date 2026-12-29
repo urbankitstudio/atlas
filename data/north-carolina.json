@@ -78,7 +78,8 @@
           "licenseUrl": "https://maps.wake.gov/",
           "status": "live",
           "lastVerified": "2026-05-11",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -139,7 +140,8 @@
           "licenseUrl": "https://gis.mecknc.gov/data-center",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-23", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -229,6 +231,7 @@
           "status": "live",
           "lastVerified": "2026-05-15",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-03-24", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Forsyth'"
         }
       ],
@@ -294,6 +297,7 @@
           "status": "live",
           "lastVerified": "2026-05-15",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-14", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Guilford'"
         }
       ],
@@ -378,7 +382,8 @@
           "licenseUrl": "https://www.durhamnc.gov/1455/Interactive-Maps",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-21", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -443,6 +448,7 @@
           "status": "live",
           "lastVerified": "2026-05-15",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-13", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Cumberland'"
         }
       ],
@@ -522,7 +528,8 @@
           "licenseUrl": "https://www.buncombecounty.org/governing/depts/gis/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -613,6 +620,7 @@
           "status": "live",
           "lastVerified": "2026-10-08",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-14", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Montgomery'"
         }
       ],
@@ -664,7 +672,8 @@
           "licenseUrl": "https://gis.gastoncountync.gov/publicgis/rest/services/PublicGIS/Parcels/MapServer",
           "status": "live",
           "lastVerified": "2026-10-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-21", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -756,6 +765,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-07", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'New Hanover'"
         }
       ],
@@ -847,6 +857,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-24", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Iredell'"
         }
       ],
@@ -938,6 +949,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Union'"
         }
       ],
@@ -1029,6 +1041,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Onslow'"
         }
       ],
@@ -1120,6 +1133,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Johnston'"
         }
       ],
@@ -1211,6 +1225,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Brunswick'"
         }
       ],
@@ -1259,6 +1274,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Alamance'"
         }
       ],
@@ -1267,7 +1283,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Alamance County, North Carolina (FIPS 37001). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Alamance County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Alamance' (79,495 rows read 2026-10-17; cntyfips = '001' selects the same rows). Informational only and not a legal record: verify with the Alamance County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.2%, siteadd 99.2%, scity 98.1%, parval above zero 98.9%, gisacres above zero 100.0%, parusedesc 99.2%; not listed because under 50%: szip 0.0%. Mailing address columns mapped: mailadd is filled on 90.4% of rows, and 23 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Alamance County, North Carolina (FIPS 37001). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Alamance County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Alamance' (79,495 rows read 2026-10-17; cntyfips = '001' selects the same rows). Informational only and not a legal record: verify with the Alamance County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.2%, siteadd 99.2%, scity 98.1%, parval above zero 98.9%, gisacres above zero 100.0%, parusedesc 99.2%; not listed because under 50%: szip 0.0%. Mailing address columns mapped: mailadd is filled on 90.4% of rows, and 23 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -1305,6 +1321,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-09-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Alexander'"
         }
       ],
@@ -1351,6 +1368,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Alleghany'"
         }
       ],
@@ -1359,7 +1377,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Alleghany County, North Carolina (FIPS 37005). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Alleghany County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Alleghany' (14,795 rows read 2026-10-17; cntyfips = '005' selects the same rows). Informational only and not a legal record: verify with the Alleghany County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.8%, siteadd 99.1%, parval above zero 98.6%, gisacres above zero 99.7%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 98.3% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Alleghany County, North Carolina (FIPS 37005). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Alleghany County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Alleghany' (14,795 rows read 2026-10-17; cntyfips = '005' selects the same rows). Informational only and not a legal record: verify with the Alleghany County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.8%, siteadd 99.1%, parval above zero 98.6%, gisacres above zero 99.7%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 98.3% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in August 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -1393,6 +1411,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-16", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Anson'"
         }
       ],
@@ -1449,6 +1468,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Ashe'"
         }
       ],
@@ -1457,7 +1477,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Ashe County, North Carolina (FIPS 37009). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Ashe County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Ashe' (38,836 rows read 2026-10-17; cntyfips = '009' selects the same rows). Informational only and not a legal record: verify with the Ashe County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.6%, siteadd 52.4%, parval above zero 98.9%, gisacres above zero 98.8%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 98.6% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Ashe County, North Carolina (FIPS 37009). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Ashe County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Ashe' (38,836 rows read 2026-10-17; cntyfips = '009' selects the same rows). Informational only and not a legal record: verify with the Ashe County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.6%, siteadd 52.4%, parval above zero 98.9%, gisacres above zero 98.8%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 98.6% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -1490,6 +1510,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Avery'"
         }
       ],
@@ -1498,7 +1519,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Avery County, North Carolina (FIPS 37011). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Avery County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Avery' (24,598 rows read 2026-10-17; cntyfips = '011' selects the same rows). Informational only and not a legal record: verify with the Avery County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 98.6%, ownname 98.6%, parval above zero 98.6%, gisacres above zero 98.6%; not listed because under 50%: siteadd 0.0%, scity 0.0%, szip 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 1.4% of rows (340), so those parcels cannot be found by owner name. Site addresses are not published for this county in the statewide layer (siteadd is blank on every row); search by owner or parcel number. Mailing columns not mapped; the owner mailing address capability record says why. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Avery County, North Carolina (FIPS 37011). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Avery County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Avery' (24,598 rows read 2026-10-17; cntyfips = '011' selects the same rows). Informational only and not a legal record: verify with the Avery County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 98.6%, ownname 98.6%, parval above zero 98.6%, gisacres above zero 98.6%; not listed because under 50%: siteadd 0.0%, scity 0.0%, szip 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 1.4% of rows (340), so those parcels cannot be found by owner name. Site addresses are not published for this county in the statewide layer (siteadd is blank on every row); search by owner or parcel number. Mailing columns not mapped; the owner mailing address capability record says why. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17",
       "capabilityOverrides": {
         "owner_mailing_address": {
@@ -1554,6 +1575,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Beaufort'"
         }
       ],
@@ -1562,7 +1584,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Beaufort County, North Carolina (FIPS 37013). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Beaufort County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Beaufort' (46,322 rows read 2026-10-17; cntyfips = '013' selects the same rows). Informational only and not a legal record: verify with the Beaufort County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.3%, ownname 100.0%, siteadd 99.3%, parval above zero 95.5%, gisacres above zero 99.9%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.3% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Beaufort County, North Carolina (FIPS 37013). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Beaufort County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Beaufort' (46,322 rows read 2026-10-17; cntyfips = '013' selects the same rows). Informational only and not a legal record: verify with the Beaufort County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.3%, ownname 100.0%, siteadd 99.3%, parval above zero 95.5%, gisacres above zero 99.9%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.3% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -1601,6 +1623,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Bertie'"
         }
       ],
@@ -1609,7 +1632,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Bertie County, North Carolina (FIPS 37015). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Bertie County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Bertie' (18,788 rows read 2026-10-17; cntyfips = '015' selects the same rows). Informational only and not a legal record: verify with the Bertie County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.7%, siteadd 99.7%, parval above zero 99.7%, gisacres above zero 100.0%, parusedesc 99.7%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.5% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Bertie County, North Carolina (FIPS 37015). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Bertie County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Bertie' (18,788 rows read 2026-10-17; cntyfips = '015' selects the same rows). Informational only and not a legal record: verify with the Bertie County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.7%, siteadd 99.7%, parval above zero 99.7%, gisacres above zero 100.0%, parusedesc 99.7%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.5% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -1646,6 +1669,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Bladen'"
         }
       ],
@@ -1705,6 +1729,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-20", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Burke'"
         }
       ],
@@ -1750,6 +1775,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Cabarrus'"
         }
       ],
@@ -1758,7 +1784,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Cabarrus County, North Carolina (FIPS 37025). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Cabarrus County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Cabarrus' (110,009 rows read 2026-10-17; cntyfips = '025' selects the same rows). Informational only and not a legal record: verify with the Cabarrus County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 94.2%, parval above zero 92.0%, gisacres above zero 99.6%; not listed because under 50%: siteadd 0.0%, scity 0.0%, szip 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 5.8% of rows (6,434), so those parcels cannot be found by owner name. Site addresses are not published for this county in the statewide layer (siteadd is blank on every row); search by owner or parcel number. Mailing address columns mapped: mailadd is filled on 94.0% of rows. We read 25 values on 2026-10-17; 22 were street-like (a house number or a PO Box), under the 90% the atlas requires. A second sample of 50 rows from a later objectid window came back 49 of 50, so the columns are mapped; mcity, mstate and mzip are mapped with them. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Cabarrus County, North Carolina (FIPS 37025). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Cabarrus County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Cabarrus' (110,009 rows read 2026-10-17; cntyfips = '025' selects the same rows). Informational only and not a legal record: verify with the Cabarrus County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 94.2%, parval above zero 92.0%, gisacres above zero 99.6%; not listed because under 50%: siteadd 0.0%, scity 0.0%, szip 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 5.8% of rows (6,434), so those parcels cannot be found by owner name. Site addresses are not published for this county in the statewide layer (siteadd is blank on every row); search by owner or parcel number. Mailing address columns mapped: mailadd is filled on 94.0% of rows. We read 25 values on 2026-10-17; 22 were street-like (a house number or a PO Box), under the 90% the atlas requires. A second sample of 50 rows from a later objectid window came back 49 of 50, so the columns are mapped; mcity, mstate and mzip are mapped with them. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17",
       "capabilityOverrides": {
         "situs_address": {
@@ -1806,6 +1832,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Caldwell'"
         }
       ],
@@ -1814,7 +1841,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Caldwell County, North Carolina (FIPS 37027). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Caldwell County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Caldwell' (52,777 rows read 2026-10-17; cntyfips = '027' selects the same rows). Informational only and not a legal record: verify with the Caldwell County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.6%, siteadd 99.8%, parval above zero 99.6%, gisacres above zero 99.8%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.3% of rows, and 23 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Caldwell County, North Carolina (FIPS 37027). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Caldwell County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Caldwell' (52,777 rows read 2026-10-17; cntyfips = '027' selects the same rows). Informational only and not a legal record: verify with the Caldwell County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.6%, siteadd 99.8%, parval above zero 99.6%, gisacres above zero 99.8%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.3% of rows, and 23 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -1853,6 +1880,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-29", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Camden'"
         }
       ],
@@ -1900,6 +1928,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Carteret'"
         }
       ],
@@ -1908,7 +1937,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Carteret County, North Carolina (FIPS 37031). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Carteret County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Carteret' (64,151 rows read 2026-10-17; cntyfips = '031' selects the same rows). Informational only and not a legal record: verify with the Carteret County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 98.9%, siteadd 88.8%, scity 88.7%, parval above zero 97.3%, gisacres above zero 100.0%; not listed because under 50%: szip 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 1.1% of rows (680), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 98.4% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Carteret County, North Carolina (FIPS 37031). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Carteret County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Carteret' (64,151 rows read 2026-10-17; cntyfips = '031' selects the same rows). Informational only and not a legal record: verify with the Carteret County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 98.9%, siteadd 88.8%, scity 88.7%, parval above zero 97.3%, gisacres above zero 100.0%; not listed because under 50%: szip 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 1.1% of rows (680), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 98.4% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -1947,6 +1976,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Caswell'"
         }
       ],
@@ -1955,7 +1985,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Caswell County, North Carolina (FIPS 37033). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Caswell County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Caswell' (17,222 rows read 2026-10-17; cntyfips = '033' selects the same rows). Informational only and not a legal record: verify with the Caswell County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.6%, ownname 99.6%, siteadd 100.0%, scity 98.4%, parval above zero 99.4%, gisacres above zero 83.5%; not listed because under 50%: szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 98.8% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Caswell County, North Carolina (FIPS 37033). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Caswell County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Caswell' (17,222 rows read 2026-10-17; cntyfips = '033' selects the same rows). Informational only and not a legal record: verify with the Caswell County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.6%, ownname 99.6%, siteadd 100.0%, scity 98.4%, parval above zero 99.4%, gisacres above zero 83.5%; not listed because under 50%: szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 98.8% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -1993,6 +2023,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-26", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Catawba'"
         }
       ],
@@ -2039,6 +2070,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Chatham'"
         }
       ],
@@ -2047,7 +2079,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Chatham County, North Carolina (FIPS 37037). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Chatham County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Chatham' (48,850 rows read 2026-10-17; cntyfips = '037' selects the same rows). Informational only and not a legal record: verify with the Chatham County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.7%, siteadd 98.6%, parval above zero 99.5%, gisacres above zero 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 98.6% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Chatham County, North Carolina (FIPS 37037). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Chatham County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Chatham' (48,850 rows read 2026-10-17; cntyfips = '037' selects the same rows). Informational only and not a legal record: verify with the Chatham County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.7%, siteadd 98.6%, parval above zero 99.5%, gisacres above zero 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 98.6% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -2086,6 +2118,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-05", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Cherokee'"
         }
       ],
@@ -2130,6 +2163,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-12", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Chowan'"
         }
       ],
@@ -2175,6 +2209,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Clay'"
         }
       ],
@@ -2183,7 +2218,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Clay County, North Carolina (FIPS 37043). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Clay County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Clay' (17,018 rows read 2026-10-17; cntyfips = '043' selects the same rows). Informational only and not a legal record: verify with the Clay County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 98.0%, siteadd 85.2%, parval above zero 98.0%; not listed because under 50%: scity 0.0%, szip 0.0%, gisacres above zero 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 2.0% of rows (343), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 97.3% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll. The state transformed this county's data on 2025-04-17 (transfdate), so its copy is 18 months old and can lag the county's current roll by at least that much; lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Clay County, North Carolina (FIPS 37043). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Clay County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Clay' (17,018 rows read 2026-10-17; cntyfips = '043' selects the same rows). Informational only and not a legal record: verify with the Clay County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 98.0%, siteadd 85.2%, parval above zero 98.0%; not listed because under 50%: scity 0.0%, szip 0.0%, gisacres above zero 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 2.0% of rows (343), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 97.3% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll. The state transformed this county's data on 2026-06-10 (transfdate, read 2026-12-26), so its copy can lag the county's current roll by six months or more; lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -2220,6 +2255,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-13", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Cleveland'"
         }
       ],
@@ -2264,6 +2300,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-01", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Columbus'"
         }
       ],
@@ -2321,6 +2358,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Craven'"
         }
       ],
@@ -2329,7 +2367,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Craven County, North Carolina (FIPS 37049). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Craven County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Craven' (59,840 rows read 2026-10-17; cntyfips = '049' selects the same rows). Informational only and not a legal record: verify with the Craven County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 100.0%, siteadd 91.8%, parval above zero 99.9%, gisacres above zero 99.9%, parusedesc 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 100.0% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Craven County, North Carolina (FIPS 37049). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Craven County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Craven' (59,840 rows read 2026-10-17; cntyfips = '049' selects the same rows). Informational only and not a legal record: verify with the Craven County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 100.0%, siteadd 91.8%, parval above zero 99.9%, gisacres above zero 99.9%, parusedesc 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 100.0% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -2370,6 +2408,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-16", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Currituck'"
         }
       ],
@@ -2378,7 +2417,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Currituck County, North Carolina (FIPS 37053). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Currituck County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Currituck' (27,885 rows read 2026-10-17; cntyfips = '053' selects the same rows). Informational only and not a legal record: verify with the Currituck County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.7%, siteadd 99.7%, scity 95.3%, szip 95.2%, parval above zero 99.6%, gisacres above zero 100.0%, parusedesc 99.7%. Mailing address columns mapped: mailadd is filled on 99.3% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Currituck County, North Carolina (FIPS 37053). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Currituck County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Currituck' (27,885 rows read 2026-10-17; cntyfips = '053' selects the same rows). Informational only and not a legal record: verify with the Currituck County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.7%, siteadd 99.7%, scity 95.3%, szip 95.2%, parval above zero 99.6%, gisacres above zero 100.0%, parusedesc 99.7%. Mailing address columns mapped: mailadd is filled on 99.3% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -2414,6 +2453,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-26", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Dare'"
         }
       ],
@@ -2471,6 +2511,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-01", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Davidson'"
         }
       ],
@@ -2517,6 +2558,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Davie'"
         }
       ],
@@ -2564,6 +2606,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Duplin'"
         }
       ],
@@ -2572,7 +2615,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Duplin County, North Carolina (FIPS 37061). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Duplin County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Duplin' (43,612 rows read 2026-10-17; cntyfips = '061' selects the same rows). Informational only and not a legal record: verify with the Duplin County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.4%, siteadd 99.2%, parval above zero 99.3%, gisacres above zero 99.9%, parusedesc 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 98.4% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Duplin County, North Carolina (FIPS 37061). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Duplin County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Duplin' (43,612 rows read 2026-10-17; cntyfips = '061' selects the same rows). Informational only and not a legal record: verify with the Duplin County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.4%, siteadd 99.2%, parval above zero 99.3%, gisacres above zero 99.9%, parusedesc 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 98.4% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -2610,6 +2653,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-13", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Edgecombe'"
         }
       ],
@@ -2655,6 +2699,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-09", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Franklin'"
         }
       ],
@@ -2663,7 +2708,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Franklin County, North Carolina (FIPS 37069). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Franklin County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Franklin' (47,981 rows read 2026-10-17; cntyfips = '069' selects the same rows). Informational only and not a legal record: verify with the Franklin County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.3%, parval above zero 98.9%, gisacres above zero 100.0%; not listed because under 50%: siteadd 0.0%, scity 0.0%, szip 0.0%, parusedesc 0.0%. Site addresses are not published for this county in the statewide layer (siteadd is blank on every row); search by owner or parcel number. Mailing address columns mapped: mailadd is filled on 98.9% of rows, and 23 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in January 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Franklin County, North Carolina (FIPS 37069). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Franklin County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Franklin' (47,981 rows read 2026-10-17; cntyfips = '069' selects the same rows). Informational only and not a legal record: verify with the Franklin County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.3%, parval above zero 98.9%, gisacres above zero 100.0%; not listed because under 50%: siteadd 0.0%, scity 0.0%, szip 0.0%, parusedesc 0.0%. Site addresses are not published for this county in the statewide layer (siteadd is blank on every row); search by owner or parcel number. Mailing address columns mapped: mailadd is filled on 98.9% of rows, and 23 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17",
       "capabilityOverrides": {
         "situs_address": {
@@ -2711,6 +2756,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Gates'"
         }
       ],
@@ -2719,7 +2765,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Gates County, North Carolina (FIPS 37073). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Gates County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Gates' (7,997 rows read 2026-10-17; cntyfips = '073' selects the same rows). Informational only and not a legal record: verify with the Gates County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.4%, ownname 99.1%, siteadd 96.8%, parval above zero 99.1%, gisacres above zero 86.4%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.0% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Gates County, North Carolina (FIPS 37073). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Gates County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Gates' (7,997 rows read 2026-10-17; cntyfips = '073' selects the same rows). Informational only and not a legal record: verify with the Gates County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.4%, ownname 99.1%, siteadd 96.8%, parval above zero 99.1%, gisacres above zero 86.4%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.0% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -2757,6 +2803,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-29", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Graham'"
         }
       ],
@@ -2803,6 +2850,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Granville'"
         }
       ],
@@ -2811,7 +2859,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Granville County, North Carolina (FIPS 37077). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Granville County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Granville' (34,602 rows read 2026-10-17; cntyfips = '077' selects the same rows). Informational only and not a legal record: verify with the Granville County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.8%, siteadd 99.7%, parval above zero 99.7%, gisacres above zero 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.3% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in April 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Granville County, North Carolina (FIPS 37077). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Granville County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Granville' (34,602 rows read 2026-10-17; cntyfips = '077' selects the same rows). Informational only and not a legal record: verify with the Granville County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.8%, siteadd 99.7%, parval above zero 99.7%, gisacres above zero 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.3% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -2850,6 +2898,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Greene'"
         }
       ],
@@ -2858,7 +2907,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Greene County, North Carolina (FIPS 37079). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Greene County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Greene' (12,720 rows read 2026-10-17; cntyfips = '079' selects the same rows). Informational only and not a legal record: verify with the Greene County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.9%, ownname 99.2%, siteadd 98.9%, parval above zero 98.8%, gisacres above zero 100.0%, parusedesc 99.2%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 98.8% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Greene County, North Carolina (FIPS 37079). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Greene County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Greene' (12,720 rows read 2026-10-17; cntyfips = '079' selects the same rows). Informational only and not a legal record: verify with the Greene County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.9%, ownname 99.2%, siteadd 98.9%, parval above zero 98.8%, gisacres above zero 100.0%, parusedesc 99.2%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 98.8% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -2897,6 +2946,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Halifax'"
         }
       ],
@@ -2945,6 +2995,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-04", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Harnett'"
         }
       ],
@@ -2992,6 +3043,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-26", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Haywood'"
         }
       ],
@@ -3000,7 +3052,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Haywood County, North Carolina (FIPS 37087). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Haywood County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Haywood' (53,178 rows read 2026-10-17; cntyfips = '087' selects the same rows). Informational only and not a legal record: verify with the Haywood County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.9%, siteadd 99.9%, parval above zero 99.4%, gisacres above zero 99.9%, parusedesc 77.3%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.9% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Haywood County, North Carolina (FIPS 37087). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Haywood County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Haywood' (53,178 rows read 2026-10-17; cntyfips = '087' selects the same rows). Informational only and not a legal record: verify with the Haywood County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.9%, siteadd 99.9%, parval above zero 99.4%, gisacres above zero 99.9%, parusedesc 77.3%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.9% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -3041,6 +3093,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-26", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Henderson'"
         }
       ],
@@ -3090,6 +3143,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Hertford'"
         }
       ],
@@ -3098,7 +3152,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Hertford County, North Carolina (FIPS 37091). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Hertford County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Hertford' (16,102 rows read 2026-10-17; cntyfips = '091' selects the same rows). Informational only and not a legal record: verify with the Hertford County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.3%, ownname 99.3%, siteadd 99.3%, scity 99.3%, szip 99.3%, parval above zero 93.5%, gisacres above zero 99.2%, parusedesc 97.2%. Mailing address columns mapped: mailadd is filled on 99.3% of rows, and 23 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Hertford County, North Carolina (FIPS 37091). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Hertford County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Hertford' (16,102 rows read 2026-10-17; cntyfips = '091' selects the same rows). Informational only and not a legal record: verify with the Hertford County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.3%, ownname 99.3%, siteadd 99.3%, scity 99.3%, szip 99.3%, parval above zero 93.5%, gisacres above zero 99.2%, parusedesc 97.2%. Mailing address columns mapped: mailadd is filled on 99.3% of rows, and 23 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -3136,6 +3190,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-03-25", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Hyde'"
         }
       ],
@@ -3183,6 +3238,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-13", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Jackson'"
         }
       ],
@@ -3230,6 +3286,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-18", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Jones'"
         }
       ],
@@ -3238,7 +3295,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Jones County, North Carolina (FIPS 37103). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Jones County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Jones' (9,451 rows read 2026-10-17; cntyfips = '103' selects the same rows). Informational only and not a legal record: verify with the Jones County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 98.9%, ownname 98.4%, siteadd 97.1%, szip 100.0%, parval above zero 98.3%, gisacres above zero 89.4%; not listed because under 50%: scity 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 1.6% of rows (148), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 98.3% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in March 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Jones County, North Carolina (FIPS 37103). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Jones County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Jones' (9,451 rows read 2026-10-17; cntyfips = '103' selects the same rows). Informational only and not a legal record: verify with the Jones County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 98.9%, ownname 98.4%, siteadd 97.1%, szip 100.0%, parval above zero 98.3%, gisacres above zero 89.4%; not listed because under 50%: scity 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 1.6% of rows (148), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 98.3% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -3276,6 +3333,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Lee'"
         }
       ],
@@ -3284,7 +3342,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Lee County, North Carolina (FIPS 37105). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Lee County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Lee' (35,303 rows read 2026-10-17; cntyfips = '105' selects the same rows). Informational only and not a legal record: verify with the Lee County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 98.1%, ownname 98.1%, siteadd 98.1%, parval above zero 98.0%, gisacres above zero 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 1.9% of rows (682), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 98.1% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Lee County, North Carolina (FIPS 37105). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Lee County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Lee' (35,303 rows read 2026-10-17; cntyfips = '105' selects the same rows). Informational only and not a legal record: verify with the Lee County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 98.1%, ownname 98.1%, siteadd 98.1%, parval above zero 98.0%, gisacres above zero 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 1.9% of rows (682), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 98.1% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -3323,6 +3381,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-18", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Lenoir'"
         }
       ],
@@ -3331,7 +3390,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Lenoir County, North Carolina (FIPS 37107). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Lenoir County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Lenoir' (36,463 rows read 2026-10-17; cntyfips = '107' selects the same rows). Informational only and not a legal record: verify with the Lenoir County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.1%, ownname 99.0%, siteadd 99.0%, parval above zero 98.9%, gisacres above zero 99.8%, parusedesc 59.5%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 98.0% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Lenoir County, North Carolina (FIPS 37107). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Lenoir County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Lenoir' (36,463 rows read 2026-10-17; cntyfips = '107' selects the same rows). Informational only and not a legal record: verify with the Lenoir County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.1%, ownname 99.0%, siteadd 99.0%, parval above zero 98.9%, gisacres above zero 99.8%, parusedesc 59.5%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 98.0% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -3370,6 +3429,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Lincoln'"
         }
       ],
@@ -3378,7 +3438,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Lincoln County, North Carolina (FIPS 37109). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Lincoln County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Lincoln' (56,862 rows read 2026-10-17; cntyfips = '109' selects the same rows). Informational only and not a legal record: verify with the Lincoln County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.5%, siteadd 99.6%, parval above zero 99.5%, gisacres above zero 94.8%, parusedesc 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.5% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Lincoln County, North Carolina (FIPS 37109). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Lincoln County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Lincoln' (56,862 rows read 2026-10-17; cntyfips = '109' selects the same rows). Informational only and not a legal record: verify with the Lincoln County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.5%, siteadd 99.6%, parval above zero 99.5%, gisacres above zero 94.8%, parusedesc 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.5% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -3416,6 +3476,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Macon'"
         }
       ],
@@ -3463,6 +3524,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Madison'"
         }
       ],
@@ -3509,6 +3571,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-14", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Martin'"
         }
       ],
@@ -3517,7 +3580,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Martin County, North Carolina (FIPS 37117). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Martin County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Martin' (17,415 rows read 2026-10-17; cntyfips = '117' selects the same rows). Informational only and not a legal record: verify with the Martin County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.4%, ownname 99.3%, siteadd 98.6%, parval above zero 99.3%, gisacres above zero 99.4%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.2% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. The county's own TaxParcels service was last updated in 2022. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Martin County, North Carolina (FIPS 37117). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Martin County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Martin' (17,415 rows read 2026-10-17; cntyfips = '117' selects the same rows). Informational only and not a legal record: verify with the Martin County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.4%, ownname 99.3%, siteadd 98.6%, parval above zero 99.3%, gisacres above zero 99.4%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.2% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. The county's own TaxParcels service was last updated in 2022. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -3555,6 +3618,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-22", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'McDowell'"
         }
       ],
@@ -3602,6 +3666,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-21", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Mitchell'"
         }
       ],
@@ -3649,6 +3714,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-14", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Moore'"
         }
       ],
@@ -3657,7 +3723,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Moore County, North Carolina (FIPS 37125). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Moore County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Moore' (76,657 rows read 2026-10-17; cntyfips = '125' selects the same rows). Informational only and not a legal record: verify with the Moore County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.9%, siteadd 99.9%, parval above zero 99.9%, gisacres above zero 97.7%, parusedesc 99.9%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.9% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Moore County, North Carolina (FIPS 37125). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Moore County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Moore' (76,657 rows read 2026-10-17; cntyfips = '125' selects the same rows). Informational only and not a legal record: verify with the Moore County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 99.9%, siteadd 99.9%, parval above zero 99.9%, gisacres above zero 97.7%, parusedesc 99.9%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.9% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -3696,6 +3762,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Nash'"
         }
       ],
@@ -3743,6 +3810,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-30", "basis": "newest-sale", "checked": "2026-12-26" },
           "maxRecordCount": 1000
         }
       ],
@@ -3788,6 +3856,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-02-24", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Orange'"
         }
       ],
@@ -3844,6 +3913,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Pamlico'"
         }
       ],
@@ -3852,7 +3922,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Pamlico County, North Carolina (FIPS 37137). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Pamlico County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Pamlico' (17,110 rows read 2026-10-17; cntyfips = '137' selects the same rows). Informational only and not a legal record: verify with the Pamlico County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.9%, ownname 99.7%, siteadd 99.7%, parval above zero 99.4%, gisacres above zero 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.4% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Pamlico County, North Carolina (FIPS 37137). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Pamlico County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Pamlico' (17,110 rows read 2026-10-17; cntyfips = '137' selects the same rows). Informational only and not a legal record: verify with the Pamlico County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.9%, ownname 99.7%, siteadd 99.7%, parval above zero 99.4%, gisacres above zero 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 0.0%. Mailing address columns mapped: mailadd is filled on 99.4% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -3893,6 +3963,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Pasquotank'"
         }
       ],
@@ -3936,6 +4007,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Pender'"
         }
       ],
@@ -3944,7 +4016,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Pender County, North Carolina (FIPS 37141). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Pender County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Pender' (55,025 rows read 2026-10-17; cntyfips = '141' selects the same rows). Informational only and not a legal record: verify with the Pender County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.5%, ownname 99.5%, siteadd 78.4%, parval above zero 99.2%, gisacres above zero 99.8%, parusedesc 99.5%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing columns not mapped; the owner mailing address capability record says why. No field in the layer dates the county's roll; the state transformed this county's data in April 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Pender County, North Carolina (FIPS 37141). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Pender County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Pender' (55,025 rows read 2026-10-17; cntyfips = '141' selects the same rows). Informational only and not a legal record: verify with the Pender County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.5%, ownname 99.5%, siteadd 78.4%, parval above zero 99.2%, gisacres above zero 99.8%, parusedesc 99.5%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing columns not mapped; the owner mailing address capability record says why. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17",
       "capabilityOverrides": {
         "owner_mailing_address": {
@@ -3987,6 +4059,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-18", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Perquimans'"
         }
       ],
@@ -3995,7 +4068,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Perquimans County, North Carolina (FIPS 37143). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Perquimans County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Perquimans' (15,019 rows read 2026-10-17; cntyfips = '143' selects the same rows). Informational only and not a legal record: verify with the Perquimans County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.6%, ownname 98.7%, parval above zero 98.5%, gisacres above zero 100.0%; not listed because under 50%: siteadd 0.0%, scity 0.0%, szip 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 1.3% of rows (189), so those parcels cannot be found by owner name. Site addresses are not published for this county in the statewide layer (siteadd is blank on every row); search by owner or parcel number. Mailing columns not mapped; the owner mailing address capability record says why. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Perquimans County, North Carolina (FIPS 37143). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Perquimans County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Perquimans' (15,019 rows read 2026-10-17; cntyfips = '143' selects the same rows). Informational only and not a legal record: verify with the Perquimans County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.6%, ownname 98.7%, parval above zero 98.5%, gisacres above zero 100.0%; not listed because under 50%: siteadd 0.0%, scity 0.0%, szip 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 1.3% of rows (189), so those parcels cannot be found by owner name. Site addresses are not published for this county in the statewide layer (siteadd is blank on every row); search by owner or parcel number. Mailing columns not mapped; the owner mailing address capability record says why. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17",
       "capabilityOverrides": {
         "owner_mailing_address": {
@@ -4052,6 +4125,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-26", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Person'"
         }
       ],
@@ -4095,6 +4169,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Pitt'"
         }
       ],
@@ -4103,7 +4178,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Pitt County, North Carolina (FIPS 37147). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Pitt County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Pitt' (80,993 rows read 2026-10-17; cntyfips = '147' selects the same rows). Informational only and not a legal record: verify with the Pitt County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 100.0%, siteadd 100.0%, parval above zero 99.8%, gisacres above zero 98.3%, parusedesc 99.9%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing columns not mapped; the owner mailing address capability record says why. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Pitt County, North Carolina (FIPS 37147). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Pitt County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Pitt' (80,993 rows read 2026-10-17; cntyfips = '147' selects the same rows). Informational only and not a legal record: verify with the Pitt County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 100.0%, siteadd 100.0%, parval above zero 99.8%, gisacres above zero 98.3%, parusedesc 99.9%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing columns not mapped; the owner mailing address capability record says why. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17",
       "capabilityOverrides": {
         "owner_mailing_address": {
@@ -4151,6 +4226,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-06", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Polk'"
         }
       ],
@@ -4199,6 +4275,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Randolph'"
         }
       ],
@@ -4207,7 +4284,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Randolph County, North Carolina (FIPS 37151). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Randolph County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Randolph' (80,940 rows read 2026-10-17; cntyfips = '151' selects the same rows). Informational only and not a legal record: verify with the Randolph County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 100.0%, siteadd 74.3%, scity 74.3%, parval above zero 98.2%, gisacres above zero 100.0%, parusedesc 100.0%; not listed because under 50%: szip 0.0%. Mailing address columns mapped: mailadd is filled on 100.0% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in March 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Randolph County, North Carolina (FIPS 37151). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Randolph County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Randolph' (80,940 rows read 2026-10-17; cntyfips = '151' selects the same rows). Informational only and not a legal record: verify with the Randolph County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 100.0%, siteadd 74.3%, scity 74.3%, parval above zero 98.2%, gisacres above zero 100.0%, parusedesc 100.0%; not listed because under 50%: szip 0.0%. Mailing address columns mapped: mailadd is filled on 100.0% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in July 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -4244,6 +4321,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-02-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Richmond'"
         }
       ],
@@ -4299,6 +4377,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Robeson'"
         }
       ],
@@ -4307,7 +4386,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Robeson County, North Carolina (FIPS 37155). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Robeson County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Robeson' (80,391 rows read 2026-10-17; cntyfips = '155' selects the same rows). Informational only and not a legal record: verify with the Robeson County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.9%, ownname 97.5%, siteadd 97.5%, parval above zero 97.5%; not listed because under 50%: scity 0.0%, szip 0.0%, gisacres above zero 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 2.5% of rows (2,033), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 97.4% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Robeson County, North Carolina (FIPS 37155). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Robeson County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Robeson' (80,391 rows read 2026-10-17; cntyfips = '155' selects the same rows). Informational only and not a legal record: verify with the Robeson County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.9%, ownname 97.5%, siteadd 97.5%, parval above zero 97.5%; not listed because under 50%: scity 0.0%, szip 0.0%, gisacres above zero 0.0%, parusedesc 0.0%. ownname is blank (an empty or all-space string) on 2.5% of rows (2,033), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 97.4% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in July 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -4346,6 +4425,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-14", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Rockingham'"
         }
       ],
@@ -4354,7 +4434,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Rockingham County, North Carolina (FIPS 37157). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Rockingham County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Rockingham' (56,362 rows read 2026-10-17; cntyfips = '157' selects the same rows). Informational only and not a legal record: verify with the Rockingham County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.9%, ownname 99.5%, siteadd 100.0%, parval above zero 98.1%, gisacres above zero 67.2%, parusedesc 99.5%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.5% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in April 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Rockingham County, North Carolina (FIPS 37157). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Rockingham County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Rockingham' (56,362 rows read 2026-10-17; cntyfips = '157' selects the same rows). Informational only and not a legal record: verify with the Rockingham County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 99.9%, ownname 99.5%, siteadd 100.0%, parval above zero 98.1%, gisacres above zero 67.2%, parusedesc 99.5%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.5% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in July 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -4392,6 +4472,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Rowan'"
         }
       ],
@@ -4441,6 +4522,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-14", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Rutherford'"
         }
       ],
@@ -4449,7 +4531,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Rutherford County, North Carolina (FIPS 37161). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Rutherford County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Rutherford' (57,599 rows read 2026-10-17; cntyfips = '161' selects the same rows). Informational only and not a legal record: verify with the Rutherford County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 100.0%, siteadd 100.0%, scity 99.4%, szip 100.0%, parval above zero 95.4%, gisacres above zero 99.6%, parusedesc 100.0%. Mailing address columns mapped: mailadd is filled on 100.0% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in April 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Rutherford County, North Carolina (FIPS 37161). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Rutherford County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Rutherford' (57,599 rows read 2026-10-17; cntyfips = '161' selects the same rows). Informational only and not a legal record: verify with the Rutherford County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 100.0%, siteadd 100.0%, scity 99.4%, szip 100.0%, parval above zero 95.4%, gisacres above zero 99.6%, parusedesc 100.0%. Mailing address columns mapped: mailadd is filled on 100.0% of rows, and 25 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in July 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -4488,6 +4570,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Sampson'"
         }
       ],
@@ -4534,6 +4617,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-21", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Scotland'"
         }
       ],
@@ -4581,6 +4665,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Stanly'"
         }
       ],
@@ -4629,6 +4714,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Stokes'"
         }
       ],
@@ -4676,6 +4762,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-14", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Surry'"
         }
       ],
@@ -4684,7 +4771,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Surry County, North Carolina (FIPS 37171). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Surry County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Surry' (44,417 rows read 2026-10-17; cntyfips = '171' selects the same rows). Informational only and not a legal record: verify with the Surry County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 100.0%, siteadd 100.0%, parval above zero 99.8%, gisacres above zero 98.1%, parusedesc 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.6% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Surry County, North Carolina (FIPS 37171). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Surry County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Surry' (44,417 rows read 2026-10-17; cntyfips = '171' selects the same rows). Informational only and not a legal record: verify with the Surry County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 100.0%, ownname 100.0%, siteadd 100.0%, parval above zero 99.8%, gisacres above zero 98.1%, parusedesc 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%. Mailing address columns mapped: mailadd is filled on 99.6% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in July 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -4722,6 +4809,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-02-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Transylvania'"
         }
       ],
@@ -4768,6 +4856,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Tyrrell'"
         }
       ],
@@ -4811,6 +4900,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Vance'"
         }
       ],
@@ -4867,6 +4957,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Warren'"
         }
       ],
@@ -4909,6 +5000,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Washington'"
         }
       ],
@@ -4917,7 +5009,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Washington County, North Carolina (FIPS 37187). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Washington County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Washington' (12,608 rows read 2026-10-17; cntyfips = '187' selects the same rows). Informational only and not a legal record: verify with the Washington County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 81.7%, ownname 81.7%, siteadd 81.7%, parval above zero 81.7%, gisacres above zero 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 42.5%. ownname is blank (an empty or all-space string) on 18.3% of rows (2,306), so those parcels cannot be found by owner name. Mailing columns not mapped; the owner mailing address capability record says why. No field in the layer dates the county's roll; the state transformed this county's data in May 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Washington County, North Carolina (FIPS 37187). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Washington County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Washington' (12,608 rows read 2026-10-17; cntyfips = '187' selects the same rows). Informational only and not a legal record: verify with the Washington County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 81.7%, ownname 81.7%, siteadd 81.7%, parval above zero 81.7%, gisacres above zero 100.0%; not listed because under 50%: scity 0.0%, szip 0.0%, parusedesc 42.5%. ownname is blank (an empty or all-space string) on 18.3% of rows (2,306), so those parcels cannot be found by owner name. Mailing columns not mapped; the owner mailing address capability record says why. No field in the layer dates the county's roll; the state transformed this county's data in November 2026 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17",
       "capabilityOverrides": {
         "owner_mailing_address": {
@@ -4966,6 +5058,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-12", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Watauga'"
         }
       ],
@@ -4974,7 +5067,7 @@
         "url": "https://www.nconemap.gov/",
         "email": null
       },
-      "notes": "Watauga County, North Carolina (FIPS 37189). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Watauga County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Watauga' (47,388 rows read 2026-10-17; cntyfips = '189' selects the same rows). Informational only and not a legal record: verify with the Watauga County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 98.9%, ownname 98.9%, siteadd 62.4%, parval above zero 98.3%, gisacres above zero 93.0%, parusedesc 98.9%; not listed because under 50%: scity 0.0%, szip 0.0%. ownname is blank (an empty or all-space string) on 1.1% of rows (518), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 98.7% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in April 2026 (transfdate), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
+      "notes": "Watauga County, North Carolina (FIPS 37189). Served by NC OneMap's statewide parcel layer (NC1Map_Parcels MapServer layer 1, \"Parcels (polys)\", on services.nconemap.gov), which the NC Center for Geographic Information and Analysis (NC CGIA) compiles through the NC Integrated Cadastral Data Exchange by transforming each county's assessor data; credit the Watauga County tax assessor's office and NC OneMap (NC CGIA). The layer carries all 100 counties (5,938,900 rows), so every attribute search here is scoped with cntyname = 'Watauga' (47,388 rows read 2026-10-17; cntyfips = '189' selects the same rows). Informational only and not a legal record: verify with the Watauga County tax office, whose roll is the authoritative source. The layer pages with resultOffset and resultRecordCount and returns up to 5,000 rows per request; the county-scoped parcel-number lookups we ran on 2026-10-17 answered in 2.0 to 2.8 s. Share of the county's rows filled, read 2026-10-17: parno 98.9%, ownname 98.9%, siteadd 62.4%, parval above zero 98.3%, gisacres above zero 93.0%, parusedesc 98.9%; not listed because under 50%: scity 0.0%, szip 0.0%. ownname is blank (an empty or all-space string) on 1.1% of rows (518), so those parcels cannot be found by owner name. Mailing address columns mapped: mailadd is filled on 98.7% of rows, and 24 of 25 values we sampled on 2026-10-17 were street-like (a house number or a PO Box); mcity, mstate and mzip are mapped with it. No field in the layer dates the county's roll; the state transformed this county's data in December 2025 (transfdate, read 2026-12-26), so lastVerified is our probe date, not a data date. CORS: the server echoes the request Origin, so browser tools call it directly. License: NC OneMap's terms (https://www.nconemap.gov/pages/terms) state a free and unrestricted use policy, need no written release and carry no warranty; cite NC OneMap and NC CGIA.",
       "addedAt": "2026-10-17"
     },
     {
@@ -5013,6 +5106,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Wayne'"
         }
       ],
@@ -5059,6 +5153,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Wilkes'"
         }
       ],
@@ -5106,6 +5201,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Wilson'"
         }
       ],
@@ -5153,6 +5249,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Yadkin'"
         }
       ],
@@ -5198,6 +5295,7 @@
           "status": "live",
           "lastVerified": "2026-10-17",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "cntyname = 'Yancey'"
         }
       ],
@@ -5294,7 +5392,8 @@
           "licenseUrl": "https://hokecounty.net/239/GIS",
           "status": "live",
           "lastVerified": "2026-10-17",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -5400,7 +5499,8 @@
           "licenseUrl": "https://www.swaincountync.gov/mapping-and-gis/",
           "status": "live",
           "lastVerified": "2026-10-17",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {

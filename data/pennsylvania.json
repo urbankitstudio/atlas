@@ -38,7 +38,8 @@
           "licenseUrl": "https://openac-alcogis.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-05-11",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -112,7 +113,8 @@
           "licenseUrl": "https://data-phl.opendata.arcgis.com/datasets/PWD-Parcels",
           "status": "live",
           "lastVerified": "2026-05-11",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-25", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -186,7 +188,8 @@
           "licenseUrl": "https://data-montcopa.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-08-25",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-16", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -250,7 +253,8 @@
           "licenseUrl": "https://data-buckscounty.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-08-25",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-14", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -339,7 +343,8 @@
           "licenseUrl": "https://www.pasda.psu.edu/",
           "status": "live",
           "lastVerified": "2026-10-08",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-10", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -388,7 +393,8 @@
           "licenseUrl": "https://www.pasda.psu.edu/",
           "status": "live",
           "lastVerified": "2026-10-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -433,7 +439,8 @@
           "licenseUrl": "https://www.westmorelandcountypa.gov/141/GIS",
           "status": "live",
           "lastVerified": "2026-10-12",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -480,7 +487,8 @@
           "licenseUrl": "https://www.pasda.psu.edu/",
           "status": "live",
           "lastVerified": "2026-10-14",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -527,7 +535,8 @@
           "licenseUrl": "https://www.pasda.psu.edu/",
           "status": "live",
           "lastVerified": "2026-10-14",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2023-07", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -619,7 +628,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=3cdb63ff30fd469b96c80fd4b056228d",
           "status": "live",
           "lastVerified": "2026-11-02",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -732,7 +742,8 @@
           "licenseUrl": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=1943",
           "status": "live",
           "lastVerified": "2026-11-21",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2021-05-05", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -877,7 +888,8 @@
           "licenseUrl": "https://arcweb1.ycpc.org/server/rest/services/OPEN_DATA/Parcels/MapServer",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -989,6 +1001,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-15", "basis": "newest-sale", "checked": "2026-12-26" },
           "confidentialFlag": {
             "field": "REM_INET_SUPPRESS",
             "values": [
@@ -1049,7 +1062,8 @@
           "licenseUrl": "https://www.co.fulton.pa.us/map.php",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-11", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1111,7 +1125,8 @@
           "licenseUrl": "https://northumberlandcountypa.gov/gis-disclaimer/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {

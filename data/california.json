@@ -38,7 +38,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-06-04",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-23", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -83,7 +84,8 @@
           "licenseUrl": "https://data-sacramentocounty.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-21", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -121,7 +123,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2023-12-23", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -159,7 +162,8 @@
           "licenseUrl": "https://data-ocpw.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -199,7 +203,8 @@
           "licenseUrl": "https://data-sbcounty.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-13", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -265,7 +270,8 @@
           "licenseUrl": "http://web.sangis.org/Legal_Notice.htm",
           "status": "live",
           "lastVerified": "2026-09-03",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -317,6 +323,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-24", "basis": "layer-edited", "checked": "2026-12-26" },
           "maxRecordCount": 2000
         }
       ],
@@ -364,7 +371,8 @@
           "licenseUrl": "https://data.acgov.org/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-10-13", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -408,7 +416,8 @@
           "licenseUrl": "https://www.contracosta.ca.gov/1818/GIS",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -454,7 +463,8 @@
           "licenseUrl": "https://venturacountydatadownloads-vcitsgis.hub.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-05-15",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -499,7 +509,8 @@
           "licenseUrl": "https://gis.rivco.org/pages/data-distribution",
           "status": "live",
           "lastVerified": "2026-09-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "not-checked", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -616,7 +627,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=8eb4a5d77ca64debbe9e391cd04cadf4",
           "status": "live",
           "lastVerified": "2026-10-03",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-26", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -715,7 +727,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=210b9da409d641c9b441fb62775922b4",
           "status": "live",
           "lastVerified": "2026-10-06",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-06-08", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -761,7 +774,8 @@
           "licenseUrl": "https://humboldtgov.org/1461/Web-GIS",
           "status": "live",
           "lastVerified": "2026-10-08",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-03", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -805,7 +819,8 @@
           "licenseUrl": "https://www.fresnocountyca.gov/Departments/Public-Works-and-Planning/maps-and-gis-information",
           "status": "live",
           "lastVerified": "2026-10-08",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025-12", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -908,7 +923,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=f81b5f0adb8c4d6a95282bec1ce10378",
           "status": "live",
           "lastVerified": "2026-10-20",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-25", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -991,7 +1007,8 @@
           "licenseUrl": "https://www.smcgov.org/planning/gis-terms-use",
           "status": "live",
           "lastVerified": "2026-11-01",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1062,7 +1079,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=8f06e50a475c417bb4b39a47c4811cae",
           "status": "live",
           "lastVerified": "2026-11-01",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1161,7 +1179,8 @@
           "licenseUrl": "https://opendatacommons.org/licenses/pddl/1-0/",
           "status": "live",
           "lastVerified": "2026-11-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-10", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1259,7 +1278,8 @@
           "licenseUrl": "https://gis-placercounty.opendata.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-11-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-23", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1347,7 +1367,8 @@
           "licenseUrl": "http://opendatacommons.org/licenses/odbl/1.0/",
           "status": "live",
           "lastVerified": "2026-11-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1451,7 +1472,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=867d6a5e7a2c44c7a4f6e996b2d89561",
           "status": "live",
           "lastVerified": "2026-11-22",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-06", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1527,6 +1549,7 @@
           "status": "live",
           "lastVerified": "2026-11-28",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-17", "basis": "newest-sale", "checked": "2026-12-26" },
           "scopeWhere": "Data_Status = 'A'"
         }
       ],
@@ -1603,7 +1626,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=7a13c04b751c49df9d5fc86475ed3e55",
           "status": "live",
           "lastVerified": "2026-11-28",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-22", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1678,7 +1702,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=bc2db3b0ba8b441b84e38f54e6d441b2",
           "status": "live",
           "lastVerified": "2026-11-28",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-18", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1750,7 +1775,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=b32c89cae86148b6b48ab4720a9cccbc",
           "status": "live",
           "lastVerified": "2026-12-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-12-24", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1829,7 +1855,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=9a9d6df6fc6d4c929a3bced1dc234831",
           "status": "live",
           "lastVerified": "2026-12-13",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-04-21", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {

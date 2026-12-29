@@ -84,6 +84,7 @@
           "status": "live",
           "lastVerified": "2026-10-03",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '119'"
         }
       ],
@@ -174,6 +175,7 @@
           "status": "live",
           "lastVerified": "2026-10-03",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-15", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '007'"
         }
       ],
@@ -264,6 +266,7 @@
           "status": "live",
           "lastVerified": "2026-10-03",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '143'"
         }
       ],
@@ -354,6 +357,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '021'"
         }
       ],
@@ -444,6 +448,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '125'"
         }
       ],
@@ -534,6 +539,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '051'"
         }
       ],
@@ -624,6 +630,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '045'"
         }
       ],
@@ -714,6 +721,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-16", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '131'"
         }
       ],
@@ -804,6 +812,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '031'"
         }
       ],
@@ -894,6 +903,7 @@
           "status": "live",
           "lastVerified": "2026-11-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '121'"
         }
       ],
@@ -985,6 +995,7 @@
           "status": "live",
           "lastVerified": "2026-11-21",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '015'"
         }
       ],
@@ -1076,6 +1087,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '001'"
         }
       ],
@@ -1167,6 +1179,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-08", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '003'"
         }
       ],
@@ -1258,6 +1271,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-06", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '005'"
         }
       ],
@@ -1349,6 +1363,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-26", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '009'"
         }
       ],
@@ -1440,6 +1455,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '011'"
         }
       ],
@@ -1531,6 +1547,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '013'"
         }
       ],
@@ -1622,6 +1639,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '017'"
         }
       ],
@@ -1713,6 +1731,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '019'"
         }
       ],
@@ -1804,6 +1823,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '023'"
         }
       ],
@@ -1895,6 +1915,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '025'"
         }
       ],
@@ -1986,6 +2007,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '027'"
         }
       ],
@@ -2077,6 +2099,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '029'"
         }
       ],
@@ -2168,6 +2191,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-14", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '033'"
         }
       ],
@@ -2259,6 +2283,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '035'"
         }
       ],
@@ -2350,6 +2375,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '037'"
         }
       ],
@@ -2441,6 +2467,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '039'"
         }
       ],
@@ -2532,6 +2559,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '041'"
         }
       ],
@@ -2623,6 +2651,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-11", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '043'"
         }
       ],
@@ -2714,6 +2743,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-24", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '047'"
         }
       ],
@@ -2805,6 +2835,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '049'"
         }
       ],
@@ -2896,6 +2927,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '053'"
         }
       ],
@@ -2987,6 +3019,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '055'"
         }
       ],
@@ -3078,6 +3111,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-27", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '057'"
         }
       ],
@@ -3169,6 +3203,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '059'"
         }
       ],
@@ -3260,6 +3295,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '061'"
         }
       ],
@@ -3351,6 +3387,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '063'"
         }
       ],
@@ -3442,6 +3479,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '065'"
         }
       ],
@@ -3533,6 +3571,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-30", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '067'"
         }
       ],
@@ -3624,6 +3663,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '069'"
         }
       ],
@@ -3715,6 +3755,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '071'"
         }
       ],
@@ -3806,6 +3847,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '073'"
         }
       ],
@@ -3897,6 +3939,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '075'"
         }
       ],
@@ -3988,6 +4031,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '077'"
         }
       ],
@@ -4079,6 +4123,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '079'"
         }
       ],
@@ -4170,6 +4215,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '081'"
         }
       ],
@@ -4261,6 +4307,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '083'"
         }
       ],
@@ -4352,6 +4399,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '085'"
         }
       ],
@@ -4443,6 +4491,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '087'"
         }
       ],
@@ -4534,6 +4583,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '089'"
         }
       ],
@@ -4625,6 +4675,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '091'"
         }
       ],
@@ -4716,6 +4767,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '093'"
         }
       ],
@@ -4807,6 +4859,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '095'"
         }
       ],
@@ -4898,6 +4951,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-21", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '097'"
         }
       ],
@@ -4989,6 +5043,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '099'"
         }
       ],
@@ -5080,6 +5135,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '101'"
         }
       ],
@@ -5171,6 +5227,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-14", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '103'"
         }
       ],
@@ -5262,6 +5319,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-21", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '105'"
         }
       ],
@@ -5353,6 +5411,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-21", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '107'"
         }
       ],
@@ -5444,6 +5503,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '109'"
         }
       ],
@@ -5535,6 +5595,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '111'"
         }
       ],
@@ -5626,6 +5687,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-31", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '113'"
         }
       ],
@@ -5717,6 +5779,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '115'"
         }
       ],
@@ -5808,6 +5871,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-07", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '117'"
         }
       ],
@@ -5899,6 +5963,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '123'"
         }
       ],
@@ -5990,6 +6055,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '127'"
         }
       ],
@@ -6081,6 +6147,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-17", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '129'"
         }
       ],
@@ -6172,6 +6239,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-28", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '133'"
         }
       ],
@@ -6263,6 +6331,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '135'"
         }
       ],
@@ -6354,6 +6423,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '137'"
         }
       ],
@@ -6445,6 +6515,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-26", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '139'"
         }
       ],
@@ -6536,6 +6607,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-23", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '141'"
         }
       ],
@@ -6627,6 +6699,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '145'"
         }
       ],
@@ -6718,6 +6791,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-08-26", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '147'"
         }
       ],
@@ -6809,6 +6883,7 @@
           "status": "live",
           "lastVerified": "2026-12-22",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-09-10", "basis": "state-copy", "checked": "2026-12-26" },
           "scopeWhere": "countyfips = '149'"
         }
       ],

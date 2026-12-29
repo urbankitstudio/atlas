@@ -35,7 +35,8 @@
           "licenseUrl": "https://ok-county-gis-hub-ok-co.hub.arcgis.com/",
           "status": "live",
           "lastVerified": "2026-06-05",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12-21", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -146,7 +147,8 @@
           "licenseUrl": "https://map11.incog.org/arcgis11wa/rest/services/Parcels_CreekCo/MapServer/0/iteminfo",
           "status": "live",
           "lastVerified": "2026-11-10",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -273,7 +275,8 @@
           "licenseUrl": "https://wagonercounty.ok.gov/164/Assessor",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-11", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -335,7 +338,8 @@
           "licenseUrl": "https://www.arcgis.com/home/item.html?id=f2e768f1464546e092113c69aa086f59",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-05", "basis": "newest-sale", "checked": "2026-12-26" }
         }
       ],
       "contact": {

@@ -45,7 +45,8 @@
           "licenseUrl": "https://gis.minnehahacounty.gov/",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "automated"
+          "verifiedBy": "automated",
+          "dataAsOf": { "date": "2026-12-18", "basis": "newest-change", "checked": "2026-12-26" }
         }
       ],
       "contact": {

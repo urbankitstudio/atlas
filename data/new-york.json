@@ -84,6 +84,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "Borough='BX'"
         },
         {
@@ -151,6 +152,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Bronx'"
         },
         {
@@ -218,6 +220,7 @@
           "status": "live",
           "lastVerified": "2026-11-14",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Bronx'"
         }
       ],
@@ -328,6 +331,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": null, "basis": "no-date", "checked": "2026-12-26" },
           "maxRecordCount": 1000
         }
       ],
@@ -419,6 +423,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "Borough='BK'"
         },
         {
@@ -486,6 +491,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Kings'"
         },
         {
@@ -553,6 +559,7 @@
           "status": "live",
           "lastVerified": "2026-11-14",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Kings'"
         }
       ],
@@ -662,7 +669,8 @@
           "licenseUrl": "https://www.monroecounty.gov/planning-gis",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2020", "basis": "tax-year", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -752,6 +760,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "Borough='MN'"
         },
         {
@@ -819,6 +828,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='NewYork'"
         },
         {
@@ -886,6 +896,7 @@
           "status": "live",
           "lastVerified": "2026-11-14",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='NewYork'"
         }
       ],
@@ -971,6 +982,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Onondaga'"
         },
         {
@@ -1038,6 +1050,7 @@
           "status": "live",
           "lastVerified": "2026-11-14",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Onondaga'"
         }
       ],
@@ -1130,6 +1143,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "Borough='QN'"
         },
         {
@@ -1197,6 +1211,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Queens'"
         },
         {
@@ -1264,6 +1279,7 @@
           "status": "live",
           "lastVerified": "2026-11-14",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Queens'"
         }
       ],
@@ -1354,6 +1370,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-11-23", "basis": "layer-edited", "checked": "2026-12-26" },
           "scopeWhere": "Borough='SI'"
         },
         {
@@ -1421,6 +1438,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Richmond'"
         },
         {
@@ -1488,6 +1506,7 @@
           "status": "live",
           "lastVerified": "2026-11-14",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Richmond'"
         }
       ],
@@ -1567,7 +1586,8 @@
           "licenseUrl": null,
           "status": "live",
           "lastVerified": "2026-10-05",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2023-09-28", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -1690,6 +1710,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Suffolk'"
         },
         {
@@ -1787,6 +1808,7 @@
           "status": "live",
           "lastVerified": "2026-11-14",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Suffolk'"
         }
       ],
@@ -1889,6 +1911,7 @@
           "status": "live",
           "lastVerified": "2026-10-10",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Westchester'"
         },
         {
@@ -1971,6 +1994,7 @@
           "status": "live",
           "lastVerified": "2026-11-14",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Westchester'"
         }
       ],
@@ -2064,6 +2088,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Dutchess'"
         }
       ],
@@ -2151,6 +2176,7 @@
           "status": "live",
           "lastVerified": "2026-11-02",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Cayuga'"
         },
         {
@@ -2218,6 +2244,7 @@
           "status": "live",
           "lastVerified": "2026-11-14",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Cayuga'"
         }
       ],
@@ -2305,6 +2332,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Broome'"
         },
         {
@@ -2372,6 +2400,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Broome'"
         }
       ],
@@ -2459,6 +2488,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Chautauqua'"
         },
         {
@@ -2526,6 +2556,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Chautauqua'"
         }
       ],
@@ -2613,6 +2644,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Cortland'"
         },
         {
@@ -2680,6 +2712,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Cortland'"
         }
       ],
@@ -2767,6 +2800,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Genesee'"
         },
         {
@@ -2834,6 +2868,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Genesee'"
         }
       ],
@@ -2921,6 +2956,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Greene'"
         },
         {
@@ -2988,6 +3024,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Greene'"
         }
       ],
@@ -3075,6 +3112,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Hamilton'"
         },
         {
@@ -3142,6 +3180,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Hamilton'"
         }
       ],
@@ -3229,6 +3268,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Livingston'"
         },
         {
@@ -3296,6 +3336,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Livingston'"
         }
       ],
@@ -3383,6 +3424,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Montgomery'"
         },
         {
@@ -3450,6 +3492,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Montgomery'"
         }
       ],
@@ -3537,6 +3580,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Oneida'"
         },
         {
@@ -3604,6 +3648,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Oneida'"
         }
       ],
@@ -3690,6 +3735,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Ontario'"
         },
         {
@@ -3757,6 +3803,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Ontario'"
         }
       ],
@@ -3844,6 +3891,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Orange'"
         },
         {
@@ -3911,6 +3959,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Orange'"
         }
       ],
@@ -3998,6 +4047,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Otsego'"
         },
         {
@@ -4065,6 +4115,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Otsego'"
         }
       ],
@@ -4152,6 +4203,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Rensselaer'"
         },
         {
@@ -4219,6 +4271,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Rensselaer'"
         }
       ],
@@ -4306,6 +4359,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Schuyler'"
         },
         {
@@ -4373,6 +4427,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Schuyler'"
         }
       ],
@@ -4460,6 +4515,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Tioga'"
         },
         {
@@ -4527,6 +4583,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Tioga'"
         }
       ],
@@ -4614,6 +4671,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Tompkins'"
         },
         {
@@ -4681,6 +4739,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Tompkins'"
         }
       ],
@@ -4768,6 +4827,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Warren'"
         },
         {
@@ -4835,6 +4895,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Warren'"
         }
       ],
@@ -4922,6 +4983,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Wayne'"
         },
         {
@@ -4989,6 +5051,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Wayne'"
         }
       ],
@@ -5076,6 +5139,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Wyoming'"
         },
         {
@@ -5143,6 +5207,7 @@
           "status": "live",
           "lastVerified": "2026-12-24",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Wyoming'"
         }
       ],
@@ -5279,7 +5344,8 @@
           "licenseUrl": "https://spatial.vhb.com/SaratogaMapViewer/",
           "status": "live",
           "lastVerified": "2026-12-24",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-06", "basis": "layer-edited", "checked": "2026-12-26" }
         }
       ],
       "contact": {
@@ -5372,6 +5438,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Allegany'"
         }
       ],
@@ -5464,6 +5531,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Cattaraugus'"
         }
       ],
@@ -5556,6 +5624,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Chemung'"
         }
       ],
@@ -5648,6 +5717,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Chenango'"
         }
       ],
@@ -5740,6 +5810,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Columbia'"
         }
       ],
@@ -5832,6 +5903,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Delaware'"
         }
       ],
@@ -5924,6 +5996,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Essex'"
         }
       ],
@@ -6016,6 +6089,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Fulton'"
         }
       ],
@@ -6108,6 +6182,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Herkimer'"
         }
       ],
@@ -6200,6 +6275,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Jefferson'"
         }
       ],
@@ -6292,6 +6368,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Madison'"
         }
       ],
@@ -6384,6 +6461,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Nassau'"
         }
       ],
@@ -6476,6 +6554,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Orleans'"
         }
       ],
@@ -6568,6 +6647,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Seneca'"
         }
       ],
@@ -6660,6 +6740,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Washington'"
         }
       ],
@@ -6752,6 +6833,7 @@
           "status": "live",
           "lastVerified": "2026-12-26",
           "verifiedBy": "manual",
+          "dataAsOf": { "date": "2025", "basis": "tax-year", "checked": "2026-12-26" },
           "scopeWhere": "COUNTY_NAME='Yates'"
         }
       ],
@@ -6808,7 +6890,8 @@
           "licenseUrl": "https://clintoncountyny.gov/node/463",
           "status": "live",
           "lastVerified": "2026-12-26",
-          "verifiedBy": "manual"
+          "verifiedBy": "manual",
+          "dataAsOf": { "date": "2026-07-22", "basis": "release", "checked": "2026-12-26" }
         }
       ],
       "contact": {
