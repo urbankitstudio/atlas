@@ -2,7 +2,7 @@
   "stateSlug": "indiana",
   "stateName": "Indiana",
   "stateAbbrev": "IN",
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-29",
   "counties": [
     {
       "id": "in-hamilton",
@@ -4913,6 +4913,98 @@
       "notes": "Whitley County, Indiana (FIPS 18183). This is the county's part of a parcel layer that the State of Indiana puts together from the data of all 92 counties, so always filter it with county_fips='18183'. On 2026-12-26 the county had 20,592 rows. The parcel number (column 'state_parcel_id') is on 20,591 (over 99%). A property address that starts with a house number (column 'prop_add') is on 15,284 (74%), so an address lookup can't find the other parcels. The layer has no owner names. For an owner, ask the Whitley County Assessor. The state released the layer on 2026-12-16 and loaded most of this county's rows on 2026-08-31, so a later change can be missing. As a test, a search for MAIN in the property address matched 396 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the state gives the data as is, says it isn't a survey product, and asks to be named as the source. Credit: Parcel Boundaries of Indiana 2026: Parcel Boundaries Maintained by County Agencies in Indiana, (Indiana Geographic Information Office, File Geodatabase, Polygon Feature Class), 20261216. Check a result with the Whitley County Assessor before you rely on it.",
       "credit": "Parcel Boundaries of Indiana 2026: Parcel Boundaries Maintained by County Agencies in Indiana, (Indiana Geographic Information Office, File Geodatabase, Polygon Feature Class), 20261216",
       "addedAt": "2026-12-26"
+    },
+    {
+      "id": "in-randolph",
+      "state": "IN",
+      "stateName": "Indiana",
+      "stateSlug": "indiana",
+      "county": "Randolph",
+      "countySlug": "randolph-county",
+      "countyFips": "18135",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services9.arcgis.com/vTyT9vcNGoXXYvXN/arcgis/rest/services/Randolph_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Randolph_Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "taxStateKe",
+              "label": "Parcel Number (state parcel number)",
+              "searchable": true
+            },
+            {
+              "name": "TaxID",
+              "label": "Tax ID",
+              "searchable": true
+            },
+            {
+              "name": "taxOwnerNa",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "taxPropAdd",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "taxPropCit",
+              "label": "Property City",
+              "searchable": false
+            },
+            {
+              "name": "taxPropZip",
+              "label": "Property ZIP",
+              "searchable": false
+            },
+            {
+              "name": "taxMailing",
+              "label": "Owner Mailing Address",
+              "searchable": true
+            },
+            {
+              "name": "taxMaili1",
+              "label": "Owner Mailing City",
+              "searchable": false
+            },
+            {
+              "name": "taxMaili2",
+              "label": "Owner Mailing State",
+              "searchable": false
+            },
+            {
+              "name": "taxMaili3",
+              "label": "Owner Mailing ZIP",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services9.arcgis.com/vTyT9vcNGoXXYvXN/arcgis/rest/services/Randolph_Parcels/FeatureServer/0/query?where=UPPER(taxOwnerNa)%20LIKE%20UPPER('%25SMITH%25')&outFields=taxStateKe,taxOwnerNa,taxPropAdd,taxMailing&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=3345b3b967cd4520a465e162fb8acac4",
+          "status": "live",
+          "lastVerified": "2026-12-27",
+          "verifiedBy": "manual",
+          "dataAsOf": {
+            "date": "2024-05-01",
+            "basis": "layer-edited",
+            "checked": "2026-12-27"
+          }
+        }
+      ],
+      "contact": {
+        "department": "Randolph County Auditor",
+        "url": "https://secure.in.gov/counties/randolph/departments/auditors-office/",
+        "email": null,
+        "phone": "(765) 584-6700"
+      },
+      "notes": "Randolph County, Indiana (FIPS 18135). Published by the county assessor on ArcGIS Online, in the layer 'Randolph_Parcels'. On 2026-12-27 the layer had 18,622 rows, with the owner (column 'taxOwnerNa') on 18,618 (over 99%), the owner's mailing address (column 'taxMailing') on 18,577 (over 99%) and a property address (column 'taxPropAdd') on 18,542 (over 99%). 14,369 of the addresses start with a house number, and the others don't. Many addresses have no street type, such as RD or ST, so search for the street without it. The parcel number is in the column 'taxStateKe'. The layer has no sale dates. ArcGIS shows that it was last edited on 2024-05-01. That's more than two years ago, so treat the data as outdated. As a test, an owner search for SMITH matched 245 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: none are posted on the layer or on its ArcGIS page. Check a result with the Randolph County Auditor before you rely on it.",
+      "addedAt": "2026-12-29"
     }
   ]
 }

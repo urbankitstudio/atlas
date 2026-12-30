@@ -2,7 +2,7 @@
   "stateSlug": "ohio",
   "stateName": "Ohio",
   "stateAbbrev": "OH",
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-29",
   "counties": [
     {
       "id": "oh-montgomery",
@@ -2853,6 +2853,78 @@
       },
       "notes": "Highland County, Ohio (FIPS 39071). Published by the county auditor on ArcGIS Online, in the layer 'HighlandOH_Parcels'. On 2026-12-26 the layer had 32,140 rows, with the owner (column 'OwnerName') on 31,962 (99%), the owner's mailing address (column 'GISOwnAddr') on 31,397 (98%) and a property address (column 'GISLocAddr') on 31,836 (99%). 20,051 of the addresses start with a house number, and the others don't. About a quarter of the numbered addresses have no street type, so search for the street without it. The parcel number is in the column 'ParcelNum'. The newest change in the layer is dated 2025-01-07. That's more than 18 months ago, so treat the data as outdated. As a test, an owner search for SMITH matched 341 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: the data is provided as is and for reference only. By using it you agree to indemnify the county, which means that you carry the cost if your use leads to a claim against it. We found no other restriction on using the data. Check a result with the Highland County Auditor before you rely on it.",
       "addedAt": "2026-12-26"
+    },
+    {
+      "id": "oh-harrison",
+      "state": "OH",
+      "stateName": "Ohio",
+      "stateSlug": "ohio",
+      "county": "Harrison",
+      "countySlug": "harrison-county",
+      "countyFips": "39067",
+      "hasPublicRest": true,
+      "endpoints": [
+        {
+          "url": "https://services6.arcgis.com/uX3rjbsTMMqcLR6X/arcgis/rest/services/Harrison_Parcels/FeatureServer/0",
+          "serviceType": "FeatureServer",
+          "layerIndex": 0,
+          "layerName": "Harrison_Parcels",
+          "supportsQuery": true,
+          "corsEnabled": true,
+          "searchFields": [
+            {
+              "name": "PIN",
+              "label": "Parcel Number",
+              "searchable": true
+            },
+            {
+              "name": "OwnerName",
+              "label": "Owner Name",
+              "searchable": true
+            },
+            {
+              "name": "PropertyAd",
+              "label": "Property Address",
+              "searchable": true
+            },
+            {
+              "name": "PolSub",
+              "label": "Political Subdivision",
+              "searchable": false
+            },
+            {
+              "name": "ACRES",
+              "label": "Acres",
+              "searchable": false
+            },
+            {
+              "name": "LEGAL1",
+              "label": "Legal Description",
+              "searchable": false
+            }
+          ],
+          "maxRecordCount": 2000,
+          "sampleQuery": "https://services6.arcgis.com/uX3rjbsTMMqcLR6X/arcgis/rest/services/Harrison_Parcels/FeatureServer/0/query?where=UPPER(OwnerName)%20LIKE%20UPPER('%25SMITH%25')&outFields=PIN,OwnerName,PropertyAd&returnGeometry=false&f=json&resultRecordCount=10",
+          "license": "unknown",
+          "licenseUrl": "https://www.arcgis.com/home/item.html?id=0cbf09d8d31e4064b0cee3219fefa9bc",
+          "status": "live",
+          "lastVerified": "2026-12-27",
+          "verifiedBy": "manual",
+          "dataAsOf": {
+            "date": "2026-12-26",
+            "basis": "layer-edited",
+            "checked": "2026-12-27"
+          }
+        }
+      ],
+      "contact": {
+        "department": "Harrison County Auditor",
+        "url": "https://www.harrisoncountyohio.gov/auditors-office",
+        "email": null,
+        "phone": "(740) 942-8861"
+      },
+      "notes": "Harrison County, Ohio (FIPS 39067). Published by the county on ArcGIS Online, in the layer 'Harrison_Parcels'. On 2026-12-27 the layer had 17,895 rows, with the owner (column 'OwnerName') on 17,632 (99%) and a property address (column 'PropertyAd') on 16,462 (92%). 3,997 of the addresses start with a house number, and the others don't. Many addresses have no street type, such as RD or ST, so search for the street without it. The layer has no mailing address. The parcel number is in the column 'PIN'. Many addresses hold only the name or number of a road, such as SR or CR and a number. The layer has no sale dates. ArcGIS shows that it was last edited on 2026-12-26, and the owners can be older than that. As a test, an owner search for SMITH matched 168 rows. If you write code against the layer, its server returns at most 2,000 rows a request and supports pagination. It accepts requests from web pages on other sites, so a browser can call it directly. Terms: none are posted on the layer or on its ArcGIS page. Check a result with the Harrison County Auditor before you rely on it.",
+      "addedAt": "2026-12-29"
     }
   ]
 }

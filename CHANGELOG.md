@@ -1,5 +1,108 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.45 (2026-12-29)
+
+Sixty-four more counties have an endpoint. The data of 43 of them is more than 18 months old, so call
+`dataAge(endpoint)` and show its `note` beside the owner. The owner data of two counties you already have, Overton TN and
+Echols GA, changes too.
+
+**Counties you already have**
+
+- **Overton TN**: we no longer give owner names or mailing addresses here. The data is from 2018, so it can't show which
+  owners have asked the assessor since 2023 to be shown as UNLISTED. The parcel number and the property address are still
+  in the record. If you saved owners from Overton, please check them with the county before you show them.
+- **Echols GA**: our record had the two mailing lines in the wrong order. `ADDRESS2` is now the mailing column and
+  `ADDRESS1` has the role `mailing-fallback`. If you saved mailing addresses from Echols, load them again.
+- **New Jersey**: Camden, Morris, Ocean, Passaic and Sussex now have `maxRecordCount: 1000`, because the state's layer
+  returns at most 1,000 rows for each request.
+
+**Rows and owners you have to hide**
+
+- **Marked rows**: Atkinson, Clay, Irwin and Turner GA mark rows that aren't for release in a column called `NO_RELEASE` or
+  `no_release`. Show an owner only when that column is 0, because we found 1 and -1 on marked rows. The record's
+  `confidentialFlag` names the column.
+- **CONFIDENTIAL as the owner**: Bear Lake, Boise, Jerome, Minidoka and Valley ID write this on 31 rows in all.
+- Our website and API hide the owner and both addresses on all of these rows. Please do the same when you read the layers
+  yourself.
+
+**Counties without owner names**
+
+- The eight California counties, Early GA, and Canyon and Lincoln ID don't publish them.
+- In the ten New Jersey counties we leave out owner names and mailing addresses because of Daniel's Law, which protects the
+  home addresses of judges, police officers and others.
+- We also leave them out in Cumberland and Hickman TN. Since January 1, 2023, Tennessee homeowners can ask the assessor to
+  list the home they live in under UNLISTED instead of their name, and our data for these two counties is from
+  December 2022 and May 2023, so it can't show who has asked since.
+- The other 41 counties give the owner's name.
+
+**What else to know before you use them**
+
+- **No property address**: Chattahoochee and Lee GA and Oneida ID. Search there by owner or parcel number.
+- **Two mailing lines**: in Atkinson, Clay, Irwin and Turner GA the street is in `ADDRESS2` when both lines are filled, and
+  `ADDRESS1` then holds a name or a care-of line. `ADDRESS2` is the mailing column, and `ADDRESS1` has the role
+  `mailing-fallback`, so read it only when `ADDRESS2` is empty.
+- **One layer for many counties**: the state's Idaho layer holds many counties, so each of these records has a `scopeWhere`,
+  such as `County = 'Bear Lake'`. Add it to every query you write.
+- **House number last**: Grayson KY and Cumberland and Hickman TN write `MAIN ST 123`, so put the street name first in your
+  own queries and in our Parcel Lookup tool. On our page Find My Parcel Number you can type `123 Main St`.
+- **Only part of the county**: the Prince Edward layer leaves out most parcels in Farmville and Pamplin City. The
+  record names both towns in `partialCoverage.notCovered`, so you can tell your users.
+- **Paging**: Henry AL and Butler KS have `supportsPagination: false`. Henry's server refuses a query that has
+  `resultOffset` or `resultRecordCount` in it. Butler's ignores `resultOffset` and sends the first page again each time, so
+  a loop over the pages never ends there.
+- **Browsers**: Atkinson and Irwin GA have `corsEnabled: false`, so read those two layers from your own backend.
+
+**The 64 counties, with the date of their data**
+
+- Alabama: Henry (`al-henry`, May 2023)
+- California: Alpine (`ca-alpine`, 2022), Calaveras (`ca-calaveras`, 2023), Colusa (`ca-colusa`, 2026), Mono (`ca-mono`,
+  no date), Shasta (`ca-shasta`, December 2026), Sutter (`ca-sutter`, December 2026), Trinity (`ca-trinity`, August 2026)
+  and Yuba (`ca-yuba`, December 2026)
+- Georgia: Atkinson (`ga-atkinson`, March 2026), Chattahoochee (`ga-chattahoochee`, May 2023), Clay (`ga-clay`, September
+  2023), Early (`ga-early`, January 2024), Fayette (`ga-fayette`, May 2019), Harris (`ga-harris`, November 2026), Houston
+  (`ga-houston`, March 2025), Irwin (`ga-irwin`, September 2026), Lee (`ga-lee`, July 2024), Turner (`ga-turner`, February
+  2024) and Twiggs (`ga-twiggs`, August 2024)
+- Idaho, from the state's layer: Bear Lake (`id-bear-lake`), Camas (`id-camas`), Gooding (`id-gooding`), Jerome
+  (`id-jerome`), Teton (`id-teton`) and Valley (`id-valley`), all April 2025, Washington (`id-washington`, February 2025),
+  Minidoka (`id-minidoka`, April 2025), Boise (`id-boise`, December 2024), Oneida (`id-oneida`, November 2024), Lincoln
+  (`id-lincoln`, September 2024) and Nez Perce (`id-nez-perce`, August 2024)
+- Idaho, from a layer of their own: Bonner (`id-bonner`, December 2026), Canyon (`id-canyon`, no date), Clearwater
+  (`id-clearwater`, November 2022) and Madison (`id-madison`, December 2026)
+- Indiana: Randolph (`in-randolph`, May 2024)
+- Iowa: Jackson (`ia-jackson`, July 2019) and Mills (`ia-mills`, April 2019)
+- Kansas: Butler (`ks-butler`) and Dickinson (`ks-dickinson`), both December 2026
+- Kentucky: Grayson (`ky-grayson`, tax year 2025) and Hardin (`ky-hardin`, January 2025)
+- Minnesota: Freeborn (`mn-freeborn`, April 2021)
+- Missouri: Saline (`mo-saline`, August 2023) and Stone (`mo-stone`, 2015)
+- New Jersey: Atlantic (`nj-atlantic`), Cape May (`nj-cape-may`), Cumberland (`nj-cumberland`), Hudson (`nj-hudson`), Salem
+  (`nj-salem`) and Warren (`nj-warren`), all December 2024, Burlington (`nj-burlington`, November 2024), Gloucester
+  (`nj-gloucester`, October 2024), Hunterdon (`nj-hunterdon`, October 2026) and Mercer (`nj-mercer`, November 2026)
+- Ohio: Harrison (`oh-harrison`, December 2026)
+- South Dakota: Yankton (`sd-yankton`, April 2025)
+- Tennessee: Cumberland (`tn-cumberland`, December 2022) and Hickman (`tn-hickman`, May 2023)
+- Virginia: Covington (`va-covington`, April 2025), Dinwiddie (`va-dinwiddie`, December 2026), Prince Edward
+  (`va-prince-edward`, 2026) and Radford (`va-radford`, August 2026)
+
+`totals` now show 1362 counties (was 1300), 1363 endpoints (was 1299) and 1263 counties with an endpoint (was 1199).
+Two of the new ones, Hardin KY and Cumberland TN, were already on record without an endpoint. Today 176 of the 1363
+endpoints are outdated, 39 give no date, and 21 couldn't be read when we checked.
+
+**Pauses on our hosted API and website**
+
+These don't change the records in this package. In the new counties the pauses start with this release. In Connecticut,
+Arizona, and Sedgwick and Shawnee KS they began on December 29, except that owner lists and bulk lookups were already off in
+Sedgwick and Shawnee. Paid lookups of a single parcel still work wherever the list doesn't say otherwise.
+
+- **Idaho and Kansas**: we chose to pause owner lists, bulk lookups and our free download of the whole layer in Butler,
+  Dickinson, Sedgwick and Shawnee KS and in the 14 new Idaho counties that publish names. Both states limit what a list of
+  people from public records may be used for. In Lincoln ID only the download is off, because it reads the same state layer
+  as eleven of the others.
+- **Kentucky**: paid lookups are off in Grayson and Hardin while we review KRS 61.874, which lets a county ask for a contract
+  and a fee when its records are used commercially.
+- **Connecticut**: in the nine planning regions, owner lists, bulk lookups, and the free lookups and downloads on our website
+  are off while we ask the state about its new data broker law (Public Act 26-64).
+- **Arizona**: paid lookups are off in Coconino and Pinal until each county confirms that they're allowed.
+
 ## 0.9.44 (2026-12-29)
 
 You can now see how old each county's data is, and eighteen more counties have an endpoint. Seventeen of them have data
@@ -42,8 +145,9 @@ All eighteen new ones give the owner's name. Here they are, with the date of the
 A few of them need care:
 
 - **House number last**: every Tennessee county here except Overton writes the street name first, as in `MAIN ST 123`.
-  McMinn puts a hyphen before the number, as in `MAIN ST-123`. Our paid lookup and API find the parcel when you type
-  the address the usual way, but the address search on our free pages can't read that spelling yet.
+  McMinn puts a hyphen before the number, as in `MAIN ST-123`. Our paid lookup, our API and two of our free pages (Find
+  My Parcel Number and Property Owner Lookup) find the parcel when you type the address the usual way. In the Parcel
+  Lookup tool, and in your own queries, put the street name first.
 - **No property address**: Lander has a house number on only 221 of its 7,777 rows, so its record lists the property
   address as `not_published`. Search there by owner or parcel number.
 - **No mailing address**: Tift, Columbiana, Smith and Charles City don't give the owner's mailing address. Charles City

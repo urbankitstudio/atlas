@@ -359,7 +359,8 @@ From 0.6.46 every flagged record carries a non-empty `safeValues`, except a reco
 Since 0.9.37 seven more records outside Texas carry `confidentialFlag`: Posey IN,
 Belmont OH, Coffee, Jefferson and Washington TN, Roanoke VA and Palm Beach FL.
 Echols and Dooly GA have it since 0.9.42, Candler GA, Newton MO and Crawford PA
-since 0.9.43, and Cook GA since 0.9.44.
+since 0.9.43, Cook GA since 0.9.44, and Atkinson, Clay, Irwin and Turner GA
+since 0.9.45.
 
 If a record has no `confidentialFlag`, we found no column there that marks
 protected owners. An owner in that county can still be protected.
@@ -543,7 +544,7 @@ interface PartialCoverage {
 }
 ```
 
-Thirteen records carry it:
+Fourteen records carry it:
 
 - `ri-providence`, `ri-kent` and `ri-washington` each read the layer of a single
   city or town.
@@ -553,6 +554,8 @@ Thirteen records carry it:
 - `mi-midland` covers the whole county except the City of Midland.
 - `md-anne-arundel` covers the whole county except Annapolis.
 - `sd-minnehaha` covers the whole county except Sioux Falls.
+- `va-prince-edward` covers the whole county except Farmville and Pamplin City,
+  where it has only a few parcels.
 - `va-westmoreland` covers the whole county except Colonial Beach.
 - `wy-laramie` covers the whole county except Cheyenne, Pine Bluffs and Burns.
 - `tx-dallas` covers the City of Dallas and about one mile around it.
@@ -623,9 +626,9 @@ A neighbor isn't in that field when we don't know how old its data is.
 
 ## Coverage today
 
-The atlas bundles **1300 counties across all 50 US states and DC** (1299 verified endpoints), covering the largest counties in each state, every county in Mississippi and all 100 of North Carolina's. Call `listStates()` to enumerate the full set.
+The atlas bundles **1362 counties across all 50 US states and DC** (1363 verified endpoints), covering the largest counties in each state, every county in Mississippi and all 100 of North Carolina's. Call `listStates()` to enumerate the full set.
 
-Every state has at least one county on record, and 1199 of the 1300 carry a verified endpoint. The other 101 have `hasPublicRest: false` and an empty `endpoints` array, with a `coverage` block that gives the reason code and one sentence to show as is, `notes` with the detail, and a `contact` for the county office (its `department`, `url` and, where the county publishes them, `email` and `phone`). The reasons vary. A county sells its owner data, runs no public query service, puts one behind a login or under terms that bar us from serving it, publishes a layer without owner names or with them blank, or runs a service that is down, stale or technically unusable. They ship rather than being omitted, so `findCounty()` still resolves them, and `coverageAnswer()` turns any of them into the answer the hosted MCP server and the REST API give. **Check `hasPublicRest`** rather than assuming every county has an endpoint; `totals.countiesWithEndpoint` gives the queryable count directly.
+Every state has at least one county on record, and 1263 of the 1362 carry a verified endpoint. The other 99 have `hasPublicRest: false` and an empty `endpoints` array, with a `coverage` block that gives the reason code and one sentence to show as is, `notes` with the detail, and a `contact` for the county office (its `department`, `url` and, where the county publishes them, `email` and `phone`). The reasons vary. A county sells its owner data, runs no public query service, puts one behind a login or under terms that bar us from serving it, publishes a layer without owner names or with them blank, or runs a service that is down, stale or technically unusable. They ship rather than being omitted, so `findCounty()` still resolves them, and `coverageAnswer()` turns any of them into the answer the hosted MCP server and the REST API give. **Check `hasPublicRest`** rather than assuming every county has an endpoint; `totals.countiesWithEndpoint` gives the queryable count directly.
 
 The city registries cover 30 cities with code-violation or building-permit datasets, 19 with zoning-case datasets. Call `listCities()` for the current set.
 
@@ -692,6 +695,11 @@ The parcel layers the atlas points to belong to their publishers. These publishe
 | `ut-beaver`, `ut-box-elder`, `ut-cache`, `ut-carbon`, `ut-daggett`, `ut-duchesne`, `ut-emery`, `ut-garfield`, `ut-grand`, `ut-iron`, `ut-juab`, `ut-kane`, `ut-millard`, `ut-morgan`, `ut-piute`, `ut-rich`, `ut-san-juan`, `ut-tooele`, `ut-uintah`, `ut-wasatch`, `ut-washington`, `ut-wayne` (0.9.43, the Utah Geospatial Resource Center's statewide layer) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) on the layer's [item](https://www.arcgis.com/home/item.html?id=9df536b0835e4ee78e34d7cf6fe132c2). You also agree to hold the State harmless for your use of the data | Utah Geospatial Resource Center (UGRC), Utah Statewide Parcels. Licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). |
 | `nm-cibola` (0.9.43) | Public domain, with a citation requested, on the county's [maps page](https://cibolacountynm.com/departments/planning_and_rural_addressing/maps.php) | Cibola County, New Mexico. |
 | `nm-luna` (0.9.43) | Public domain, with a citation requested, on the county's [GIS page](https://lunacountynm.maps.arcgis.com/apps/instant/sidebar/index.html?appid=a8b7f09ee46649ed8d2ff88b5b91504d) | Luna County, New Mexico, GIS department. |
+| `ca-mono` (0.9.45) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) on the county's [parcels item](https://www.arcgis.com/home/item.html?id=d2af6617c12e4c769ddb1e1c4c3f3fe2), so anything you make from the data has to be shared under the same license. The county also says that nobody may change the data and pass it on as an original Mono County product | Geographic Data by Mono County GIS. Licensed under Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). |
+| `ca-shasta` (0.9.45) | The county's [data disclaimer](https://www.shastacounty.gov/1032/Data-Disclaimer-and-Data-License) gives the data as is, for general information, and asks for this credit | County of Shasta GIS. |
+| `ca-yuba` (0.9.45) | The county's notice on its [parcels item](https://www.arcgis.com/home/item.html?id=47678c53ae574e218d3a45f0c22c4d0e): the data may be dated or have errors, and anyone who uses it has to pass this notice on | Yuba County. This data may be dated or have errors. Before you act on it, check with the Yuba County Assessor's office or a licensed surveyor. |
+| `ks-butler` (0.9.45) | The county's disclaimer on its [parcels item](https://www.arcgis.com/home/item.html?id=038da1ad08734ea08a18e11b07e45c29): the data is given as is, for general information, planning and reference, and the county asks for this credit | Butler County GIS Department and Butler County Appraiser's Office, Butler County, Kansas. |
+| `ks-dickinson` (0.9.45) | The county's terms on its [parcels item](https://www.arcgis.com/home/item.html?id=d1605938082a42e8add4df2852a5d744): any lawful use, with the county named as the source and the date you got the data. Put your own date in the credit | Dickinson County, Kansas (GIS). |
 | `md-montgomery` | Reuse allowed, attribution requested | Montgomery County Planning Department (M-NCPPC) |
 | `md-prince-georges` | Reuse allowed, attribution requested | Prince George's County Planning Department (M-NCPPC) |
 | `nc-wake` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Wake County (Wake County GIS, Wake County Revenue) |

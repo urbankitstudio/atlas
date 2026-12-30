@@ -1,11 +1,11 @@
 {
   "version": "0.3.0",
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-29",
   "totals": {
     "states": 51,
-    "counties": 1300,
-    "endpoints": 1299,
-    "countiesWithEndpoint": 1199,
+    "counties": 1362,
+    "endpoints": 1363,
+    "countiesWithEndpoint": 1263,
     "countiesUnprobeable": 1
   },
   "states": [
@@ -13,8 +13,8 @@
       "slug": "alabama",
       "name": "Alabama",
       "abbrev": "AL",
-      "countyCount": 8,
-      "endpointCount": 7,
+      "countyCount": 9,
+      "endpointCount": 8,
       "populated": true
     },
     {
@@ -45,8 +45,8 @@
       "slug": "california",
       "name": "California",
       "abbrev": "CA",
-      "countyCount": 27,
-      "endpointCount": 27,
+      "countyCount": 35,
+      "endpointCount": 35,
       "populated": true
     },
     {
@@ -93,8 +93,8 @@
       "slug": "georgia",
       "name": "Georgia",
       "abbrev": "GA",
-      "countyCount": 22,
-      "endpointCount": 15,
+      "countyCount": 33,
+      "endpointCount": 26,
       "populated": true
     },
     {
@@ -109,8 +109,8 @@
       "slug": "idaho",
       "name": "Idaho",
       "abbrev": "ID",
-      "countyCount": 1,
-      "endpointCount": 1,
+      "countyCount": 17,
+      "endpointCount": 17,
       "populated": true
     },
     {
@@ -125,32 +125,32 @@
       "slug": "indiana",
       "name": "Indiana",
       "abbrev": "IN",
-      "countyCount": 78,
-      "endpointCount": 75,
+      "countyCount": 79,
+      "endpointCount": 76,
       "populated": true
     },
     {
       "slug": "iowa",
       "name": "Iowa",
       "abbrev": "IA",
-      "countyCount": 8,
-      "endpointCount": 4,
+      "countyCount": 10,
+      "endpointCount": 6,
       "populated": true
     },
     {
       "slug": "kansas",
       "name": "Kansas",
       "abbrev": "KS",
-      "countyCount": 5,
-      "endpointCount": 2,
+      "countyCount": 7,
+      "endpointCount": 4,
       "populated": true
     },
     {
       "slug": "kentucky",
       "name": "Kentucky",
       "abbrev": "KY",
-      "countyCount": 27,
-      "endpointCount": 16,
+      "countyCount": 28,
+      "endpointCount": 18,
       "populated": true
     },
     {
@@ -197,8 +197,8 @@
       "slug": "minnesota",
       "name": "Minnesota",
       "abbrev": "MN",
-      "countyCount": 63,
-      "endpointCount": 59,
+      "countyCount": 64,
+      "endpointCount": 60,
       "populated": true
     },
     {
@@ -213,8 +213,8 @@
       "slug": "missouri",
       "name": "Missouri",
       "abbrev": "MO",
-      "countyCount": 12,
-      "endpointCount": 7,
+      "countyCount": 14,
+      "endpointCount": 9,
       "populated": true
     },
     {
@@ -253,8 +253,8 @@
       "slug": "new-jersey",
       "name": "New Jersey",
       "abbrev": "NJ",
-      "countyCount": 10,
-      "endpointCount": 10,
+      "countyCount": 20,
+      "endpointCount": 20,
       "populated": true
     },
     {
@@ -293,8 +293,8 @@
       "slug": "ohio",
       "name": "Ohio",
       "abbrev": "OH",
-      "countyCount": 40,
-      "endpointCount": 39,
+      "countyCount": 41,
+      "endpointCount": 40,
       "populated": true
     },
     {
@@ -341,16 +341,16 @@
       "slug": "south-dakota",
       "name": "South Dakota",
       "abbrev": "SD",
-      "countyCount": 3,
-      "endpointCount": 1,
+      "countyCount": 4,
+      "endpointCount": 2,
       "populated": true
     },
     {
       "slug": "tennessee",
       "name": "Tennessee",
       "abbrev": "TN",
-      "countyCount": 25,
-      "endpointCount": 20,
+      "countyCount": 26,
+      "endpointCount": 22,
       "populated": true
     },
     {
@@ -381,8 +381,8 @@
       "slug": "virginia",
       "name": "Virginia",
       "abbrev": "VA",
-      "countyCount": 40,
-      "endpointCount": 34,
+      "countyCount": 44,
+      "endpointCount": 38,
       "populated": true
     },
     {
