@@ -14,7 +14,7 @@
       "type": "socrata",
       "url": "https://data.cityofchicago.org/resource/awqx-tuwv.json",
       "orderField": "violation_date",
-      "where": "violation_date >= '2000-01-01' AND violation_date < '2027-01-01'",
+      "where": "violation_date >= '2000-01-01' AND violation_date <= to_floating_timestamp(get_utc_date(), 'America/Chicago')",
       "coverage": "City building-code violation cases and their administrative-hearing outcomes, current to 2026.",
       "recordLabel": "Docket",
       "openedLabel": "Violation",

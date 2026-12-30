@@ -1,5 +1,14 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.46 (2026-12-30)
+
+Please update if you use Chicago's building violations. In 0.9.45 and older, the filter on that dataset stops at January 1,
+2027, so you won't get any violation dated after that.
+
+The filter now stops at the current time on the city's server. That still leaves out the 94 records that have a date in
+the future, in years from 2028 to 6111. If you saved the query, replace its filter with the new one, which is
+`getCityProperty("chicago").datasets.violations.where`. The other cities don't have an end date in their filters.
+
 ## 0.9.45 (2026-12-29)
 
 Sixty-four more counties have an endpoint. The data of 43 of them is more than 18 months old, so call
