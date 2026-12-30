@@ -1,5 +1,36 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.47 (2026-12-30)
+
+Pima County, Arizona (`az-pima`) now says which of its columns make up the owner's mailing address. If you saved mailing
+addresses from Pima, load them again, because `MAIL1` nearly always holds a name and not an address.
+
+Our paid lookups made the same mistake. Until this version, a lookup of one address or a list of addresses in Pima returned
+no owner and showed the name from `MAIL1` as the mailing address, and each such row was charged as one lookup. They now
+return the owner, and the mailing address as well on rows where we can tell the street from the names. A row that gives only
+the owner still costs one lookup. Owner lists by radius had no rows in Pima and cost nothing there. They now work, at the
+usual price per row.
+
+- **How to read it**: `MAIL1` has the new role `mailing-name`, `MAIL2` to `MAIL5` have `mailing-line`, and `ZIP` has
+  `mailing-zip`. `MAIL3`, `MAIL4`, `MAIL5` and `ZIP` are new in the record.
+- **Where the address starts**: on most rows `MAIL2` is the street or PO box and `MAIL3` is the city and state. About one
+  row in five has more names or a line for the attention of someone first, and the street comes after them.
+- **Names that look like a street**: the owner column, `ADDRESSEE`, is all the name lines joined together. Leave out the
+  lines it repeats before you look for the street, because a name such as `2004 SAMPLE FAMILY TR` can look like one.
+- **Suites and units**: on a few rows the suite or unit has a line of its own. `ADDRESSEE` then ends with the street, so on
+  those rows the line above the unit is the street and not a name. Take the street off the owner's name before you print a
+  label. Our paid lookups do that only when they return the address beside it. Otherwise the owner stays as the county
+  wrote it.
+- **Other names that look like an address**: a line that starts with a number can be the name of a trust or a company, such
+  as `1998 SAMPLE FAMILY TR` or `7 SAMPLE PARTNERS`. Don't use a line like that as the street. `BEN SAMPLE MD` can be a name
+  too, so don't read it as the city and state when the `ZIP` isn't in Maryland.
+- **When the lines don't fit**: if `ADDRESSEE` isn't the first lines joined together, you can't tell a name from a street, so
+  treat the row as having no mailing address.
+- **Rows to withhold**: withhold the whole row if any of these columns has a notice such as `CONFIDENTIAL` or `REDACTED`
+  instead of a name or an address. Do the same if `ADDRESSEE` or one of the name lines says only `PRIVATE`, `SEALED` or
+  `UNLISTED`. If you can't tell which lines are names, check all of them.
+- **Types**: `SearchFieldRole` has the three new values. No other county uses them.
+
 ## 0.9.46 (2026-12-30)
 
 Please update if you use Chicago's building violations. In 0.9.45 and older, the filter on that dataset stops at January 1,

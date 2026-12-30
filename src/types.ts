@@ -111,14 +111,35 @@ export interface SearchField {
    *   parcel it alone singles out does not win over one at the same number
    *   and street whose directional is blank.
    *
-   * At most one field per role on an endpoint, and never on
-   * `ownerJoin.fields`.
+   * - `"mailing-name"`, `"mailing-line"` and `"mailing-zip"` (since 0.9.47, Pima
+   *   County, Arizona, `az-pima`): the owner's mailing block is written over several
+   *   columns. The `"mailing-name"` column nearly always holds a name, so never show it as
+   *   an address. The `"mailing-line"` columns follow it in the order they are
+   *   listed, and hold, from the top: further names or a care-of or attention line
+   *   on some rows, then the street or PO box, then a unit on some rows, then the
+   *   city and state. `"mailing-zip"` holds the ZIP. Pima's owner column
+   *   (`ADDRESSEE`) is all the name lines joined with a space, so leave out the
+   *   lines it repeats from the top: one of them can read as a street
+   *   (`"2004 SAMPLE FAMILY TR"`). If the next line is a unit, keep the line above
+   *   it, because the owner column holds the street too on such a row. If the owner
+   *   column is not the first lines joined together, the row has no mailing address
+   *   you can trust. Then take the last street or PO box above the
+   *   city line, with the unit beside it. If there is no such line, or another
+   *   line follows the city, the row has no mailing address. A county REDACTION
+   *   MARKER in the owner column or in any of these columns withholds the whole
+   *   row, also when it runs over two lines (NOT, then DISCLOSED). So does an owner
+   *   column or a name line that says only PRIVATE, SEALED or UNLISTED. If the owner
+   *   column is not the first lines joined together, check every line for those
+   *   three words. Never show, store or pass on such a row.
+   *
+   * At most one field per role on an endpoint, except `"mailing-line"`, and never
+   * on `ownerJoin.fields`.
    */
   role?: SearchFieldRole;
 }
 
 /** The opt-in column roles a record may declare ({@link SearchField.role}). Since 0.9.7. */
-export type SearchFieldRole = "mailing-fallback" | "situs-directional";
+export type SearchFieldRole = "mailing-fallback" | "situs-directional" | "mailing-name" | "mailing-line" | "mailing-zip";
 
 /**
  * Owner rows that live in a separate TABLE of the same service, joined to the

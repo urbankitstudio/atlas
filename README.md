@@ -505,6 +505,37 @@ and Johnson IA (`ia-johnson`) since 0.9.39:
   a pre, post, st or suf prefix allowed; not DIRECTOR), never one that reads as
   the owner, the parcel id, a mailing column, the house number, the street
   name, or a unit or suffix.
+- `"mailing-name"`, `"mailing-line"` and `"mailing-zip"` (Pima County, Arizona,
+  since 0.9.47): a mailing address written over several columns. Pima's `MAIL1`
+  nearly always holds a name, so don't show it as an address. `MAIL2` to `MAIL5`
+  follow in that order. They can start with more names or a line for the
+  attention of someone, and then come the street or PO box, sometimes a unit, and
+  the city and state. To put the address together:
+  - The owner column (`ADDRESSEE`) is all the name lines joined with a space, so
+    leave out the lines it repeats, from the top. If it isn't the first lines
+    joined together, the row has no mailing address you can trust.
+  - If the next line is a unit, the line above it is the street, because
+    `ADDRESSEE` holds the street too on such a row. `1234 S 6TH UNIT 5` is a
+    street with its unit behind it, and not a unit.
+  - Use the last street or PO box above the city line, the unit between them, the
+    city line and the `ZIP`. A line that names a trust or a company (`1998 SAMPLE
+    FAMILY TR`, `7 SAMPLE PARTNERS`) is not a street. A row without a street above
+    the city line, or with any other line below it, has no mailing address.
+  - A line that ends in `MD`, `PA`, `DE` or `CO` can be a name, such as `BEN
+    SAMPLE MD`. If the `ZIP` belongs to a different state than the one in the
+    line, don't read the line as the city and state.
+  - If you can't tell whether a line is a unit, as with `210 E BLDG 5` or `J
+    ROOM`, treat the row as having no mailing address.
+  - On a row where the street is in `ADDRESSEE` too, you can take it off the
+    owner's name. Our paid lookups do that only when they return the address
+    beside it. Otherwise the owner stays as the county wrote it.
+  - Withhold the whole row if `ADDRESSEE` or any of these columns has a notice such as
+    `CONFIDENTIAL` or `REDACTED` instead of a name or an address. A notice can also
+    run over two lines, with `NOT` in one and `DISCLOSED` in the next.
+  - Withhold it too if `ADDRESSEE` or one of the name lines says only `PRIVATE`,
+    `SEALED` or `UNLISTED`. The name lines are `MAIL1` and any other line that
+    `ADDRESSEE` repeats. If `ADDRESSEE` isn't the first lines joined together,
+    you can't tell which lines are names, so check all of them.
 
 Every other column reads as it would without the tag.
 
@@ -521,6 +552,19 @@ on a marker in the fallback or the directional reads as withheld, not
 owner-blank), and on `radius_owners` a row with a blank parcel id and no object
 id is told apart from another by its composed site and fallback mailing, so two
 such rows can now count as two.
+
+From 0.9.47, a row in Pima costs one lookup when we return an owner, a mailing
+address or both. Before that, a lookup there never returned an owner, and you
+were charged when it returned the text of `MAIL1`. A row with a blank `MAIL1`
+used to be free, and now it can cost one lookup.
+
+A row is free when the county hides the owner. It's also free when `ADDRESSEE`
+is blank, because we don't return the address then either. If `ADDRESSEE` only
+says that the owner is unknown, the row costs one lookup when we return the
+address, and nothing when we can't.
+
+`radius_owners` found no rows in Pima before. It now charges one lookup for each
+row where we return an owner, a mailing address or both.
 
 ## `addedAt` is the one date that never moves
 
