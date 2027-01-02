@@ -107,6 +107,11 @@ export type {
 export { DATA_AGE_BASES, OUTDATED_AFTER_MONTHS, dataAge } from "./data-age.js";
 export type { DataAge, DataAgeBasis, DataAsOf } from "./data-age.js";
 
+// How to search one county of a statewide layer without making its server read the
+// whole state (`rowRange`), for the layers that have no index on the county column.
+export { countyWhere } from "./row-range.js";
+export type { RowRange } from "./row-range.js";
+
 export { findCounty } from "./findCounty.js";
 export { findCountyByFips } from "./findCountyByFips.js";
 export { findState } from "./findState.js";

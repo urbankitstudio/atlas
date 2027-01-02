@@ -626,10 +626,10 @@
       "hasPublicRest": true,
       "endpoints": [
         {
-          "url": "https://services5.arcgis.com/ZfBm5CKxbEBYLP3J/arcgis/rest/services/County_GIS_Portal_WFL1/FeatureServer/16",
+          "url": "https://services5.arcgis.com/ZfBm5CKxbEBYLP3J/arcgis/rest/services/County_GIS_Portal2_WFL1/FeatureServer/34",
           "serviceType": "FeatureServer",
-          "layerIndex": 16,
-          "layerName": "TL Jun2026",
+          "layerIndex": 34,
+          "layerName": "TL_Dec2026",
           "supportsQuery": true,
           "corsEnabled": true,
           "searchFields": [
@@ -659,44 +659,18 @@
               "searchable": true
             },
             {
-              "name": "ADD2",
-              "label": "Owner Mailing Address",
-              "searchable": false
-            },
-            {
-              "name": "ADD1",
-              "label": "Owner Mailing Address, First Line",
-              "searchable": true,
-              "role": "mailing-fallback"
-            },
-            {
-              "name": "CITYSTATE",
-              "label": "Owner Mailing City and State",
-              "searchable": true
-            },
-            {
-              "name": "ZIP",
-              "label": "Owner Mailing ZIP",
-              "searchable": false
-            },
-            {
               "name": "ZONING",
               "label": "Zoning",
               "searchable": false
-            },
-            {
-              "name": "TOTACRE",
-              "label": "Total Acres",
-              "searchable": false
             }
           ],
-          "sampleQuery": "https://services5.arcgis.com/ZfBm5CKxbEBYLP3J/arcgis/rest/services/County_GIS_Portal_WFL1/FeatureServer/16/query?where=UPPER(OWNERSNAME)%20LIKE%20'SMITH%25'&outFields=MapTaxlot,OWNERSNAME,ADD1,CITYSTATE,SITUSADD,CITY&returnGeometry=false&resultRecordCount=10&f=json",
+          "sampleQuery": "https://services5.arcgis.com/ZfBm5CKxbEBYLP3J/arcgis/rest/services/County_GIS_Portal2_WFL1/FeatureServer/34/query?where=UPPER(OWNERSNAME)%20LIKE%20'SMITH%25'&outFields=MapTaxlot,OWNERSNAME,SITUSADD,CITY,ZONING&returnGeometry=false&resultRecordCount=10&f=json",
           "license": "unknown",
           "licenseUrl": "https://www.malheurco.org/gis/",
           "status": "live",
-          "lastVerified": "2026-12-26",
+          "lastVerified": "2027-01-02",
           "verifiedBy": "manual",
-          "dataAsOf": { "date": "2026-10-14", "basis": "layer-edited", "checked": "2026-12-26" }
+          "dataAsOf": { "date": "2026-12-31", "basis": "layer-edited", "checked": "2027-01-02" }
         }
       ],
       "contact": {
@@ -705,7 +679,17 @@
         "email": null,
         "phone": "(541) 473-5574"
       },
-      "notes": "Malheur County, Oregon (county seat Vale) publishes its tax lots as a layer of the County_GIS_Portal_WFL1 FeatureServer, the data source of the county's public Malheur County Tax Lot Map experience (linked from malheurco.org/gis). 20,570 features as of 2026-10-03. The owner is OWNERSNAME, the parcel id MapTaxlot (for example 15S47E28B04702), the site address SITUSADD with CITY, and the owner mailing address ADD2/CITYSTATE/ZIP. ADD1 is empty on most rows and otherwise holds a second name or a care-of line. SITUSADD is sometimes a bare zero and ADD1 is often null. Maintenance quirk: the layer name and index are month-stamped (currently layer 16, 'TL Jun2026'; the siblings are 'NonTL Jun2026' at 17 and Zoning_2026 at 25) and the county republishes monthly, so the name or index can change. When the liveness probe flags this record, re-resolve it: list the FeatureServer's layers, pick the one whose name starts with 'TL ' and which carries an OWNERSNAME field, then update layerIndex, layerName and the url. Do not hard-code 16 forever. Named outFields are accepted. CORS answers Access-Control-Allow-Origin *. The layer states no license; the county GIS page links a Data Licensing Agreement for bulk data. The statewide ODF layer for Malheur has an owner line but query disabled, and Malheur is not in the OWRD layer, so there is no usable fallback. Verified live 2026-10-03: owner SMITH returned rows (first row 15S47E28B04702, Ontario)."
+      "notes": "Malheur County, Oregon (county seat Vale) publishes its tax lots as the layer TL_Dec2026 of the County_GIS_Portal2_WFL1 FeatureServer. The county opened this service on 2026-12-31, and the one before it, County_GIS_Portal_WFL1, now asks for a sign-in. Read 2027-01-02: 18,535 tax lots. The owner is OWNERSNAME, the parcel id MapTaxlot (for example 15S47E28B04702), and the site address SITUSADD with CITY. SITUSADD is a bare zero on 7,973 tax lots that have no site address. The new layer no longer has the owner's mailing address or the acreage. The layer names carry the month (the tax lots are layer 34, and the areas that aren't tax lots are layer 35, NonTLDec2026), and the county puts new months into the same service or a new one. So when this address stops answering, list the services of the same ArcGIS organization, take the layer whose name starts with TL and that has an OWNERSNAME field, and update url, layerIndex and layerName. The layer allows requests from a browser on any site. Neither the layer nor its ArcGIS item states a licence; the county's GIS page links a Data Licensing Agreement for bulk data. The statewide ODF layer for Malheur has an owner line but its query is disabled, and Malheur isn't in the OWRD layer, so there is no other source.",
+      "capabilityOverrides": {
+        "owner_mailing_address": {
+          "status": "not_published",
+          "basis": {
+            "type": "endpoint_schema",
+            "note": "The tax lot layer that Malheur County opened on 2026-12-31 has no mailing address columns. The layer before it had ADD1, ADD2, CITYSTATE and ZIP.",
+            "sourceUrl": "https://www.arcgis.com/home/item.html?id=01678b74df6b4171983121faa9c339ba"
+          }
+        }
+      }
     },
     {
       "id": "or-polk",

@@ -118,7 +118,8 @@
           "lastVerified": "2026-10-04",
           "verifiedBy": "manual",
           "dataAsOf": { "date": "2024-11", "basis": "newest-sale", "checked": "2026-12-26" },
-          "scopeWhere": "COUNTY='BERGEN'"
+          "scopeWhere": "COUNTY='BERGEN'",
+          "rowRange": { "column": "OBJECTID", "blocks": [[652061,951807]], "layerEdited": 1787045558134 }
         }
       ],
       "contact": {
@@ -741,7 +742,8 @@
           "lastVerified": "2026-10-04",
           "verifiedBy": "manual",
           "dataAsOf": { "date": "2024-12", "basis": "newest-sale", "checked": "2026-12-26" },
-          "scopeWhere": "COUNTY='ESSEX'"
+          "scopeWhere": "COUNTY='ESSEX'",
+          "rowRange": { "column": "OBJECTID", "blocks": [[3294106,3481240]], "layerEdited": 1787045558134 }
         }
       ],
       "contact": {
@@ -1118,7 +1120,8 @@
           "lastVerified": "2026-11-21",
           "verifiedBy": "manual",
           "dataAsOf": { "date": "2024-12", "basis": "newest-sale", "checked": "2026-12-26" },
-          "scopeWhere": "COUNTY='UNION'"
+          "scopeWhere": "COUNTY='UNION'",
+          "rowRange": { "column": "OBJECTID", "blocks": [[1,149431]], "layerEdited": 1787045558134 }
         }
       ],
       "contact": {
@@ -1238,7 +1241,8 @@
           "lastVerified": "2026-11-21",
           "verifiedBy": "manual",
           "dataAsOf": { "date": "2024-12", "basis": "newest-sale", "checked": "2026-12-26" },
-          "scopeWhere": "COUNTY='MIDDLESEX'"
+          "scopeWhere": "COUNTY='MIDDLESEX'",
+          "rowRange": { "column": "OBJECTID", "blocks": [[2596528,2872469]], "layerEdited": 1787045558134 }
         }
       ],
       "contact": {

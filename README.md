@@ -474,8 +474,7 @@ and Echols GA (`ga-ben-hill`, `ga-echols`) and Anne Arundel MD
 and Johnson IA (`ia-johnson`) since 0.9.39:
 
 - `"mailing-fallback"` (Dooly's `address1`, and since 0.9.39 a column in Dougherty
-  and Effingham GA, Douglas NE, Malheur OR, and Bexar, Collin, Dallas and Denton
-  TX): a second owner-mailing line. Read
+  and Effingham GA, Douglas NE, and Bexar, Collin, Dallas and Denton TX): a second owner-mailing line. Read
   it only when the primary mailing column (Dooly's `address2`) is blank or a
   placeholder such as "N/A", never when the primary is masked (an asterisk,
   two or more "#" or a mask glyph, and no letter or digit outside a ZIP) or
@@ -588,7 +587,7 @@ interface PartialCoverage {
 }
 ```
 
-Fourteen records carry it:
+Thirteen records carry it:
 
 - `ri-providence`, `ri-kent` and `ri-washington` each read the layer of a single
   city or town.
@@ -601,7 +600,6 @@ Fourteen records carry it:
 - `va-prince-edward` covers the whole county except Farmville and Pamplin City,
   where it has only a few parcels.
 - `va-westmoreland` covers the whole county except Colonial Beach.
-- `wy-laramie` covers the whole county except Cheyenne, Pine Bluffs and Burns.
 - `tx-dallas` covers the City of Dallas and about one mile around it.
 
 Most place names in `covers` and `notCovered` are the names the Census Bureau
@@ -627,6 +625,34 @@ Since 0.9.12 the hosted radius owner list (`POST /api/atlas/radius` and the MCP
 `radius_owners` tool) carries the same lists on a covered answer for such a
 county, as `partial_coverage: { covers, not_covered, checked }`, with a sentence
 in `note`. A ring that reaches into a `notCovered` place is missing those owners.
+
+## Searching one county of a shared layer
+
+Some states keep the parcels of all their counties in one layer. Each county's endpoint then has a `scopeWhere`, the filter
+for that county, and every query needs it. In three of these layers the county column has no index, so a query with that
+filter reads the whole state and can take several seconds.
+
+The endpoints of those three layers also have a `rowRange`. It holds the county's row numbers, as one or more blocks with a
+first and a last number, and the date when the state last loaded the layer. `countyWhere()` builds a faster filter from
+`scopeWhere` and `rowRange`:
+
+```ts
+import { countyWhere, findCountyByFips } from "@urbankitstudio/atlas";
+
+const endpoint = findCountyByFips("55141")!.endpoints[0]; // Wood County, Wisconsin
+const layer = await (await fetch(`${endpoint.url}?f=json`)).json();
+const where = countyWhere(endpoint, layer.editingInfo?.dataLastEditDate);
+// (CONAME='WOOD') AND ((OBJECTID >= ... AND OBJECTID <= ...))
+```
+
+The row numbers are right only until the state loads the layer again. That's why the example asks the layer for its date
+first. If that date isn't the one in `rowRange`, or if you leave it out, `countyWhere()` returns `scopeWhere` alone. The
+search is slower then, but it still returns the right rows.
+
+You can call it for every endpoint. Without a `rowRange` it returns `scopeWhere`, and for a county with its own layer it
+returns `null`, because there is nothing to filter.
+
+Since 0.9.48, 98 endpoints have a `rowRange`: 66 in Wisconsin, 28 in New York and 4 in New Jersey.
 
 ## `dataAsOf`: how old a county's data is
 

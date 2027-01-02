@@ -1,5 +1,46 @@
 # @urbankitstudio/atlas Changelog
 
+## 0.9.48 (2027-01-02)
+
+Please update if you use Wyoming, Malheur County in Oregon or Mobile County in Alabama. With an earlier version, queries
+fail in 22 of Wyoming's 23 counties and in Malheur, and in Mobile they fail when they ask for the owner.
+
+You have to change your own code in two cases:
+
+- Your queries name columns in Laramie County (Wyoming), Malheur or Mobile. The columns that changed are listed below.
+- You want the faster searches in Wisconsin, New York and New Jersey. They need a call to the new `countyWhere()`.
+
+What changed:
+
+- **Wyoming**: all 23 counties have a new endpoint. The state server behind 22 of them stopped answering on December 25,
+  2026, and lookups there have failed since then. The new layer comes from the Wyoming Department of Revenue. It has tax
+  year 2026, one year newer than before, and the column names of those 22 counties are the same.
+- **Laramie County, Wyoming** (`wy-laramie`) had an endpoint of its own, which left out Cheyenne, Pine Bluffs and Burns.
+  The record now uses the state layer, which covers the whole county, so `partialCoverage` is gone. The state layer has its
+  own column names:
+
+  | Before | Now |
+  | --- | --- |
+  | `statepidn` | `parcelnb` |
+  | `owner_name1`, `owner_name2` | `ownername1`, `ownername2` |
+  | `site_address1` | `locationad` |
+  | `owner_address`, `owner_town`, `owner_state`, `owner_zip` | `mailaddres`, `mailcity`, `mailstate`, `mailzipcod` |
+  | `site_address2`, `site_town`, `site_state`, `site_zip`, `trsec`, `fema_zone`, `latitude` | no longer available, so take them out of your queries |
+
+  `accountno` stays the same.
+- **Malheur County, Oregon** (`or-malheur`): the county replaced its map service on December 31, 2026. The new one has the
+  tax lots of December 2026, but no longer the owner's mailing address or the acreage. Take `ADD1`, `ADD2`, `CITYSTATE`,
+  `ZIP` and `TOTACRE` out of your queries. The owner's name, the tax lot number, the site address and the zoning have the
+  same columns as before.
+- **Mobile County, Alabama** (`al-mobile`): the county took the owner names out of its public layer on December 31, 2026, so
+  you can't search by owner there any more. Take `Name1` and `Name2` out of your queries, because a query that names them
+  fails. Searches by address and by parcel number still work.
+- **Faster searches in shared layers**: Wisconsin loaded its statewide layer again on December 23, 2026, and since then a
+  search inside one county reads the whole state. On January 2, 2027, an owner search in Wisconsin took us about 4 to 7
+  seconds the old way and less than half a second with `countyWhere()`. Queries you already have still return the right
+  rows, but they stay slow until you use it. It helps on 98 endpoints in Wisconsin, New York and New Jersey. See "Searching
+  one county of a shared layer" in the README.
+
 ## 0.9.47 (2026-12-30)
 
 Pima County, Arizona (`az-pima`) now says which of its columns make up the owner's mailing address. If you saved mailing

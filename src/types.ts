@@ -4,6 +4,7 @@
 
 import type { CountyCoverage } from "./coverage.js";
 import type { DataAsOf } from "./data-age.js";
+import type { RowRange } from "./row-range.js";
 
 export type ServiceType = "FeatureServer" | "MapServer";
 export type LicenseType = "public" | "open-data" | "restricted" | "unknown";
@@ -379,6 +380,13 @@ export interface EndpointRecord {
    *  parcels. Spatial lookups do not need it: the buffer already sits on the
    *  address, which is why the paid enrichment path is unaffected. */
   scopeWhere?: string;
+  /**
+   * The row numbers this county has in a shared layer that has no index on the column
+   * in `scopeWhere`. A search with `scopeWhere` alone reads the whole state there.
+   * Build the clause with `countyWhere()`, which adds the row numbers only while the
+   * layer is still the load they were read from. Since 0.9.48.
+   */
+  rowRange?: RowRange;
   /**
    * How old this layer's data is: the date we read from the layer, what the date is
    * (the newest sale, the tax year, the layer's last edit) and the day we read it.
